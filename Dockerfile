@@ -1,4 +1,4 @@
-FROM python:3.11-slim
+FROM python:3.14.5-slim
 
 LABEL maintainer="LADA Team"
 LABEL description="LADA - Language Agnostic Digital Assistant v11.0"
