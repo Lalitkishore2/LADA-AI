@@ -166,4 +166,3 @@ describe("dreaming view", () => {
 
   // Toggle lives in the page header (app-render.ts), not inside the dreaming view.
 });
-

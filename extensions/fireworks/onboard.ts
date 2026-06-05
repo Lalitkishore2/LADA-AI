@@ -32,4 +32,3 @@ export function applyFireworksProviderConfig(cfg: LADAConfig): LADAConfig {
 export function applyFireworksConfig(cfg: LADAConfig): LADAConfig {
   return fireworksPresetAppliers.applyConfig(cfg);
 }
-

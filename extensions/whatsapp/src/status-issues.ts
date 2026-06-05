@@ -1,7 +1,4 @@
-import type {
-  ChannelAccountSnapshot,
-  ChannelStatusIssue,
-} from "lada/plugin-sdk/channel-contract";
+import type { ChannelAccountSnapshot, ChannelStatusIssue } from "lada/plugin-sdk/channel-contract";
 import { formatCliCommand } from "lada/plugin-sdk/cli-runtime";
 import {
   asString,
@@ -125,4 +122,3 @@ export function collectWhatsAppStatusIssues(
     },
   });
 }
-

@@ -334,9 +334,7 @@ export async function installPluginFromClawHub(
       clawhub: {
         source: "clawhub",
         clawhubUrl:
-          params.baseUrl?.trim() ||
-          process.env.LADA_CLAWHUB_URL?.trim() ||
-          "https://clawhub.ai",
+          params.baseUrl?.trim() || process.env.LADA_CLAWHUB_URL?.trim() || "https://clawhub.ai",
         clawhubPackage: parsed.name,
         clawhubFamily,
         clawhubChannel: pkg.channel,
@@ -349,4 +347,3 @@ export async function installPluginFromClawHub(
     await archive.cleanup().catch(() => undefined);
   }
 }
-

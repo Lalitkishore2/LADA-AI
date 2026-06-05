@@ -118,4 +118,3 @@ describe("voice-call config compatibility", () => {
     ]);
   });
 });
-

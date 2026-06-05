@@ -380,4 +380,3 @@ describe("status-all format", () => {
     ]);
   });
 });
-

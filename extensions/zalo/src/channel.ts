@@ -272,4 +272,3 @@ export const zaloPlugin: ChannelPlugin<ResolvedZaloAccount, ZaloProbeResult> =
       ...zaloRawSendResultAdapter,
     },
   });
-

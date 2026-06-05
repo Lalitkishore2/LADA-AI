@@ -58,4 +58,3 @@ export function listEnabledQaChannelAccounts(cfg: CoreConfig): ResolvedQaChannel
 
 export { DEFAULT_ACCOUNT_ID };
 export type { ResolvedQaChannelAccount } from "./types.js";
-

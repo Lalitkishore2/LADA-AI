@@ -23,4 +23,3 @@ export function resolveDiscordRestFetch(
   runtime.log?.("discord: rest proxy enabled");
   return fetcher;
 }
-

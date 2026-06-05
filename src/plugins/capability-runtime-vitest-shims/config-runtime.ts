@@ -6,4 +6,3 @@ export { resolveActiveTalkProviderConfig };
 export function getRuntimeConfigSnapshot(): LADAConfig | null {
   return null;
 }
-

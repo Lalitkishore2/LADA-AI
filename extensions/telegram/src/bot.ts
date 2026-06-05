@@ -587,4 +587,3 @@ export function createTelegramBot(opts: TelegramBotOptions): TelegramBotInstance
 
   return bot;
 }
-

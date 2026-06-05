@@ -252,4 +252,3 @@ describe("runCapability image skip", () => {
     );
   });
 });
-

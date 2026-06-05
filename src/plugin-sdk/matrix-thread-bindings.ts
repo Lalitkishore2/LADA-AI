@@ -18,4 +18,3 @@ export const setMatrixThreadBindingMaxAgeBySessionKey: FacadeModule["setMatrixTh
     loadFacadeModule()["setMatrixThreadBindingMaxAgeBySessionKey"](
       ...args,
     )) as FacadeModule["setMatrixThreadBindingMaxAgeBySessionKey"];
-

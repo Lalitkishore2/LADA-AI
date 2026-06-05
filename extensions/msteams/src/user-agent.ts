@@ -51,4 +51,3 @@ export function ensureUserAgentHeader(headers?: HeadersInit): Headers {
   }
   return nextHeaders;
 }
-

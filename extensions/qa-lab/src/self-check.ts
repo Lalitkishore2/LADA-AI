@@ -89,4 +89,3 @@ export async function runQaLabSelfCheck(params?: { outputPath?: string }) {
 }
 
 export const runQaE2eSelfCheck = runQaLabSelfCheck;
-

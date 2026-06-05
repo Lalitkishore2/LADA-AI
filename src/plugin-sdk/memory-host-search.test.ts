@@ -40,4 +40,3 @@ describe("memory-host-search facade", () => {
     expect(closeActiveMemorySearchManagersMock).toHaveBeenCalledWith(cfg);
   });
 });
-

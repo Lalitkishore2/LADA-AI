@@ -62,4 +62,3 @@ describe("resolveTelegramConversationBaseSessionKey", () => {
     ).toBe("agent:main:telegram:personal:direct:12345:thread:12345:99");
   });
 });
-

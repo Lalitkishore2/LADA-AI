@@ -87,4 +87,3 @@ See https://docs.lada.ai/channels/twitch for:
 - Multi-account configuration
 - Troubleshooting
 - Capabilities & limits
-

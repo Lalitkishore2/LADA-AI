@@ -20,4 +20,3 @@ export function includesSystemEventToken(cleanedBody: string, eventText: string)
   }
   return normalizedBody.split(/\r?\n/).some((line) => line.trim() === normalizedEventText);
 }
-

@@ -333,4 +333,3 @@ describe("inspectGatewayRestart", () => {
     expect(sleep).toHaveBeenCalledTimes(4);
   });
 });
-

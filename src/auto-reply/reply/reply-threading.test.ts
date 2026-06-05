@@ -129,4 +129,3 @@ describe("resolveConfiguredReplyToMode", () => {
     expect(resolveConfiguredReplyToMode(cfg, "slack", undefined)).toBe("off");
   });
 });
-

@@ -14,4 +14,3 @@ export {
 export { parseBrowserHttpUrl, redactCdpUrl } from "./browser-cdp.js";
 export { ensureBrowserControlAuth, resolveBrowserControlAuth } from "./browser-control-auth.js";
 export type { BrowserControlAuth } from "./browser-control-auth.js";
-

@@ -228,4 +228,3 @@ describe("runCli exit behavior", () => {
     }
   });
 });
-

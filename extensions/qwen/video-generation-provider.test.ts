@@ -183,4 +183,3 @@ describe("qwen video generation provider", () => {
     );
   });
 });
-

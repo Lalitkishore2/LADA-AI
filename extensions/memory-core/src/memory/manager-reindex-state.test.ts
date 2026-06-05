@@ -158,4 +158,3 @@ describe("memory reindex state", () => {
     ).toBe(false);
   });
 });
-

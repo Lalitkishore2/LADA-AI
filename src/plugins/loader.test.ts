@@ -468,10 +468,7 @@ function createEscapingEntryFixture(params: { id: string; sourceBody: string }) 
   return { pluginDir, outsideEntry, linkedEntry };
 }
 
-function resolveLoadedPluginSource(
-  registry: ReturnType<typeof loadLADAPlugins>,
-  pluginId: string,
-) {
+function resolveLoadedPluginSource(registry: ReturnType<typeof loadLADAPlugins>, pluginId: string) {
   return fs.realpathSync(registry.plugins.find((entry) => entry.id === pluginId)?.source ?? "");
 }
 
@@ -1197,10 +1194,8 @@ module.exports = { id: "throws-after-import", register() {} };`,
         const marker = "__lada_loader_reentry_error";
         const reenterFnMarker = "__lada_loader_reentry_fn";
         Reflect.deleteProperty(globalThis, marker);
-        Reflect.set(
-          globalThis,
-          reenterFnMarker,
-          (options: Parameters<typeof loadLADAPlugins>[0]) => loadLADAPlugins(options),
+        Reflect.set(globalThis, reenterFnMarker, (options: Parameters<typeof loadLADAPlugins>[0]) =>
+          loadLADAPlugins(options),
         );
         const pluginDir = makeTempDir();
         const pluginFile = path.join(pluginDir, "reentrant-snapshot.cjs");
@@ -3777,19 +3772,17 @@ module.exports = {
     });
 
     try {
-      const registry = withEnv(
-        { LADA_BUNDLED_PLUGINS_DIR: "/nonexistent/bundled/plugins" },
-        () =>
-          loadLADAPlugins({
-            cache: false,
-            workspaceDir: plugin.dir,
-            config: {
-              plugins: {
-                load: { paths: [plugin.file] },
-                allow: ["legacy-root-diagnostic-listener"],
-              },
+      const registry = withEnv({ LADA_BUNDLED_PLUGINS_DIR: "/nonexistent/bundled/plugins" }, () =>
+        loadLADAPlugins({
+          cache: false,
+          workspaceDir: plugin.dir,
+          config: {
+            plugins: {
+              load: { paths: [plugin.file] },
+              allow: ["legacy-root-diagnostic-listener"],
             },
-          }),
+          },
+        }),
       );
       const record = registry.plugins.find(
         (entry) => entry.id === "legacy-root-diagnostic-listener",
@@ -3907,4 +3900,3 @@ export const runtimeValue = helperValue;`,
     }
   });
 });
-

@@ -139,4 +139,3 @@ export function displayRecreateResult(
     runtime.log("\nRuntimes will be automatically recreated when the agent is next used.");
   }
 }
-

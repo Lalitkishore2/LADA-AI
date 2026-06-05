@@ -60,4 +60,3 @@ describe("projects vitest config", () => {
     expect(bundledConfig.test?.runner).toBe("./tests/non-isolated-runner.ts");
   });
 });
-

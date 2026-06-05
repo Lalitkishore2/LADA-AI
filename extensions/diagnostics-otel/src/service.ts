@@ -676,4 +676,3 @@ export function createDiagnosticsOtelService(): LADAPluginService {
     },
   } satisfies LADAPluginService;
 }
-

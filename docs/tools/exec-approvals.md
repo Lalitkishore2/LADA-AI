@@ -633,4 +633,3 @@ Related:
 - [Sandboxing](/gateway/sandboxing) — sandbox modes and workspace access
 - [Security](/gateway/security) — security model and hardening
 - [Sandbox vs Tool Policy vs Elevated](/gateway/sandbox-vs-tool-policy-vs-elevated) — when to use each
-

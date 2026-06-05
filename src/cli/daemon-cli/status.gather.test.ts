@@ -52,9 +52,7 @@ const resolveGatewayBindHost = vi.fn(
 );
 const pickPrimaryTailnetIPv4 = vi.fn(() => "100.64.0.9");
 const resolveGatewayPort = vi.fn((_cfg?: unknown, _env?: unknown) => 18789);
-const resolveStateDir = vi.fn(
-  (env: NodeJS.ProcessEnv) => env.LADA_STATE_DIR ?? "/tmp/lada-cli",
-);
+const resolveStateDir = vi.fn((env: NodeJS.ProcessEnv) => env.LADA_STATE_DIR ?? "/tmp/lada-cli");
 const resolveConfigPath = vi.fn((env: NodeJS.ProcessEnv, stateDir: string) => {
   return env.LADA_CONFIG_PATH ?? `${stateDir}/lada.json`;
 });
@@ -572,4 +570,3 @@ describe("gatherDaemonStatus", () => {
     });
   });
 });
-

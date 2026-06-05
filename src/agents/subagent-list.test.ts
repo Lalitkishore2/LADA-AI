@@ -157,4 +157,3 @@ describe("buildSubagentList", () => {
     expect(list.active[0]?.line).not.toContain("1k io");
   });
 });
-

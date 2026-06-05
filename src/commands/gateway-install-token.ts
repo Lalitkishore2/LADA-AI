@@ -1,9 +1,5 @@
 import { formatCliCommand } from "../cli/command-format.js";
-import {
-  readConfigFileSnapshot,
-  replaceConfigFile,
-  type LADAConfig,
-} from "../config/config.js";
+import { readConfigFileSnapshot, replaceConfigFile, type LADAConfig } from "../config/config.js";
 import { resolveSecretInputRef } from "../config/types.secrets.js";
 import { shouldRequireGatewayTokenForInstall } from "../gateway/auth-install-policy.js";
 import { hasAmbiguousGatewayAuthModeConfig } from "../gateway/auth-mode-policy.js";
@@ -175,4 +171,3 @@ export async function resolveGatewayInstallToken(
     warnings,
   };
 }
-

@@ -1,13 +1,12 @@
-import type { Command } from '../../commands.js'
+import type { Command } from "../../commands.js";
 
 const installSlackApp = {
-  type: 'local',
-  name: 'install-slack-app',
-  description: 'Install the LADA Slack app',
-  availability: ['lada-ai'],
+  type: "local",
+  name: "install-slack-app",
+  description: "Install the LADA Slack app",
+  availability: ["lada-ai"],
   supportsNonInteractive: false,
-  load: () => import('./install-slack-app.js'),
-} satisfies Command
+  load: () => import("./install-slack-app.js"),
+} satisfies Command;
 
-export default installSlackApp
-
+export default installSlackApp;

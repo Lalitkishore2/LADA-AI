@@ -71,4 +71,3 @@ describe("runtime channel config collectors", () => {
     expect(collectRuntimeConfigAssignments).toHaveBeenCalledOnce();
   });
 });
-

@@ -1,8 +1,8 @@
+import * as React from "react";
 import { c as _c } from "react/compiler-runtime";
-import * as React from 'react';
-import { Text, useTheme } from '../../ink.js';
-import { getTheme, type Theme } from '../../utils/theme.js';
-import { interpolateColor, parseRGB, toRGBColor } from './utils.js';
+import { Text, useTheme } from "../../ink.js";
+import { getTheme, type Theme } from "../../utils/theme.js";
+import { interpolateColor, parseRGB, toRGBColor } from "./utils.js";
 type Props = {
   char: string;
   flashOpacity: number;
@@ -11,15 +11,16 @@ type Props = {
 };
 export function FlashingChar(t0) {
   const $ = _c(9);
-  const {
-    char,
-    flashOpacity,
-    messageColor,
-    shimmerColor
-  } = t0;
+  const { char, flashOpacity, messageColor, shimmerColor } = t0;
   const [themeName] = useTheme();
   let t1;
-  if ($[0] !== char || $[1] !== flashOpacity || $[2] !== messageColor || $[3] !== shimmerColor || $[4] !== themeName) {
+  if (
+    $[0] !== char ||
+    $[1] !== flashOpacity ||
+    $[2] !== messageColor ||
+    $[3] !== shimmerColor ||
+    $[4] !== themeName
+  ) {
     t1 = Symbol.for("react.early_return_sentinel");
     bb0: {
       const theme = getTheme(themeName);

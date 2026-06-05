@@ -98,10 +98,7 @@ describe("findExtraGatewayServices (linux / scanSystemdDir) — real filesystem"
       const systemdDir = path.join(tmpHome, ".config", "systemd", "user");
       try {
         await fs.mkdir(systemdDir, { recursive: true });
-        await fs.writeFile(
-          path.join(systemdDir, "lada-gateway.service"),
-          GATEWAY_SERVICE_CONTENTS,
-        );
+        await fs.writeFile(path.join(systemdDir, "lada-gateway.service"), GATEWAY_SERVICE_CONTENTS);
         const result = await findExtraGatewayServices({ HOME: tmpHome });
         expect(result).toEqual([]);
       } finally {
@@ -202,4 +199,3 @@ describe("findExtraGatewayServices (win32)", () => {
     ]);
   });
 });
-

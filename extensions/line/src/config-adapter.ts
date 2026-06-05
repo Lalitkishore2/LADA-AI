@@ -27,4 +27,3 @@ export const lineConfigAdapter = createScopedChannelConfigAdapter<
       .filter(Boolean)
       .map(normalizeLineAllowFrom),
 });
-

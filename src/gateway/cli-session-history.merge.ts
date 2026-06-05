@@ -134,4 +134,3 @@ export function mergeImportedChatHistoryMessages(params: {
   merged.sort(compareHistoryMessages);
   return merged.map((entry) => entry.message);
 }
-

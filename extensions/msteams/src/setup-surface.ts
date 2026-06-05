@@ -243,4 +243,3 @@ export const msteamsSetupWizard: ChannelSetupWizard = {
     },
   }),
 };
-

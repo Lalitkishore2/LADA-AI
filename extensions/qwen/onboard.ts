@@ -79,4 +79,3 @@ export const applyModelStudioStandardProviderConfig = applyQwenStandardProviderC
 export const applyModelStudioStandardProviderConfigCn = applyQwenStandardProviderConfigCn;
 export const applyModelStudioStandardConfig = applyQwenStandardConfig;
 export const applyModelStudioStandardConfigCn = applyQwenStandardConfigCn;
-

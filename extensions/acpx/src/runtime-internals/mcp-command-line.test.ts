@@ -57,4 +57,3 @@ describe("mcp-command-line", () => {
     ).toThrow(/Invoke wrapper scripts through their shell or interpreter instead/);
   });
 });
-

@@ -209,4 +209,3 @@ describe("installUnhandledRejectionHandler - fatal detection", () => {
     });
   });
 });
-

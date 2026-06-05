@@ -301,4 +301,3 @@ const defaultLoader = createLanceDbRuntimeLoader();
 export async function loadLanceDbModule(logger?: LanceDbRuntimeLogger): Promise<LanceDbModule> {
   return await defaultLoader.load(logger);
 }
-

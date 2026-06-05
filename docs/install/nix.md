@@ -76,15 +76,14 @@ defaults write ai.lada.mac lada.nixMode -bool true
 
 LADA reads JSON5 config from `LADA_CONFIG_PATH` and stores mutable data in `LADA_STATE_DIR`. When running under Nix, set these explicitly to Nix-managed locations so runtime state and config stay out of the immutable store.
 
-| Variable               | Default                                 |
-| ---------------------- | --------------------------------------- |
+| Variable           | Default                                 |
+| ------------------ | --------------------------------------- |
 | `LADA_HOME`        | `HOME` / `USERPROFILE` / `os.homedir()` |
-| `LADA_STATE_DIR`   | `~/.lada`                           |
-| `LADA_CONFIG_PATH` | `$LADA_STATE_DIR/lada.json`     |
+| `LADA_STATE_DIR`   | `~/.lada`                               |
+| `LADA_CONFIG_PATH` | `$LADA_STATE_DIR/lada.json`             |
 
 ## Related
 
 - [nix-lada](https://github.com/lada/nix-lada) -- full setup guide
 - [Wizard](/start/wizard) -- non-Nix CLI setup
 - [Docker](/install/docker) -- containerized setup
-

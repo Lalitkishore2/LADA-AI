@@ -18,4 +18,3 @@ const {
   getRuntime: getDiscordRuntime,
 } = createPluginRuntimeStore<DiscordRuntime>("Discord runtime not initialized");
 export { getDiscordRuntime, getOptionalDiscordRuntime, setDiscordRuntime };
-

@@ -201,4 +201,3 @@ export async function discoverHuggingfaceModels(
     return HUGGINGFACE_MODEL_CATALOG.map(buildHuggingfaceModelDefinition);
   }
 }
-

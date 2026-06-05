@@ -109,9 +109,7 @@ export function resolveApnsRelayConfigFromEnv(
   const envBaseUrl = normalizeNonEmptyString(env.LADA_APNS_RELAY_BASE_URL);
   const configBaseUrl = normalizeNonEmptyString(configuredRelay?.baseUrl);
   const baseUrl = envBaseUrl ?? configBaseUrl;
-  const baseUrlSource = envBaseUrl
-    ? "LADA_APNS_RELAY_BASE_URL"
-    : "gateway.push.apns.relay.baseUrl";
+  const baseUrlSource = envBaseUrl ? "LADA_APNS_RELAY_BASE_URL" : "gateway.push.apns.relay.baseUrl";
   if (!baseUrl) {
     return {
       ok: false,
@@ -129,9 +127,7 @@ export function resolveApnsRelayConfigFromEnv(
       throw new Error("host required");
     }
     if (parsed.protocol === "http:" && !readAllowHttp(env.LADA_APNS_RELAY_ALLOW_HTTP)) {
-      throw new Error(
-        "http relay URLs require LADA_APNS_RELAY_ALLOW_HTTP=true (development only)",
-      );
+      throw new Error("http relay URLs require LADA_APNS_RELAY_ALLOW_HTTP=true (development only)");
     }
     if (parsed.protocol === "http:" && !isLoopbackRelayHostname(parsed.hostname)) {
       throw new Error("http relay URLs are limited to loopback hosts");
@@ -146,9 +142,7 @@ export function resolveApnsRelayConfigFromEnv(
       ok: true,
       value: {
         baseUrl: parsed.toString().replace(/\/+$/, ""),
-        timeoutMs: normalizeTimeoutMs(
-          env.LADA_APNS_RELAY_TIMEOUT_MS ?? configuredRelay?.timeoutMs,
-        ),
+        timeoutMs: normalizeTimeoutMs(env.LADA_APNS_RELAY_TIMEOUT_MS ?? configuredRelay?.timeoutMs),
       },
     };
   } catch (err) {
@@ -259,4 +253,3 @@ export async function sendApnsRelayPush(params: {
     payload: params.payload,
   });
 }
-

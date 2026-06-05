@@ -64,4 +64,3 @@ export type RealtimeVoiceBridge = {
   close(): void;
   isConnected(): boolean;
 };
-

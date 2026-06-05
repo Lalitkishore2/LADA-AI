@@ -56,4 +56,3 @@ export function listSlackMessageActions(
 export function extractSlackToolSend(args: Record<string, unknown>): ChannelToolSend | null {
   return extractToolSend(args, "sendMessage");
 }
-

@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en" class="__variable_73ee6c __variable_dd5b2f __variable_3c557b">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/_next/static/css/8547a3b6b92292dc.css" data-precedence="next" />
+    <link
+      rel="preload"
+      as="script"
+      fetchpriority="low"
+      href="/_next/static/chunks/webpack-398801834ee2f423.js"
+    />
+    <script src="/_next/static/chunks/fd9d1056-ad15f396ddf9b7e5.js" async=""></script>
+    <script src="/_next/static/chunks/117-c2bcd2ce032d87c0.js" async=""></script>
+    <script src="/_next/static/chunks/main-app-77fe1058048a0273.js" async=""></script>
+    <script src="/_next/static/chunks/407-dc18609ae74cb5eb.js" async=""></script>
+    <script src="/_next/static/chunks/app/models/page-342563006ae5365e.js" async=""></script>
+    <script src="/_next/static/chunks/972-2c964336e359df50.js" async=""></script>
+    <script src="/_next/static/chunks/app/layout-1e34ff9ab16685f5.js" async=""></script>
+    <title>LADA - Language Agnostic Digital Assistant</title>
+    <meta name="description" content="AI-powered desktop assistant with multi-provider support" />
+    <script src="/_next/static/chunks/polyfills-42372ed130431b0a.js" nomodule=""></script>
+  </head>
+  <body class="min-h-screen flex bg-[var(--bg)] text-[var(--text)]">
+    <aside
+      class="hidden md:flex w-[72px] flex-col items-center py-4 gap-3 border-r border-[var(--border)]/70 bg-[linear-gradient(180deg,rgba(18,25,35,.96)_0%,rgba(15,21,30,.96)_100%)] shadow-[8px_0_24px_rgba(0,0,0,.28)]"
+    >
+      <a
+        class="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-[linear-gradient(140deg,var(--accent)_0%,var(--accent-dark)_100%)] text-white font-bold text-sm shadow-[0_8px_18px_rgba(16,163,127,.3)]"
+        href="/"
+        >L</a
+      ><a
+        class="flex h-10 w-10 items-center justify-center rounded-xl text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-2)] transition-colors"
+        title="Chat"
+        href="/"
+        ><svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-message-square w-5 h-5"
+          aria-hidden="true"
+        >
+          <path
+            d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"
+          ></path></svg></a
+      ><a
+        class="flex h-10 w-10 items-center justify-center rounded-xl text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-2)] transition-colors"
+        title="Models"
+        href="/models"
+        ><svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-layers w-5 h-5"
+          aria-hidden="true"
+        >
+          <path
+            d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"
+          ></path>
+          <path
+            d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"
+          ></path>
+          <path
+            d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"
+          ></path></svg></a
+      ><a
+        class="flex h-10 w-10 items-center justify-center rounded-xl text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-2)] transition-colors"
+        title="Remote"
+        href="/remote"
+        ><svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-square-terminal w-5 h-5"
+          aria-hidden="true"
+        >
+          <path d="m7 11 2-2-2-2"></path>
+          <path d="M11 13h4"></path>
+          <rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect></svg
+      ></a>
+      <div class="flex-1"></div>
+      <a
+        class="flex h-10 w-10 items-center justify-center rounded-xl text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-2)] transition-colors"
+        title="Settings"
+        href="/settings"
+        ><svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-settings w-5 h-5"
+          aria-hidden="true"
+        >
+          <path
+            d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"
+          ></path>
+          <circle cx="12" cy="12" r="3"></circle></svg
+      ></a>
+    </aside>
+    <div
+      class="md:hidden fixed top-0 left-0 right-0 h-14 border-b border-[var(--border)] bg-[linear-gradient(180deg,rgba(18,25,35,.9)_0%,rgba(16,22,31,.84)_100%)] backdrop-blur flex items-center justify-between px-4 z-50"
+    >
+      <a class="flex items-center gap-2 text-lg" href="/"
+        ><span
+          class="w-8 h-8 rounded-lg bg-[linear-gradient(140deg,var(--accent)_0%,var(--accent-dark)_100%)] flex items-center justify-center text-white text-sm shadow-[0_6px_16px_rgba(16,163,127,.25)]"
+          >L</span
+        ><span class="text-[var(--text)] font-semibold tracking-[0.01em]">LADA</span></a
+      >
+      <div class="flex items-center gap-2">
+        <a class="p-2 text-[var(--text-dim)] hover:text-[var(--text)]" href="/"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-message-square w-5 h-5"
+            aria-hidden="true"
+          >
+            <path
+              d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"
+            ></path></svg></a
+        ><a class="p-2 text-[var(--text-dim)] hover:text-[var(--text)]" href="/models"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-layers w-5 h-5"
+            aria-hidden="true"
+          >
+            <path
+              d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"
+            ></path>
+            <path
+              d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"
+            ></path>
+            <path
+              d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"
+            ></path></svg></a
+        ><a class="p-2 text-[var(--text-dim)] hover:text-[var(--text)]" href="/remote"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-square-terminal w-5 h-5"
+            aria-hidden="true"
+          >
+            <path d="m7 11 2-2-2-2"></path>
+            <path d="M11 13h4"></path>
+            <rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect></svg></a
+        ><a class="p-2 text-[var(--text-dim)] hover:text-[var(--text)]" href="/settings"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-settings w-5 h-5"
+            aria-hidden="true"
+          >
+            <path
+              d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"
+            ></path>
+            <circle cx="12" cy="12" r="3"></circle></svg
+        ></a>
+      </div>
+    </div>
+    <main class="flex-1 flex flex-col md:pt-0 pt-14">
+      <div class="min-h-screen bg-[var(--bg)] p-6">
+        <div class="max-w-7xl mx-auto">
+          <div class="mb-8">
+            <h1 class="text-2xl font-bold text-[var(--text)] mb-2">Models</h1>
+            <p class="text-[var(--text-dim)]">
+              Browse and explore all AI models available through LADA.
+            </p>
+          </div>
+          <div class="grid grid-cols-4 gap-4 mb-8">
+            <div class="p-4 rounded-xl bg-[var(--surface)]/85 border border-[var(--border-color)]">
+              <div class="text-2xl font-bold mb-1"><span class="text-[var(--text)]">0</span></div>
+              <div class="text-sm text-[var(--text-faint)]">Total Models</div>
+            </div>
+            <div class="p-4 rounded-xl bg-[var(--surface)]/85 border border-[var(--border-color)]">
+              <div class="text-2xl font-bold mb-1">
+                <span class="text-[var(--accent-hover)]">0</span>
+              </div>
+              <div class="text-sm text-[var(--text-faint)]">Available</div>
+            </div>
+            <div class="p-4 rounded-xl bg-[var(--surface)]/85 border border-[var(--border-color)]">
+              <div class="text-2xl font-bold mb-1"><span class="text-sky-300">0</span></div>
+              <div class="text-sm text-[var(--text-faint)]">Local</div>
+            </div>
+            <div class="p-4 rounded-xl bg-[var(--surface)]/85 border border-[var(--border-color)]">
+              <div class="text-2xl font-bold mb-1"><span class="text-cyan-300">0</span></div>
+              <div class="text-sm text-[var(--text-faint)]">Cloud</div>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-3 mb-6">
+            <button
+              class="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-all bg-[linear-gradient(145deg,var(--accent),var(--accent-dark))] text-white"
+            >
+              All<span class="text-xs px-1.5 py-0.5 rounded bg-white/20">0</span></button
+            ><button
+              class="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-all bg-[var(--surface-2)]/75 border border-[var(--border-color)] text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-3)]"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-zap w-4 h-4"
+                aria-hidden="true"
+              >
+                <path
+                  d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"
+                ></path></svg
+              ><span class="capitalize">fast</span
+              ><span class="text-xs px-1.5 py-0.5 rounded bg-[var(--surface-3)]">0</span></button
+            ><button
+              class="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-all bg-[var(--surface-2)]/75 border border-[var(--border-color)] text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-3)]"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-cpu w-4 h-4"
+                aria-hidden="true"
+              >
+                <path d="M12 20v2"></path>
+                <path d="M12 2v2"></path>
+                <path d="M17 20v2"></path>
+                <path d="M17 2v2"></path>
+                <path d="M2 12h2"></path>
+                <path d="M2 17h2"></path>
+                <path d="M2 7h2"></path>
+                <path d="M20 12h2"></path>
+                <path d="M20 17h2"></path>
+                <path d="M20 7h2"></path>
+                <path d="M7 20v2"></path>
+                <path d="M7 2v2"></path>
+                <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                <rect x="8" y="8" width="8" height="8" rx="1"></rect></svg
+              ><span class="capitalize">balanced</span
+              ><span class="text-xs px-1.5 py-0.5 rounded bg-[var(--surface-3)]">0</span></button
+            ><button
+              class="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-all bg-[var(--surface-2)]/75 border border-[var(--border-color)] text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-3)]"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-brain w-4 h-4"
+                aria-hidden="true"
+              >
+                <path d="M12 18V5"></path>
+                <path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4"></path>
+                <path d="M17.598 6.5A3 3 0 1 0 12 5a3 3 0 1 0-5.598 1.5"></path>
+                <path d="M17.997 5.125a4 4 0 0 1 2.526 5.77"></path>
+                <path d="M18 18a4 4 0 0 0 2-7.464"></path>
+                <path d="M19.967 17.483A4 4 0 1 1 12 18a4 4 0 1 1-7.967-.517"></path>
+                <path d="M6 18a4 4 0 0 1-2-7.464"></path>
+                <path d="M6.003 5.125a4 4 0 0 0-2.526 5.77"></path></svg
+              ><span class="capitalize">smart</span
+              ><span class="text-xs px-1.5 py-0.5 rounded bg-[var(--surface-3)]">0</span></button
+            ><button
+              class="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-all bg-[var(--surface-2)]/75 border border-[var(--border-color)] text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-3)]"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-sparkles w-4 h-4"
+                aria-hidden="true"
+              >
+                <path
+                  d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
+                ></path>
+                <path d="M20 2v4"></path>
+                <path d="M22 4h-4"></path>
+                <circle cx="4" cy="20" r="2"></circle></svg
+              ><span class="capitalize">reasoning</span
+              ><span class="text-xs px-1.5 py-0.5 rounded bg-[var(--surface-3)]">0</span></button
+            ><button
+              class="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-all bg-[var(--surface-2)]/75 border border-[var(--border-color)] text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-3)]"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-code-xml w-4 h-4"
+                aria-hidden="true"
+              >
+                <path d="m18 16 4-4-4-4"></path>
+                <path d="m6 8-4 4 4 4"></path>
+                <path d="m14.5 4-5 16"></path></svg
+              ><span class="capitalize">coding</span
+              ><span class="text-xs px-1.5 py-0.5 rounded bg-[var(--surface-3)]">0</span>
+            </button>
+            <div class="ml-auto relative">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-search absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[var(--text-faint)]"
+                aria-hidden="true"
+              >
+                <path d="m21 21-4.34-4.34"></path>
+                <circle cx="11" cy="11" r="8"></circle></svg
+              ><input
+                type="text"
+                placeholder="Search models..."
+                class="pl-10 pr-4 py-2 w-64 rounded-lg text-sm bg-[var(--surface-2)]/75 border border-[var(--border-color)] text-[var(--text)] placeholder:text-[var(--text-faint)] focus:outline-none focus:ring-2 focus:ring-[var(--accent)]/40 focus:border-[var(--accent)]/60"
+                value=""
+              />
+            </div>
+          </div>
+          <div class="flex items-center justify-center py-20">
+            <div class="flex items-center gap-3 text-[var(--text-dim)]">
+              <div
+                class="w-5 h-5 border-2 border-[var(--accent)] border-t-transparent rounded-full animate-spin"
+              ></div>
+              Connecting to LADA...
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="/_next/static/chunks/webpack-398801834ee2f423.js" async=""></script>
+    <script>
+      (self.__next_f = self.__next_f || []).push([0]);
+      self.__next_f.push([2, null]);
+    </script>
+    <script>
+      self.__next_f.push([1, '1:HL["/_next/static/css/8547a3b6b92292dc.css","style"]\n']);
+    </script>
+    <script>
+      self.__next_f.push([
+        1,
+        '2:I[2846,[],""]\n4:I[9107,[],"ClientPageRoot"]\n5:I[1244,["407","static/chunks/407-dc18609ae74cb5eb.js","954","static/chunks/app/models/page-342563006ae5365e.js"],"default",1]\n6:I[4707,[],""]\n7:I[6423,[],""]\n8:I[2972,["972","static/chunks/972-2c964336e359df50.js","185","static/chunks/app/layout-1e34ff9ab16685f5.js"],""]\n9:I[8292,["972","static/chunks/972-2c964336e359df50.js","185","static/chunks/app/layout-1e34ff9ab16685f5.js"],"default"]\n21:I[1060,[],""]\nc:{"d":"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z","key":"18887p"}\nb:["path","$c"]\na:["$b"]\nf:{"d":"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z","key":"zw3jo"}\ne:["path","$f"]\n11:{"d":"M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12","key":"1wduqc"}\n10:["path","$11"]\n13:{"d":"M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17","key":"kqbvx6"}\n12:["path","$13"]\nd:["$e","$10","$12"]\n16:{"d":"m7 11 2-2-2-2","key":"1lz0vl"}\n15:["path","$16"]\n18:{"d":"M11 13h4","key":"1p7l4v"}\n17:["path","$18"]\n1a:{"width":"18","height":"18","x":"3","y":"3","rx":"2","ry":"2","key":"1m3agn"}\n19:["rect","$1a"]\n14:["$15","$17","$19"]\n1d:{"d":"M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915","key":"1i5ecw"}\n1c:["path","$1d"]\n1f:{"cx":"12","cy":"12","r":"3","key":"1v7zrd"}\n1e:["circle","$1f"]\n1b:["$1c","$1e"]\n22:[]\n',
+      ]);
+    </script>
+    <script>
+      self.__next_f.push([
+        1,
+        '0:["$","$L2",null,{"buildId":"ljZRZ6cDnUFZPx-VNHJy8","assetPrefix":"","urlParts":["","models"],"initialTree":["",{"children":["models",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],"initialSeedData":["",{"children":["models",{"children":["__PAGE__",{},[["$L3",["$","$L4",null,{"props":{"params":{},"searchParams":{}},"Component":"$5"}],null],null],null]},[null,["$","$L6",null,{"parallelRouterKey":"children","segmentPath":["children","models","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/8547a3b6b92292dc.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"en","className":"__variable_73ee6c __variable_dd5b2f __variable_3c557b","children":["$","body",null,{"className":"min-h-screen flex bg-[var(--bg)] text-[var(--text)]","children":[["$","aside",null,{"className":"hidden md:flex w-[72px] flex-col items-center py-4 gap-3 border-r border-[var(--border)]/70 bg-[linear-gradient(180deg,rgba(18,25,35,.96)_0%,rgba(15,21,30,.96)_100%)] shadow-[8px_0_24px_rgba(0,0,0,.28)]","children":[["$","$L8",null,{"href":"/","className":"mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-[linear-gradient(140deg,var(--accent)_0%,var(--accent-dark)_100%)] text-white font-bold text-sm shadow-[0_8px_18px_rgba(16,163,127,.3)]","children":"L"}],["$","$L8",null,{"href":"/","className":"flex h-10 w-10 items-center justify-center rounded-xl text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-2)] transition-colors","title":"Chat","children":["$","$L9",null,{"iconNode":[["path",{"d":"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z","key":"18887p"}]],"className":"lucide-message-square w-5 h-5"}]}],["$","$L8",null,{"href":"/models","className":"flex h-10 w-10 items-center justify-center rounded-xl text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-2)] transition-colors","title":"Models","children":["$","$L9",null,{"iconNode":[["path",{"d":"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z","key":"zw3jo"}],["path",{"d":"M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12","key":"1wduqc"}],["path",{"d":"M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17","key":"kqbvx6"}]],"className":"lucide-layers w-5 h-5"}]}],["$","$L8",null,{"href":"/remote","className":"flex h-10 w-10 items-center justify-center rounded-xl text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-2)] transition-colors","title":"Remote","children":["$","$L9",null,{"iconNode":[["path",{"d":"m7 11 2-2-2-2","key":"1lz0vl"}],["path",{"d":"M11 13h4","key":"1p7l4v"}],["rect",{"width":"18","height":"18","x":"3","y":"3","rx":"2","ry":"2","key":"1m3agn"}]],"className":"lucide-square-terminal w-5 h-5"}]}],["$","div",null,{"className":"flex-1"}],["$","$L8",null,{"href":"/settings","className":"flex h-10 w-10 items-center justify-center rounded-xl text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-2)] transition-colors","title":"Settings","children":["$","$L9",null,{"iconNode":[["path",{"d":"M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915","key":"1i5ecw"}],["circle",{"cx":"12","cy":"12","r":"3","key":"1v7zrd"}]],"className":"lucide-settings w-5 h-5"}]}]]}],["$","div",null,{"className":"md:hidden fixed top-0 left-0 right-0 h-14 border-b border-[var(--border)] bg-[linear-gradient(180deg,rgba(18,25,35,.9)_0%,rgba(16,22,31,.84)_100%)] backdrop-blur flex items-center justify-between px-4 z-50","children":[["$","$L8",null,{"href":"/","className":"flex items-center gap-2 text-lg","children":[["$","span",null,{"className":"w-8 h-8 rounded-lg bg-[linear-gradient(140deg,var(--accent)_0%,var(--accent-dark)_100%)] flex items-center justify-center text-white text-sm shadow-[0_6px_16px_rgba(16,163,127,.25)]","children":"L"}],["$","span",null,{"className":"text-[var(--text)] font-semibold tracking-[0.01em]","children":"LADA"}]]}],["$","div",null,{"className":"flex items-center gap-2","children":[["$","$L8",null,{"href":"/","className":"p-2 text-[var(--text-dim)] hover:text-[var(--text)]","children":["$","$L9",null,{"iconNode":"$a","className":"lucide-message-square w-5 h-5"}]}],["$","$L8",null,{"href":"/models","className":"p-2 text-[var(--text-dim)] hover:text-[var(--text)]","children":["$","$L9",null,{"iconNode":"$d","className":"lucide-layers w-5 h-5"}]}],["$","$L8",null,{"href":"/remote","className":"p-2 text-[var(--text-dim)] hover:text-[var(--text)]","children":["$","$L9",null,{"iconNode":"$14","className":"lucide-square-terminal w-5 h-5"}]}],["$","$L8",null,{"href":"/settings","className":"p-2 text-[var(--text-dim)] hover:text-[var(--text)]","children":["$","$L9",null,{"iconNode":"$1b","className":"lucide-settings w-5 h-5"}]}]]}]]}],["$","main",null,{"className":"flex-1 flex flex-col md:pt-0 pt-14","children":["$","$L6",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\\"Segoe UI\\",Roboto,Helvetica,Arial,sans-serif,\\"Apple Color Emoji\\",\\"Segoe UI Emoji\\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":"404"}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],"notFoundStyles":[]}]}]]}]}]],null],null],"couldBeIntercepted":false,"initialHead":[null,"$L20"],"globalErrorComponent":"$21","missingSlots":"$W22"}]\n',
+      ]);
+    </script>
+    <script>
+      self.__next_f.push([
+        1,
+        '20:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","1",{"charSet":"utf-8"}],["$","title","2",{"children":"LADA - Language Agnostic Digital Assistant"}],["$","meta","3",{"name":"description","content":"AI-powered desktop assistant with multi-provider support"}]]\n3:null\n',
+      ]);
+    </script>
+  </body>
+</html>

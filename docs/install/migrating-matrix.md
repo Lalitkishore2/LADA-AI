@@ -347,4 +347,3 @@ If the device is still unverified after that, finish verification from your Matr
 - [Doctor](/gateway/doctor)
 - [Migrating](/install/migrating)
 - [Plugins](/tools/plugin)
-

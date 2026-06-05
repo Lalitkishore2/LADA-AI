@@ -269,4 +269,3 @@ export function applyPluginDoctorCompatibilityMigrations(
   }
   return { config: nextCfg, changes };
 }
-

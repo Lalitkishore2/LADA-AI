@@ -1,7 +1,4 @@
-import type {
-  DiscordGuildChannelConfig,
-  DiscordGuildEntry,
-} from "lada/plugin-sdk/config-runtime";
+import type { DiscordGuildChannelConfig, DiscordGuildEntry } from "lada/plugin-sdk/config-runtime";
 import { formatErrorMessage } from "lada/plugin-sdk/error-runtime";
 import { isRecord } from "lada/plugin-sdk/text-runtime";
 
@@ -136,4 +133,3 @@ export async function auditDiscordChannelPermissionsWithFetcher(params: {
     elapsedMs: Date.now() - started,
   };
 }
-

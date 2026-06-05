@@ -158,4 +158,3 @@ describe("memory poll store", () => {
     ).resolves.toBeNull();
   });
 });
-

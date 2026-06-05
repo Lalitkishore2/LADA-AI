@@ -118,18 +118,18 @@ Expected output:
 LADA runs in Docker, but Docker is not the source of truth.
 All long-lived state must survive restarts, rebuilds, and reboots.
 
-| Component           | Location                          | Persistence mechanism  | Notes                                                         |
-| ------------------- | --------------------------------- | ---------------------- | ------------------------------------------------------------- |
-| Gateway config      | `/home/node/.lada/`           | Host volume mount      | Includes `lada.json`, `.env`                              |
+| Component           | Location                      | Persistence mechanism  | Notes                                                         |
+| ------------------- | ----------------------------- | ---------------------- | ------------------------------------------------------------- |
+| Gateway config      | `/home/node/.lada/`           | Host volume mount      | Includes `lada.json`, `.env`                                  |
 | Model auth profiles | `/home/node/.lada/agents/`    | Host volume mount      | `agents/<agentId>/agent/auth-profiles.json` (OAuth, API keys) |
 | Skill configs       | `/home/node/.lada/skills/`    | Host volume mount      | Skill-level state                                             |
 | Agent workspace     | `/home/node/.lada/workspace/` | Host volume mount      | Code and agent artifacts                                      |
 | WhatsApp session    | `/home/node/.lada/`           | Host volume mount      | Preserves QR login                                            |
 | Gmail keyring       | `/home/node/.lada/`           | Host volume + password | Requires `GOG_KEYRING_PASSWORD`                               |
-| External binaries   | `/usr/local/bin/`                 | Docker image           | Must be baked at build time                                   |
-| Node runtime        | Container filesystem              | Docker image           | Rebuilt every image build                                     |
-| OS packages         | Container filesystem              | Docker image           | Do not install at runtime                                     |
-| Docker container    | Ephemeral                         | Restartable            | Safe to destroy                                               |
+| External binaries   | `/usr/local/bin/`             | Docker image           | Must be baked at build time                                   |
+| Node runtime        | Container filesystem          | Docker image           | Rebuilt every image build                                     |
+| OS packages         | Container filesystem          | Docker image           | Do not install at runtime                                     |
+| Docker container    | Ephemeral                     | Restartable            | Safe to destroy                                               |
 
 ## Updates
 
@@ -140,4 +140,3 @@ git pull
 docker compose build
 docker compose up -d
 ```
-

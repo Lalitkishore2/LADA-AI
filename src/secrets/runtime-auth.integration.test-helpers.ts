@@ -128,4 +128,3 @@ export function endSecretsRuntimeIsolationForTest(envSnapshot: SecretsRuntimeEnv
   clearRuntimeConfigSnapshot();
   clearConfigCache();
 }
-

@@ -425,4 +425,3 @@ describe("ollama setup", () => {
     expect(result).toBe(nextConfig);
   });
 });
-

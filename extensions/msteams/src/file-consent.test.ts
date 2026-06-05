@@ -361,4 +361,3 @@ describe("uploadToConsentUrl", () => {
     expect(mockFetch).not.toHaveBeenCalled();
   });
 });
-

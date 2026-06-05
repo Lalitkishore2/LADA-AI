@@ -29,4 +29,3 @@ export async function auditDiscordChannelPermissions(params: {
     fetchChannelPermissions: fetchChannelPermissionsDiscord,
   });
 }
-

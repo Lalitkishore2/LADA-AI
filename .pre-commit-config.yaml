@@ -155,4 +155,3 @@ repos:
         language: system
         pass_filenames: false
         types: [swift]
-

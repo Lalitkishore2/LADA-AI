@@ -42,10 +42,7 @@ function resolveJsonSchemaProperty(
   return cursor && typeof cursor === "object" ? (cursor as JsonSchemaProperty) : undefined;
 }
 
-function getExistingPluginConfig(
-  config: LADAConfig,
-  pluginId: string,
-): Record<string, unknown> {
+function getExistingPluginConfig(config: LADAConfig, pluginId: string): Record<string, unknown> {
   return (config.plugins?.entries?.[pluginId]?.config as Record<string, unknown>) ?? {};
 }
 
@@ -398,4 +395,3 @@ export async function configurePluginConfig(params: {
     showConfigured: true,
   });
 }
-

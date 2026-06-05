@@ -49,4 +49,3 @@ export function collectBundledPluginSources(params = {}) {
 
   return entries.toSorted((left, right) => left.dirName.localeCompare(right.dirName));
 }
-

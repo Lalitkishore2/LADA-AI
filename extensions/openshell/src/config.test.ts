@@ -70,4 +70,3 @@ describe("openshell plugin config", () => {
     expect(createOpenShellPluginConfigSchema().jsonSchema).toEqual(manifest.configSchema);
   });
 });
-

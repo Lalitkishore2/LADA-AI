@@ -222,4 +222,3 @@ describe("qa-channel plugin", () => {
     }
   });
 });
-

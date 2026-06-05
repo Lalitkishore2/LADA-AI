@@ -1,8 +1,5 @@
 import { DEFAULT_ACCOUNT_ID } from "lada/plugin-sdk/account-id";
-import {
-  type ChannelSetupDmPolicy,
-  type ChannelSetupWizardAdapter,
-} from "lada/plugin-sdk/setup";
+import { type ChannelSetupDmPolicy, type ChannelSetupWizardAdapter } from "lada/plugin-sdk/setup";
 import { isPrivateNetworkOptInEnabled } from "lada/plugin-sdk/ssrf-runtime";
 import { requiresExplicitMatrixDefaultAccount } from "./account-selection.js";
 import { listMatrixDirectoryGroupsLive } from "./directory-live.js";
@@ -749,4 +746,3 @@ export const matrixOnboardingAdapter: ChannelSetupWizardAdapter = {
     },
   }),
 };
-

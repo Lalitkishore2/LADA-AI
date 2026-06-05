@@ -24,9 +24,7 @@ type ReplyConfigWithMarker = LADAConfig & {
 };
 
 function isSlowReplyTestAllowed(env: NodeJS.ProcessEnv = process.env): boolean {
-  return (
-    env.LADA_ALLOW_SLOW_REPLY_TESTS === "1" || env.LADA_STRICT_FAST_REPLY_CONFIG === "0"
-  );
+  return env.LADA_ALLOW_SLOW_REPLY_TESTS === "1" || env.LADA_STRICT_FAST_REPLY_CONFIG === "0";
 }
 
 function resolveFastSessionKey(ctx: MsgContext): string {
@@ -255,4 +253,3 @@ export function initFastReplySessionState(params: {
     triggerBodyNormalized,
   };
 }
-

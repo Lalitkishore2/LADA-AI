@@ -50,4 +50,3 @@ describe("memory-core manifest config schema", () => {
     expect(result.ok).toBe(true);
   });
 });
-

@@ -52,4 +52,3 @@ export function formatStaticAuthChoiceChoicesForCli(params?: {
 
   return values.join("|");
 }
-

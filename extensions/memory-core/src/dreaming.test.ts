@@ -1076,4 +1076,3 @@ describe("short-term dreaming trigger", () => {
     );
   });
 });
-

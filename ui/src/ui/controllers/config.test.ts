@@ -403,4 +403,3 @@ describe("runUpdate", () => {
     expect(state.lastError).toBe("Update error: network unavailable");
   });
 });
-

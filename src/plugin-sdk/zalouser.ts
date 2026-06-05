@@ -51,11 +51,7 @@ export { MarkdownConfigSchema } from "../config/zod-schema.core.js";
 export { resolvePreferredLADATmpDir } from "../infra/tmp-lada-dir.js";
 export { emptyPluginConfigSchema } from "../plugins/config-schema.js";
 export type { PluginRuntime } from "../plugins/runtime/types.js";
-export type {
-  AnyAgentTool,
-  LADAPluginApi,
-  LADAPluginToolContext,
-} from "../plugins/types.js";
+export type { AnyAgentTool, LADAPluginApi, LADAPluginToolContext } from "../plugins/types.js";
 export { DEFAULT_ACCOUNT_ID, normalizeAccountId } from "../routing/session-key.js";
 export type { RuntimeEnv } from "../runtime.js";
 export type { WizardPrompter } from "../wizard/prompts.js";
@@ -107,4 +103,3 @@ const zalouserSetup = createOptionalChannelSetupSurface({
 
 export const zalouserSetupAdapter = zalouserSetup.setupAdapter;
 export const zalouserSetupWizard = zalouserSetup.setupWizard;
-

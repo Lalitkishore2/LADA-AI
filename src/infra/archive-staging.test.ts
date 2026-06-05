@@ -170,4 +170,3 @@ describe("archive-staging helpers", () => {
     expect(error.message).toContain("nested/payload.txt");
   });
 });
-

@@ -256,4 +256,3 @@ describe("onboard auth credentials secret refs", () => {
     });
   });
 });
-

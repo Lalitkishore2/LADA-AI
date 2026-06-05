@@ -94,4 +94,3 @@ describe("buildStatusCommandReportLines", () => {
     expect(lines.at(-1)).toBe("FAQ");
   });
 });
-

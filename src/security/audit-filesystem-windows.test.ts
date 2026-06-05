@@ -98,4 +98,3 @@ describe("security audit filesystem Windows findings", () => {
     ]);
   });
 });
-

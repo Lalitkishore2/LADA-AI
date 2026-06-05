@@ -45,4 +45,3 @@ export default definePluginEntry({
     api.registerVideoGenerationProvider(buildOpenAIVideoGenerationProvider());
   },
 });
-

@@ -70,4 +70,3 @@ export function loadBundledChannelSecurityContractApi(
 ): BundledChannelSecurityContractApi | undefined {
   return loadBundledChannelPublicArtifact(channelId, ["security-contract-api.js"]);
 }
-

@@ -75,4 +75,3 @@ export function findBrowserManageCall(path: string): BrowserManageCall | undefin
     (call) => (call[1] ?? {}).path === path,
   ) as BrowserManageCall | undefined;
 }
-

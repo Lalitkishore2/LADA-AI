@@ -375,4 +375,3 @@ export const zaloSetupWizard: ChannelSetupWizard = {
   },
   dmPolicy: zaloDmPolicy,
 };
-

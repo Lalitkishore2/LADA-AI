@@ -43,4 +43,3 @@ describe("matrix device health", () => {
     ]);
   });
 });
-

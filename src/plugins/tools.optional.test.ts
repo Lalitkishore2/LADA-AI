@@ -201,9 +201,7 @@ describe("resolvePluginTools optional tools", () => {
   beforeEach(() => {
     loadLADAPluginsMock.mockClear();
     resolveRuntimePluginRegistryMock.mockReset();
-    resolveRuntimePluginRegistryMock.mockImplementation((params) =>
-      loadLADAPluginsMock(params),
-    );
+    resolveRuntimePluginRegistryMock.mockImplementation((params) => loadLADAPluginsMock(params));
     applyPluginAutoEnableMock.mockReset();
     applyPluginAutoEnableMock.mockImplementation(({ config }: { config: unknown }) => ({
       config,
@@ -414,4 +412,3 @@ describe("resolvePluginTools optional tools", () => {
     );
   });
 });
-

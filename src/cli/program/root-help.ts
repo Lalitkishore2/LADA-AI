@@ -59,4 +59,3 @@ export async function renderRootHelpText(renderOptions?: RootHelpRenderOptions):
 export async function outputRootHelp(renderOptions?: RootHelpRenderOptions): Promise<void> {
   process.stdout.write(await renderRootHelpText(renderOptions));
 }
-

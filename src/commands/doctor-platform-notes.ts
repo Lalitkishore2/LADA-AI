@@ -74,9 +74,7 @@ export async function noteMacLaunchctlGatewayEnvOverrides(
   }
 
   const getenv = deps?.getenv ?? launchctlGetenv;
-  const tokenEntries = [
-    ["LADA_GATEWAY_TOKEN", await getenv("LADA_GATEWAY_TOKEN")],
-  ] as const;
+  const tokenEntries = [["LADA_GATEWAY_TOKEN", await getenv("LADA_GATEWAY_TOKEN")]] as const;
   const passwordEntries = [
     ["LADA_GATEWAY_PASSWORD", await getenv("LADA_GATEWAY_PASSWORD")],
   ] as const;
@@ -183,4 +181,3 @@ export function noteStartupOptimizationHints(
 
   noteFn([...lines, ...suggestions].join("\n"), "Startup optimization");
 }
-

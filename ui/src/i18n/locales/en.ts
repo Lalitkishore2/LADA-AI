@@ -790,4 +790,3 @@ export const en: TranslationMap = {
     },
   },
 };
-

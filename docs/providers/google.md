@@ -221,4 +221,3 @@ parameters, provider selection, and failover behavior.
 If the Gateway runs as a daemon (launchd/systemd), make sure `GEMINI_API_KEY`
 is available to that process (for example, in `~/.lada/.env` or via
 `env.shellEnv`).
-

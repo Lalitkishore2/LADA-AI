@@ -225,4 +225,3 @@ describe("loadConfigForInstall", () => {
     expect(readConfigFileSnapshotMock).not.toHaveBeenCalled();
   });
 });
-

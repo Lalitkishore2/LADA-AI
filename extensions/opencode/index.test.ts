@@ -46,4 +46,3 @@ describe("opencode provider plugin", () => {
     ).not.toHaveProperty("sanitizeThoughtSignatures");
   });
 });
-

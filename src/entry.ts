@@ -211,4 +211,3 @@ function runMainOrRootHelp(argv: string[]): void {
       process.exitCode = 1;
     });
 }
-

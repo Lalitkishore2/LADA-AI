@@ -100,4 +100,3 @@ export async function serveLADAChannelMcp(opts: LADAMcpServeOptions = {}): Promi
     await closed;
   }
 }
-

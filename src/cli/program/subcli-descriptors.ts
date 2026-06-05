@@ -158,4 +158,3 @@ export function getSubCliEntries(): ReadonlyArray<SubCliDescriptor> {
 export function getSubCliCommandsWithSubcommands(): string[] {
   return subCliCommandCatalog.getCommandsWithSubcommands();
 }
-

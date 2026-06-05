@@ -67,4 +67,3 @@ describe("device-auth payload vectors", () => {
     expect(normalizeDeviceMetadataForAuth(input)).toBe(expected);
   });
 });
-

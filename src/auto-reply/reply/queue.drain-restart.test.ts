@@ -329,4 +329,3 @@ describe("followup queue drain restart after idle window", () => {
     expect(calls[0]?.prompt).toBe("before-idle");
   });
 });
-

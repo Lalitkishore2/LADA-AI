@@ -22,4 +22,3 @@ export const whatsappChannelOutbound = {
     text: normalizeWhatsAppPayloadText(payload.text),
   }),
 };
-

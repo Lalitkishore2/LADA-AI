@@ -36,4 +36,3 @@ export const buildPromptSection: MemoryPromptSectionBuilder = ({
   lines.push("");
   return lines;
 };
-

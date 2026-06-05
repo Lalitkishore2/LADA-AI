@@ -179,4 +179,3 @@ describe("buildAgentContext", () => {
     expect(context.model).toBe("openai/gpt-5.4 (+1 fallback)");
   });
 });
-

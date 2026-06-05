@@ -44,4 +44,3 @@ describe("resolveMattermostGroupRequireMention", () => {
     expect(requireMention).toBe(false);
   });
 });
-

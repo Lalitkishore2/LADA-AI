@@ -137,4 +137,3 @@ describe("extra-params: OpenRouter Anthropic cache_control", () => {
     ]);
   });
 });
-

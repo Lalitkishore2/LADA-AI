@@ -117,4 +117,3 @@ describe("handleBashChatCommand stop", () => {
     expect(killProcessTreeMock).not.toHaveBeenCalled();
   });
 });
-

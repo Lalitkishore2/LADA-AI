@@ -65,4 +65,3 @@ describe("doctor bundled plugin runtime deps", () => {
     expect(result.conflicts[0]?.versions).toEqual(["1.0.0", "2.0.0"]);
   });
 });
-

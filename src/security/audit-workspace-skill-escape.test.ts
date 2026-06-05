@@ -74,4 +74,3 @@ describe("security audit workspace skill path escape findings", () => {
     await Promise.all(runs);
   });
 });
-

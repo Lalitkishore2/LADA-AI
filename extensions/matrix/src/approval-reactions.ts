@@ -156,4 +156,3 @@ export function resolveMatrixApprovalReactionTarget(params: {
 export function clearMatrixApprovalReactionTargetsForTest(): void {
   matrixApprovalReactionTargets.clear();
 }
-

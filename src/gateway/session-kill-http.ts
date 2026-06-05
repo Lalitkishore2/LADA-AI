@@ -143,4 +143,3 @@ export async function handleSessionKillHttpRequest(
   });
   return true;
 }
-

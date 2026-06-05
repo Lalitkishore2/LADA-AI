@@ -484,8 +484,7 @@ export function collectSecretsInConfigFindings(cfg: LADAConfig): SecurityAuditFi
       title: "Gateway password is stored in config",
       detail:
         "gateway.auth.password is set in the config file; prefer environment variables for secrets when possible.",
-      remediation:
-        "Prefer LADA_GATEWAY_PASSWORD (env) and remove gateway.auth.password from disk.",
+      remediation: "Prefer LADA_GATEWAY_PASSWORD (env) and remove gateway.auth.password from disk.",
     });
   }
 
@@ -938,9 +937,7 @@ export function collectNodeDenyCommandPatternFindings(cfg: LADAConfig): Security
   return findings;
 }
 
-export function collectNodeDangerousAllowCommandFindings(
-  cfg: LADAConfig,
-): SecurityAuditFinding[] {
+export function collectNodeDangerousAllowCommandFindings(cfg: LADAConfig): SecurityAuditFinding[] {
   const findings: SecurityAuditFinding[] = [];
   const allowRaw = cfg.gateway?.nodes?.allowCommands;
   if (!Array.isArray(allowRaw) || allowRaw.length === 0) {
@@ -1166,4 +1163,3 @@ export function collectLikelyMultiUserSetupFindings(cfg: LADAConfig): SecurityAu
 
   return findings;
 }
-

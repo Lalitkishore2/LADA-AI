@@ -6,9 +6,7 @@ export function isLiveTestEnabled(
   extraEnvVars: readonly string[] = [],
   env: NodeJS.ProcessEnv = process.env,
 ): boolean {
-  return [...extraEnvVars, "LIVE", "LADA_LIVE_TEST"].some((name) =>
-    isTruthyEnvValue(env[name]),
-  );
+  return [...extraEnvVars, "LIVE", "LADA_LIVE_TEST"].some((name) => isTruthyEnvValue(env[name]));
 }
 
 export function isLiveProfileKeyModeEnabled(env: NodeJS.ProcessEnv = process.env): boolean {
@@ -37,4 +35,3 @@ export function extractNonEmptyAssistantText(
     .filter(Boolean)
     .join(" ");
 }
-

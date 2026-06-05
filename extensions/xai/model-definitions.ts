@@ -273,4 +273,3 @@ export function resolveXaiCatalogEntry(modelId: string) {
   }
   return undefined;
 }
-

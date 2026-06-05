@@ -123,8 +123,7 @@ export function createPluginSdkScope(_repoRoot: string): TopologyScope {
   const entrypoints = pluginSdkEntrypoints.map((entrypoint) => ({
     entrypoint,
     sourcePath: `src/plugin-sdk/${entrypoint}.ts`,
-    importSpecifier:
-      entrypoint === "index" ? "lada/plugin-sdk" : `lada/plugin-sdk/${entrypoint}`,
+    importSpecifier: entrypoint === "index" ? "lada/plugin-sdk" : `lada/plugin-sdk/${entrypoint}`,
   }));
   return buildScopeFromEntrypoints("plugin-sdk", "LADA plugin-sdk public surface", entrypoints);
 }
@@ -159,4 +158,3 @@ export function createFilesystemPublicSurfaceScope(
     publicEntrypoints,
   );
 }
-

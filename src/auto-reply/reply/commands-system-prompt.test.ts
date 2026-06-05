@@ -100,9 +100,7 @@ describe("resolveCommandsSystemPromptBundle", () => {
     createLADACodingToolsMock.mockClear();
     createLADACodingToolsMock.mockReturnValue([]);
     const piTools = await import("../../agents/pi-tools.js");
-    vi.spyOn(piTools, "createLADACodingTools").mockImplementation(
-      createLADACodingToolsMock,
-    );
+    vi.spyOn(piTools, "createLADACodingTools").mockImplementation(createLADACodingToolsMock);
     const ttsRuntime = await import("../../tts/tts.js");
     vi.spyOn(ttsRuntime, "buildTtsSystemPromptHint").mockReturnValue(undefined);
   });
@@ -121,4 +119,3 @@ describe("resolveCommandsSystemPromptBundle", () => {
     );
   });
 });
-

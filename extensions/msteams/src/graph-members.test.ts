@@ -87,4 +87,3 @@ describe("getMemberInfoMSTeams", () => {
     ).rejects.toThrow("Graph API 404: user not found");
   });
 });
-

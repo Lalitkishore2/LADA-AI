@@ -14,4 +14,3 @@ export function ensureLADAExecMarkerOnProcess(
   env[LADA_CLI_ENV_VAR] = LADA_CLI_ENV_VALUE;
   return env;
 }
-

@@ -183,9 +183,7 @@ export function collectReleasePackageMetadataErrors(pkg: PackageJson): string[] 
     );
   }
   if (pkg.bin?.lada !== "lada.mjs") {
-    errors.push(
-      `package.json bin.lada must be "lada.mjs"; found "${pkg.bin?.lada ?? ""}".`,
-    );
+    errors.push(`package.json bin.lada must be "lada.mjs"; found "${pkg.bin?.lada ?? ""}".`);
   }
   if (pkg.peerDependencies?.["node-llama-cpp"] !== "3.18.1") {
     errors.push(
@@ -490,4 +488,3 @@ function main(): number {
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   process.exit(main());
 }
-

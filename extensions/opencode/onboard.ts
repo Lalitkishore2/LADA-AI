@@ -27,4 +27,3 @@ export function applyOpencodeZenConfig(cfg: LADAConfig): LADAConfig {
     OPENCODE_ZEN_DEFAULT_MODEL_REF,
   );
 }
-

@@ -328,9 +328,7 @@ export async function runConfigureWizard(
 
     const snapshot = await readConfigFileSnapshot();
     let currentBaseHash = snapshot.hash;
-    const baseConfig: LADAConfig = snapshot.valid
-      ? (snapshot.sourceConfig ?? snapshot.config)
-      : {};
+    const baseConfig: LADAConfig = snapshot.valid ? (snapshot.sourceConfig ?? snapshot.config) : {};
 
     if (snapshot.exists) {
       const title = snapshot.valid ? "Existing config detected" : "Invalid config";
@@ -736,4 +734,3 @@ export async function runConfigureWizard(
     throw err;
   }
 }
-

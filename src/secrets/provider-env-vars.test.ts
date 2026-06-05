@@ -65,4 +65,3 @@ describe("provider env vars", () => {
     expect(getProviderEnvVars("fal")).toEqual(["FAL_KEY", "FAL_API_KEY"]);
   });
 });
-

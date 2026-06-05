@@ -843,4 +843,3 @@ export function normalizeWebhookReaction(
     fromMe,
   };
 }
-

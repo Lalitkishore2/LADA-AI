@@ -265,4 +265,3 @@ export function createSignalSetupWizardProxy(loadWizard: () => Promise<ChannelSe
     disable: (cfg: LADAConfig) => setSetupChannelEnabled(cfg, channel, false),
   });
 }
-

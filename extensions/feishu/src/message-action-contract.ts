@@ -11,4 +11,3 @@ export const messageActionTargetAliases = {
   "list-pins": { aliases: ["chatId"] },
   "channel-info": { aliases: ["chatId"] },
 } satisfies Partial<Record<ChannelMessageActionName, MessageActionTargetAliasSpec>>;
-

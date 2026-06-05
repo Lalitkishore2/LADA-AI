@@ -125,4 +125,3 @@ describe("web_search scoped config merge", () => {
     });
   });
 });
-

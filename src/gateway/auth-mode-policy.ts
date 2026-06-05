@@ -24,4 +24,3 @@ export function assertExplicitGatewayAuthModeWhenBothConfigured(cfg: LADAConfig)
   }
   throw new Error(EXPLICIT_GATEWAY_AUTH_MODE_REQUIRED_ERROR);
 }
-

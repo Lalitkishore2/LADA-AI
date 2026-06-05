@@ -36,4 +36,3 @@ export function createSlackOutboundPayloadHarness(params: {
     to: ctx.to,
   };
 }
-

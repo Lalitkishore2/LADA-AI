@@ -46,10 +46,7 @@ export {
 } from "lada/plugin-sdk/channel-status";
 export { buildBaseAccountStatusSnapshot } from "lada/plugin-sdk/status-helpers";
 export { chunkTextForOutbound } from "lada/plugin-sdk/text-chunking";
-export {
-  formatAllowFromLowercase,
-  isNormalizedSenderAllowed,
-} from "lada/plugin-sdk/allow-from";
+export { formatAllowFromLowercase, isNormalizedSenderAllowed } from "lada/plugin-sdk/allow-from";
 export { addWildcardAllowFrom } from "lada/plugin-sdk/setup";
 export { evaluateSenderGroupAccess } from "lada/plugin-sdk/group-access";
 export { resolveOpenProviderRuntimeGroupPolicy } from "lada/plugin-sdk/config-runtime";
@@ -88,4 +85,3 @@ export type {
   RegisterWebhookPluginRouteOptions,
   RegisterWebhookTargetOptions,
 } from "lada/plugin-sdk/webhook-ingress";
-

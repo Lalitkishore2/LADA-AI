@@ -550,7 +550,7 @@ agent name:
 
 | Property      | Type       | Values                       | Description                         |
 | ------------- | ---------- | ---------------------------- | ----------------------------------- |
-| `model`       | identifier | `sonnet`, `opus`, `haiku`    | The LADA model to use             |
+| `model`       | identifier | `sonnet`, `opus`, `haiku`    | The LADA model to use               |
 | `prompt`      | string     | Any string                   | System prompt/context for the agent |
 | `persist`     | value      | `true`, `project`, or STRING | Enable persistent memory for agent  |
 | `skills`      | array      | String array                 | Skills assigned to this agent       |
@@ -2969,4 +2969,3 @@ When a user invokes `/prose-compile` or asks you to compile a `.prose` file:
 5. **Output** the compiled program or report errors/warnings with line numbers
 
 For direct interpretation without compilation, read `prose.md` and execute statements as described in the Session Statement section.
-

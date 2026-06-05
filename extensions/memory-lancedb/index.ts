@@ -9,8 +9,8 @@
 import { randomUUID } from "node:crypto";
 import type * as LanceDB from "@lancedb/lancedb";
 import { Type } from "@sinclair/typebox";
-import OpenAI from "openai";
 import { ensureGlobalUndiciEnvProxyDispatcher } from "lada/plugin-sdk/runtime-env";
+import OpenAI from "openai";
 import { definePluginEntry, type LADAPluginApi } from "./api.js";
 import {
   DEFAULT_CAPTURE_MAX_CHARS,
@@ -664,4 +664,3 @@ export default definePluginEntry({
     });
   },
 });
-

@@ -43,4 +43,3 @@ const nostrSetup = createOptionalChannelSetupSurface({
 
 export const nostrSetupAdapter = nostrSetup.setupAdapter;
 export const nostrSetupWizard = nostrSetup.setupWizard;
-

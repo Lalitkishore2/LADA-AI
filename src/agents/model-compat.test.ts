@@ -455,12 +455,12 @@ describe("isHighSignalLiveModelRef", () => {
     providerRuntimeMocks.resolveProviderModernModelRef.mockReturnValue(true);
 
     expect(isHighSignalLiveModelRef({ provider: "anthropic", id: "lada-opus-4-5" })).toBe(false);
-    expect(
-      isHighSignalLiveModelRef({ provider: "anthropic", id: "lada-haiku-4-5-20251001" }),
-    ).toBe(false);
-    expect(
-      isHighSignalLiveModelRef({ provider: "opencode", id: "lada-3-5-haiku-20241022" }),
-    ).toBe(false);
+    expect(isHighSignalLiveModelRef({ provider: "anthropic", id: "lada-haiku-4-5-20251001" })).toBe(
+      false,
+    );
+    expect(isHighSignalLiveModelRef({ provider: "opencode", id: "lada-3-5-haiku-20241022" })).toBe(
+      false,
+    );
   });
 });
 
@@ -489,4 +489,3 @@ describe("selectHighSignalLiveItems", () => {
     ]);
   });
 });
-

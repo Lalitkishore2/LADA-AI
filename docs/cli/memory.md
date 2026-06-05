@@ -166,4 +166,3 @@ Notes:
 - Gateway version skew note: this command path requires a gateway that supports `secrets.resolve`; older gateways return an unknown-method error.
 - Tune scheduled sweep cadence with `dreaming.frequency`. Deep promotion policy is otherwise internal; use CLI flags on `memory promote` when you need one-off manual overrides.
 - See [Dreaming](/concepts/dreaming) for full phase descriptions and configuration reference.
-

@@ -530,4 +530,3 @@ export function createSessionStatusTool(opts?: {
     },
   };
 }
-

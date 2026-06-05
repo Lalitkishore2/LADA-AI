@@ -19,9 +19,8 @@ vi.mock("./login.js", () => ({
 }));
 
 vi.mock("lada/plugin-sdk/setup", async () => {
-  const actual = await vi.importActual<typeof import("lada/plugin-sdk/setup")>(
-    "lada/plugin-sdk/setup",
-  );
+  const actual =
+    await vi.importActual<typeof import("lada/plugin-sdk/setup")>("lada/plugin-sdk/setup");
   const normalizeE164 = (value?: string | null) => {
     const raw = `${value ?? ""}`.trim();
     if (!raw) {
@@ -277,4 +276,3 @@ describe("whatsapp setup wizard", () => {
     expect(result).toEqual({ ok: true, reason: "ok" });
   });
 });
-

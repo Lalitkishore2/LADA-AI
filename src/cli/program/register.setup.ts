@@ -13,8 +13,7 @@ export function registerSetupCommand(program: Command) {
     .description("Initialize the active LADA config and agent workspace")
     .addHelpText(
       "after",
-      () =>
-        `\n${theme.muted("Docs:")} ${formatDocsLink("/cli/setup", "docs.lada.ai/cli/setup")}\n`,
+      () => `\n${theme.muted("Docs:")} ${formatDocsLink("/cli/setup", "docs.lada.ai/cli/setup")}\n`,
     )
     .option(
       "--workspace <dir>",
@@ -51,4 +50,3 @@ export function registerSetupCommand(program: Command) {
       });
     });
 }
-

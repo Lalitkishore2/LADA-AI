@@ -31,4 +31,3 @@ export function expectWhatsAppPollSent(
     cfg: params.cfg,
   });
 }
-

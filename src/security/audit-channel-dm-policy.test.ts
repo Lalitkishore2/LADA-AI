@@ -54,4 +54,3 @@ describe("security audit channel dm policy", () => {
     );
   });
 });
-

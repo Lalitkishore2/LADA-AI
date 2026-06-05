@@ -173,4 +173,3 @@ describe("onboard auth provider config merges", () => {
     expect(next.agents?.defaults?.model).toEqual({ primary: "custom/model-b" });
   });
 });
-

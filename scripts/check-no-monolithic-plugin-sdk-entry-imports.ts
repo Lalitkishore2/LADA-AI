@@ -94,9 +94,7 @@ function main() {
       }
     }
     if (legacyCompatOffenders.length > 0) {
-      console.error(
-        "Bundled plugin source files must not import legacy lada/plugin-sdk/compat.",
-      );
+      console.error("Bundled plugin source files must not import legacy lada/plugin-sdk/compat.");
       for (const file of legacyCompatOffenders.toSorted()) {
         console.error(`- ${relativeToCwd(file)}`);
       }
@@ -115,4 +113,3 @@ function main() {
 }
 
 main();
-

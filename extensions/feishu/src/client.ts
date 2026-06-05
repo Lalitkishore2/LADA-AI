@@ -225,4 +225,3 @@ export function setFeishuClientRuntimeForTest(overrides?: {
     ? { ...defaultFeishuClientSdk, ...overrides.sdk }
     : defaultFeishuClientSdk;
 }
-

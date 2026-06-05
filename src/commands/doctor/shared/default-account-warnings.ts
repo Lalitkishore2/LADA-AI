@@ -156,4 +156,3 @@ export function collectMissingExplicitDefaultAccountWarnings(cfg: LADAConfig): s
 
   return warnings;
 }
-

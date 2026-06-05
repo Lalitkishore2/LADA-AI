@@ -527,4 +527,3 @@ export function getSessionBindingContractRegistry(): SessionBindingContractEntry
   }));
   return sessionBindingContractRegistryCache;
 }
-

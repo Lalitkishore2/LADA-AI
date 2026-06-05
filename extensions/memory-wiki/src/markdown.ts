@@ -278,4 +278,3 @@ export function toWikiPageSummary(params: {
     updatedAt: normalizeOptionalString(parsed.frontmatter.updatedAt),
   };
 }
-

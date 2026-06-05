@@ -33,9 +33,9 @@ REM Wait for API to start
 echo Waiting for API server...
 timeout /t 3 /nobreak >nul
 
-REM Start Desktop App
-echo Starting Desktop App...
-start "" pythonw lada_desktop_app.py
+REM Start Browser Shell
+echo Starting LADA Browser Shell...
+start "" python main.py gui
 
 REM Wait a moment then open browser
 timeout /t 2 /nobreak >nul

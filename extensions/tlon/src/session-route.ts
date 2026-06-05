@@ -38,4 +38,3 @@ export function resolveTlonOutboundSessionRoute(params: ChannelOutboundSessionRo
     to: `tlon:${parsed.ship}`,
   });
 }
-

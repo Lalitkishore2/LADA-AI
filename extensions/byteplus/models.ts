@@ -42,4 +42,3 @@ export function buildBytePlusModelDefinition(
 ): ModelDefinitionConfig {
   return buildVolcModelDefinition(entry, BYTEPLUS_DEFAULT_COST);
 }
-

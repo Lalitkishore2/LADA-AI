@@ -455,4 +455,3 @@ describe("secret ref resolver", () => {
     }
   });
 });
-

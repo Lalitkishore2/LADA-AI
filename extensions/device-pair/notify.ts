@@ -498,4 +498,3 @@ export function registerPairingNotifierService(api: LADAPluginApi): void {
     },
   });
 }
-

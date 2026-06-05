@@ -457,4 +457,3 @@ function ipv4MappedLoopbackReq(input: {
     socket: { remoteAddress: "::ffff:127.0.0.1" },
   } as unknown as IncomingMessage;
 }
-

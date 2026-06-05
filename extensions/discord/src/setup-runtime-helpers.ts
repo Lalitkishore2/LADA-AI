@@ -9,4 +9,3 @@ export {
   resolveEntriesWithOptionalToken,
   setSetupChannelEnabled,
 } from "lada/plugin-sdk/setup-runtime";
-

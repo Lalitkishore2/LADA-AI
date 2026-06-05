@@ -163,4 +163,3 @@ export const isNativeModelStudioBaseUrl = isNativeQwenBaseUrl;
 export const applyModelStudioNativeStreamingUsageCompat = applyQwenNativeStreamingUsageCompat;
 export const buildModelStudioModelDefinition = buildQwenModelDefinition;
 export const buildModelStudioDefaultModelDefinition = buildQwenDefaultModelDefinition;
-

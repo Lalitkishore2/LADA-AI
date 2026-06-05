@@ -69,4 +69,3 @@ export function listEnabledIMessageAccounts(cfg: LADAConfig): ResolvedIMessageAc
     .map((accountId) => resolveIMessageAccount({ cfg, accountId }))
     .filter((account) => account.enabled);
 }
-

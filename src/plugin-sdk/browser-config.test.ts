@@ -18,4 +18,3 @@ describe("plugin-sdk browser-config", () => {
     expect(parsed.normalized).toBe("http://127.0.0.1:9222");
   });
 });
-

@@ -182,4 +182,3 @@ export function buildAiSnapshotFromChromeMcpSnapshot(params: {
   const stats = getRoleSnapshotStats(snapshot, refs);
   return truncated ? { snapshot, truncated, refs, stats } : { snapshot, refs, stats };
 }
-

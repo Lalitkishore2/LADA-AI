@@ -269,4 +269,3 @@ describe("registerTelegramNativeCommands real plugin registry", () => {
     expect(sendMessage).not.toHaveBeenCalled();
   });
 });
-

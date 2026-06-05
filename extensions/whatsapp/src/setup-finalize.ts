@@ -76,11 +76,7 @@ function mergeWhatsAppConfig(
   };
 }
 
-function setWhatsAppDmPolicy(
-  cfg: LADAConfig,
-  accountId: string,
-  dmPolicy: DmPolicy,
-): LADAConfig {
+function setWhatsAppDmPolicy(cfg: LADAConfig, accountId: string, dmPolicy: DmPolicy): LADAConfig {
   return mergeWhatsAppConfig(cfg, accountId, { dmPolicy });
 }
 
@@ -100,10 +96,7 @@ function setWhatsAppSelfChatMode(
   return mergeWhatsAppConfig(cfg, accountId, { selfChatMode });
 }
 
-export async function detectWhatsAppLinked(
-  cfg: LADAConfig,
-  accountId: string,
-): Promise<boolean> {
+export async function detectWhatsAppLinked(cfg: LADAConfig, accountId: string): Promise<boolean> {
   const { authDir } = resolveWhatsAppAuthDir({ cfg, accountId });
   const credsPath = path.join(authDir, "creds.json");
   return await pathExists(credsPath);
@@ -393,4 +386,3 @@ export async function finalizeWhatsAppSetup(params: {
   });
   return { cfg: next };
 }
-

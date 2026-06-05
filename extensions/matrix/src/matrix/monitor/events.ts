@@ -184,4 +184,3 @@ export function registerMatrixMonitorEvents(params: {
     routeVerificationEvent(roomId, event);
   });
 }
-

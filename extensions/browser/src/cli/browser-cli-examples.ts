@@ -32,4 +32,3 @@ export const browserActionExamples = [
   "lada browser console --level error",
   "lada browser pdf",
 ];
-

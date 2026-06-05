@@ -719,4 +719,3 @@ describe("run-node script", () => {
     });
   });
 });
-

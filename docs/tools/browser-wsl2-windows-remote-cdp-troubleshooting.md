@@ -219,4 +219,3 @@ When in doubt:
 - verify the Windows Chrome endpoint locally first
 - verify the same endpoint from WSL2 second
 - only then debug LADA config or Control UI auth
-

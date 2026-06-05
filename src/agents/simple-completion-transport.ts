@@ -40,4 +40,3 @@ export function prepareModelForSimpleCompletion<TApi extends Api>(params: {
 
   return model;
 }
-

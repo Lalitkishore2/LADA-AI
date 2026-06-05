@@ -1,10 +1,6 @@
 import { Type } from "@sinclair/typebox";
 import type { LADAPluginApi } from "lada/plugin-sdk/plugin-runtime";
-import {
-  jsonResult,
-  readNumberParam,
-  readStringParam,
-} from "lada/plugin-sdk/provider-web-search";
+import { jsonResult, readNumberParam, readStringParam } from "lada/plugin-sdk/provider-web-search";
 import { runTavilyExtract } from "./tavily-client.js";
 
 function optionalStringEnum<const T extends readonly string[]>(
@@ -88,4 +84,3 @@ export function createTavilyExtractTool(api: LADAPluginApi) {
     },
   };
 }
-

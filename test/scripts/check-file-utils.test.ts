@@ -63,4 +63,3 @@ describe("scripts/check-file-utils relativeToCwd", () => {
     );
   });
 });
-

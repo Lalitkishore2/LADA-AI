@@ -909,4 +909,3 @@ describe("plugin conversation binding approvals", () => {
     expect(binding).toEqual(expect.objectContaining(expectedBinding));
   });
 });
-

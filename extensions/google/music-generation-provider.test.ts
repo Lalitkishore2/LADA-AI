@@ -96,4 +96,3 @@ describe("google music generation provider", () => {
     ).rejects.toThrow("supports mp3 output");
   });
 });
-

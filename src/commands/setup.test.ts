@@ -83,4 +83,3 @@ describe("setupCommand", () => {
     });
   });
 });
-

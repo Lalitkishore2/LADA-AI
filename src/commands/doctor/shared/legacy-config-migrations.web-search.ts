@@ -44,4 +44,3 @@ export const LEGACY_CONFIG_MIGRATIONS_WEB_SEARCH: LegacyConfigMigrationSpec[] = 
     },
   }),
 ];
-

@@ -152,4 +152,3 @@ export const telegramApprovalCapability: ChannelApprovalCapability = {
 export const telegramNativeApprovalAdapter = splitChannelApprovalCapability(
   telegramApprovalCapability,
 );
-

@@ -80,4 +80,3 @@ describe("createScopedAccountReplyToModeResolver", () => {
     expect(seen).toEqual(["group"]);
   });
 });
-

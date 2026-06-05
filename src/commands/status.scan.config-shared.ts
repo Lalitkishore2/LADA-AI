@@ -52,4 +52,3 @@ export async function loadStatusScanCommandConfig(params: {
     secretDiagnostics: diagnostics,
   };
 }
-

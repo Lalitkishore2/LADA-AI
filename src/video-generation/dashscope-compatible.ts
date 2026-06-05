@@ -178,4 +178,3 @@ export async function downloadDashscopeGeneratedVideos(params: {
   }
   return videos;
 }
-

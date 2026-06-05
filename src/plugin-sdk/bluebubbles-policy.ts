@@ -22,4 +22,3 @@ export const resolveBlueBubblesGroupToolPolicy: FacadeModule["resolveBlueBubbles
     loadFacadeModule()["resolveBlueBubblesGroupToolPolicy"](
       ...args,
     )) as FacadeModule["resolveBlueBubblesGroupToolPolicy"];
-

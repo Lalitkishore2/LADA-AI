@@ -174,4 +174,3 @@ No output after sending a message:
 
 - [Control UI](/web/control-ui) — web-based control interface
 - [CLI Reference](/cli) — full CLI command reference
-

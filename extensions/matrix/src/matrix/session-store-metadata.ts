@@ -106,4 +106,3 @@ export function resolveMatrixStoredSessionMeta(entry?: MatrixStoredSessionEntryL
     ...(directUserId ? { directUserId } : {}),
   };
 }
-

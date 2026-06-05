@@ -114,4 +114,3 @@ export default definePluginEntry({
     api.registerMediaUnderstandingProvider(openrouterMediaUnderstandingProvider);
   },
 });
-

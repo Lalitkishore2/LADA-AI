@@ -41,4 +41,3 @@ export function registerDiffsPlugin(api: LADAPluginApi): void {
     prependSystemContext: DIFFS_AGENT_GUIDANCE,
   }));
 }
-

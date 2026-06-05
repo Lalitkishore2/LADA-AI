@@ -102,4 +102,3 @@ export function buildComfyVideoGenerationProvider(): VideoGenerationProvider {
     },
   };
 }
-

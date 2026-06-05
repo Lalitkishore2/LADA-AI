@@ -8,11 +8,7 @@ import {
   resolveModelRefFromString,
 } from "../../agents/model-selection.js";
 import { formatCliCommand } from "../../cli/command-format.js";
-import {
-  type LADAConfig,
-  readConfigFileSnapshot,
-  replaceConfigFile,
-} from "../../config/config.js";
+import { type LADAConfig, readConfigFileSnapshot, replaceConfigFile } from "../../config/config.js";
 import { formatConfigIssueLines } from "../../config/issue-format.js";
 import { toAgentModelListLike } from "../../config/model-input.js";
 import type { AgentModelEntryConfig } from "../../config/types.agent-defaults.js";
@@ -73,9 +69,7 @@ export async function loadValidConfigOrThrow(): Promise<LADAConfig> {
   return snapshot.runtimeConfig ?? snapshot.config;
 }
 
-export async function updateConfig(
-  mutator: (cfg: LADAConfig) => LADAConfig,
-): Promise<LADAConfig> {
+export async function updateConfig(mutator: (cfg: LADAConfig) => LADAConfig): Promise<LADAConfig> {
   const snapshot = await readConfigFileSnapshot();
   if (!snapshot.valid) {
     const issues = formatConfigIssueLines(snapshot.issues, "-").join("\n");
@@ -247,4 +241,3 @@ export { DEFAULT_MODEL, DEFAULT_PROVIDER };
  * For providers with hierarchical model IDs (e.g., OpenRouter), the model ID may include
  * sub-providers (e.g., "moonshotai/kimi-k2"), resulting in a key like "openrouter/moonshotai/kimi-k2".
  */
-

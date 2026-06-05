@@ -176,4 +176,3 @@ async function withTempDir<T>(prefix: string, run: (stateDir: string) => Promise
     await fs.rm(stateDir, { recursive: true, force: true });
   }
 }
-

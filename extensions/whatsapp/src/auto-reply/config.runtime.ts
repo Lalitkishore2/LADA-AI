@@ -15,4 +15,3 @@ export {
   resolveChannelResetConfig,
   updateLastRoute,
 } from "lada/plugin-sdk/config-runtime";
-

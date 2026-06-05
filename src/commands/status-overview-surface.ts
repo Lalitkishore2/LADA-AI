@@ -210,4 +210,3 @@ export function buildStatusGatewayJsonPayloadFromSurface(params: {
     gatewayProbeAuthWarning: params.surface.gatewayProbeAuthWarning,
   });
 }
-

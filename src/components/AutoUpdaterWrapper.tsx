@@ -1,13 +1,13 @@
+import { feature } from "bun:bundle";
+import * as React from "react";
 import { c as _c } from "react/compiler-runtime";
-import { feature } from 'bun:bundle';
-import * as React from 'react';
-import type { AutoUpdaterResult } from '../utils/autoUpdater.js';
-import { isAutoUpdaterDisabled } from '../utils/config.js';
-import { logForDebugging } from '../utils/debug.js';
-import { getCurrentInstallationType } from '../utils/doctorDiagnostic.js';
-import { AutoUpdater } from './AutoUpdater.js';
-import { NativeAutoUpdater } from './NativeAutoUpdater.js';
-import { PackageManagerAutoUpdater } from './PackageManagerAutoUpdater.js';
+import type { AutoUpdaterResult } from "../utils/autoUpdater.js";
+import { isAutoUpdaterDisabled } from "../utils/config.js";
+import { logForDebugging } from "../utils/debug.js";
+import { getCurrentInstallationType } from "../utils/doctorDiagnostic.js";
+import { AutoUpdater } from "./AutoUpdater.js";
+import { NativeAutoUpdater } from "./NativeAutoUpdater.js";
+import { PackageManagerAutoUpdater } from "./PackageManagerAutoUpdater.js";
 type Props = {
   isUpdating: boolean;
   onChangeIsUpdating: (isUpdating: boolean) => void;
@@ -24,7 +24,7 @@ export function AutoUpdaterWrapper(t0) {
     onAutoUpdaterResult,
     autoUpdaterResult,
     showSuccessMessage,
-    verbose
+    verbose,
   } = t0;
   const [useNativeInstaller, setUseNativeInstaller] = React.useState(null);
   const [isPackageManager, setIsPackageManager] = React.useState(null);
@@ -57,8 +57,24 @@ export function AutoUpdaterWrapper(t0) {
   }
   if (isPackageManager) {
     let t3;
-    if ($[2] !== autoUpdaterResult || $[3] !== isUpdating || $[4] !== onAutoUpdaterResult || $[5] !== onChangeIsUpdating || $[6] !== showSuccessMessage || $[7] !== verbose) {
-      t3 = <PackageManagerAutoUpdater verbose={verbose} onAutoUpdaterResult={onAutoUpdaterResult} autoUpdaterResult={autoUpdaterResult} isUpdating={isUpdating} onChangeIsUpdating={onChangeIsUpdating} showSuccessMessage={showSuccessMessage} />;
+    if (
+      $[2] !== autoUpdaterResult ||
+      $[3] !== isUpdating ||
+      $[4] !== onAutoUpdaterResult ||
+      $[5] !== onChangeIsUpdating ||
+      $[6] !== showSuccessMessage ||
+      $[7] !== verbose
+    ) {
+      t3 = (
+        <PackageManagerAutoUpdater
+          verbose={verbose}
+          onAutoUpdaterResult={onAutoUpdaterResult}
+          autoUpdaterResult={autoUpdaterResult}
+          isUpdating={isUpdating}
+          onChangeIsUpdating={onChangeIsUpdating}
+          showSuccessMessage={showSuccessMessage}
+        />
+      );
       $[2] = autoUpdaterResult;
       $[3] = isUpdating;
       $[4] = onAutoUpdaterResult;
@@ -73,8 +89,25 @@ export function AutoUpdaterWrapper(t0) {
   }
   const Updater = useNativeInstaller ? NativeAutoUpdater : AutoUpdater;
   let t3;
-  if ($[9] !== Updater || $[10] !== autoUpdaterResult || $[11] !== isUpdating || $[12] !== onAutoUpdaterResult || $[13] !== onChangeIsUpdating || $[14] !== showSuccessMessage || $[15] !== verbose) {
-    t3 = <Updater verbose={verbose} onAutoUpdaterResult={onAutoUpdaterResult} autoUpdaterResult={autoUpdaterResult} isUpdating={isUpdating} onChangeIsUpdating={onChangeIsUpdating} showSuccessMessage={showSuccessMessage} />;
+  if (
+    $[9] !== Updater ||
+    $[10] !== autoUpdaterResult ||
+    $[11] !== isUpdating ||
+    $[12] !== onAutoUpdaterResult ||
+    $[13] !== onChangeIsUpdating ||
+    $[14] !== showSuccessMessage ||
+    $[15] !== verbose
+  ) {
+    t3 = (
+      <Updater
+        verbose={verbose}
+        onAutoUpdaterResult={onAutoUpdaterResult}
+        autoUpdaterResult={autoUpdaterResult}
+        isUpdating={isUpdating}
+        onChangeIsUpdating={onChangeIsUpdating}
+        showSuccessMessage={showSuccessMessage}
+      />
+    );
     $[9] = Updater;
     $[10] = autoUpdaterResult;
     $[11] = isUpdating;

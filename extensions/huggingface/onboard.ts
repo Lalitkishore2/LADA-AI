@@ -28,4 +28,3 @@ export function applyHuggingfaceProviderConfig(cfg: LADAConfig): LADAConfig {
 export function applyHuggingfaceConfig(cfg: LADAConfig): LADAConfig {
   return huggingfacePresetAppliers.applyConfig(cfg);
 }
-

@@ -11,9 +11,7 @@ type JsonLike =
       [key: string]: JsonLike;
     };
 
-type BoundTaskFlow = ReturnType<
-  NonNullable<LADAPluginApi["runtime"]>["taskFlow"]["bindSession"]
->;
+type BoundTaskFlow = ReturnType<NonNullable<LADAPluginApi["runtime"]>["taskFlow"]["bindSession"]>;
 
 type FlowRecord = ReturnType<BoundTaskFlow["createManaged"]>;
 type MutationResult = ReturnType<BoundTaskFlow["setWaiting"]>;
@@ -274,4 +272,3 @@ export async function resumeManagedLobsterFlow(
     }
   }
 }
-

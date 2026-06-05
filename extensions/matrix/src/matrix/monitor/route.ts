@@ -176,4 +176,3 @@ export function resolveMatrixInboundRoute(params: {
     runtimeBindingId: null,
   };
 }
-

@@ -43,14 +43,14 @@ export default definePluginEntry({
 });
 ```
 
-| Field          | Type                                                             | Required | Default             |
-| -------------- | ---------------------------------------------------------------- | -------- | ------------------- |
-| `id`           | `string`                                                         | Yes      | —                   |
-| `name`         | `string`                                                         | Yes      | —                   |
-| `description`  | `string`                                                         | Yes      | —                   |
-| `kind`         | `string`                                                         | No       | —                   |
+| Field          | Type                                                     | Required | Default             |
+| -------------- | -------------------------------------------------------- | -------- | ------------------- |
+| `id`           | `string`                                                 | Yes      | —                   |
+| `name`         | `string`                                                 | Yes      | —                   |
+| `description`  | `string`                                                 | Yes      | —                   |
+| `kind`         | `string`                                                 | No       | —                   |
 | `configSchema` | `LADAPluginConfigSchema \| () => LADAPluginConfigSchema` | No       | Empty object schema |
-| `register`     | `(api: LADAPluginApi) => void`                               | Yes      | —                   |
+| `register`     | `(api: LADAPluginApi) => void`                           | Yes      | —                   |
 
 - `id` must match your `lada.plugin.json` manifest.
 - `kind` is for exclusive slots: `"memory"` or `"context-engine"`.
@@ -84,16 +84,16 @@ export default defineChannelPluginEntry({
 });
 ```
 
-| Field                 | Type                                                             | Required | Default             |
-| --------------------- | ---------------------------------------------------------------- | -------- | ------------------- |
-| `id`                  | `string`                                                         | Yes      | —                   |
-| `name`                | `string`                                                         | Yes      | —                   |
-| `description`         | `string`                                                         | Yes      | —                   |
-| `plugin`              | `ChannelPlugin`                                                  | Yes      | —                   |
+| Field                 | Type                                                     | Required | Default             |
+| --------------------- | -------------------------------------------------------- | -------- | ------------------- |
+| `id`                  | `string`                                                 | Yes      | —                   |
+| `name`                | `string`                                                 | Yes      | —                   |
+| `description`         | `string`                                                 | Yes      | —                   |
+| `plugin`              | `ChannelPlugin`                                          | Yes      | —                   |
 | `configSchema`        | `LADAPluginConfigSchema \| () => LADAPluginConfigSchema` | No       | Empty object schema |
-| `setRuntime`          | `(runtime: PluginRuntime) => void`                               | No       | —                   |
-| `registerCliMetadata` | `(api: LADAPluginApi) => void`                               | No       | —                   |
-| `registerFull`        | `(api: LADAPluginApi) => void`                               | No       | —                   |
+| `setRuntime`          | `(runtime: PluginRuntime) => void`                       | No       | —                   |
+| `registerCliMetadata` | `(api: LADAPluginApi) => void`                           | No       | —                   |
+| `registerFull`        | `(api: LADAPluginApi) => void`                           | No       | —                   |
 
 - `setRuntime` is called during registration so you can store the runtime reference
   (typically via `createPluginRuntimeStore`). It is skipped during CLI metadata
@@ -208,4 +208,3 @@ Use `lada plugins inspect <id>` to see a plugin's shape.
 - [Setup and Config](/plugins/sdk-setup) — manifest, setup entry, deferred loading
 - [Channel Plugins](/plugins/sdk-channel-plugins) — building the `ChannelPlugin` object
 - [Provider Plugins](/plugins/sdk-provider-plugins) — provider registration and hooks
-

@@ -40,4 +40,3 @@ jobs:
               -f client_payload[source_repository]="${GITHUB_REPOSITORY}" \
               -f client_payload[source_sha]="${GITHUB_SHA}"
           done
-

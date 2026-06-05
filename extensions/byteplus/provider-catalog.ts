@@ -22,4 +22,3 @@ export function buildBytePlusCodingProvider(): ModelProviderConfig {
     models: BYTEPLUS_CODING_MODEL_CATALOG.map(buildBytePlusModelDefinition),
   };
 }
-

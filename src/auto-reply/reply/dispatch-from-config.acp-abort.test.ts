@@ -552,4 +552,3 @@ describe("dispatchReplyFromConfig ACP abort", () => {
     expect(outcome).toBe("settled");
   });
 });
-

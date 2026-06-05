@@ -100,4 +100,3 @@ export function collectBlueBubblesStatusIssues(accounts: ChannelAccountSnapshot[
     },
   });
 }
-

@@ -12,4 +12,3 @@ export const githubCopilotLoginCommand: FacadeModule["githubCopilotLoginCommand"
   loadFacadeModule()["githubCopilotLoginCommand"](
     ...args,
   )) as FacadeModule["githubCopilotLoginCommand"];
-

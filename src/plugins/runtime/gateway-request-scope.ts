@@ -55,4 +55,3 @@ export function getPluginRuntimeGatewayRequestScope():
   | undefined {
   return pluginRuntimeGatewayRequestScope.getStore();
 }
-

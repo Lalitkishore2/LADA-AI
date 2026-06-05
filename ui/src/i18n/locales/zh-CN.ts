@@ -232,8 +232,7 @@ export const zh_CN: TranslationMap = {
     },
     pairing: {
       hint: "此设备需要网关主机的配对批准。",
-      mobileHint:
-        "在手机上？从桌面运行 lada dashboard --no-open 复制完整 URL（包括 #token=...）。",
+      mobileHint: "在手机上？从桌面运行 lada dashboard --no-open 复制完整 URL（包括 #token=...）。",
     },
     insecure: {
       hint: "此页面为 HTTP，因此浏览器阻止设备标识。请使用 HTTPS (Tailscale Serve) 或在网关主机上打开 {url}。",
@@ -785,4 +784,3 @@ export const zh_CN: TranslationMap = {
     },
   },
 };
-

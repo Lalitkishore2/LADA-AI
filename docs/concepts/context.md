@@ -177,4 +177,3 @@ Either way, it reports sizes and top contributors; it does **not** dump the full
 - [Compaction](/concepts/compaction) — summarizing long conversations
 - [System Prompt](/concepts/system-prompt) — how the system prompt is built
 - [Agent Loop](/concepts/agent-loop) — the full agent execution cycle
-

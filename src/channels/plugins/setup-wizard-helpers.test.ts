@@ -2082,4 +2082,3 @@ describe("resolveAccountIdForConfigure", () => {
     expect(prompter.text).not.toHaveBeenCalled();
   });
 });
-

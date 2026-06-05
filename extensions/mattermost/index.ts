@@ -35,4 +35,3 @@ export default defineBundledChannelEntry({
     registerSlashCommandRoute(api);
   },
 });
-

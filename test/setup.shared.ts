@@ -97,4 +97,3 @@ export function installSharedTestSetup(options?: SharedTestSetupOptions): {
   globalState[SHARED_TEST_SETUP] = handle;
   return handle;
 }
-

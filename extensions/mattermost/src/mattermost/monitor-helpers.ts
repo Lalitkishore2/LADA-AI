@@ -111,4 +111,3 @@ export function normalizeMention(text: string, mention: string | undefined): str
 
   return normalizedLines.map((line) => line.text).join("\n");
 }
-

@@ -437,4 +437,3 @@ describe("nostr account helpers", () => {
     });
   });
 });
-

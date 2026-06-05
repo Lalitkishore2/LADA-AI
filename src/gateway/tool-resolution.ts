@@ -131,4 +131,3 @@ export function resolveGatewayScopedTools(params: {
     tools: policyFiltered.filter((tool) => !gatewayDenySet.has(tool.name)),
   };
 }
-

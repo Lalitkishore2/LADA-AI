@@ -38,4 +38,3 @@ describe("opencode onboard", () => {
     ]);
   });
 });
-

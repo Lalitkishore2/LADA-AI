@@ -91,4 +91,3 @@ export function resolveThinkingDefaultForModel(params: {
   );
   return candidate?.reasoning ? "low" : "off";
 }
-

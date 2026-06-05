@@ -36,4 +36,3 @@ export function resolveAuthProfileMetadata(params: {
     email: normalizeOptionalString(configured?.email) ?? stored.email,
   };
 }
-

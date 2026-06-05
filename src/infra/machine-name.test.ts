@@ -71,4 +71,3 @@ describe("getMachineDisplayName", () => {
     expect(execFileMock).not.toHaveBeenCalled();
   });
 });
-

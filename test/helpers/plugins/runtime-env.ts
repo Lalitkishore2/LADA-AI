@@ -27,4 +27,3 @@ export function createNonExitingRuntimeEnv(): OutputRuntimeEnv {
 export function createNonExitingTypedRuntimeEnv<TRuntime>(): TRuntime {
   return createTypedRuntimeEnv<TRuntime>({ throwOnExit: false });
 }
-

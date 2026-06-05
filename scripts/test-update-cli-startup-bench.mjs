@@ -75,4 +75,3 @@ if (run.status !== 0) {
 }
 
 console.log(`[test-update-cli-startup-bench] wrote fixture to ${opts.out}`);
-

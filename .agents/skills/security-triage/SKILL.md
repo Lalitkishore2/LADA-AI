@@ -109,4 +109,3 @@ gh search prs --repo lada/lada --match title,body,comments -- "<terms>"
 - “trusted workspace memory promotes/reindexes trusted workspace memory” is usually out of scope unless it crosses a documented boundary.
 - “helper function behaves differently than documented config semantics” is usually invalid.
 - If only the severity is wrong but the bug is real, keep it open and narrow the impact in the reply.
-

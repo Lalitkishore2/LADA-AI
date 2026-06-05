@@ -209,9 +209,7 @@ describe("openai transport stream", () => {
 
     const prepared = prepareTransportAwareSimpleModel(model);
 
-    expect(resolveTransportAwareSimpleApi(model.api)).toBe(
-      "lada-google-generative-ai-transport",
-    );
+    expect(resolveTransportAwareSimpleApi(model.api)).toBe("lada-google-generative-ai-transport");
     expect(prepared).toMatchObject({
       api: "lada-google-generative-ai-transport",
       provider: "google",
@@ -1299,4 +1297,3 @@ describe("openai transport stream", () => {
     expect(params).not.toHaveProperty("reasoning_effort");
   });
 });
-

@@ -150,4 +150,3 @@ vi.mock("../../../src/infra/outbound/session-binding-service.js", () => ({
     touch: touchBindingMock,
   }),
 }));
-

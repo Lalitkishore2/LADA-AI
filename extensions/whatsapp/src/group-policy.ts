@@ -38,4 +38,3 @@ export function resolveWhatsAppGroupToolPolicy(
     senderE164: params.senderE164,
   });
 }
-

@@ -202,4 +202,3 @@ export default defineSingleProviderPluginEntry({
     api.registerTool((ctx) => createLazyXSearchTool(ctx), { name: "x_search" });
   },
 });
-

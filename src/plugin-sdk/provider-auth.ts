@@ -80,4 +80,3 @@ export function isProviderApiKeyConfigured(params: {
   });
   return listProfilesForProvider(store, params.provider).length > 0;
 }
-

@@ -367,4 +367,3 @@ export async function editDiscordComponentMessage(
     channelId: result.channel_id ?? channelId,
   };
 }
-

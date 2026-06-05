@@ -2,10 +2,7 @@ import { DEFAULT_ACCOUNT_ID } from "lada/plugin-sdk/account-id";
 import { buildDmGroupAccountAllowlistAdapter } from "lada/plugin-sdk/allowlist-config-edit";
 import { createChatChannelPlugin, type ChannelPlugin } from "lada/plugin-sdk/channel-core";
 import { createPairingPrefixStripper } from "lada/plugin-sdk/channel-pairing";
-import {
-  attachChannelToResult,
-  attachChannelToResults,
-} from "lada/plugin-sdk/channel-send-result";
+import { attachChannelToResult, attachChannelToResults } from "lada/plugin-sdk/channel-send-result";
 import { PAIRING_APPROVED_MESSAGE } from "lada/plugin-sdk/channel-status";
 import { resolveMarkdownTableMode } from "lada/plugin-sdk/config-runtime";
 import { resolveChannelMediaMaxBytes } from "lada/plugin-sdk/media-runtime";
@@ -406,4 +403,3 @@ export const signalPlugin: ChannelPlugin<ResolvedSignalAccount, SignalProbe> =
       },
     },
   });
-

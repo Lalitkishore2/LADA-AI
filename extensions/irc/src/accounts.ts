@@ -1,10 +1,7 @@
 import { createAccountListHelpers } from "lada/plugin-sdk/account-helpers";
 import { DEFAULT_ACCOUNT_ID, normalizeAccountId } from "lada/plugin-sdk/account-id";
 import { resolveMergedAccountConfig } from "lada/plugin-sdk/account-resolution";
-import {
-  parseOptionalDelimitedEntries,
-  tryReadSecretFileSync,
-} from "lada/plugin-sdk/channel-core";
+import { parseOptionalDelimitedEntries, tryReadSecretFileSync } from "lada/plugin-sdk/channel-core";
 import { normalizeResolvedSecretInputString } from "lada/plugin-sdk/secret-input";
 import {
   normalizeLowercaseStringOrEmpty,
@@ -229,4 +226,3 @@ export function listEnabledIrcAccounts(cfg: CoreConfig): ResolvedIrcAccount[] {
     .map((accountId) => resolveIrcAccount({ cfg, accountId }))
     .filter((account) => account.enabled);
 }
-

@@ -169,4 +169,3 @@ export const handleCompactCommand: CommandHandler = async (params) => {
   runtime.enqueueSystemEvent(line, { sessionKey: params.sessionKey });
   return { shouldContinue: false, reply: { text: `⚙️ ${line}` } };
 };
-

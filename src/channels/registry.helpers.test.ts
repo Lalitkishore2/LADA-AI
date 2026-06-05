@@ -85,4 +85,3 @@ describe("channel registry helpers", () => {
     expect(normalizeAnyChannelId("qq")).toBe("qqbot");
   });
 });
-

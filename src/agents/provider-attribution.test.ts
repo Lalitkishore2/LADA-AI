@@ -80,23 +80,23 @@ describe("provider attribution", () => {
   });
 
   it("returns a hidden-spec OpenAI Codex attribution policy", () => {
-    expect(
-      resolveProviderAttributionPolicy("openai-codex", { LADA_VERSION: "2026.3.22" }),
-    ).toEqual({
-      provider: "openai-codex",
-      enabledByDefault: true,
-      verification: "vendor-hidden-api-spec",
-      hook: "request-headers",
-      reviewNote:
-        "OpenAI Codex ChatGPT-backed traffic supports the same hidden originator/User-Agent attribution contract.",
-      product: "LADA",
-      version: "2026.3.22",
-      headers: {
-        originator: "lada",
+    expect(resolveProviderAttributionPolicy("openai-codex", { LADA_VERSION: "2026.3.22" })).toEqual(
+      {
+        provider: "openai-codex",
+        enabledByDefault: true,
+        verification: "vendor-hidden-api-spec",
+        hook: "request-headers",
+        reviewNote:
+          "OpenAI Codex ChatGPT-backed traffic supports the same hidden originator/User-Agent attribution contract.",
+        product: "LADA",
         version: "2026.3.22",
-        "User-Agent": "lada/2026.3.22",
+        headers: {
+          originator: "lada",
+          version: "2026.3.22",
+          "User-Agent": "lada/2026.3.22",
+        },
       },
-    });
+    );
   });
 
   it("lists the current attribution support matrix", () => {
@@ -845,4 +845,3 @@ describe("provider attribution", () => {
     }
   });
 });
-

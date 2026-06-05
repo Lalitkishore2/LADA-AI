@@ -103,4 +103,3 @@ export async function runDoctorConfigPreflight(
     baseConfig: snapshot.sourceConfig ?? snapshot.config ?? {},
   };
 }
-

@@ -119,4 +119,3 @@ export function resolveZalouserOutboundSessionRoute(params: ChannelOutboundSessi
     to: `zalouser:${peerId}`,
   });
 }
-

@@ -403,4 +403,3 @@ export async function resolveMedia(params: {
   const placeholder = resolveTelegramMediaPlaceholder(msg) ?? "<media:document>";
   return { path: saved.path, contentType: saved.contentType, placeholder };
 }
-

@@ -32,9 +32,8 @@ vi.mock("./setup-finalize.js", async () => {
 });
 
 vi.mock("lada/plugin-sdk/setup", async () => {
-  const actual = await vi.importActual<typeof import("lada/plugin-sdk/setup")>(
-    "lada/plugin-sdk/setup",
-  );
+  const actual =
+    await vi.importActual<typeof import("lada/plugin-sdk/setup")>("lada/plugin-sdk/setup");
   return {
     ...actual,
     pathExists: hoisted.pathExists,
@@ -395,4 +394,3 @@ describe("whatsapp setup wizard", () => {
     );
   });
 });
-

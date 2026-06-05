@@ -3,10 +3,7 @@ import {
   normalizeAccountId,
   type LADAConfig,
 } from "lada/plugin-sdk/account-resolution";
-import {
-  hasConfiguredSecretInput,
-  normalizeSecretInputString,
-} from "lada/plugin-sdk/secret-input";
+import { hasConfiguredSecretInput, normalizeSecretInputString } from "lada/plugin-sdk/secret-input";
 import { normalizeOptionalString } from "lada/plugin-sdk/text-runtime";
 import type { SlackAccountSurfaceFields } from "./account-surface-fields.js";
 import {
@@ -188,4 +185,3 @@ export function inspectSlackAccount(params: {
     channels: merged.channels,
   };
 }
-

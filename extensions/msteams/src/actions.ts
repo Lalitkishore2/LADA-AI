@@ -541,4 +541,3 @@ export const msteamsActionsAdapter: NonNullable<ChannelPlugin["actions"]> = {
     return null as never;
   },
 };
-

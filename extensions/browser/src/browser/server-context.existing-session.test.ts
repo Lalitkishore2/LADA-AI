@@ -120,4 +120,3 @@ describe("browser server-context existing-session profile", () => {
     expect(chromeMcp.closeChromeMcpSession).toHaveBeenCalledWith("chrome-live");
   });
 });
-

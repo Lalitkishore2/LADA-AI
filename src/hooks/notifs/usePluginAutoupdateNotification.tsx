@@ -1,11 +1,11 @@
+import * as React from "react";
+import { useEffect, useState } from "react";
 import { c as _c } from "react/compiler-runtime";
-import * as React from 'react';
-import { useEffect, useState } from 'react';
-import { getIsRemoteMode } from '../../bootstrap/state.js';
-import { useNotifications } from '../../context/notifications.js';
-import { Text } from '../../ink.js';
-import { logForDebugging } from '../../utils/debug.js';
-import { onPluginsAutoUpdated } from '../../utils/plugins/pluginAutoupdate.js';
+import { getIsRemoteMode } from "../../bootstrap/state.js";
+import { useNotifications } from "../../context/notifications.js";
+import { Text } from "../../ink.js";
+import { logForDebugging } from "../../utils/debug.js";
+import { onPluginsAutoUpdated } from "../../utils/plugins/pluginAutoupdate.js";
 
 /**
  * Hook that displays a notification when plugins have been auto-updated.
@@ -13,9 +13,7 @@ import { onPluginsAutoUpdated } from '../../utils/plugins/pluginAutoupdate.js';
  */
 export function usePluginAutoupdateNotification() {
   const $ = _c(7);
-  const {
-    addNotification
-  } = useNotifications();
+  const { addNotification } = useNotifications();
   let t0;
   if ($[0] === Symbol.for("react.memo_cache_sentinel")) {
     t0 = [];
@@ -31,7 +29,7 @@ export function usePluginAutoupdateNotification() {
       if (getIsRemoteMode()) {
         return;
       }
-      const unsubscribe = onPluginsAutoUpdated(plugins => {
+      const unsubscribe = onPluginsAutoUpdated((plugins) => {
         logForDebugging(`Plugin autoupdate notification: ${plugins.length} plugin(s) updated`);
         setUpdatedPlugins(plugins);
       });
@@ -56,12 +54,20 @@ export function usePluginAutoupdateNotification() {
         return;
       }
       const pluginNames = updatedPlugins.map(_temp);
-      const displayNames = pluginNames.length <= 2 ? pluginNames.join(" and ") : `${pluginNames.length} plugins`;
+      const displayNames =
+        pluginNames.length <= 2 ? pluginNames.join(" and ") : `${pluginNames.length} plugins`;
       addNotification({
         key: "plugin-autoupdate-restart",
-        jsx: <><Text color="success">{pluginNames.length === 1 ? "Plugin" : "Plugins"} updated:{" "}{displayNames}</Text><Text dimColor={true}> · Run /reload-plugins to apply</Text></>,
+        jsx: (
+          <>
+            <Text color="success">
+              {pluginNames.length === 1 ? "Plugin" : "Plugins"} updated: {displayNames}
+            </Text>
+            <Text dimColor={true}> · Run /reload-plugins to apply</Text>
+          </>
+        ),
         priority: "low",
-        timeoutMs: 10000
+        timeoutMs: 10000,
       });
       logForDebugging(`Showing plugin autoupdate notification for: ${pluginNames.join(", ")}`);
     };

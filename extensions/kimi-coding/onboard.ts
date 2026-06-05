@@ -40,4 +40,3 @@ export function applyKimiCodeProviderConfig(cfg: LADAConfig): LADAConfig {
 export function applyKimiCodeConfig(cfg: LADAConfig): LADAConfig {
   return kimiCodingPresetAppliers.applyConfig(cfg);
 }
-

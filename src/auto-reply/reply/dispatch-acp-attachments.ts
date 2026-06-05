@@ -73,4 +73,3 @@ export async function resolveAcpAttachments(params: {
   }
   return results;
 }
-

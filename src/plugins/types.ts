@@ -290,9 +290,7 @@ export type ProviderAuthMethod = {
    */
   wizard?: ProviderPluginWizardSetup;
   run: (ctx: ProviderAuthContext) => Promise<ProviderAuthResult>;
-  runNonInteractive?: (
-    ctx: ProviderAuthMethodNonInteractiveContext,
-  ) => Promise<LADAConfig | null>;
+  runNonInteractive?: (ctx: ProviderAuthMethodNonInteractiveContext) => Promise<LADAConfig | null>;
 };
 
 export type ProviderCatalogOrder = "simple" | "profile" | "paired" | "late";
@@ -1452,9 +1450,7 @@ export type ProviderPlugin = {
    * Use this when config materialization needs provider-specific defaults that
    * depend on auth mode, env, or provider model-family semantics.
    */
-  applyConfigDefaults?: (
-    ctx: ProviderApplyConfigDefaultsContext,
-  ) => LADAConfig | null | undefined;
+  applyConfigDefaults?: (ctx: ProviderApplyConfigDefaultsContext) => LADAConfig | null | undefined;
   /**
    * Provider-owned "modern model" matcher used by live profile/smoke filters.
    *
@@ -2129,10 +2125,7 @@ export type LADAPluginApi = {
    */
   runtime: PluginRuntime;
   logger: PluginLogger;
-  registerTool: (
-    tool: AnyAgentTool | LADAPluginToolFactory,
-    opts?: LADAPluginToolOptions,
-  ) => void;
+  registerTool: (tool: AnyAgentTool | LADAPluginToolFactory, opts?: LADAPluginToolOptions) => void;
   registerHook: (
     events: string | string[],
     handler: InternalHookHandler,
@@ -3147,4 +3140,3 @@ export type PluginHookRegistration<K extends PluginHookName = PluginHookName> = 
   priority?: number;
   source: string;
 };
-

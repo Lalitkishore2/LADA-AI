@@ -35,4 +35,3 @@ title: "Gateway Lock"
 
 - [Multiple Gateways](/gateway/multiple-gateways) — running multiple instances with unique ports
 - [Troubleshooting](/gateway/troubleshooting) — diagnosing `EADDRINUSE` and port conflicts
-

@@ -99,4 +99,3 @@ export async function createMatrixClient(params: {
     dispatcherPolicy: params.dispatcherPolicy,
   });
 }
-

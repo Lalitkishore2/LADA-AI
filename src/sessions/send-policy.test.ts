@@ -70,4 +70,3 @@ describe("resolveSendPolicy", () => {
     expect(resolveSendPolicy({ cfg, entry, sessionKey })).toBe(expected);
   });
 });
-

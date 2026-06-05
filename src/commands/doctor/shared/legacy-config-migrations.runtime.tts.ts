@@ -128,4 +128,3 @@ export const LEGACY_CONFIG_MIGRATIONS_RUNTIME_TTS: LegacyConfigMigrationSpec[] =
     },
   }),
 ];
-

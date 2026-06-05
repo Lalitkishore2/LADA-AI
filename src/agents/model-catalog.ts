@@ -235,4 +235,3 @@ export function findModelInCatalog(
       normalizeLowercaseStringOrEmpty(entry.id) === normalizedModelId,
   );
 }
-

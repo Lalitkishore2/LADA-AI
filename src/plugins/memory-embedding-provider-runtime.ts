@@ -11,9 +11,7 @@ export { listRegisteredMemoryEmbeddingProviders };
 export function listRegisteredMemoryEmbeddingProviderAdapters(): MemoryEmbeddingProviderAdapter[] {
   return listRegisteredMemoryEmbeddingProviders().map((entry) => entry.adapter);
 }
-export function listMemoryEmbeddingProviders(
-  cfg?: LADAConfig,
-): MemoryEmbeddingProviderAdapter[] {
+export function listMemoryEmbeddingProviders(cfg?: LADAConfig): MemoryEmbeddingProviderAdapter[] {
   const registered = listRegisteredMemoryEmbeddingProviderAdapters();
   if (registered.length > 0) {
     return registered;
@@ -37,4 +35,3 @@ export function getMemoryEmbeddingProvider(
   }
   return listMemoryEmbeddingProviders(cfg).find((adapter) => adapter.id === id);
 }
-

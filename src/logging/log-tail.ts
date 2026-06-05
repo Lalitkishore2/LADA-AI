@@ -160,4 +160,3 @@ export async function readConfiguredLogTail(params?: {
   });
   return { file, ...result };
 }
-

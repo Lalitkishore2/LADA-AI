@@ -739,4 +739,3 @@ describe("matrix thread bindings", () => {
     }
   });
 });
-

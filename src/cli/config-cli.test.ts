@@ -53,10 +53,7 @@ vi.mock("../runtime.js", async () => {
   );
 });
 
-function buildSnapshot(params: {
-  resolved: LADAConfig;
-  config: LADAConfig;
-}): ConfigFileSnapshot {
+function buildSnapshot(params: { resolved: LADAConfig; config: LADAConfig }): ConfigFileSnapshot {
   return {
     path: "/tmp/lada.json",
     exists: true,
@@ -636,9 +633,7 @@ describe("config cli", () => {
         "lada config set channels.discord.token --ref-provider default --ref-source",
       );
       expect(helpText).toContain("--ref-id DISCORD_BOT_TOKEN");
-      expect(helpText).toContain(
-        "lada config set --batch-file ./config-set.batch.json --dry-run",
-      );
+      expect(helpText).toContain("lada config set --batch-file ./config-set.batch.json --dry-run");
     });
   });
 
@@ -1650,4 +1645,3 @@ describe("config cli", () => {
     });
   });
 });
-

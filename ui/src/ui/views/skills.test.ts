@@ -268,4 +268,3 @@ function installDialogMethod(
     delete proto[name];
   });
 }
-

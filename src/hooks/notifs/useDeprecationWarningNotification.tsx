@@ -1,13 +1,11 @@
+import { useEffect, useRef } from "react";
 import { c as _c } from "react/compiler-runtime";
-import { useEffect, useRef } from 'react';
-import { useNotifications } from 'src/context/notifications.js';
-import { getModelDeprecationWarning } from 'src/utils/model/deprecation.js';
-import { getIsRemoteMode } from '../../bootstrap/state.js';
+import { useNotifications } from "src/context/notifications.js";
+import { getModelDeprecationWarning } from "src/utils/model/deprecation.js";
+import { getIsRemoteMode } from "../../bootstrap/state.js";
 export function useDeprecationWarningNotification(model) {
   const $ = _c(4);
-  const {
-    addNotification
-  } = useNotifications();
+  const { addNotification } = useNotifications();
   const lastWarningRef = useRef(null);
   let t0;
   let t1;
@@ -23,7 +21,7 @@ export function useDeprecationWarningNotification(model) {
           key: "model-deprecation-warning",
           text: deprecationWarning,
           color: "warning",
-          priority: "high"
+          priority: "high",
         });
       }
       if (!deprecationWarning) {

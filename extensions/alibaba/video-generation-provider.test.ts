@@ -131,4 +131,3 @@ describe("alibaba video generation provider", () => {
     expect(postJsonRequestMock).not.toHaveBeenCalled();
   });
 });
-

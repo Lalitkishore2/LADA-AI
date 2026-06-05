@@ -13,8 +13,7 @@ type FindCommandByNativeName =
 type ListNativeCommandSpecsForConfig =
   typeof import("lada/plugin-sdk/command-auth").listNativeCommandSpecsForConfig;
 type ParseCommandArgs = typeof import("lada/plugin-sdk/command-auth").parseCommandArgs;
-type ResolveCommandArgMenu =
-  typeof import("lada/plugin-sdk/command-auth").resolveCommandArgMenu;
+type ResolveCommandArgMenu = typeof import("lada/plugin-sdk/command-auth").resolveCommandArgMenu;
 
 export function buildCommandTextFromArgs(
   ...args: Parameters<BuildCommandTextFromArgs>
@@ -45,4 +44,3 @@ export function resolveCommandArgMenu(
 ): ReturnType<ResolveCommandArgMenu> {
   return resolveCommandArgMenuImpl(...args);
 }
-

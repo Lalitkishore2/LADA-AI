@@ -223,9 +223,7 @@ export function buildStatusSecurityAuditLines(params: {
       lines.push(params.theme.muted(`… +${importantFindings.length - shown.length} more`));
     }
   }
-  lines.push(
-    params.theme.muted(`Full report: ${params.formatCliCommand("lada security audit")}`),
-  );
+  lines.push(params.theme.muted(`Full report: ${params.formatCliCommand("lada security audit")}`));
   lines.push(
     params.theme.muted(`Deep probe: ${params.formatCliCommand("lada security audit --deep")}`),
   );
@@ -395,4 +393,3 @@ export function buildStatusSystemEventsTrailer(params: {
     ? params.muted(`… +${params.queuedSystemEvents.length - limit} more`)
     : null;
 }
-

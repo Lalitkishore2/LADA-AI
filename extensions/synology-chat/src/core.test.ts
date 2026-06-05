@@ -361,4 +361,3 @@ describe("synology-chat security helpers", () => {
     expect(capped.size()).toBeLessThanOrEqual(3);
   });
 });
-

@@ -388,14 +388,9 @@ describeLive("live models (profile keys)", () => {
         "[live-models] load config",
       );
       logProgress("[live-models] preparing models.json");
-      await withLiveStageTimeout(
-        ensureLADAModelsJson(cfg),
-        "[live-models] prepare models.json",
-      );
+      await withLiveStageTimeout(ensureLADAModelsJson(cfg), "[live-models] prepare models.json");
       if (!DIRECT_ENABLED) {
-        logProgress(
-          "[live-models] skipping (set LADA_LIVE_MODELS=modern|all|<list>; all=modern)",
-        );
+        logProgress("[live-models] skipping (set LADA_LIVE_MODELS=modern|all|<list>; all=modern)");
         return;
       }
       const anthropicKeys = collectAnthropicApiKeys();
@@ -831,4 +826,3 @@ describeLive("live models (profile keys)", () => {
     15 * 60 * 1000,
   );
 });
-

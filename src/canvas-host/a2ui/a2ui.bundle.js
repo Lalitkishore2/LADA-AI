@@ -1,0 +1,1 @@
+window.ladaA2UI = {};

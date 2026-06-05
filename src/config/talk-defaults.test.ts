@@ -51,4 +51,3 @@ describe("talk silence timeout defaults", () => {
     );
   });
 });
-

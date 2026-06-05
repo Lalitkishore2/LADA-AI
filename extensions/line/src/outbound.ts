@@ -342,4 +342,3 @@ export const lineOutboundAdapter: NonNullable<ChannelPlugin<ResolvedLineAccount>
       }),
   }),
 };
-

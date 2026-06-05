@@ -190,4 +190,3 @@ describe("handleTtsCommands status fallback reporting", () => {
     expect(result?.reply?.text).toContain("TTS status");
   });
 });
-

@@ -130,4 +130,3 @@ describe("legacy web search config", () => {
     ]);
   });
 });
-

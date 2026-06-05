@@ -32,4 +32,3 @@ describe("config logging", () => {
     expect(runtime.log).toHaveBeenCalledWith("Updated /tmp/lada-dev/lada.json");
   });
 });
-

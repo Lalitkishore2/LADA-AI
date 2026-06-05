@@ -161,9 +161,7 @@ describe("createReplyMediaPathNormalizer", () => {
     });
 
     const result = await normalize({
-      mediaUrls: [
-        "/Users/peter/.lada/workspace/.lada/media/tool-image-generation/generated.png",
-      ],
+      mediaUrls: ["/Users/peter/.lada/workspace/.lada/media/tool-image-generation/generated.png"],
     });
 
     expect(saveMediaSource).toHaveBeenCalledWith(
@@ -177,4 +175,3 @@ describe("createReplyMediaPathNormalizer", () => {
     });
   });
 });
-

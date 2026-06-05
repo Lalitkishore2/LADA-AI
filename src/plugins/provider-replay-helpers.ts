@@ -221,4 +221,3 @@ export function sanitizeGoogleGeminiReplayHistory(
 export function resolveTaggedReasoningOutputMode(): ProviderReasoningOutputMode {
   return "tagged";
 }
-

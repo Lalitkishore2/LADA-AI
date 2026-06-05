@@ -117,4 +117,3 @@ describe("resolveEmbeddedRunSkillEntries", () => {
     expect(loadWorkspaceSkillEntriesSpy).not.toHaveBeenCalled();
   });
 });
-

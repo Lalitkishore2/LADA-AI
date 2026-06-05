@@ -119,4 +119,3 @@ describe("createDiscordRestClient proxy support", () => {
     expect(requestClient.options?.fetch).toEqual(expect.any(Function));
   });
 });
-

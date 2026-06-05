@@ -219,4 +219,3 @@ describe("phone-control plugin", () => {
     });
   });
 });
-

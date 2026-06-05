@@ -170,9 +170,7 @@ describe("DiscordMessageListener", () => {
     const logger = {
       warn: vi.fn(),
       error: vi.fn(),
-    } as unknown as ReturnType<
-      typeof import("lada/plugin-sdk/logging-core").createSubsystemLogger
-    >;
+    } as unknown as ReturnType<typeof import("lada/plugin-sdk/logging-core").createSubsystemLogger>;
     const handler = vi.fn(async () => {
       throw new Error("boom");
     });
@@ -192,9 +190,7 @@ describe("DiscordMessageListener", () => {
     const logger = {
       warn: vi.fn(),
       error: vi.fn(),
-    } as unknown as ReturnType<
-      typeof import("lada/plugin-sdk/logging-core").createSubsystemLogger
-    >;
+    } as unknown as ReturnType<typeof import("lada/plugin-sdk/logging-core").createSubsystemLogger>;
     const listener = new DiscordMessageListener(handler, logger);
 
     const handlePromise = listener.handle(
@@ -232,9 +228,9 @@ describe("discord allowlist helpers", () => {
     expect(allowListMatches(allow, { name: "steipete" })).toBe(false);
     expect(allowListMatches(allow, { name: "friends-of-lada" })).toBe(false);
     expect(allowListMatches(allow, { name: "steipete" }, { allowNameMatching: true })).toBe(true);
-    expect(
-      allowListMatches(allow, { name: "friends-of-lada" }, { allowNameMatching: true }),
-    ).toBe(true);
+    expect(allowListMatches(allow, { name: "friends-of-lada" }, { allowNameMatching: true })).toBe(
+      true,
+    );
     expect(allowListMatches(allow, { name: "other" })).toBe(false);
   });
 
@@ -1007,9 +1003,7 @@ function makeReactionListenerParams(overrides?: {
       warn: vi.fn(),
       error: vi.fn(),
       debug: vi.fn(),
-    } as unknown as ReturnType<
-      typeof import("lada/plugin-sdk/logging-core").createSubsystemLogger
-    >,
+    } as unknown as ReturnType<typeof import("lada/plugin-sdk/logging-core").createSubsystemLogger>,
   };
 }
 
@@ -1344,4 +1338,3 @@ describe("discord reaction notification modes", () => {
     }
   });
 });
-

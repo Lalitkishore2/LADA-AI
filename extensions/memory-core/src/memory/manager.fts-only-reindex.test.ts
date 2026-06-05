@@ -124,4 +124,3 @@ describe("memory manager FTS-only reindex", () => {
     expect(countChunksContaining("Alpha topic")).toBe(0);
   });
 });
-

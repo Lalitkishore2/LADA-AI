@@ -392,4 +392,3 @@ describe("plugin-sdk facade runtime", () => {
     ).toBe(true);
   });
 });
-

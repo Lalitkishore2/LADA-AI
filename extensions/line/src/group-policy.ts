@@ -20,4 +20,3 @@ export function resolveLineGroupRequireMention(params: LineGroupContext): boolea
     accountId: params.accountId,
   });
 }
-

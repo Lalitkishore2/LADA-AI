@@ -2,11 +2,11 @@ import { spawnSync } from "node:child_process";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import { createPnpmRunnerSpawnSpec } from "../pnpm-runner.mjs";
 import {
   acquireLocalHeavyCheckLockSync,
   applyLocalOxlintPolicy,
 } from "./local-heavy-check-runtime.mjs";
-import { createPnpmRunnerSpawnSpec } from "../pnpm-runner.mjs";
 
 export function runExtensionOxlint(params) {
   const repoRoot = process.cwd();

@@ -498,4 +498,3 @@ export async function computeSkillFingerprint(skillDir: string): Promise<string>
   }
   return digest.digest("hex");
 }
-

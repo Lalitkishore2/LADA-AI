@@ -132,4 +132,3 @@ describe("security audit node command findings", () => {
     }
   });
 });
-

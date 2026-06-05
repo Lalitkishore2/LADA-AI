@@ -181,4 +181,3 @@ export function observeTopbar(host: ScrollHost) {
   host.topbarObserver = new ResizeObserver(() => update());
   host.topbarObserver.observe(topbar);
 }
-

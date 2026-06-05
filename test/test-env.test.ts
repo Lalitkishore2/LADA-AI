@@ -140,9 +140,9 @@ describe("installTestEnv", () => {
       preview: { chunk: { minChars: 120 } },
     });
 
-    expect(
-      fs.existsSync(path.join(testEnv.tempHome, ".lada", "credentials", "token.txt")),
-    ).toBe(true);
+    expect(fs.existsSync(path.join(testEnv.tempHome, ".lada", "credentials", "token.txt"))).toBe(
+      true,
+    );
     expect(
       fs.existsSync(
         path.join(testEnv.tempHome, ".lada", "agents", "main", "agent", "auth-profiles.json"),
@@ -213,4 +213,3 @@ describe("installTestEnv", () => {
     expect(process.env.TEST_PROFILE_ONLY).toBe("from-profile");
   });
 });
-

@@ -338,4 +338,3 @@ export function loadChannelSetupPluginRegistrySnapshotForChannel(params: {
     activate: false,
   });
 }
-

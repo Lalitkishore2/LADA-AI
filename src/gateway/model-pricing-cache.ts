@@ -452,4 +452,3 @@ export function __resetGatewayModelPricingCacheForTest(): void {
   clearRefreshTimer();
   inFlightRefresh = null;
 }
-

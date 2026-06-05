@@ -183,4 +183,3 @@ await web_search({
 - [Perplexity Search API docs](https://docs.perplexity.ai/docs/search/quickstart) -- official Perplexity documentation
 - [Brave Search](/tools/brave-search) -- structured results with country/language filters
 - [Exa Search](/tools/exa-search) -- neural search with content extraction
-

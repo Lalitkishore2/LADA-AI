@@ -194,4 +194,3 @@ describe("generateThreadTitle", () => {
     expect(result).toBeNull();
   });
 });
-

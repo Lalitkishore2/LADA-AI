@@ -417,4 +417,3 @@ describe("OpenAI WebSocket e2e", () => {
     45_000,
   );
 });
-

@@ -17,4 +17,3 @@ export function mapThinkingLevel(level?: ThinkLevel): ThinkingLevel {
 }
 
 export type { ReasoningLevel, ThinkLevel };
-

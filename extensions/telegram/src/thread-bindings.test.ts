@@ -323,4 +323,3 @@ describe("telegram thread bindings", () => {
     expect(persisted.bindings?.[0]?.idleTimeoutMs).toBe(90_000);
   });
 });
-

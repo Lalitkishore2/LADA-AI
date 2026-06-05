@@ -122,4 +122,3 @@ describe("maybeRepairLegacyOAuthProfileIds", () => {
     expect(next.auth?.order?.anthropic).toEqual(["anthropic:user@example.com"]);
   });
 });
-

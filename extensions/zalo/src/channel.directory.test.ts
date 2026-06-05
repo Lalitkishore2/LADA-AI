@@ -57,4 +57,3 @@ describe("zalo directory", () => {
     expect(zaloPlugin.messaging?.normalizeTarget?.("  zl:234  ")).toBe("234");
   });
 });
-

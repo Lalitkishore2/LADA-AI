@@ -572,4 +572,3 @@ export const matrixPlugin: ChannelPlugin<ResolvedMatrixAccount, MatrixProbe> =
       }),
     },
   });
-

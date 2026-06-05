@@ -364,4 +364,3 @@ describe("promptRemoteGatewayConfig", () => {
     });
   });
 });
-

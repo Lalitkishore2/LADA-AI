@@ -66,4 +66,3 @@ LADA currently seeds the bundled `zai` provider with these GLM refs:
 - GLM versions and availability can change; check Z.AI's docs for the latest.
 - Default bundled model ref is `zai/glm-5`.
 - For provider details, see [/providers/zai](/providers/zai).
-

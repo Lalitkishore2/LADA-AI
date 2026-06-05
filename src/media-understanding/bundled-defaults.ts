@@ -107,4 +107,3 @@ export function bundledProviderSupportsNativePdfDocument(providerId: string): bo
     getBundledMediaProviderDefaults(providerId)?.nativeDocumentInputs?.includes("pdf") ?? false
   );
 }
-

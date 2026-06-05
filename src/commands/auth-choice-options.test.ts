@@ -555,4 +555,3 @@ describe("buildAuthChoiceOptions", () => {
     expect(options.some((option) => option.value === "local-image-runtime")).toBe(false);
   });
 });
-

@@ -28,4 +28,3 @@ export const collectSlackSecurityAuditFindings: SecuritySurface["collectSlackSec
     loadSecuritySurface().collectSlackSecurityAuditFindings(
       ...args,
     )) as SecuritySurface["collectSlackSecurityAuditFindings"];
-

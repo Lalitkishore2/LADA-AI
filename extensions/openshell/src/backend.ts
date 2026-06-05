@@ -416,9 +416,7 @@ class OpenShellSandboxBackendImpl {
   }
 
   private async syncWorkspaceFromRemote(): Promise<void> {
-    const tmpDir = await fs.mkdtemp(
-      path.join(resolveOpenShellTmpRoot(), "lada-openshell-sync-"),
-    );
+    const tmpDir = await fs.mkdtemp(path.join(resolveOpenShellTmpRoot(), "lada-openshell-sync-"));
     try {
       const result = await runOpenShellCli({
         context: this.params.execContext,
@@ -447,9 +445,7 @@ class OpenShellSandboxBackendImpl {
   }
 
   private async uploadPathToRemote(localPath: string, remotePath: string): Promise<void> {
-    const tmpDir = await fs.mkdtemp(
-      path.join(resolveOpenShellTmpRoot(), "lada-openshell-upload-"),
-    );
+    const tmpDir = await fs.mkdtemp(path.join(resolveOpenShellTmpRoot(), "lada-openshell-upload-"));
     try {
       // Stage a symlink-free snapshot so upload never dereferences host paths
       // outside the mirrored workspace tree.
@@ -519,4 +515,3 @@ function buildOpenShellSandboxName(scopeKey: string): string {
 function resolveOpenShellTmpRoot(): string {
   return path.resolve(resolvePreferredLADATmpDir() ?? os.tmpdir());
 }
-

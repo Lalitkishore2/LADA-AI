@@ -186,4 +186,3 @@ export function registerChannelMcpTools(server: McpServer, bridge: LADAChannelBr
     },
   );
 }
-

@@ -143,4 +143,3 @@ export async function handleOpenAiModelsHttpRequest(
   sendJson(res, 200, toOpenAiModel(decodedId));
   return true;
 }
-

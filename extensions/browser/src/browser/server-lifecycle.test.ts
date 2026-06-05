@@ -115,4 +115,3 @@ describe("stopKnownBrowserProfiles", () => {
     expect(onWarn).toHaveBeenCalledWith("lada browser stop failed: Error: oops");
   });
 });
-

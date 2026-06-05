@@ -698,4 +698,3 @@ export function getNormalizedFieldHelp(): Record<string, string> {
       .toSorted(([left], [right]) => left.localeCompare(right)),
   );
 }
-

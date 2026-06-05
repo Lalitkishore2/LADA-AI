@@ -8,4 +8,3 @@ export const deepgramMediaUnderstandingProvider: MediaUnderstandingProvider = {
   autoPriority: { audio: 30 },
   transcribeAudio: transcribeDeepgramAudio,
 };
-

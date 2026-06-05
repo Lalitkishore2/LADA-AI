@@ -191,4 +191,3 @@ describe("Feishu bot-menu lifecycle", () => {
     expectFeishuReplyDispatcherSentFinalReplyOnce({ createFeishuReplyDispatcherMock });
   });
 });
-

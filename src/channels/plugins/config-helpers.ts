@@ -173,4 +173,3 @@ export function clearAccountEntryFields<TAccountEntry extends object>(params: {
     cleared,
   };
 }
-

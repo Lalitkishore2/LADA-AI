@@ -92,9 +92,7 @@ export async function loadPluginCliMetadataRegistryWithContext(
 ): Promise<PluginCliRegistryLoadResult> {
   return {
     ...context,
-    registry: await loadLADAPluginCliRegistry(
-      buildPluginCliLoaderParams(context, loaderOptions),
-    ),
+    registry: await loadLADAPluginCliRegistry(buildPluginCliLoaderParams(context, loaderOptions)),
   };
 }
 
@@ -222,4 +220,3 @@ export async function loadPluginCliRegistrationEntriesWithDefaults(
     },
   });
 }
-

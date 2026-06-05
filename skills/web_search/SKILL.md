@@ -13,12 +13,15 @@ Search the web for information using multiple search engines.
 ## Actions
 
 ### search_web(query)
+
 Search the web for a query and return top results.
 
 ### search_images(query)
+
 Search for images matching the query.
 
 ### search_news(query)
+
 Search recent news articles.
 
 ## Examples

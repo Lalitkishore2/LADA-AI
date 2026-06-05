@@ -57,4 +57,3 @@ export function resolveRelativeBundledPluginPublicModuleId(params: {
     .replaceAll(path.sep, "/");
   return relativePath.startsWith(".") ? relativePath : `./${relativePath}`;
 }
-

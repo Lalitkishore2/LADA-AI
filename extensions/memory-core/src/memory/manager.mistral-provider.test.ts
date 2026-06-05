@@ -131,4 +131,3 @@ describe("memory manager mistral provider wiring", () => {
     expect(request.outputDimensionality).toBe(1536);
   });
 });
-

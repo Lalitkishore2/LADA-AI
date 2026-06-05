@@ -166,4 +166,3 @@ export async function runPinnedPathHelper(params: {
     throw buildPinnedPathError(stderr, code, signal);
   }
 }
-

@@ -65,4 +65,3 @@ describe("root help", () => {
     expect(text).toContain("Matrix channel utilities");
   });
 });
-

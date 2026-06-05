@@ -20,4 +20,3 @@ export function hasBundledChannelPersistedAuthState(params: {
     env: params.env,
   });
 }
-

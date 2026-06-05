@@ -53,4 +53,3 @@ The service target depends on OS:
 - macOS: LaunchAgent (`ai.lada.gateway` or `ai.lada.<profile>`; legacy `com.lada.*`)
 - Linux/WSL2: systemd user service (`lada-gateway[-<profile>].service`)
 - Native Windows: Scheduled Task (`LADA Gateway` or `LADA Gateway (<profile>)`), with a per-user Startup-folder login item fallback if task creation is denied
-

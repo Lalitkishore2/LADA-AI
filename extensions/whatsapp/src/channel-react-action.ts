@@ -67,4 +67,3 @@ export async function handleWhatsAppReactAction(params: {
     params.cfg,
   );
 }
-

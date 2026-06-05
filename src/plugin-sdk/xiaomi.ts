@@ -20,4 +20,3 @@ export const XIAOMI_DEFAULT_MODEL_ID: FacadeModule["XIAOMI_DEFAULT_MODEL_ID"] =
   loadFacadeModule()["XIAOMI_DEFAULT_MODEL_ID"];
 export const XIAOMI_DEFAULT_MODEL_REF: FacadeModule["XIAOMI_DEFAULT_MODEL_REF"] =
   loadFacadeModule()["XIAOMI_DEFAULT_MODEL_REF"];
-

@@ -129,4 +129,3 @@ export function resetBlueBubblesMonitorTestState(params: {
   params.buildMentionRegexesMock.mockReturnValue([/\bbert\b/i]);
   setBlueBubblesRuntime(params.createRuntime());
 }
-

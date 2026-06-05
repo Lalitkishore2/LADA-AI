@@ -151,4 +151,3 @@
 - Added proper configuration schema with Zod validation
 - Added plugin descriptor (lada.plugin.json)
 - Added comprehensive README and documentation
-

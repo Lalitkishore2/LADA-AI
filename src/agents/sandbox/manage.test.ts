@@ -133,4 +133,3 @@ describe("listSandboxBrowsers", () => {
     expect(registryMocks.removeBrowserRegistryEntry).toHaveBeenCalledWith("browser-1");
   });
 });
-

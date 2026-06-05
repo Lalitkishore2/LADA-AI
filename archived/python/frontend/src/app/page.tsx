@@ -1,18 +1,5 @@
-'use client';
+"use client";
 
-import React, { useState, useEffect, useRef, useCallback, useMemo } from 'react';
-import { WSClient } from '@/lib/ws-client';
-import ChatMessage from '@/components/ChatMessage';
-import ProviderStatus from '@/components/ProviderStatus';
-import AnimatedAIInput, { ModelInfo as AIModelInfo } from '@/components/ui/animated-ai-input';
-import { cn } from '@/lib/utils';
-import {
-  authFetch,
-  checkSessionToken,
-  clearStoredAuthToken,
-  getStoredAuthToken,
-  loginSession,
-} from '@/lib/lada-api';
 import {
   Sparkles,
   Zap,
@@ -30,19 +17,28 @@ import {
   AlertTriangle,
   Info,
   X,
-} from 'lucide-react';
-import type {
-  ServerMessage,
-  ModelInfo,
-  Source,
-} from '@/types/ws-protocol';
+} from "lucide-react";
+import React, { useState, useEffect, useRef, useCallback, useMemo } from "react";
+import ChatMessage from "@/components/ChatMessage";
+import ProviderStatus from "@/components/ProviderStatus";
+import AnimatedAIInput, { ModelInfo as AIModelInfo } from "@/components/ui/animated-ai-input";
+import {
+  authFetch,
+  checkSessionToken,
+  clearStoredAuthToken,
+  getStoredAuthToken,
+  loginSession,
+} from "@/lib/lada-api";
+import { cn } from "@/lib/utils";
+import { WSClient } from "@/lib/ws-client";
+import type { ServerMessage, ModelInfo, Source } from "@/types/ws-protocol";
 
 // ---------------------------------------------------------------------------
 // Types
 // ---------------------------------------------------------------------------
 
 interface Message {
-  role: 'user' | 'assistant';
+  role: "user" | "assistant";
   content: string;
   model?: string;
   sources?: Source[];
@@ -65,7 +61,7 @@ interface ConversationSummary {
 
 interface WorkspaceNotice {
   id: string;
-  kind: 'success' | 'info' | 'error';
+  kind: "success" | "info" | "error";
   message: string;
 }
 
@@ -84,10 +80,10 @@ async function extractErrorMessage(response: Response, fallback: string): Promis
 
 function WelcomeScreen() {
   const capabilities = [
-    { icon: MessageSquare, title: 'Chat', desc: 'Natural conversations with any AI model' },
-    { icon: Zap, title: 'Commands', desc: 'Control your system with voice or text' },
-    { icon: Brain, title: 'Research', desc: 'Deep web research with citations' },
-    { icon: Code2, title: 'Code', desc: 'Write, debug, and explain code' },
+    { icon: MessageSquare, title: "Chat", desc: "Natural conversations with any AI model" },
+    { icon: Zap, title: "Commands", desc: "Control your system with voice or text" },
+    { icon: Brain, title: "Research", desc: "Deep web research with citations" },
+    { icon: Code2, title: "Code", desc: "Write, debug, and explain code" },
   ];
 
   return (
@@ -100,7 +96,8 @@ function WelcomeScreen() {
           Welcome to LADA
         </h1>
         <p className="text-[var(--text-dim)] max-w-md leading-relaxed">
-          Your local AI desktop assistant. Ask questions, run commands, browse the web, or write code.
+          Your local AI desktop assistant. Ask questions, run commands, browse the web, or write
+          code.
         </p>
       </div>
 
@@ -111,7 +108,7 @@ function WelcomeScreen() {
             className={cn(
               "flex items-start gap-3 p-4 rounded-xl border",
               "bg-[var(--surface)]/80 border-[var(--border-color)]",
-              "hover:bg-[var(--surface-2)]/80 hover:border-[var(--accent)]/45 transition-colors"
+              "hover:bg-[var(--surface-2)]/80 hover:border-[var(--accent)]/45 transition-colors",
             )}
           >
             <div className="p-2 rounded-lg bg-[var(--surface-2)]/70 border border-[var(--border-color)]/70">
@@ -126,9 +123,7 @@ function WelcomeScreen() {
       </div>
 
       <div className="mt-8 text-center">
-        <p className="text-xs text-[var(--text-faint)]">
-          Type a message below to get started
-        </p>
+        <p className="text-xs text-[var(--text-faint)]">Type a message below to get started</p>
       </div>
     </div>
   );
@@ -142,27 +137,27 @@ export default function ChatPage() {
   // ---- State --------------------------------------------------------------
 
   const [messages, setMessages] = useState<Message[]>([]);
-  const [selectedModel, setSelectedModel] = useState('auto');
+  const [selectedModel, setSelectedModel] = useState("auto");
   const [models, setModels] = useState<ModelInfo[]>([]);
   const [connected, setConnected] = useState(false);
   const [sessionId, setSessionId] = useState<string | undefined>();
   const [providers, setProviders] = useState<Provider[]>([]);
   const [sending, setSending] = useState(false);
   const [needsAuth, setNeedsAuth] = useState(false);
-  const [authPassword, setAuthPassword] = useState('');
-  const [authError, setAuthError] = useState('');
+  const [authPassword, setAuthPassword] = useState("");
+  const [authError, setAuthError] = useState("");
   const [authLoading, setAuthLoading] = useState(false);
   const [authVersion, setAuthVersion] = useState(0);
   const [webSearchEnabled, setWebSearchEnabled] = useState(false);
   const [sessions, setSessions] = useState<string[]>([]);
-  const [activeSession, setActiveSession] = useState('');
+  const [activeSession, setActiveSession] = useState("");
   const [conversations, setConversations] = useState<ConversationSummary[]>([]);
-  const [activeConversationId, setActiveConversationId] = useState('');
+  const [activeConversationId, setActiveConversationId] = useState("");
   const [workspaceBusy, setWorkspaceBusy] = useState(false);
-  const [workspaceError, setWorkspaceError] = useState('');
-  const [composerDraft, setComposerDraft] = useState('');
-  const [sessionFilter, setSessionFilter] = useState('');
-  const [conversationFilter, setConversationFilter] = useState('');
+  const [workspaceError, setWorkspaceError] = useState("");
+  const [composerDraft, setComposerDraft] = useState("");
+  const [sessionFilter, setSessionFilter] = useState("");
+  const [conversationFilter, setConversationFilter] = useState("");
   const [notices, setNotices] = useState<WorkspaceNotice[]>([]);
 
   // Refs for mutable state accessible inside callbacks
@@ -174,7 +169,7 @@ export default function ChatPage() {
     setNotices((prev) => prev.filter((notice) => notice.id !== id));
   }, []);
 
-  const pushNotice = useCallback((kind: WorkspaceNotice['kind'], message: string) => {
+  const pushNotice = useCallback((kind: WorkspaceNotice["kind"], message: string) => {
     const id = `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
     setNotices((prev) => [...prev.slice(-2), { id, kind, message }]);
     window.setTimeout(() => {
@@ -196,16 +191,14 @@ export default function ChatPage() {
       return conversations;
     }
     return conversations.filter(
-      (item) =>
-        item.title.toLowerCase().includes(query) ||
-        item.id.toLowerCase().includes(query),
+      (item) => item.title.toLowerCase().includes(query) || item.id.toLowerCase().includes(query),
     );
   }, [conversationFilter, conversations]);
 
   // ---- Auto-scroll --------------------------------------------------------
 
   const scrollToBottom = useCallback(() => {
-    messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
+    messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, []);
 
   useEffect(() => {
@@ -214,7 +207,7 @@ export default function ChatPage() {
 
   // ---- Workspace data helpers --------------------------------------------
 
-  const requireReauth = useCallback((message = 'Session expired. Please log in again.') => {
+  const requireReauth = useCallback((message = "Session expired. Please log in again.") => {
     clearStoredAuthToken();
     setNeedsAuth(true);
     setAuthError(message);
@@ -223,8 +216,8 @@ export default function ChatPage() {
   const toUiMessages = useCallback((rows: Array<Record<string, unknown>>): Message[] => {
     return rows
       .map((row) => {
-        const role = row.role === 'user' ? 'user' : 'assistant';
-        const content = String(row.content ?? row.message ?? '').trim();
+        const role = row.role === "user" ? "user" : "assistant";
+        const content = String(row.content ?? row.message ?? "").trim();
         if (!content) {
           return null;
         }
@@ -235,123 +228,128 @@ export default function ChatPage() {
 
   const loadSessions = useCallback(async () => {
     try {
-      const response = await authFetch('/sessions');
+      const response = await authFetch("/sessions");
       if (response.status === 401) {
         requireReauth();
         return;
       }
       if (!response.ok) {
-        throw new Error(await extractErrorMessage(response, 'Could not load sessions.'));
+        throw new Error(await extractErrorMessage(response, "Could not load sessions."));
       }
       const payload = (await response.json()) as { sessions?: unknown };
-      setSessions(Array.isArray(payload.sessions) ? payload.sessions.map((name) => String(name)) : []);
+      setSessions(
+        Array.isArray(payload.sessions) ? payload.sessions.map((name) => String(name)) : [],
+      );
     } catch (error) {
-      const msg = error instanceof Error ? error.message : 'Could not load sessions.';
+      const msg = error instanceof Error ? error.message : "Could not load sessions.";
       setWorkspaceError(msg);
     }
   }, [requireReauth]);
 
   const loadConversations = useCallback(async () => {
     try {
-      const response = await authFetch('/conversations');
+      const response = await authFetch("/conversations");
       if (response.status === 401) {
         requireReauth();
         return;
       }
       if (!response.ok) {
-        throw new Error(await extractErrorMessage(response, 'Could not load conversations.'));
+        throw new Error(await extractErrorMessage(response, "Could not load conversations."));
       }
       const payload = (await response.json()) as { conversations?: unknown };
       const list = Array.isArray(payload.conversations)
         ? (payload.conversations as Array<Record<string, unknown>>).map((item) => ({
-            id: String(item.id ?? ''),
-            title: String(item.title ?? 'Untitled'),
+            id: String(item.id ?? ""),
+            title: String(item.title ?? "Untitled"),
             message_count: Number(item.message_count ?? 0),
-            created_at: String(item.created_at ?? ''),
-            updated_at: String(item.updated_at ?? ''),
+            created_at: String(item.created_at ?? ""),
+            updated_at: String(item.updated_at ?? ""),
           }))
         : [];
       setConversations(list.filter((item) => item.id.length > 0));
     } catch (error) {
-      const msg = error instanceof Error ? error.message : 'Could not load conversations.';
+      const msg = error instanceof Error ? error.message : "Could not load conversations.";
       setWorkspaceError(msg);
     }
   }, [requireReauth]);
 
   const refreshWorkspaceData = useCallback(async () => {
-    setWorkspaceError('');
+    setWorkspaceError("");
     await Promise.all([loadSessions(), loadConversations()]);
   }, [loadConversations, loadSessions]);
 
   const toggleWebSearch = useCallback(() => {
     setWebSearchEnabled((prev) => {
       const next = !prev;
-      pushNotice('info', next ? 'Web search enabled.' : 'Web search disabled.');
+      pushNotice("info", next ? "Web search enabled." : "Web search disabled.");
       return next;
     });
   }, [pushNotice]);
 
   const startFreshChat = useCallback(() => {
     setMessages([]);
-    setActiveConversationId('');
-    setComposerDraft('');
-    setWorkspaceError('');
-    pushNotice('info', 'Started a fresh chat.');
+    setActiveConversationId("");
+    setComposerDraft("");
+    setWorkspaceError("");
+    pushNotice("info", "Started a fresh chat.");
   }, [pushNotice]);
 
-  const switchSession = useCallback(async (name: string) => {
-    const next = name.trim();
-    if (!next) {
-      setActiveSession('');
-      return;
-    }
-
-    setWorkspaceBusy(true);
-    setWorkspaceError('');
-    try {
-      const response = await authFetch('/sessions/switch', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name: next }),
-      });
-      if (response.status === 401) {
-        requireReauth();
+  const switchSession = useCallback(
+    async (name: string) => {
+      const next = name.trim();
+      if (!next) {
+        setActiveSession("");
         return;
       }
-      if (!response.ok) {
-        throw new Error(await extractErrorMessage(response, 'Could not switch session.'));
+
+      setWorkspaceBusy(true);
+      setWorkspaceError("");
+      try {
+        const response = await authFetch("/sessions/switch", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ name: next }),
+        });
+        if (response.status === 401) {
+          requireReauth();
+          return;
+        }
+        if (!response.ok) {
+          throw new Error(await extractErrorMessage(response, "Could not switch session."));
+        }
+
+        const payload = (await response.json()) as { messages?: unknown };
+        const nextMessages = Array.isArray(payload.messages)
+          ? toUiMessages(payload.messages as Array<Record<string, unknown>>)
+          : [];
+
+        setMessages(nextMessages);
+        setActiveSession(next);
+        setActiveConversationId("");
+        setComposerDraft("");
+      } catch (error) {
+        const msg = error instanceof Error ? error.message : "Could not switch session.";
+        setWorkspaceError(msg);
+      } finally {
+        setWorkspaceBusy(false);
       }
-
-      const payload = (await response.json()) as { messages?: unknown };
-      const nextMessages = Array.isArray(payload.messages)
-        ? toUiMessages(payload.messages as Array<Record<string, unknown>>)
-        : [];
-
-      setMessages(nextMessages);
-      setActiveSession(next);
-      setActiveConversationId('');
-      setComposerDraft('');
-    } catch (error) {
-      const msg = error instanceof Error ? error.message : 'Could not switch session.';
-      setWorkspaceError(msg);
-    } finally {
-      setWorkspaceBusy(false);
-    }
-  }, [requireReauth, toUiMessages]);
+    },
+    [requireReauth, toUiMessages],
+  );
 
   const createSession = useCallback(async () => {
     const suggested = `session-${new Date().toISOString().slice(0, 10)}`;
-    const name = window.prompt('Enter a new session name:', suggested)?.trim();
+    const name = window.prompt("Enter a new session name:", suggested)?.trim();
     if (!name) {
       return;
     }
 
     setWorkspaceBusy(true);
-    setWorkspaceError('');
+    setWorkspaceError("");
     try {
-      const response = await authFetch('/sessions/new', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+      const response = await authFetch("/sessions/new", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ name }),
       });
       if (response.status === 401) {
@@ -359,14 +357,14 @@ export default function ChatPage() {
         return;
       }
       if (!response.ok) {
-        throw new Error(await extractErrorMessage(response, 'Could not create session.'));
+        throw new Error(await extractErrorMessage(response, "Could not create session."));
       }
 
       await loadSessions();
       await switchSession(name);
-      pushNotice('success', `Session "${name}" is ready.`);
+      pushNotice("success", `Session "${name}" is ready.`);
     } catch (error) {
-      const msg = error instanceof Error ? error.message : 'Could not create session.';
+      const msg = error instanceof Error ? error.message : "Could not create session.";
       setWorkspaceError(msg);
     } finally {
       setWorkspaceBusy(false);
@@ -383,128 +381,137 @@ export default function ChatPage() {
     }
 
     setWorkspaceBusy(true);
-    setWorkspaceError('');
+    setWorkspaceError("");
     try {
       const response = await authFetch(`/sessions/${encodeURIComponent(activeSession)}`, {
-        method: 'DELETE',
+        method: "DELETE",
       });
       if (response.status === 401) {
         requireReauth();
         return;
       }
       if (!response.ok) {
-        throw new Error(await extractErrorMessage(response, 'Could not delete session.'));
+        throw new Error(await extractErrorMessage(response, "Could not delete session."));
       }
 
-      setActiveSession('');
+      setActiveSession("");
       setMessages([]);
       await loadSessions();
-      pushNotice('success', `Session "${activeSession}" deleted.`);
+      pushNotice("success", `Session "${activeSession}" deleted.`);
     } catch (error) {
-      const msg = error instanceof Error ? error.message : 'Could not delete session.';
+      const msg = error instanceof Error ? error.message : "Could not delete session.";
       setWorkspaceError(msg);
     } finally {
       setWorkspaceBusy(false);
     }
   }, [activeSession, loadSessions, pushNotice, requireReauth]);
 
-  const saveActiveSession = useCallback(async (options?: { silent?: boolean }) => {
-    if (!activeSession) {
-      return;
-    }
-    const silent = Boolean(options?.silent);
-    const serializableMessages = messages
-      .filter((message) => !message.streaming && message.content.trim().length > 0)
-      .map((message) => ({ role: message.role, content: message.content, model: message.model }));
-
-    try {
-      const response = await authFetch('/sessions/save', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name: activeSession, messages: serializableMessages }),
-      });
-      if (response.status === 401) {
-        requireReauth();
+  const saveActiveSession = useCallback(
+    async (options?: { silent?: boolean }) => {
+      if (!activeSession) {
         return;
       }
-      if (!response.ok) {
-        throw new Error(await extractErrorMessage(response, 'Could not save session.'));
-      }
-      if (!silent) {
-        pushNotice('success', `Saved session "${activeSession}".`);
-      }
-    } catch (error) {
-      const msg = error instanceof Error ? error.message : 'Could not save session.';
-      setWorkspaceError(msg);
-    }
-  }, [activeSession, messages, pushNotice, requireReauth]);
+      const silent = Boolean(options?.silent);
+      const serializableMessages = messages
+        .filter((message) => !message.streaming && message.content.trim().length > 0)
+        .map((message) => ({ role: message.role, content: message.content, model: message.model }));
 
-  const openConversation = useCallback(async (conversationId: string) => {
-    const target = conversationId.trim();
-    if (!target) {
-      setActiveConversationId('');
-      return;
-    }
+      try {
+        const response = await authFetch("/sessions/save", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ name: activeSession, messages: serializableMessages }),
+        });
+        if (response.status === 401) {
+          requireReauth();
+          return;
+        }
+        if (!response.ok) {
+          throw new Error(await extractErrorMessage(response, "Could not save session."));
+        }
+        if (!silent) {
+          pushNotice("success", `Saved session "${activeSession}".`);
+        }
+      } catch (error) {
+        const msg = error instanceof Error ? error.message : "Could not save session.";
+        setWorkspaceError(msg);
+      }
+    },
+    [activeSession, messages, pushNotice, requireReauth],
+  );
 
-    setWorkspaceBusy(true);
-    setWorkspaceError('');
-    try {
-      const response = await authFetch(`/conversations/${encodeURIComponent(target)}`);
-      if (response.status === 401) {
-        requireReauth();
+  const openConversation = useCallback(
+    async (conversationId: string) => {
+      const target = conversationId.trim();
+      if (!target) {
+        setActiveConversationId("");
         return;
       }
-      if (!response.ok) {
-        throw new Error(await extractErrorMessage(response, 'Could not open conversation.'));
+
+      setWorkspaceBusy(true);
+      setWorkspaceError("");
+      try {
+        const response = await authFetch(`/conversations/${encodeURIComponent(target)}`);
+        if (response.status === 401) {
+          requireReauth();
+          return;
+        }
+        if (!response.ok) {
+          throw new Error(await extractErrorMessage(response, "Could not open conversation."));
+        }
+
+        const payload = (await response.json()) as { messages?: unknown };
+        const nextMessages = Array.isArray(payload.messages)
+          ? toUiMessages(payload.messages as Array<Record<string, unknown>>)
+          : [];
+
+        setMessages(nextMessages);
+        setActiveConversationId(target);
+        setActiveSession("");
+        setComposerDraft("");
+        pushNotice("info", "Conversation loaded.");
+      } catch (error) {
+        const msg = error instanceof Error ? error.message : "Could not open conversation.";
+        setWorkspaceError(msg);
+      } finally {
+        setWorkspaceBusy(false);
       }
-
-      const payload = (await response.json()) as { messages?: unknown };
-      const nextMessages = Array.isArray(payload.messages)
-        ? toUiMessages(payload.messages as Array<Record<string, unknown>>)
-        : [];
-
-      setMessages(nextMessages);
-      setActiveConversationId(target);
-      setActiveSession('');
-      setComposerDraft('');
-      pushNotice('info', 'Conversation loaded.');
-    } catch (error) {
-      const msg = error instanceof Error ? error.message : 'Could not open conversation.';
-      setWorkspaceError(msg);
-    } finally {
-      setWorkspaceBusy(false);
-    }
-  }, [pushNotice, requireReauth, toUiMessages]);
+    },
+    [pushNotice, requireReauth, toUiMessages],
+  );
 
   const deleteActiveConversation = useCallback(async () => {
     if (!activeConversationId) {
       return;
     }
-    const confirmed = window.confirm('Delete this conversation?');
+    const confirmed = window.confirm("Delete this conversation?");
     if (!confirmed) {
       return;
     }
 
     setWorkspaceBusy(true);
-    setWorkspaceError('');
+    setWorkspaceError("");
     try {
-      const response = await authFetch(`/conversations/${encodeURIComponent(activeConversationId)}`, {
-        method: 'DELETE',
-      });
+      const response = await authFetch(
+        `/conversations/${encodeURIComponent(activeConversationId)}`,
+        {
+          method: "DELETE",
+        },
+      );
       if (response.status === 401) {
         requireReauth();
         return;
       }
       if (!response.ok) {
-        throw new Error(await extractErrorMessage(response, 'Could not delete conversation.'));
+        throw new Error(await extractErrorMessage(response, "Could not delete conversation."));
       }
 
-      setActiveConversationId('');
+      setActiveConversationId("");
       setMessages([]);
       await loadConversations();
-      pushNotice('success', 'Conversation deleted.');
+      pushNotice("success", "Conversation deleted.");
     } catch (error) {
-      const msg = error instanceof Error ? error.message : 'Could not delete conversation.';
+      const msg = error instanceof Error ? error.message : "Could not delete conversation.";
       setWorkspaceError(msg);
     } finally {
       setWorkspaceBusy(false);
@@ -542,7 +549,7 @@ export default function ChatPage() {
       setConnected(true);
       setSessionId(client.sessionId ?? undefined);
       setNeedsAuth(false);
-      setAuthError('');
+      setAuthError("");
       void refreshWorkspaceData();
     });
 
@@ -558,51 +565,44 @@ export default function ChatPage() {
     client.onMessage((msg: ServerMessage) => {
       switch (msg.type) {
         // -- Connection handshake -------------------------------------------
-        case 'system.connected':
+        case "system.connected":
           setSessionId(msg.data.session_id);
           break;
 
         // -- Model list -----------------------------------------------------
-        case 'system.models':
+        case "system.models":
           setModels(msg.data.models);
           break;
 
         // -- System status (extract providers) ------------------------------
-        case 'system.status': {
+        case "system.status": {
           const raw = msg.data as Record<string, unknown>;
-          const providersRaw = raw.providers as
-            | Record<string, Record<string, unknown>>
-            | undefined;
-          if (providersRaw && typeof providersRaw === 'object') {
-            const list: Provider[] = Object.entries(providersRaw).map(
-              ([key, val]) => ({
-                name: (val.name as string) ?? key,
-                status: (val.status as string) ?? 'unknown',
-                available: Boolean(val.available ?? val.configured ?? false),
-              }),
-            );
+          const providersRaw = raw.providers as Record<string, Record<string, unknown>> | undefined;
+          if (providersRaw && typeof providersRaw === "object") {
+            const list: Provider[] = Object.entries(providersRaw).map(([key, val]) => ({
+              name: (val.name as string) ?? key,
+              status: (val.status as string) ?? "unknown",
+              available: Boolean(val.available ?? val.configured ?? false),
+            }));
             setProviders(list);
           }
           break;
         }
 
         // -- Streaming: start -----------------------------------------------
-        case 'chat.start':
-          setMessages((prev) => [
-            ...prev,
-            { role: 'assistant', content: '', streaming: true },
-          ]);
+        case "chat.start":
+          setMessages((prev) => [...prev, { role: "assistant", content: "", streaming: true }]);
           break;
 
         // -- Streaming: chunk -----------------------------------------------
-        case 'chat.chunk':
+        case "chat.chunk":
           setMessages((prev) => {
             const updated = [...prev];
             const last = updated[updated.length - 1];
-            if (last && last.role === 'assistant' && last.streaming) {
+            if (last && last.role === "assistant" && last.streaming) {
               updated[updated.length - 1] = {
                 ...last,
-                content: last.content + (msg.data?.chunk ?? ''),
+                content: last.content + (msg.data?.chunk ?? ""),
               };
             }
             return updated;
@@ -610,11 +610,11 @@ export default function ChatPage() {
           break;
 
         // -- Streaming: sources ---------------------------------------------
-        case 'chat.sources':
+        case "chat.sources":
           setMessages((prev) => {
             const updated = [...prev];
             const last = updated[updated.length - 1];
-            if (last && last.role === 'assistant') {
+            if (last && last.role === "assistant") {
               updated[updated.length - 1] = {
                 ...last,
                 sources: msg.data?.sources ?? [],
@@ -625,12 +625,12 @@ export default function ChatPage() {
           break;
 
         // -- Streaming: done ------------------------------------------------
-        case 'chat.done':
+        case "chat.done":
           setSending(false);
           setMessages((prev) => {
             const updated = [...prev];
             const last = updated[updated.length - 1];
-            if (last && last.role === 'assistant') {
+            if (last && last.role === "assistant") {
               updated[updated.length - 1] = {
                 ...last,
                 streaming: false,
@@ -642,12 +642,12 @@ export default function ChatPage() {
           break;
 
         // -- Non-streaming response -----------------------------------------
-        case 'chat.response':
+        case "chat.response":
           setSending(false);
           setMessages((prev) => [
             ...prev,
             {
-              role: 'assistant',
+              role: "assistant",
               content: msg.data.content,
               model: msg.data.model,
               streaming: false,
@@ -656,13 +656,13 @@ export default function ChatPage() {
           break;
 
         // -- Error ----------------------------------------------------------
-        case 'error':
+        case "error":
           setSending(false);
           setMessages((prev) => [
             ...prev,
             {
-              role: 'assistant',
-              content: `Error: ${msg.data?.message ?? 'Unknown error'}`,
+              role: "assistant",
+              content: `Error: ${msg.data?.message ?? "Unknown error"}`,
               streaming: false,
             },
           ]);
@@ -684,7 +684,7 @@ export default function ChatPage() {
       if (!valid) {
         if (!isCancelled) {
           setNeedsAuth(true);
-          setAuthError('Please log in to connect to LADA.');
+          setAuthError("Please log in to connect to LADA.");
         }
         return;
       }
@@ -703,85 +703,100 @@ export default function ChatPage() {
 
   // ---- Send handler -------------------------------------------------------
 
-  const sendMessage = useCallback((text: string, includeUserBubble = true): boolean => {
-    if (!text || !wsRef.current || sending || needsAuth) {
-      return false;
-    }
-
-    const payload = text.trim();
-    if (!payload) {
-      return false;
-    }
-
-    if (includeUserBubble) {
-      setMessages((prev) => [...prev, { role: 'user', content: payload }]);
-    }
-
-    setSending(true);
-    setWorkspaceError('');
-
-    const model = selectedModel === 'auto' ? undefined : selectedModel;
-    const id = wsRef.current.sendChat(payload, true, model, {
-      useWebSearch: webSearchEnabled,
-    });
-    pendingIdRef.current = id;
-    return true;
-  }, [needsAuth, selectedModel, sending, webSearchEnabled]);
-
-  const handleSend = useCallback((text: string) => {
-    const sent = sendMessage(text, true);
-    if (sent) {
-      setComposerDraft('');
-    }
-  }, [sendMessage]);
-
-  const handleUseAsPrompt = useCallback((content: string, role: 'user' | 'assistant') => {
-    const trimmed = content.trim();
-    if (!trimmed) {
-      return;
-    }
-
-    const prefix = role === 'assistant' ? 'Context from previous answer:\n' : '';
-    setComposerDraft((prev) => {
-      if (!prev.trim()) {
-        return `${prefix}${trimmed}`;
+  const sendMessage = useCallback(
+    (text: string, includeUserBubble = true): boolean => {
+      if (!text || !wsRef.current || sending || needsAuth) {
+        return false;
       }
-      return `${prev.trim()}\n\n${prefix}${trimmed}`;
-    });
-    pushNotice('info', 'Added message content to prompt.');
-  }, [pushNotice]);
 
-  const handleResendUserMessage = useCallback((content: string) => {
-    const sent = sendMessage(content, true);
-    if (sent) {
-      pushNotice('info', 'Resent message.');
-      return;
-    }
-    pushNotice('error', 'Could not resend right now.');
-  }, [pushNotice, sendMessage]);
+      const payload = text.trim();
+      if (!payload) {
+        return false;
+      }
 
-  const handleRegenerateAt = useCallback((assistantIndex: number) => {
-    for (let idx = assistantIndex - 1; idx >= 0; idx -= 1) {
-      const priorMessage = messages[idx];
-      if (priorMessage?.role === 'user' && priorMessage.content.trim().length > 0) {
-        const sent = sendMessage(priorMessage.content, false);
-        if (!sent) {
-          setWorkspaceError('Could not regenerate right now.');
-          pushNotice('error', 'Could not regenerate right now.');
-          return;
-        }
-        pushNotice('info', 'Regenerating answer...');
+      if (includeUserBubble) {
+        setMessages((prev) => [...prev, { role: "user", content: payload }]);
+      }
+
+      setSending(true);
+      setWorkspaceError("");
+
+      const model = selectedModel === "auto" ? undefined : selectedModel;
+      const id = wsRef.current.sendChat(payload, true, model, {
+        useWebSearch: webSearchEnabled,
+      });
+      pendingIdRef.current = id;
+      return true;
+    },
+    [needsAuth, selectedModel, sending, webSearchEnabled],
+  );
+
+  const handleSend = useCallback(
+    (text: string) => {
+      const sent = sendMessage(text, true);
+      if (sent) {
+        setComposerDraft("");
+      }
+    },
+    [sendMessage],
+  );
+
+  const handleUseAsPrompt = useCallback(
+    (content: string, role: "user" | "assistant") => {
+      const trimmed = content.trim();
+      if (!trimmed) {
         return;
       }
-    }
-    setWorkspaceError('No matching user prompt found for regeneration.');
-    pushNotice('error', 'No matching user prompt found for regeneration.');
-  }, [messages, pushNotice, sendMessage]);
+
+      const prefix = role === "assistant" ? "Context from previous answer:\n" : "";
+      setComposerDraft((prev) => {
+        if (!prev.trim()) {
+          return `${prefix}${trimmed}`;
+        }
+        return `${prev.trim()}\n\n${prefix}${trimmed}`;
+      });
+      pushNotice("info", "Added message content to prompt.");
+    },
+    [pushNotice],
+  );
+
+  const handleResendUserMessage = useCallback(
+    (content: string) => {
+      const sent = sendMessage(content, true);
+      if (sent) {
+        pushNotice("info", "Resent message.");
+        return;
+      }
+      pushNotice("error", "Could not resend right now.");
+    },
+    [pushNotice, sendMessage],
+  );
+
+  const handleRegenerateAt = useCallback(
+    (assistantIndex: number) => {
+      for (let idx = assistantIndex - 1; idx >= 0; idx -= 1) {
+        const priorMessage = messages[idx];
+        if (priorMessage?.role === "user" && priorMessage.content.trim().length > 0) {
+          const sent = sendMessage(priorMessage.content, false);
+          if (!sent) {
+            setWorkspaceError("Could not regenerate right now.");
+            pushNotice("error", "Could not regenerate right now.");
+            return;
+          }
+          pushNotice("info", "Regenerating answer...");
+          return;
+        }
+      }
+      setWorkspaceError("No matching user prompt found for regeneration.");
+      pushNotice("error", "No matching user prompt found for regeneration.");
+    },
+    [messages, pushNotice, sendMessage],
+  );
 
   const handleStop = useCallback(() => {
     // Stop streaming - could send a cancel message to the server
     setSending(false);
-    pushNotice('info', 'Stopped response generation.');
+    pushNotice("info", "Stopped response generation.");
   }, [pushNotice]);
 
   useEffect(() => {
@@ -790,12 +805,7 @@ export default function ChatPage() {
         return false;
       }
       const tag = target.tagName.toLowerCase();
-      return (
-        tag === 'input' ||
-        tag === 'textarea' ||
-        tag === 'select' ||
-        target.isContentEditable
-      );
+      return tag === "input" || tag === "textarea" || tag === "select" || target.isContentEditable;
     };
 
     const onKeyDown = (event: KeyboardEvent) => {
@@ -803,8 +813,8 @@ export default function ChatPage() {
         return;
       }
 
-      if (event.key === 'Escape') {
-        setWorkspaceError('');
+      if (event.key === "Escape") {
+        setWorkspaceError("");
         return;
       }
 
@@ -814,28 +824,28 @@ export default function ChatPage() {
 
       if (event.altKey && !event.ctrlKey && !event.metaKey && !event.shiftKey) {
         const key = event.key.toLowerCase();
-        if (key === 'n') {
+        if (key === "n") {
           event.preventDefault();
           startFreshChat();
           return;
         }
-        if (key === 'w') {
+        if (key === "w") {
           event.preventDefault();
           toggleWebSearch();
           return;
         }
       }
 
-      if ((event.ctrlKey || event.metaKey) && event.shiftKey && event.key.toLowerCase() === 'r') {
+      if ((event.ctrlKey || event.metaKey) && event.shiftKey && event.key.toLowerCase() === "r") {
         event.preventDefault();
         void refreshWorkspaceData();
-        pushNotice('info', 'Workspace refreshed.');
+        pushNotice("info", "Workspace refreshed.");
       }
     };
 
-    window.addEventListener('keydown', onKeyDown);
+    window.addEventListener("keydown", onKeyDown);
     return () => {
-      window.removeEventListener('keydown', onKeyDown);
+      window.removeEventListener("keydown", onKeyDown);
     };
   }, [needsAuth, pushNotice, refreshWorkspaceData, startFreshChat, toggleWebSearch]);
 
@@ -844,14 +854,14 @@ export default function ChatPage() {
     if (!password || authLoading) return;
 
     setAuthLoading(true);
-    setAuthError('');
+    setAuthError("");
     try {
       await loginSession(password);
       setNeedsAuth(false);
-      setAuthPassword('');
+      setAuthPassword("");
       setAuthVersion((prev) => prev + 1);
     } catch (error) {
-      const msg = error instanceof Error ? error.message : 'Login failed';
+      const msg = error instanceof Error ? error.message : "Login failed";
       setAuthError(msg);
       setNeedsAuth(true);
     } finally {
@@ -863,7 +873,7 @@ export default function ChatPage() {
   const aiModels: AIModelInfo[] = models.map((m) => ({
     id: m.id,
     name: m.name || m.id,
-    provider: m.provider || 'Unknown',
+    provider: m.provider || "Unknown",
     tier: m.tier,
   }));
 
@@ -883,7 +893,7 @@ export default function ChatPage() {
             value={authPassword}
             onChange={(event) => setAuthPassword(event.target.value)}
             onKeyDown={(event) => {
-              if (event.key === 'Enter') {
+              if (event.key === "Enter") {
                 void handleAuthLogin();
               }
             }}
@@ -891,9 +901,7 @@ export default function ChatPage() {
             placeholder="LADA_WEB_PASSWORD"
           />
 
-          {authError && (
-            <p className="mt-3 text-sm text-red-300">{authError}</p>
-          )}
+          {authError && <p className="mt-3 text-sm text-red-300">{authError}</p>}
 
           <button
             onClick={() => {
@@ -901,12 +909,12 @@ export default function ChatPage() {
             }}
             disabled={authLoading || !authPassword.trim()}
             className={cn(
-              'mt-5 w-full rounded-lg px-4 py-2 text-sm font-medium text-white transition-all',
-              'bg-[linear-gradient(145deg,var(--accent),var(--accent-dark))] hover:brightness-105',
-              'disabled:cursor-not-allowed disabled:opacity-60',
+              "mt-5 w-full rounded-lg px-4 py-2 text-sm font-medium text-white transition-all",
+              "bg-[linear-gradient(145deg,var(--accent),var(--accent-dark))] hover:brightness-105",
+              "disabled:cursor-not-allowed disabled:opacity-60",
             )}
           >
-            {authLoading ? 'Signing in...' : 'Sign in'}
+            {authLoading ? "Signing in..." : "Sign in"}
           </button>
         </div>
       </div>
@@ -921,15 +929,20 @@ export default function ChatPage() {
             <div
               key={notice.id}
               className={cn(
-                'pointer-events-auto flex items-start gap-2 rounded-lg border px-3 py-2 text-xs shadow-[0_10px_30px_rgba(0,0,0,.28)] backdrop-blur',
-                notice.kind === 'success' && 'border-emerald-400/35 bg-emerald-500/15 text-emerald-100',
-                notice.kind === 'info' && 'border-sky-400/35 bg-sky-500/15 text-sky-100',
-                notice.kind === 'error' && 'border-red-400/35 bg-red-500/15 text-red-100',
+                "pointer-events-auto flex items-start gap-2 rounded-lg border px-3 py-2 text-xs shadow-[0_10px_30px_rgba(0,0,0,.28)] backdrop-blur",
+                notice.kind === "success" &&
+                  "border-emerald-400/35 bg-emerald-500/15 text-emerald-100",
+                notice.kind === "info" && "border-sky-400/35 bg-sky-500/15 text-sky-100",
+                notice.kind === "error" && "border-red-400/35 bg-red-500/15 text-red-100",
               )}
             >
-              {notice.kind === 'success' && <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 flex-shrink-0" />}
-              {notice.kind === 'info' && <Info className="mt-0.5 h-3.5 w-3.5 flex-shrink-0" />}
-              {notice.kind === 'error' && <AlertTriangle className="mt-0.5 h-3.5 w-3.5 flex-shrink-0" />}
+              {notice.kind === "success" && (
+                <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 flex-shrink-0" />
+              )}
+              {notice.kind === "info" && <Info className="mt-0.5 h-3.5 w-3.5 flex-shrink-0" />}
+              {notice.kind === "error" && (
+                <AlertTriangle className="mt-0.5 h-3.5 w-3.5 flex-shrink-0" />
+              )}
               <span className="flex-1 leading-relaxed">{notice.message}</span>
               <button
                 className="rounded p-0.5 text-current/70 transition-colors hover:bg-white/10 hover:text-current"
@@ -945,11 +958,7 @@ export default function ChatPage() {
 
       {/* Status bar */}
       <div className="flex items-center justify-end px-4 py-2 border-b border-[var(--border-color)] bg-[linear-gradient(180deg,rgba(18,25,35,.84)_0%,rgba(18,25,35,.74)_100%)] backdrop-blur">
-        <ProviderStatus
-          connected={connected}
-          sessionId={sessionId}
-          providers={providers}
-        />
+        <ProviderStatus connected={connected} sessionId={sessionId} providers={providers} />
       </div>
 
       {/* Workspace controls */}
@@ -1076,15 +1085,15 @@ export default function ChatPage() {
                 toggleWebSearch();
               }}
               className={cn(
-                'flex items-center gap-2 rounded-lg border px-3 py-2 text-xs font-medium transition-colors',
+                "flex items-center gap-2 rounded-lg border px-3 py-2 text-xs font-medium transition-colors",
                 webSearchEnabled
-                  ? 'border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent-hover)]'
-                  : 'border-[var(--border-color)] bg-[var(--surface-2)]/70 text-[var(--text-dim)] hover:text-[var(--text)]',
+                  ? "border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent-hover)]"
+                  : "border-[var(--border-color)] bg-[var(--surface-2)]/70 text-[var(--text-dim)] hover:text-[var(--text)]",
               )}
               title="Toggle web search for new messages"
             >
               <Globe className="h-3.5 w-3.5" />
-              {webSearchEnabled ? 'Web Search ON' : 'Web Search OFF'}
+              {webSearchEnabled ? "Web Search ON" : "Web Search OFF"}
             </button>
           </div>
         </div>
@@ -1116,8 +1125,10 @@ export default function ChatPage() {
                   sources={msg.sources as { url: string; title: string; domain: string }[]}
                   streaming={msg.streaming}
                   onUseAsPrompt={handleUseAsPrompt}
-                  onResend={msg.role === 'user' ? handleResendUserMessage : undefined}
-                  onRegenerate={msg.role === 'assistant' ? () => handleRegenerateAt(idx) : undefined}
+                  onResend={msg.role === "user" ? handleResendUserMessage : undefined}
+                  onRegenerate={
+                    msg.role === "assistant" ? () => handleRegenerateAt(idx) : undefined
+                  }
                 />
               ))}
               <div ref={messagesEndRef} />

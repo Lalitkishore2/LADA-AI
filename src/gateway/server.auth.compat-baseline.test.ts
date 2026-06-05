@@ -293,4 +293,3 @@ describe("gateway auth compatibility baseline", () => {
     });
   });
 });
-

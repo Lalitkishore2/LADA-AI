@@ -7,4 +7,3 @@ const contract = createLegacyPrivateNetworkDoctorContract({
 export const legacyConfigRules = contract.legacyConfigRules;
 
 export const normalizeCompatibilityConfig = contract.normalizeCompatibilityConfig;
-

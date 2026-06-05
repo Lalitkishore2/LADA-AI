@@ -121,4 +121,3 @@ describe("shouldBypassAcpDispatchForCommand", () => {
     expect(shouldBypassAcpDispatchForCommand(ctx, cfg)).toBe(true);
   });
 });
-

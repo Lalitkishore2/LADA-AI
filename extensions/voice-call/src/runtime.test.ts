@@ -134,4 +134,3 @@ describe("createVoiceCallRuntime lifecycle", () => {
     expect(mocks.webhookCtorArgs[0]?.[4]).toBe(fullConfig);
   });
 });
-

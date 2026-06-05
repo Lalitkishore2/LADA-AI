@@ -1039,4 +1039,3 @@ describe("trusted-proxy auth", () => {
     });
   });
 });
-

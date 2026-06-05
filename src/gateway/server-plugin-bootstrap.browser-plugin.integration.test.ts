@@ -88,4 +88,3 @@ describe("loadGatewayStartupPlugins browser plugin integration", () => {
     );
   });
 });
-

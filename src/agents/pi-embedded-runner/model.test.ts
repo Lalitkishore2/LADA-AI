@@ -1165,4 +1165,3 @@ describe("resolveModel", () => {
     });
   });
 });
-

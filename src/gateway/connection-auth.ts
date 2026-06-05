@@ -57,4 +57,3 @@ export function resolveGatewayConnectionAuthFromConfig(
 ): { token?: string; password?: string } {
   return resolveGatewayCredentialsFromConfig(toGatewayCredentialOptions(params));
 }
-

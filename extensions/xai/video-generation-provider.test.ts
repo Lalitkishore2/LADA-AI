@@ -144,4 +144,3 @@ describe("xai video generation provider", () => {
     );
   });
 });
-

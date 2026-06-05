@@ -197,4 +197,3 @@ export function registerDiscordSubagentHooks(api: LADAPluginApi) {
   api.on("subagent_ended", (event) => handleDiscordSubagentEnded(event));
   api.on("subagent_delivery_target", (event) => handleDiscordSubagentDeliveryTarget(event));
 }
-

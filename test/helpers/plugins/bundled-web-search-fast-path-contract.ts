@@ -227,4 +227,3 @@ export function describeBundledWebSearchFastPathContract(pluginId: string) {
     });
   });
 }
-

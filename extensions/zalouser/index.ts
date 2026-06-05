@@ -32,4 +32,3 @@ export default defineBundledChannelEntry({
     api.registerTool((ctx) => createZalouserTool(ctx), { name: "zalouser" });
   },
 });
-

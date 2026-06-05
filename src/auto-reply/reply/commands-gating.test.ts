@@ -508,4 +508,3 @@ describe("command gating", () => {
     expect(writeConfigFileMock).toHaveBeenCalled();
   });
 });
-

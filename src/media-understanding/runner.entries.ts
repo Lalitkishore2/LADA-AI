@@ -686,9 +686,7 @@ export async function runCliEntry(params: {
     const stat = await fs.stat(pathResult.path);
     assertMinAudioSize({ size: stat.size, attachmentIndex: params.attachmentIndex });
   }
-  const outputDir = await fs.mkdtemp(
-    path.join(resolvePreferredLADATmpDir(), "lada-media-cli-"),
-  );
+  const outputDir = await fs.mkdtemp(path.join(resolvePreferredLADATmpDir(), "lada-media-cli-"));
   const mediaPath = await resolveCliMediaPath({
     capability,
     command,
@@ -739,4 +737,3 @@ export async function runCliEntry(params: {
     await fs.rm(outputDir, { recursive: true, force: true }).catch(() => {});
   }
 }
-

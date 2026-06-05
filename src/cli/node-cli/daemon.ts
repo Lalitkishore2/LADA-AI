@@ -281,4 +281,3 @@ export async function runNodeDaemonStatus(opts: NodeDaemonStatusOptions = {}) {
     }
   }
 }
-

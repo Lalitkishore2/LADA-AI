@@ -61,4 +61,3 @@ lada config set agents.defaults.videoGenerationModel.primary "runway/gen4.5"
 
 - [Video Generation](/tools/video-generation) -- shared tool parameters, provider selection, and async behavior
 - [Configuration Reference](/gateway/configuration-reference#agent-defaults)
-

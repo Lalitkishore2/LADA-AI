@@ -151,4 +151,3 @@ describe("mattermost monitor resources", () => {
     });
   });
 });
-

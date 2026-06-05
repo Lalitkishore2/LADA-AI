@@ -215,4 +215,3 @@ jobs:
             }
 
             core.info(`Inspected ${inspected} closed issues; locked ${locked}.`);
-

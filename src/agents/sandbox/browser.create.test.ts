@@ -240,4 +240,3 @@ describe("ensureSandboxBrowser create args", () => {
     expect(labels).toContain(`lada.mountFormatVersion=${SANDBOX_MOUNT_FORMAT_VERSION}`);
   });
 });
-

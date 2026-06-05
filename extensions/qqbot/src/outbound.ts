@@ -1473,4 +1473,3 @@ export async function sendCronMessage(
   debugLog(`[${timestamp}] [qqbot] sendCronMessage: plain text message, sending to ${to}`);
   return await sendProactiveMessage(account, to, message);
 }
-

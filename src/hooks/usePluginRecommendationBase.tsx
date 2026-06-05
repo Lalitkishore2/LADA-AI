@@ -1,18 +1,17 @@
-import { c as _c } from "react/compiler-runtime";
+import figures from "figures";
 /**
  * Shared state machine + install helper for plugin-recommendation hooks
  * (LSP, lada-code-hint). Centralizes the gate chain, async-guard,
  * and success/failure notification JSX so new sources stay small.
  */
-
-import figures from 'figures';
-import * as React from 'react';
-import { getIsRemoteMode } from '../bootstrap/state.js';
-import type { useNotifications } from '../context/notifications.js';
-import { Text } from '../ink.js';
-import { logError } from '../utils/log.js';
-import { getPluginById } from '../utils/plugins/marketplaceManager.js';
-type AddNotification = ReturnType<typeof useNotifications>['addNotification'];
+import * as React from "react";
+import { c as _c } from "react/compiler-runtime";
+import { getIsRemoteMode } from "../bootstrap/state.js";
+import type { useNotifications } from "../context/notifications.js";
+import { Text } from "../ink.js";
+import { logError } from "../utils/log.js";
+import { getPluginById } from "../utils/plugins/marketplaceManager.js";
+type AddNotification = ReturnType<typeof useNotifications>["addNotification"];
 type PluginData = NonNullable<Awaited<ReturnType<typeof getPluginById>>>;
 
 /**
@@ -27,7 +26,7 @@ export function usePluginRecommendationBase() {
   const isCheckingRef = React.useRef(false);
   let t0;
   if ($[0] !== recommendation) {
-    t0 = resolve => {
+    t0 = (resolve) => {
       if (getIsRemoteMode()) {
         return;
       }
@@ -38,13 +37,16 @@ export function usePluginRecommendationBase() {
         return;
       }
       isCheckingRef.current = true;
-      resolve().then(rec => {
-        if (rec) {
-          setRecommendation(rec);
-        }
-      }).catch(logError).finally(() => {
-        isCheckingRef.current = false;
-      });
+      resolve()
+        .then((rec) => {
+          if (rec) {
+            setRecommendation(rec);
+          }
+        })
+        .catch(logError)
+        .finally(() => {
+          isCheckingRef.current = false;
+        });
     };
     $[0] = recommendation;
     $[1] = t0;
@@ -65,7 +67,7 @@ export function usePluginRecommendationBase() {
     t2 = {
       recommendation,
       clearRecommendation,
-      tryResolve
+      tryResolve,
     };
     $[3] = recommendation;
     $[4] = tryResolve;
@@ -77,7 +79,13 @@ export function usePluginRecommendationBase() {
 }
 
 /** Look up plugin, run install(), emit standard success/failure notification. */
-export async function installPluginAndNotify(pluginId: string, pluginName: string, keyPrefix: string, addNotification: AddNotification, install: (pluginData: PluginData) => Promise<void>): Promise<void> {
+export async function installPluginAndNotify(
+  pluginId: string,
+  pluginName: string,
+  keyPrefix: string,
+  addNotification: AddNotification,
+  install: (pluginData: PluginData) => Promise<void>,
+): Promise<void> {
   try {
     const pluginData = await getPluginById(pluginId);
     if (!pluginData) {
@@ -86,19 +94,21 @@ export async function installPluginAndNotify(pluginId: string, pluginName: strin
     await install(pluginData);
     addNotification({
       key: `${keyPrefix}-installed`,
-      jsx: <Text color="success">
+      jsx: (
+        <Text color="success">
           {figures.tick} {pluginName} installed · restart to apply
-        </Text>,
-      priority: 'immediate',
-      timeoutMs: 5000
+        </Text>
+      ),
+      priority: "immediate",
+      timeoutMs: 5000,
     });
   } catch (error) {
     logError(error);
     addNotification({
       key: `${keyPrefix}-install-failed`,
       jsx: <Text color="error">Failed to install {pluginName}</Text>,
-      priority: 'immediate',
-      timeoutMs: 5000
+      priority: "immediate",
+      timeoutMs: 5000,
     });
   }
 }

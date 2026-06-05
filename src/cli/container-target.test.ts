@@ -32,9 +32,7 @@ describe("parseCliContainerArgs", () => {
   });
 
   it("does not consume an adjacent flag as the container value", () => {
-    expect(
-      parseCliContainerArgs(["node", "lada", "--container", "--no-color", "status"]),
-    ).toEqual({
+    expect(parseCliContainerArgs(["node", "lada", "--container", "--no-color", "status"])).toEqual({
       ok: false,
       error: "--container requires a value",
     });
@@ -93,9 +91,9 @@ describe("parseCliContainerArgs", () => {
 
 describe("resolveCliContainerTarget", () => {
   it("uses argv first and falls back to LADA_CONTAINER", () => {
-    expect(
-      resolveCliContainerTarget(["node", "lada", "--container", "demo", "status"], {}),
-    ).toBe("demo");
+    expect(resolveCliContainerTarget(["node", "lada", "--container", "demo", "status"], {})).toBe(
+      "demo",
+    );
     expect(resolveCliContainerTarget(["node", "lada", "status"], {})).toBeNull();
     expect(
       resolveCliContainerTarget(["node", "lada", "status"], {
@@ -598,4 +596,3 @@ describe("maybeRunCliInContainer", () => {
     expect(spawnSync).not.toHaveBeenCalled();
   });
 });
-

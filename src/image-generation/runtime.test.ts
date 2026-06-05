@@ -374,9 +374,7 @@ describe("image-generation runtime", () => {
     ];
     mocks.listImageGenerationProviders.mockReturnValue(providers);
 
-    expect(listRuntimeImageGenerationProviders({ config: {} as LADAConfig })).toEqual(
-      providers,
-    );
+    expect(listRuntimeImageGenerationProviders({ config: {} as LADAConfig })).toEqual(providers);
     expect(mocks.listImageGenerationProviders).toHaveBeenCalledWith({} as LADAConfig);
   });
 
@@ -427,4 +425,3 @@ describe("image-generation runtime", () => {
     await expect(promise).rejects.toThrow("vision-two: VISION_TWO_API_KEY");
   });
 });
-

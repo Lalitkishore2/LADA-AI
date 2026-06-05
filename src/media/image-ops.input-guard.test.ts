@@ -54,4 +54,3 @@ describe("image input pixel guard", () => {
     }
   });
 });
-

@@ -10,8 +10,7 @@ export const resolveStateDirMock: TestMock<[NodeJS.ProcessEnv], string> = vi.fn(
   (env: NodeJS.ProcessEnv) => env.LADA_STATE_DIR ?? "/tmp/lada",
 );
 export const resolveConfigPathMock: TestMock<[NodeJS.ProcessEnv, string], string> = vi.fn(
-  (env: NodeJS.ProcessEnv, stateDir: string) =>
-    env.LADA_CONFIG_PATH ?? `${stateDir}/lada.json`,
+  (env: NodeJS.ProcessEnv, stateDir: string) => env.LADA_CONFIG_PATH ?? `${stateDir}/lada.json`,
 );
 export const pickPrimaryTailnetIPv4Mock: TestMock = vi.fn();
 export const pickPrimaryLanIPv4Mock: TestMock = vi.fn();
@@ -37,4 +36,3 @@ export const isSecureWebSocketUrlMock: TestMock<
 vi.mock("../infra/tailnet.js", () => ({
   pickPrimaryTailnetIPv4: pickPrimaryTailnetIPv4Mock,
 }));
-

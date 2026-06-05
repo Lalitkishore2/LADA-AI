@@ -1,11 +1,6 @@
 {
-  "whitelist": [
-    "safe_action",
-    "my\\s+special\\s+command"
-  ],
-  "blacklist": [
-    "dangerous\\s+thing"
-  ],
+  "whitelist": ["safe_action", "my\\s+special\\s+command"],
+  "blacklist": ["dangerous\\s+thing"],
   "rate_limits": {
     "default": 100,
     "categories": {

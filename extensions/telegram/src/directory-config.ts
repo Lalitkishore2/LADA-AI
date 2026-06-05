@@ -31,4 +31,3 @@ export const listTelegramDirectoryGroupsFromConfig =
     resolveSources: (account) => [Object.keys(account.config.groups ?? {})],
     normalizeId: (entry) => entry.trim() || null,
   });
-

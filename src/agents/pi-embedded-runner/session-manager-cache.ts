@@ -95,4 +95,3 @@ export function isSessionManagerCached(sessionFile: string): boolean {
 export async function prewarmSessionFile(sessionFile: string): Promise<void> {
   await sessionManagerCache.prewarmSessionFile(sessionFile);
 }
-

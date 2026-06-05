@@ -92,10 +92,7 @@ describe("unit vitest config", () => {
 
   it("adds the LADA runtime setup hooks on top of the base setup", () => {
     const unitConfig = createUnitVitestConfig({});
-    expect(unitConfig.test?.setupFiles).toEqual([
-      "test/setup.ts",
-      "test/setup-lada-runtime.ts",
-    ]);
+    expect(unitConfig.test?.setupFiles).toEqual(["test/setup.ts", "test/setup-lada-runtime.ts"]);
   });
 
   it("appends extra exclude patterns instead of replacing the base unit excludes", () => {
@@ -139,4 +136,3 @@ describe("unit vitest config", () => {
     );
   });
 });
-

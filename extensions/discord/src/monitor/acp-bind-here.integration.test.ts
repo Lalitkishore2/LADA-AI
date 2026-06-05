@@ -208,4 +208,3 @@ describe("Discord ACP bind here end-to-end flow", () => {
     expect(preflight?.route.agentId).toBe("codex");
   });
 });
-

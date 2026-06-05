@@ -786,4 +786,3 @@ describe("session history HTTP endpoints", () => {
     }
   });
 });
-

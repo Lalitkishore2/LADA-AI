@@ -32,4 +32,3 @@ export async function getMatrixDeviceHealth(opts: MatrixActionClientOpts = {}) {
     summarizeMatrixDeviceHealth(await client.listOwnDevices()),
   );
 }
-

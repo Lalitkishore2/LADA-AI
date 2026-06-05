@@ -13,4 +13,3 @@ export const ensureMatrixSdkInstalled: FacadeModule["ensureMatrixSdkInstalled"] 
   loadFacadeModule().ensureMatrixSdkInstalled(...args)) as FacadeModule["ensureMatrixSdkInstalled"];
 export const isMatrixSdkAvailable: FacadeModule["isMatrixSdkAvailable"] = ((...args) =>
   loadFacadeModule().isMatrixSdkAvailable(...args)) as FacadeModule["isMatrixSdkAvailable"];
-

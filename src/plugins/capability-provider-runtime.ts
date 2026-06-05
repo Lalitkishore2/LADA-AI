@@ -94,4 +94,3 @@ export function resolvePluginCapabilityProviders<K extends CapabilityProviderReg
     (entry) => entry.provider,
   ) as CapabilityProviderForKey<K>[];
 }
-

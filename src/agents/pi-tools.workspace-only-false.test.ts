@@ -243,4 +243,3 @@ describe("FS tools with workspaceOnly=false", () => {
     await expect(fs.readFile(allowedAbsolutePath, "utf-8")).resolves.toBe("seed\nnew note");
   });
 });
-

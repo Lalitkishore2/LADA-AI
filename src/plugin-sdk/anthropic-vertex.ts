@@ -20,4 +20,3 @@ export const resolveAnthropicVertexProjectId: FacadeModule["resolveAnthropicVert
   loadFacadeModule().resolveAnthropicVertexProjectId(
     ...args,
   )) as FacadeModule["resolveAnthropicVertexProjectId"];
-

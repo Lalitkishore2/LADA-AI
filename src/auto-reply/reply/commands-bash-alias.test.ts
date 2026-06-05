@@ -55,4 +55,3 @@ describe("handleBashCommand alias routing", () => {
     expect(handleBashChatCommandMock).toHaveBeenCalledTimes(2);
   });
 });
-

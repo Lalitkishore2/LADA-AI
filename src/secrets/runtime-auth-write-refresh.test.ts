@@ -58,4 +58,3 @@ describe("secrets runtime snapshot auth write refresh", () => {
     });
   });
 });
-

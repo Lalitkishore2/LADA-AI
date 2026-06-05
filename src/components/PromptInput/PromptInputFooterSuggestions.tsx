@@ -1,11 +1,11 @@
+import * as React from "react";
+import { memo, type ReactNode } from "react";
 import { c as _c } from "react/compiler-runtime";
-import * as React from 'react';
-import { memo, type ReactNode } from 'react';
-import { useTerminalSize } from '../../hooks/useTerminalSize.js';
-import { stringWidth } from '../../ink/stringWidth.js';
-import { Box, Text } from '../../ink.js';
-import { truncatePathMiddle, truncateToWidth } from '../../utils/format.js';
-import type { Theme } from '../../utils/theme.js';
+import { useTerminalSize } from "../../hooks/useTerminalSize.js";
+import { Box, Text } from "../../ink.js";
+import { stringWidth } from "../../ink/stringWidth.js";
+import { truncatePathMiddle, truncateToWidth } from "../../utils/format.js";
+import type { Theme } from "../../utils/theme.js";
 export type SuggestionItem = {
   id: string;
   displayText: string;
@@ -14,7 +14,15 @@ export type SuggestionItem = {
   metadata?: unknown;
   color?: keyof Theme;
 };
-export type SuggestionType = 'command' | 'file' | 'directory' | 'agent' | 'shell' | 'custom-title' | 'slack-channel' | 'none';
+export type SuggestionType =
+  | "command"
+  | "file"
+  | "directory"
+  | "agent"
+  | "shell"
+  | "custom-title"
+  | "slack-channel"
+  | "none";
 export const OVERLAY_MAX_ITEMS = 5;
 
 /**
@@ -22,25 +30,23 @@ export const OVERLAY_MAX_ITEMS = 5;
  * Icons: + for files, ◇ for MCP resources, * for agents
  */
 function getIcon(itemId: string): string {
-  if (itemId.startsWith('file-')) return '+';
-  if (itemId.startsWith('mcp-resource-')) return '◇';
-  if (itemId.startsWith('agent-')) return '*';
-  return '+';
+  if (itemId.startsWith("file-")) return "+";
+  if (itemId.startsWith("mcp-resource-")) return "◇";
+  if (itemId.startsWith("agent-")) return "*";
+  return "+";
 }
 
 /**
  * Check if an item is a unified suggestion type (file, mcp-resource, or agent)
  */
 function isUnifiedSuggestion(itemId: string): boolean {
-  return itemId.startsWith('file-') || itemId.startsWith('mcp-resource-') || itemId.startsWith('agent-');
+  return (
+    itemId.startsWith("file-") || itemId.startsWith("mcp-resource-") || itemId.startsWith("agent-")
+  );
 }
 const SuggestionItemRow = memo(function SuggestionItemRow(t0) {
   const $ = _c(36);
-  const {
-    item,
-    maxColumnWidth,
-    isSelected
-  } = t0;
+  const { item, maxColumnWidth, isSelected } = t0;
   const columns = useTerminalSize().columns;
   const isUnified = isUnifiedSuggestion(item.id);
   if (isUnified) {
@@ -115,7 +121,11 @@ const SuggestionItemRow = memo(function SuggestionItemRow(t0) {
     }
     let t2;
     if ($[12] !== dimColor || $[13] !== lineContent || $[14] !== textColor) {
-      t2 = <Text color={textColor} dimColor={dimColor} wrap="truncate">{lineContent}</Text>;
+      t2 = (
+        <Text color={textColor} dimColor={dimColor} wrap="truncate">
+          {lineContent}
+        </Text>
+      );
       $[12] = dimColor;
       $[13] = lineContent;
       $[14] = textColor;
@@ -126,7 +136,10 @@ const SuggestionItemRow = memo(function SuggestionItemRow(t0) {
     return t2;
   }
   const maxNameWidth = Math.floor(columns * 0.4);
-  const displayTextWidth = Math.min(maxColumnWidth ?? stringWidth(item.displayText) + 5, maxNameWidth);
+  const displayTextWidth = Math.min(
+    maxColumnWidth ?? stringWidth(item.displayText) + 5,
+    maxNameWidth,
+  );
   const textColor_0 = item.color || (isSelected ? "suggestion" : undefined);
   const shouldDim = !isSelected;
   let displayText_0 = item.displayText;
@@ -143,13 +156,16 @@ const SuggestionItemRow = memo(function SuggestionItemRow(t0) {
     }
     displayText_0 = t2;
   }
-  const paddedDisplayText = displayText_0 + " ".repeat(Math.max(0, displayTextWidth - stringWidth(displayText_0)));
+  const paddedDisplayText =
+    displayText_0 + " ".repeat(Math.max(0, displayTextWidth - stringWidth(displayText_0)));
   const tagText = item.tag ? `[${item.tag}] ` : "";
   const tagWidth = stringWidth(tagText);
   const descriptionWidth = Math.max(0, columns - displayTextWidth - tagWidth - 4);
   let t1;
   if ($[19] !== descriptionWidth || $[20] !== item.description) {
-    t1 = item.description ? truncateToWidth(item.description.replace(/\s+/g, " "), descriptionWidth) : "";
+    t1 = item.description
+      ? truncateToWidth(item.description.replace(/\s+/g, " "), descriptionWidth)
+      : "";
     $[19] = descriptionWidth;
     $[20] = item.description;
     $[21] = t1;
@@ -159,7 +175,11 @@ const SuggestionItemRow = memo(function SuggestionItemRow(t0) {
   const truncatedDescription = t1;
   let t2;
   if ($[22] !== paddedDisplayText || $[23] !== shouldDim || $[24] !== textColor_0) {
-    t2 = <Text color={textColor_0} dimColor={shouldDim}>{paddedDisplayText}</Text>;
+    t2 = (
+      <Text color={textColor_0} dimColor={shouldDim}>
+        {paddedDisplayText}
+      </Text>
+    );
     $[22] = paddedDisplayText;
     $[23] = shouldDim;
     $[24] = textColor_0;
@@ -179,7 +199,11 @@ const SuggestionItemRow = memo(function SuggestionItemRow(t0) {
   const t5 = !isSelected;
   let t6;
   if ($[28] !== t4 || $[29] !== t5 || $[30] !== truncatedDescription) {
-    t6 = <Text color={t4} dimColor={t5}>{truncatedDescription}</Text>;
+    t6 = (
+      <Text color={t4} dimColor={t5}>
+        {truncatedDescription}
+      </Text>
+    );
     $[28] = t4;
     $[29] = t5;
     $[30] = truncatedDescription;
@@ -189,7 +213,13 @@ const SuggestionItemRow = memo(function SuggestionItemRow(t0) {
   }
   let t7;
   if ($[32] !== t2 || $[33] !== t3 || $[34] !== t6) {
-    t7 = <Text wrap="truncate">{t2}{t3}{t6}</Text>;
+    t7 = (
+      <Text wrap="truncate">
+        {t2}
+        {t3}
+        {t6}
+      </Text>
+    );
     $[32] = t2;
     $[33] = t3;
     $[34] = t6;
@@ -212,15 +242,8 @@ type Props = {
 };
 export function PromptInputFooterSuggestions(t0) {
   const $ = _c(22);
-  const {
-    suggestions,
-    selectedSuggestion,
-    maxColumnWidth: maxColumnWidthProp,
-    overlay
-  } = t0;
-  const {
-    rows
-  } = useTerminalSize();
+  const { suggestions, selectedSuggestion, maxColumnWidth: maxColumnWidthProp, overlay } = t0;
+  const { rows } = useTerminalSize();
   const maxVisibleItems = overlay ? OVERLAY_MAX_ITEMS : Math.min(6, Math.max(1, rows - 3));
   if (suggestions.length === 0) {
     return null;
@@ -235,20 +258,40 @@ export function PromptInputFooterSuggestions(t0) {
     t1 = $[2];
   }
   const maxColumnWidth = t1;
-  const startIndex = Math.max(0, Math.min(selectedSuggestion - Math.floor(maxVisibleItems / 2), suggestions.length - maxVisibleItems));
+  const startIndex = Math.max(
+    0,
+    Math.min(
+      selectedSuggestion - Math.floor(maxVisibleItems / 2),
+      suggestions.length - maxVisibleItems,
+    ),
+  );
   const endIndex = Math.min(startIndex + maxVisibleItems, suggestions.length);
   let T0;
   let t2;
   let t3;
   let t4;
-  if ($[3] !== endIndex || $[4] !== maxColumnWidth || $[5] !== overlay || $[6] !== selectedSuggestion || $[7] !== startIndex || $[8] !== suggestions) {
+  if (
+    $[3] !== endIndex ||
+    $[4] !== maxColumnWidth ||
+    $[5] !== overlay ||
+    $[6] !== selectedSuggestion ||
+    $[7] !== startIndex ||
+    $[8] !== suggestions
+  ) {
     const visibleItems = suggestions.slice(startIndex, endIndex);
     T0 = Box;
     t2 = "column";
     t3 = overlay ? undefined : "flex-end";
     let t5;
     if ($[13] !== maxColumnWidth || $[14] !== selectedSuggestion || $[15] !== suggestions) {
-      t5 = item_0 => <SuggestionItemRow key={item_0.id} item={item_0} maxColumnWidth={maxColumnWidth} isSelected={item_0.id === suggestions[selectedSuggestion]?.id} />;
+      t5 = (item_0) => (
+        <SuggestionItemRow
+          key={item_0.id}
+          item={item_0}
+          maxColumnWidth={maxColumnWidth}
+          isSelected={item_0.id === suggestions[selectedSuggestion]?.id}
+        />
+      );
       $[13] = maxColumnWidth;
       $[14] = selectedSuggestion;
       $[15] = suggestions;
@@ -275,7 +318,11 @@ export function PromptInputFooterSuggestions(t0) {
   }
   let t5;
   if ($[17] !== T0 || $[18] !== t2 || $[19] !== t3 || $[20] !== t4) {
-    t5 = <T0 flexDirection={t2} justifyContent={t3}>{t4}</T0>;
+    t5 = (
+      <T0 flexDirection={t2} justifyContent={t3}>
+        {t4}
+      </T0>
+    );
     $[17] = T0;
     $[18] = t2;
     $[19] = t3;

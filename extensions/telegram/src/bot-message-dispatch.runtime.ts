@@ -10,4 +10,3 @@ export {
   generateTelegramTopicLabel as generateTopicLabel,
   resolveAutoTopicLabelConfig,
 } from "./auto-topic-label.js";
-

@@ -3,4 +3,3 @@ export type {
   ChannelMessageActionAdapter,
   ChannelMessageActionName,
 } from "lada/plugin-sdk/channel-contract";
-

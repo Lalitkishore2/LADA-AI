@@ -80,4 +80,3 @@ describe("memory-wiki config compatibility", () => {
     });
   });
 });
-

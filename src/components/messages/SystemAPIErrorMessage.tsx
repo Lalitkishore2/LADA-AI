@@ -1,12 +1,12 @@
+import * as React from "react";
+import { useState } from "react";
 import { c as _c } from "react/compiler-runtime";
-import * as React from 'react';
-import { useState } from 'react';
-import { Box, Text } from 'src/ink.js';
-import { formatAPIError } from 'src/services/api/errorUtils.js';
-import type { SystemAPIErrorMessage } from 'src/types/message.js';
-import { useInterval } from 'usehooks-ts';
-import { CtrlOToExpand } from '../CtrlOToExpand.js';
-import { MessageResponse } from '../MessageResponse.js';
+import { Box, Text } from "src/ink.js";
+import { formatAPIError } from "src/services/api/errorUtils.js";
+import type { SystemAPIErrorMessage } from "src/types/message.js";
+import { useInterval } from "usehooks-ts";
+import { CtrlOToExpand } from "../CtrlOToExpand.js";
+import { MessageResponse } from "../MessageResponse.js";
 const MAX_API_ERROR_CHARS = 1000;
 type Props = {
   message: SystemAPIErrorMessage;
@@ -14,16 +14,8 @@ type Props = {
 };
 export function SystemAPIErrorMessage(t0) {
   const $ = _c(33);
-  const {
-    message: t1,
-    verbose
-  } = t0;
-  const {
-    retryAttempt,
-    error,
-    retryInMs,
-    maxRetries
-  } = t1;
+  const { message: t1, verbose } = t0;
+  const { retryAttempt, error, retryInMs, maxRetries } = t1;
   const hidden = true && retryAttempt < 4;
   const [countdownMs, setCountdownMs] = useState(0);
   const done = countdownMs >= retryInMs;
@@ -102,8 +94,20 @@ export function SystemAPIErrorMessage(t0) {
   }
   const t9 = retryInSecondsLive === 1 ? "second" : "seconds";
   let t10;
-  if ($[19] !== maxRetries || $[20] !== retryAttempt || $[21] !== retryInSecondsLive || $[22] !== t9) {
-    t10 = <Text dimColor={true}>Retrying in {retryInSecondsLive}{" "}{t9}… (attempt{" "}{retryAttempt}/{maxRetries}){process.env.API_TIMEOUT_MS ? ` · API_TIMEOUT_MS=${process.env.API_TIMEOUT_MS}ms, try increasing it` : ""}</Text>;
+  if (
+    $[19] !== maxRetries ||
+    $[20] !== retryAttempt ||
+    $[21] !== retryInSecondsLive ||
+    $[22] !== t9
+  ) {
+    t10 = (
+      <Text dimColor={true}>
+        Retrying in {retryInSecondsLive} {t9}… (attempt {retryAttempt}/{maxRetries})
+        {process.env.API_TIMEOUT_MS
+          ? ` · API_TIMEOUT_MS=${process.env.API_TIMEOUT_MS}ms, try increasing it`
+          : ""}
+      </Text>
+    );
     $[19] = maxRetries;
     $[20] = retryAttempt;
     $[21] = retryInSecondsLive;
@@ -114,7 +118,13 @@ export function SystemAPIErrorMessage(t0) {
   }
   let t11;
   if ($[24] !== T1 || $[25] !== t10 || $[26] !== t6 || $[27] !== t7 || $[28] !== t8) {
-    t11 = <T1 flexDirection={t6}>{t7}{t8}{t10}</T1>;
+    t11 = (
+      <T1 flexDirection={t6}>
+        {t7}
+        {t8}
+        {t10}
+      </T1>
+    );
     $[24] = T1;
     $[25] = t10;
     $[26] = t6;

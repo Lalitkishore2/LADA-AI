@@ -128,4 +128,3 @@ export const discordSetupWizard: ChannelSetupWizard = createDiscordSetupWizardBa
       entries,
     }),
 });
-

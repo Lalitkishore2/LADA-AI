@@ -163,4 +163,3 @@ describe("provider-usage.format", () => {
     expect(formatUsageReportLines(summary, opts)).toEqual(expected);
   });
 });
-

@@ -3454,4 +3454,3 @@ describe("subagent announce formatting", () => {
     });
   });
 });
-

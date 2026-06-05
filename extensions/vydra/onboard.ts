@@ -19,4 +19,3 @@ export function applyVydraConfig(cfg: LADAConfig): LADAConfig {
     },
   };
 }
-

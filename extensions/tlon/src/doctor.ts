@@ -8,4 +8,3 @@ export const tlonDoctor: ChannelDoctorAdapter = {
   legacyConfigRules: TLON_LEGACY_CONFIG_RULES,
   normalizeCompatibilityConfig: normalizeTlonCompatibilityConfig,
 };
-

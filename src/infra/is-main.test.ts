@@ -100,4 +100,3 @@ describe("isMainModule", () => {
     ).toBe(false);
   });
 });
-

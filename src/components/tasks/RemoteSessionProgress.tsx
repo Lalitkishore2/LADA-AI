@@ -1,14 +1,14 @@
+import React, { useRef } from "react";
 import { c as _c } from "react/compiler-runtime";
-import React, { useRef } from 'react';
-import type { RemoteAgentTaskState } from 'src/tasks/RemoteAgentTask/RemoteAgentTask.js';
-import type { DeepImmutable } from 'src/types/utils.js';
-import { DIAMOND_FILLED, DIAMOND_OPEN } from '../../constants/figures.js';
-import { useSettings } from '../../hooks/useSettings.js';
-import { Text, useAnimationFrame } from '../../ink.js';
-import { count } from '../../utils/array.js';
-import { getRainbowColor } from '../../utils/thinking.js';
+import type { RemoteAgentTaskState } from "src/tasks/RemoteAgentTask/RemoteAgentTask.js";
+import type { DeepImmutable } from "src/types/utils.js";
+import { DIAMOND_FILLED, DIAMOND_OPEN } from "../../constants/figures.js";
+import { useSettings } from "../../hooks/useSettings.js";
+import { Text, useAnimationFrame } from "../../ink.js";
+import { count } from "../../utils/array.js";
+import { getRainbowColor } from "../../utils/thinking.js";
 const TICK_MS = 80;
-type ReviewStage = NonNullable<NonNullable<RemoteAgentTaskState['reviewProgress']>['stage']>;
+type ReviewStage = NonNullable<NonNullable<RemoteAgentTaskState["reviewProgress"]>["stage"]>;
 
 /**
  * Stage-appropriate counts line for a running review. Shared between the
@@ -19,22 +19,27 @@ type ReviewStage = NonNullable<NonNullable<RemoteAgentTaskState['reviewProgress'
  * Canonical behavior: word labels (not ✓/✗), hide refuted when 0, "deduping"
  * for the synthesizing stage (matches STAGE_LABELS in the detail dialog).
  */
-export function formatReviewStageCounts(stage: ReviewStage | undefined, found: number, verified: number, refuted: number): string {
+export function formatReviewStageCounts(
+  stage: ReviewStage | undefined,
+  found: number,
+  verified: number,
+  refuted: number,
+): string {
   // Pre-stage orchestrator images don't write the stage field.
   if (!stage) return `${found} found · ${verified} verified`;
-  if (stage === 'synthesizing') {
+  if (stage === "synthesizing") {
     const parts = [`${verified} verified`];
     if (refuted > 0) parts.push(`${refuted} refuted`);
-    parts.push('deduping');
-    return parts.join(' · ');
+    parts.push("deduping");
+    return parts.join(" · ");
   }
-  if (stage === 'verifying') {
+  if (stage === "verifying") {
     const parts = [`${found} found`, `${verified} verified`];
     if (refuted > 0) parts.push(`${refuted} refuted`);
-    return parts.join(' · ');
+    return parts.join(" · ");
   }
   // stage === 'finding'
-  return found > 0 ? `${found} found` : 'finding';
+  return found > 0 ? `${found} found` : "finding";
 }
 
 // Per-character rainbow gradient, same treatment as the ultraplan keyword.
@@ -42,10 +47,7 @@ export function formatReviewStageCounts(stage: ReviewStage | undefined, found: n
 // text on each animation frame instead of being static.
 function RainbowText(t0) {
   const $ = _c(5);
-  const {
-    text,
-    phase: t1
-  } = t0;
+  const { text, phase: t1 } = t0;
   const phase = t1 === undefined ? 0 : t1;
   let t2;
   if ($[0] !== text) {
@@ -57,7 +59,15 @@ function RainbowText(t0) {
   }
   let t3;
   if ($[2] !== phase || $[3] !== t2) {
-    t3 = <>{t2.map((ch, i) => <Text key={i} color={getRainbowColor(i + phase)}>{ch}</Text>)}</>;
+    t3 = (
+      <>
+        {t2.map((ch, i) => (
+          <Text key={i} color={getRainbowColor(i + phase)}>
+            {ch}
+          </Text>
+        ))}
+      </>
+    );
     $[2] = phase;
     $[3] = t2;
     $[4] = t3;
@@ -86,9 +96,7 @@ function useSmoothCount(target: number, time: number, snap: boolean): number {
 }
 function ReviewRainbowLine(t0) {
   const $ = _c(15);
-  const {
-    session
-  } = t0;
+  const { session } = t0;
   const settings = useSettings();
   const reducedMotion = settings.prefersReducedMotion ?? false;
   const p = session.reviewProgress;
@@ -105,7 +113,13 @@ function ReviewRainbowLine(t0) {
   if (session.status === "completed") {
     let t1;
     if ($[0] === Symbol.for("react.memo_cache_sentinel")) {
-      t1 = <><Text color="background">{DIAMOND_FILLED} </Text><RainbowText text="ultrareview" phase={0} /><Text dimColor={true}> ready · shift+↓ to view</Text></>;
+      t1 = (
+        <>
+          <Text color="background">{DIAMOND_FILLED} </Text>
+          <RainbowText text="ultrareview" phase={0} />
+          <Text dimColor={true}> ready · shift+↓ to view</Text>
+        </>
+      );
       $[0] = t1;
     } else {
       t1 = $[0];
@@ -115,7 +129,15 @@ function ReviewRainbowLine(t0) {
   if (session.status === "failed") {
     let t1;
     if ($[1] === Symbol.for("react.memo_cache_sentinel")) {
-      t1 = <><Text color="background">{DIAMOND_FILLED} </Text><RainbowText text="ultrareview" phase={0} /><Text color="error" dimColor={true}>{" \xB7 "}error</Text></>;
+      t1 = (
+        <>
+          <Text color="background">{DIAMOND_FILLED} </Text>
+          <RainbowText text="ultrareview" phase={0} />
+          <Text color="error" dimColor={true}>
+            {" \xB7 "}error
+          </Text>
+        </>
+      );
       $[1] = t1;
     } else {
       t1 = $[1];
@@ -160,7 +182,13 @@ function ReviewRainbowLine(t0) {
   }
   let t6;
   if ($[12] !== t4 || $[13] !== t5) {
-    t6 = <>{t2}{t4}{t5}</>;
+    t6 = (
+      <>
+        {t2}
+        {t4}
+        {t5}
+      </>
+    );
     $[12] = t4;
     $[13] = t5;
     $[14] = t6;
@@ -171,9 +199,7 @@ function ReviewRainbowLine(t0) {
 }
 export function RemoteSessionProgress(t0) {
   const $ = _c(11);
-  const {
-    session
-  } = t0;
+  const { session } = t0;
   if (session.isRemoteReview) {
     let t1;
     if ($[0] !== session) {
@@ -188,7 +214,11 @@ export function RemoteSessionProgress(t0) {
   if (session.status === "completed") {
     let t1;
     if ($[2] === Symbol.for("react.memo_cache_sentinel")) {
-      t1 = <Text bold={true} color="success" dimColor={true}>done</Text>;
+      t1 = (
+        <Text bold={true} color="success" dimColor={true}>
+          done
+        </Text>
+      );
       $[2] = t1;
     } else {
       t1 = $[2];
@@ -198,7 +228,11 @@ export function RemoteSessionProgress(t0) {
   if (session.status === "failed") {
     let t1;
     if ($[3] === Symbol.for("react.memo_cache_sentinel")) {
-      t1 = <Text bold={true} color="error" dimColor={true}>error</Text>;
+      t1 = (
+        <Text bold={true} color="error" dimColor={true}>
+          error
+        </Text>
+      );
       $[3] = t1;
     } else {
       t1 = $[3];
@@ -228,7 +262,11 @@ export function RemoteSessionProgress(t0) {
   const total = session.todoList.length;
   let t2;
   if ($[8] !== completed || $[9] !== total) {
-    t2 = <Text dimColor={true}>{completed}/{total}</Text>;
+    t2 = (
+      <Text dimColor={true}>
+        {completed}/{total}
+      </Text>
+    );
     $[8] = completed;
     $[9] = total;
     $[10] = t2;

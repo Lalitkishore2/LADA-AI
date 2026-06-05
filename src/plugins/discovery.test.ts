@@ -930,4 +930,3 @@ describe("discoverLADAPlugins", () => {
     expectCandidateOrder(second.candidates, ["beta", "alpha"]);
   });
 });
-

@@ -1,21 +1,21 @@
-'use client';
+"use client";
 
-import React, { useState, useEffect, useMemo } from 'react';
-import { WSClient } from '@/lib/ws-client';
-import { cn } from '@/lib/utils';
-import { 
-  Cpu, 
-  Zap, 
-  Brain, 
-  Sparkles, 
-  Code2, 
+import {
+  Cpu,
+  Zap,
+  Brain,
+  Sparkles,
+  Code2,
   Search,
   CheckCircle2,
   XCircle,
   Server,
-  Cloud
-} from 'lucide-react';
-import type { ServerMessage, ModelInfo } from '@/types/ws-protocol';
+  Cloud,
+} from "lucide-react";
+import React, { useState, useEffect, useMemo } from "react";
+import { cn } from "@/lib/utils";
+import { WSClient } from "@/lib/ws-client";
+import type { ServerMessage, ModelInfo } from "@/types/ws-protocol";
 
 // ---------------------------------------------------------------------------
 // Extended model info with the cost/context fields from models.json
@@ -33,44 +33,47 @@ interface ExtendedModelInfo extends ModelInfo {
 // Constants
 // ---------------------------------------------------------------------------
 
-const TIERS = ['fast', 'balanced', 'smart', 'reasoning', 'coding'] as const;
+const TIERS = ["fast", "balanced", "smart", "reasoning", "coding"] as const;
 type Tier = (typeof TIERS)[number];
 
-const TIER_INFO: Record<Tier, { 
-  icon: React.ComponentType<{ className?: string }>;
-  description: string;
-  color: string;
-  bgColor: string;
-}> = {
+const TIER_INFO: Record<
+  Tier,
+  {
+    icon: React.ComponentType<{ className?: string }>;
+    description: string;
+    color: string;
+    bgColor: string;
+  }
+> = {
   fast: {
     icon: Zap,
-    description: 'Quick responses, simple tasks',
-    color: 'text-emerald-400',
-    bgColor: 'bg-emerald-500/10 border-emerald-500/20',
+    description: "Quick responses, simple tasks",
+    color: "text-emerald-400",
+    bgColor: "bg-emerald-500/10 border-emerald-500/20",
   },
   balanced: {
     icon: Cpu,
-    description: 'General purpose, good quality',
-    color: 'text-blue-400',
-    bgColor: 'bg-blue-500/10 border-blue-500/20',
+    description: "General purpose, good quality",
+    color: "text-blue-400",
+    bgColor: "bg-blue-500/10 border-blue-500/20",
   },
   smart: {
     icon: Brain,
-    description: 'Complex analysis, detailed responses',
-    color: 'text-teal-300',
-    bgColor: 'bg-teal-500/10 border-teal-500/20',
+    description: "Complex analysis, detailed responses",
+    color: "text-teal-300",
+    bgColor: "bg-teal-500/10 border-teal-500/20",
   },
   reasoning: {
     icon: Sparkles,
-    description: 'Multi-step reasoning, evaluation',
-    color: 'text-amber-400',
-    bgColor: 'bg-amber-500/10 border-amber-500/20',
+    description: "Multi-step reasoning, evaluation",
+    color: "text-amber-400",
+    bgColor: "bg-amber-500/10 border-amber-500/20",
   },
   coding: {
     icon: Code2,
-    description: 'Code generation and debugging',
-    color: 'text-cyan-400',
-    bgColor: 'bg-cyan-500/10 border-cyan-500/20',
+    description: "Code generation and debugging",
+    color: "text-cyan-400",
+    bgColor: "bg-cyan-500/10 border-cyan-500/20",
   },
 };
 
@@ -79,15 +82,15 @@ const TIER_INFO: Record<Tier, {
 // ---------------------------------------------------------------------------
 
 function formatContextWindow(tokens?: number): string {
-  if (!tokens) return '-';
+  if (!tokens) return "-";
   if (tokens >= 1_000_000) return `${(tokens / 1_000_000).toFixed(1)}M`;
   if (tokens >= 1_000) return `${(tokens / 1_000).toFixed(0)}K`;
   return String(tokens);
 }
 
 function formatCost(perMillion?: number): string {
-  if (perMillion === undefined || perMillion === null) return '-';
-  if (perMillion === 0) return 'Free';
+  if (perMillion === undefined || perMillion === null) return "-";
+  if (perMillion === 0) return "Free";
   return `$${perMillion.toFixed(2)}`;
 }
 
@@ -96,17 +99,19 @@ function formatCost(perMillion?: number): string {
 // ---------------------------------------------------------------------------
 
 function ModelCard({ model }: { model: ExtendedModelInfo }) {
-  const tier = (model.tier || 'balanced') as Tier;
+  const tier = (model.tier || "balanced") as Tier;
   const tierInfo = TIER_INFO[tier];
   const TierIcon = tierInfo.icon;
-  
+
   return (
-    <div className={cn(
-      "group relative p-4 rounded-xl border transition-all duration-200",
-      "bg-[var(--surface)]/85 border-[var(--border-color)]",
-      "hover:bg-[var(--surface-2)]/80 hover:border-[var(--accent)]/40",
-      "hover:shadow-lg hover:shadow-black/20"
-    )}>
+    <div
+      className={cn(
+        "group relative p-4 rounded-xl border transition-all duration-200",
+        "bg-[var(--surface)]/85 border-[var(--border-color)]",
+        "hover:bg-[var(--surface-2)]/80 hover:border-[var(--accent)]/40",
+        "hover:shadow-lg hover:shadow-black/20",
+      )}
+    >
       {/* Status indicator */}
       <div className="absolute top-3 right-3">
         {model.available !== false ? (
@@ -118,19 +123,12 @@ function ModelCard({ model }: { model: ExtendedModelInfo }) {
 
       {/* Header */}
       <div className="flex items-start gap-3 mb-3">
-        <div className={cn(
-          "p-2 rounded-lg",
-          tierInfo.bgColor
-        )}>
+        <div className={cn("p-2 rounded-lg", tierInfo.bgColor)}>
           <TierIcon className={cn("w-4 h-4", tierInfo.color)} />
         </div>
         <div className="flex-1 min-w-0">
-          <h3 className="font-medium text-[var(--text)] truncate pr-6">
-            {model.name}
-          </h3>
-          <p className="text-xs text-[var(--text-faint)] font-mono truncate">
-            {model.id}
-          </p>
+          <h3 className="font-medium text-[var(--text)] truncate pr-6">{model.name}</h3>
+          <p className="text-xs text-[var(--text-faint)] font-mono truncate">{model.id}</p>
         </div>
       </div>
 
@@ -172,14 +170,16 @@ function ModelCard({ model }: { model: ExtendedModelInfo }) {
       </div>
 
       {/* Tier badge */}
-      <div className={cn(
-        "absolute bottom-0 left-0 right-0 h-1 rounded-b-xl",
-        tier === 'fast' && "bg-emerald-500/50",
-        tier === 'balanced' && "bg-blue-500/50",
-        tier === 'smart' && "bg-teal-500/50",
-        tier === 'reasoning' && "bg-amber-500/50",
-        tier === 'coding' && "bg-cyan-500/50"
-      )} />
+      <div
+        className={cn(
+          "absolute bottom-0 left-0 right-0 h-1 rounded-b-xl",
+          tier === "fast" && "bg-emerald-500/50",
+          tier === "balanced" && "bg-blue-500/50",
+          tier === "smart" && "bg-teal-500/50",
+          tier === "reasoning" && "bg-amber-500/50",
+          tier === "coding" && "bg-cyan-500/50",
+        )}
+      />
     </div>
   );
 }
@@ -191,8 +191,8 @@ function ModelCard({ model }: { model: ExtendedModelInfo }) {
 export default function ModelsPage() {
   const [models, setModels] = useState<ExtendedModelInfo[]>([]);
   const [loading, setLoading] = useState(true);
-  const [activeTier, setActiveTier] = useState<Tier | 'all'>('all');
-  const [search, setSearch] = useState('');
+  const [activeTier, setActiveTier] = useState<Tier | "all">("all");
+  const [search, setSearch] = useState("");
 
   // ---- Fetch models from WS on mount ------------------------------------
 
@@ -200,7 +200,7 @@ export default function ModelsPage() {
     const client = new WSClient();
 
     client.onMessage((msg: ServerMessage) => {
-      if (msg.type === 'system.models') {
+      if (msg.type === "system.models") {
         const raw = msg.data.models as ExtendedModelInfo[];
         setModels(raw);
         setLoading(false);
@@ -219,7 +219,7 @@ export default function ModelsPage() {
   const filtered = useMemo(() => {
     let result = models;
 
-    if (activeTier !== 'all') {
+    if (activeTier !== "all") {
       result = result.filter((m) => m.tier === activeTier);
     }
 
@@ -237,12 +237,15 @@ export default function ModelsPage() {
   }, [models, activeTier, search]);
 
   // Stats
-  const stats = useMemo(() => ({
-    total: models.length,
-    available: models.filter(m => m.available !== false).length,
-    local: models.filter(m => m.local).length,
-    cloud: models.filter(m => !m.local).length,
-  }), [models]);
+  const stats = useMemo(
+    () => ({
+      total: models.length,
+      available: models.filter((m) => m.available !== false).length,
+      local: models.filter((m) => m.local).length,
+      cloud: models.filter((m) => !m.local).length,
+    }),
+    [models],
+  );
 
   // ---- Render -------------------------------------------------------------
 
@@ -260,12 +263,12 @@ export default function ModelsPage() {
         {/* Stats cards */}
         <div className="grid grid-cols-4 gap-4 mb-8">
           {[
-            { label: 'Total Models', value: stats.total, color: 'text-[var(--text)]' },
-            { label: 'Available', value: stats.available, color: 'text-[var(--accent-hover)]' },
-            { label: 'Local', value: stats.local, color: 'text-sky-300' },
-            { label: 'Cloud', value: stats.cloud, color: 'text-cyan-300' },
+            { label: "Total Models", value: stats.total, color: "text-[var(--text)]" },
+            { label: "Available", value: stats.available, color: "text-[var(--accent-hover)]" },
+            { label: "Local", value: stats.local, color: "text-sky-300" },
+            { label: "Cloud", value: stats.cloud, color: "text-cyan-300" },
           ].map((stat, i) => (
-            <div 
+            <div
               key={i}
               className="p-4 rounded-xl bg-[var(--surface)]/85 border border-[var(--border-color)]"
             >
@@ -281,19 +284,21 @@ export default function ModelsPage() {
         <div className="flex flex-wrap items-center gap-3 mb-6">
           {/* All button */}
           <button
-            onClick={() => setActiveTier('all')}
+            onClick={() => setActiveTier("all")}
             className={cn(
               "flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-all",
-              activeTier === 'all'
+              activeTier === "all"
                 ? "bg-[linear-gradient(145deg,var(--accent),var(--accent-dark))] text-white"
-                : "bg-[var(--surface-2)]/75 border border-[var(--border-color)] text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-3)]"
+                : "bg-[var(--surface-2)]/75 border border-[var(--border-color)] text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-3)]",
             )}
           >
             All
-            <span className={cn(
-              "text-xs px-1.5 py-0.5 rounded",
-              activeTier === 'all' ? "bg-white/20" : "bg-[var(--surface-3)]"
-            )}>
+            <span
+              className={cn(
+                "text-xs px-1.5 py-0.5 rounded",
+                activeTier === "all" ? "bg-white/20" : "bg-[var(--surface-3)]",
+              )}
+            >
               {models.length}
             </span>
           </button>
@@ -303,7 +308,7 @@ export default function ModelsPage() {
             const info = TIER_INFO[tier];
             const TierIcon = info.icon;
             const count = models.filter((m) => m.tier === tier).length;
-            
+
             return (
               <button
                 key={tier}
@@ -312,15 +317,17 @@ export default function ModelsPage() {
                   "flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-all",
                   activeTier === tier
                     ? cn(info.bgColor, info.color, "border")
-                    : "bg-[var(--surface-2)]/75 border border-[var(--border-color)] text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-3)]"
+                    : "bg-[var(--surface-2)]/75 border border-[var(--border-color)] text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-3)]",
                 )}
               >
                 <TierIcon className="w-4 h-4" />
                 <span className="capitalize">{tier}</span>
-                <span className={cn(
-                  "text-xs px-1.5 py-0.5 rounded",
-                  activeTier === tier ? "bg-white/10" : "bg-[var(--surface-3)]"
-                )}>
+                <span
+                  className={cn(
+                    "text-xs px-1.5 py-0.5 rounded",
+                    activeTier === tier ? "bg-white/10" : "bg-[var(--surface-3)]",
+                  )}
+                >
                   {count}
                 </span>
               </button>
@@ -339,7 +346,7 @@ export default function ModelsPage() {
                 "pl-10 pr-4 py-2 w-64 rounded-lg text-sm",
                 "bg-[var(--surface-2)]/75 border border-[var(--border-color)]",
                 "text-[var(--text)] placeholder:text-[var(--text-faint)]",
-                "focus:outline-none focus:ring-2 focus:ring-[var(--accent)]/40 focus:border-[var(--accent)]/60"
+                "focus:outline-none focus:ring-2 focus:ring-[var(--accent)]/40 focus:border-[var(--accent)]/60",
               )}
             />
           </div>

@@ -84,4 +84,3 @@ export function relaunchGatewayScheduledTask(env: NodeJS.ProcessEnv = process.en
     };
   }
 }
-

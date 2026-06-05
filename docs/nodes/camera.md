@@ -160,4 +160,3 @@ lada nodes screen record --node <id> --duration 10s --fps 15   # prints MEDIA:<p
 Notes:
 
 - Requires macOS **Screen Recording** permission (TCC).
-

@@ -80,4 +80,3 @@ describe("config io invalid config formatting", () => {
     expect(logger.error).toHaveBeenCalledOnce();
   });
 });
-

@@ -313,4 +313,3 @@ describe("resolveGatewayInstallToken", () => {
     expect(result.tokenRefConfigured).toBe(true);
   });
 });
-

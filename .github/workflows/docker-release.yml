@@ -387,4 +387,3 @@ jobs:
           docker buildx imagetools create "${args[@]}" \
             ${{ needs.build-amd64.outputs.slim-digest }} \
             ${{ needs.build-arm64.outputs.slim-digest }}
-

@@ -191,4 +191,3 @@ export const qaChannelMessageActions: ChannelMessageActionAdapter = {
     }
   },
 };
-

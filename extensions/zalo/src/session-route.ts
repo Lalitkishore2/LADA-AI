@@ -29,4 +29,3 @@ export function resolveZaloOutboundSessionRoute(params: ChannelOutboundSessionRo
     to: `zalo:${peerId}`,
   });
 }
-

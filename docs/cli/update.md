@@ -113,4 +113,3 @@ If pnpm bootstrap still fails, the updater now stops early with a package-manage
 - [Development channels](/install/development-channels)
 - [Updating](/install/updating)
 - [CLI reference](/cli)
-

@@ -255,4 +255,3 @@ export function extractInboundSenderLabel(text: string): string | null {
     conversationInfo?.sender,
   );
 }
-

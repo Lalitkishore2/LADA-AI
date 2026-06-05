@@ -19,4 +19,3 @@ Current supported alias:
 Prefer modern top-level commands directly:
 
 - `lada clawbot qr` -> `lada qr`
-

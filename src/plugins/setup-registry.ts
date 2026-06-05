@@ -639,4 +639,3 @@ export function resolvePluginSetupAutoEnableReasons(params: {
 
   return reasons;
 }
-

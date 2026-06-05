@@ -163,4 +163,3 @@ describe("qqbot setup", () => {
     ).toBe("bot2");
   });
 });
-

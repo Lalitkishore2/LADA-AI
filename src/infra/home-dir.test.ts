@@ -212,4 +212,3 @@ describe("resolveOsHomeRelativePath", () => {
     ).toBe(path.resolve("/home/alice/docs"));
   });
 });
-

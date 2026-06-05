@@ -132,4 +132,3 @@ export type PluginRuntimeCore = {
     }) => Promise<import("../../agents/model-auth.js").ResolvedProviderAuth>;
   };
 };
-

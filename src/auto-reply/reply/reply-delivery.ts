@@ -138,4 +138,3 @@ export function createBlockReplyDeliveryHandler(params: {
     // When streaming is disabled entirely, text-only blocks are accumulated in final text.
   };
 }
-

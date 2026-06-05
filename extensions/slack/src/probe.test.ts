@@ -61,4 +61,3 @@ describe("probeSlack", () => {
     expect(result.team).toStrictEqual({ id: undefined, name: undefined });
   });
 });
-

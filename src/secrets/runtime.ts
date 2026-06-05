@@ -313,4 +313,3 @@ export function getActiveRuntimeWebToolsMetadata(): RuntimeWebToolsMetadata | nu
 export function clearSecretsRuntimeSnapshot(): void {
   clearActiveSecretsRuntimeState();
 }
-

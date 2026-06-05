@@ -1,27 +1,30 @@
+import { basename } from "path";
+import { toString as qrToString } from "qrcode";
+import * as React from "react";
+import { useEffect, useState } from "react";
 import { c as _c } from "react/compiler-runtime";
-import { basename } from 'path';
-import { toString as qrToString } from 'qrcode';
-import * as React from 'react';
-import { useEffect, useState } from 'react';
-import { getOriginalCwd } from '../bootstrap/state.js';
-import { buildActiveFooterText, buildIdleFooterText, FAILED_FOOTER_TEXT, getBridgeStatus } from '../bridge/bridgeStatusUtil.js';
-import { BRIDGE_FAILED_INDICATOR, BRIDGE_READY_INDICATOR } from '../constants/figures.js';
-import { useRegisterOverlay } from '../context/overlayContext.js';
+import { getOriginalCwd } from "../bootstrap/state.js";
+import {
+  buildActiveFooterText,
+  buildIdleFooterText,
+  FAILED_FOOTER_TEXT,
+  getBridgeStatus,
+} from "../bridge/bridgeStatusUtil.js";
+import { BRIDGE_FAILED_INDICATOR, BRIDGE_READY_INDICATOR } from "../constants/figures.js";
+import { useRegisterOverlay } from "../context/overlayContext.js";
 // eslint-disable-next-line custom-rules/prefer-use-keybindings -- raw 'd' key for disconnect, not a configurable keybinding action
-import { Box, Text, useInput } from '../ink.js';
-import { useKeybindings } from '../keybindings/useKeybinding.js';
-import { useAppState, useSetAppState } from '../state/AppState.js';
-import { saveGlobalConfig } from '../utils/config.js';
-import { getBranch } from '../utils/git.js';
-import { Dialog } from './design-system/Dialog.js';
+import { Box, Text, useInput } from "../ink.js";
+import { useKeybindings } from "../keybindings/useKeybinding.js";
+import { useAppState, useSetAppState } from "../state/AppState.js";
+import { saveGlobalConfig } from "../utils/config.js";
+import { getBranch } from "../utils/git.js";
+import { Dialog } from "./design-system/Dialog.js";
 type Props = {
   onDone: () => void;
 };
 export function BridgeDialog(t0) {
   const $ = _c(87);
-  const {
-    onDone
-  } = t0;
+  const { onDone } = t0;
   useRegisterOverlay("bridge-dialog");
   const connected = useAppState(_temp);
   const sessionActive = useAppState(_temp2);
@@ -71,8 +74,10 @@ export function BridgeDialog(t0) {
       qrToString(displayUrl, {
         type: "utf8",
         errorCorrectionLevel: "L",
-        small: true
-      }).then(setQrText).catch(() => setQrText(""));
+        small: true,
+      })
+        .then(setQrText)
+        .catch(() => setQrText(""));
     };
     t5 = [showQR, displayUrl];
     $[3] = displayUrl;
@@ -97,7 +102,7 @@ export function BridgeDialog(t0) {
   if ($[8] !== onDone) {
     t7 = {
       "confirm:yes": onDone,
-      "confirm:toggle": t6
+      "confirm:toggle": t6,
     };
     $[8] = onDone;
     $[9] = t7;
@@ -107,7 +112,7 @@ export function BridgeDialog(t0) {
   let t8;
   if ($[10] === Symbol.for("react.memo_cache_sentinel")) {
     t8 = {
-      context: "Confirmation"
+      context: "Confirmation",
     };
     $[10] = t8;
   } else {
@@ -116,7 +121,7 @@ export function BridgeDialog(t0) {
   useKeybindings(t7, t8);
   let t9;
   if ($[11] !== explicit || $[12] !== onDone || $[13] !== setAppState) {
-    t9 = input => {
+    t9 = (input) => {
       if (input === "d") {
         if (explicit) {
           saveGlobalConfig(_temp11);
@@ -139,7 +144,7 @@ export function BridgeDialog(t0) {
       error,
       connected,
       sessionActive,
-      reconnecting
+      reconnecting,
     });
     $[15] = connected;
     $[16] = error;
@@ -149,10 +154,7 @@ export function BridgeDialog(t0) {
   } else {
     t10 = $[19];
   }
-  const {
-    label: statusLabel,
-    color: statusColor
-  } = t10;
+  const { label: statusLabel, color: statusColor } = t10;
   const indicator = error ? BRIDGE_FAILED_INDICATOR : BRIDGE_READY_INDICATOR;
   let T0;
   let T1;
@@ -164,7 +166,21 @@ export function BridgeDialog(t0) {
   let t15;
   let t16;
   let t17;
-  if ($[20] !== branchName || $[21] !== displayUrl || $[22] !== environmentId || $[23] !== error || $[24] !== indicator || $[25] !== onDone || $[26] !== qrText || $[27] !== sessionActive || $[28] !== sessionId || $[29] !== showQR || $[30] !== statusColor || $[31] !== statusLabel || $[32] !== verbose) {
+  if (
+    $[20] !== branchName ||
+    $[21] !== displayUrl ||
+    $[22] !== environmentId ||
+    $[23] !== error ||
+    $[24] !== indicator ||
+    $[25] !== onDone ||
+    $[26] !== qrText ||
+    $[27] !== sessionActive ||
+    $[28] !== sessionId ||
+    $[29] !== showQR ||
+    $[30] !== statusColor ||
+    $[31] !== statusLabel ||
+    $[32] !== verbose
+  ) {
     const qrLines = qrText ? qrText.split("\n").filter(_temp13) : [];
     let contextParts;
     if ($[43] !== branchName) {
@@ -183,7 +199,13 @@ export function BridgeDialog(t0) {
     const contextSuffix = contextParts.length > 0 ? " \xB7 " + contextParts.join(" \xB7 ") : "";
     let t18;
     if ($[45] !== displayUrl || $[46] !== error || $[47] !== sessionActive) {
-      t18 = error ? FAILED_FOOTER_TEXT : displayUrl ? sessionActive ? buildActiveFooterText(displayUrl) : buildIdleFooterText(displayUrl) : undefined;
+      t18 = error
+        ? FAILED_FOOTER_TEXT
+        : displayUrl
+          ? sessionActive
+            ? buildActiveFooterText(displayUrl)
+            : buildIdleFooterText(displayUrl)
+          : undefined;
       $[45] = displayUrl;
       $[46] = error;
       $[47] = sessionActive;
@@ -201,7 +223,11 @@ export function BridgeDialog(t0) {
     t12 = 1;
     let t19;
     if ($[49] !== indicator || $[50] !== statusColor || $[51] !== statusLabel) {
-      t19 = <Text color={statusColor}>{indicator} {statusLabel}</Text>;
+      t19 = (
+        <Text color={statusColor}>
+          {indicator} {statusLabel}
+        </Text>
+      );
       $[49] = indicator;
       $[50] = statusColor;
       $[51] = statusLabel;
@@ -219,7 +245,12 @@ export function BridgeDialog(t0) {
     }
     let t21;
     if ($[55] !== t19 || $[56] !== t20) {
-      t21 = <Text>{t19}{t20}</Text>;
+      t21 = (
+        <Text>
+          {t19}
+          {t20}
+        </Text>
+      );
       $[55] = t19;
       $[56] = t20;
       $[57] = t21;
@@ -253,7 +284,14 @@ export function BridgeDialog(t0) {
       t24 = $[65];
     }
     if ($[66] !== t21 || $[67] !== t22 || $[68] !== t23 || $[69] !== t24) {
-      t13 = <Box flexDirection="column">{t21}{t22}{t23}{t24}</Box>;
+      t13 = (
+        <Box flexDirection="column">
+          {t21}
+          {t22}
+          {t23}
+          {t24}
+        </Box>
+      );
       $[66] = t21;
       $[67] = t22;
       $[68] = t23;
@@ -314,8 +352,22 @@ export function BridgeDialog(t0) {
     t19 = $[73];
   }
   let t20;
-  if ($[74] !== T0 || $[75] !== t11 || $[76] !== t12 || $[77] !== t13 || $[78] !== t14 || $[79] !== t18) {
-    t20 = <T0 flexDirection={t11} gap={t12}>{t13}{t14}{t18}{t19}</T0>;
+  if (
+    $[74] !== T0 ||
+    $[75] !== t11 ||
+    $[76] !== t12 ||
+    $[77] !== t13 ||
+    $[78] !== t14 ||
+    $[79] !== t18
+  ) {
+    t20 = (
+      <T0 flexDirection={t11} gap={t12}>
+        {t13}
+        {t14}
+        {t18}
+        {t19}
+      </T0>
+    );
     $[74] = T0;
     $[75] = t11;
     $[76] = t12;
@@ -328,7 +380,11 @@ export function BridgeDialog(t0) {
   }
   let t21;
   if ($[81] !== T1 || $[82] !== t15 || $[83] !== t16 || $[84] !== t17 || $[85] !== t20) {
-    t21 = <T1 title={t15} onCancel={t16} hideInputGuide={t17}>{t20}</T1>;
+    t21 = (
+      <T1 title={t15} onCancel={t16} hideInputGuide={t17}>
+        {t20}
+      </T1>
+    );
     $[81] = T1;
     $[82] = t15;
     $[83] = t16;
@@ -352,7 +408,7 @@ function _temp12(prev_0) {
   }
   return {
     ...prev_0,
-    replBridgeEnabled: false
+    replBridgeEnabled: false,
   };
 }
 function _temp11(current) {
@@ -361,7 +417,7 @@ function _temp11(current) {
   }
   return {
     ...current,
-    remoteControlAtStartup: false
+    remoteControlAtStartup: false,
   };
 }
 function _temp10(prev) {

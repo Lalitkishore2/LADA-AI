@@ -90,4 +90,3 @@ describe("legacy state dir auto-migration", () => {
     });
   });
 });
-

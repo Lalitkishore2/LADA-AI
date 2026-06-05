@@ -5,4 +5,3 @@ export function buildGithubCopilotReplayPolicy(modelId?: string) {
       }
     : {};
 }
-

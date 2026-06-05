@@ -11,10 +11,7 @@ import {
   waitForAbortSignal,
   type RuntimeEnv,
 } from "lada/plugin-sdk/runtime-env";
-import {
-  normalizePluginHttpPath,
-  registerPluginHttpRoute,
-} from "lada/plugin-sdk/webhook-ingress";
+import { normalizePluginHttpPath, registerPluginHttpRoute } from "lada/plugin-sdk/webhook-ingress";
 import {
   beginWebhookRequestPipelineOrReject,
   createWebhookInFlightLimiter,
@@ -367,4 +364,3 @@ export async function monitorLineProvider(
     },
   };
 }
-

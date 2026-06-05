@@ -85,4 +85,3 @@ describe("gateway startup primary model warmup", () => {
     expect(resolveModelMock).not.toHaveBeenCalled();
   });
 });
-

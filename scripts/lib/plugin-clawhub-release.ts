@@ -371,4 +371,3 @@ export async function collectPluginClawHubReleasePlan(params?: {
     skippedPublished: all.filter((plugin) => plugin.alreadyPublished),
   };
 }
-

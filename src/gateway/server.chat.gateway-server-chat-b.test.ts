@@ -652,4 +652,3 @@ describe("gateway server chat", () => {
     });
   });
 });
-

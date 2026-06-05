@@ -228,4 +228,3 @@ describe("LADA bundle plugin inspect integration", () => {
     });
   });
 });
-

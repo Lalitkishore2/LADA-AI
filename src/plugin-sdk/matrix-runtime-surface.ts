@@ -16,4 +16,3 @@ export const resolveMatrixAccountStringValues: FacadeModule["resolveMatrixAccoun
   )) as FacadeModule["resolveMatrixAccountStringValues"];
 export const setMatrixRuntime: FacadeModule["setMatrixRuntime"] = ((...args) =>
   loadFacadeModule()["setMatrixRuntime"](...args)) as FacadeModule["setMatrixRuntime"];
-

@@ -79,4 +79,3 @@ describe("ports-format", () => {
     expect(lines.some((line) => line.includes("SSH tunnel"))).toBe(true);
   });
 });
-

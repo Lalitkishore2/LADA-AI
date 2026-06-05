@@ -683,4 +683,3 @@ describe("searchMessagesDiscord", () => {
     );
   });
 });
-

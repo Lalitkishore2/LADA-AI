@@ -147,4 +147,3 @@ describe("gateway config.apply", () => {
     expect(res.error?.message ?? "").toContain("raw");
   });
 });
-

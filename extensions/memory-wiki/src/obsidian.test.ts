@@ -56,4 +56,3 @@ describe("runObsidianDaily", () => {
     ).rejects.toThrow("Obsidian CLI is not available on PATH.");
   });
 });
-

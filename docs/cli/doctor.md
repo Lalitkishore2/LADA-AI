@@ -61,4 +61,3 @@ launchctl getenv LADA_GATEWAY_PASSWORD
 launchctl unsetenv LADA_GATEWAY_TOKEN
 launchctl unsetenv LADA_GATEWAY_PASSWORD
 ```
-

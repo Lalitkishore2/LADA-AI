@@ -101,4 +101,3 @@ describe("tlon monitor media", () => {
     expect(saveMediaBuffer).not.toHaveBeenCalled();
   });
 });
-

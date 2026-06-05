@@ -129,4 +129,3 @@ describe("resolveGatewayTokenForDriftCheck", () => {
     ).rejects.toThrow(/gateway\.auth\.token/i);
   });
 });
-

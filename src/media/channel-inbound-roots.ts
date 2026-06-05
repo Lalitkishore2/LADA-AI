@@ -32,4 +32,3 @@ export function resolveChannelRemoteInboundAttachmentRoots(params: {
     accountId: params.ctx.AccountId,
   });
 }
-

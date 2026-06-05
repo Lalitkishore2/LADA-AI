@@ -60,4 +60,3 @@ pnpm test:parallels:macos \
 - summary reports `discord=pass` for that lane
 - guest outbound nonce appears in channel history
 - host inbound nonce appears in `lada message read` output
-

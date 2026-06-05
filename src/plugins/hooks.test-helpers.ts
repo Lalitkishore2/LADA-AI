@@ -132,4 +132,3 @@ export function createHookRunnerWithRegistry(
     runner: createHookRunner(registry, options),
   };
 }
-

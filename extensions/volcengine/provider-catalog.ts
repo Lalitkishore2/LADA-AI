@@ -22,4 +22,3 @@ export function buildDoubaoCodingProvider(): ModelProviderConfig {
     models: DOUBAO_CODING_MODEL_CATALOG.map(buildDoubaoModelDefinition),
   };
 }
-

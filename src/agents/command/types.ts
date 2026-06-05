@@ -108,4 +108,3 @@ export type AgentCommandIngressOpts = Omit<
   /** Ingress callsites must always pass explicit model-override authorization state. */
   allowModelOverride: boolean;
 };
-

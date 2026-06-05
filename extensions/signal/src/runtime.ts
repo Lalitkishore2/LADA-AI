@@ -7,4 +7,3 @@ const {
   getRuntime: getSignalRuntime,
 } = createPluginRuntimeStore<PluginRuntime>("Signal runtime not initialized");
 export { clearSignalRuntime, getSignalRuntime, setSignalRuntime };
-

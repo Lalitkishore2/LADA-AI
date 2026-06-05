@@ -139,9 +139,7 @@ export function scanExecSafeBinCoverage(cfg: LADAConfig): ExecSafeBinCoverageHit
   return hits;
 }
 
-export function scanExecSafeBinTrustedDirHints(
-  cfg: LADAConfig,
-): ExecSafeBinTrustedDirHintHit[] {
+export function scanExecSafeBinTrustedDirHints(cfg: LADAConfig): ExecSafeBinTrustedDirHintHit[] {
   const hits: ExecSafeBinTrustedDirHintHit[] = [];
   for (const scope of collectExecSafeBinScopes(cfg)) {
     for (const bin of scope.safeBins) {
@@ -285,4 +283,3 @@ export function maybeRepairExecSafeBinProfiles(cfg: LADAConfig): {
   }
   return { config: next, changes, warnings };
 }
-

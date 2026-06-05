@@ -122,4 +122,3 @@ describe("createMinimaxFastModeWrapper", () => {
     expect(capturedId).toBe("MiniMax-M2.7-highspeed");
   });
 });
-

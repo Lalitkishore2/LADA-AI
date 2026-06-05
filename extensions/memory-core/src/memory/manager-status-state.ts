@@ -102,4 +102,3 @@ export function collectMemoryStatusAggregate(params: {
     sourceCounts: sources.map((source) => Object.assign({ source }, bySource.get(source)!)),
   };
 }
-

@@ -162,4 +162,3 @@ describe("setupWizardCommand", () => {
     expect(onboardCommand).toBe(setupWizardCommand);
   });
 });
-

@@ -32,4 +32,3 @@ describe("image-ops temp dir", () => {
     await expect(fs.access(createdTempDir)).rejects.toMatchObject({ code: "ENOENT" });
   });
 });
-

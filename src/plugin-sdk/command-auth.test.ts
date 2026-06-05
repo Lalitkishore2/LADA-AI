@@ -53,4 +53,3 @@ describe("plugin-sdk/command-auth", () => {
     }
   });
 });
-

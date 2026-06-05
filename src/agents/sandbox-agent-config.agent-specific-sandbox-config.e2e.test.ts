@@ -74,9 +74,7 @@ function expectDockerSetupCommand(command: string) {
   ).toBe(true);
 }
 
-function createDefaultsSandboxConfig(
-  scope: "agent" | "shared" | "session" = "agent",
-): LADAConfig {
+function createDefaultsSandboxConfig(scope: "agent" | "shared" | "session" = "agent"): LADAConfig {
   return {
     agents: {
       defaults: {
@@ -434,4 +432,3 @@ describe("Agent-specific sandbox config", () => {
     }
   });
 });
-

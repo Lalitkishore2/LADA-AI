@@ -214,4 +214,3 @@ describe("handleCommands reset hooks", () => {
     expect(params.ctx.AcpDispatchTailAfterReset).toBe(true);
   });
 });
-

@@ -127,4 +127,3 @@ Tips:
 - [Web Search overview](/tools/web) -- all providers and auto-detection
 - [Firecrawl](/tools/firecrawl) -- search + scraping with content extraction
 - [Exa Search](/tools/exa-search) -- neural search with content extraction
-

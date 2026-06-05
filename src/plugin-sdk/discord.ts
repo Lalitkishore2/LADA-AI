@@ -14,4 +14,3 @@ export const collectDiscordSecurityAuditFindings: FacadeModule["collectDiscordSe
     loadFacadeModule().collectDiscordSecurityAuditFindings(
       ...args,
     )) as FacadeModule["collectDiscordSecurityAuditFindings"];
-

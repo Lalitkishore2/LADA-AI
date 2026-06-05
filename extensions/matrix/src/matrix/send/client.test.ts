@@ -172,4 +172,3 @@ describe("matrix send client helpers", () => {
     expect(activeClient.stopAndPersist).not.toHaveBeenCalled();
   });
 });
-

@@ -52,4 +52,3 @@ export function canonicalizeRealtimeVoiceProviderId(
   }
   return getRealtimeVoiceProvider(normalized, cfg)?.id ?? normalized;
 }
-

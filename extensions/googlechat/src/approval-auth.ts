@@ -30,4 +30,3 @@ export const googleChatApprovalAuth = createResolvedApproverActionAuthAdapter({
   },
   normalizeSenderId: (value) => normalizeGoogleChatApproverId(value),
 });
-

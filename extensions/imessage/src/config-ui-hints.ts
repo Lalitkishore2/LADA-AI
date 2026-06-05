@@ -18,4 +18,3 @@ export const iMessageChannelConfigUiHints = {
     help: "Filesystem path to the iMessage bridge CLI binary used for send/receive operations. Set explicitly when the binary is not on PATH in service runtime environments.",
   },
 } satisfies Record<string, ChannelConfigUiHint>;
-

@@ -162,4 +162,3 @@ export const telegramChannelConfigUiHints = {
     help: "Allow ACP spawns with thread=true to auto-bind Telegram current conversations when supported.",
   },
 } satisfies Record<string, ChannelConfigUiHint>;
-

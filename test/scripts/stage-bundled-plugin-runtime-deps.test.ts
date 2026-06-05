@@ -377,4 +377,3 @@ describe("stageBundledPluginRuntimeDeps", () => {
     expect(installCount).toBe(2);
   });
 });
-

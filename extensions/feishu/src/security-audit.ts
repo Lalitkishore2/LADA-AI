@@ -58,4 +58,3 @@ export function collectFeishuSecurityAuditFindings(params: { cfg: LADAConfig }) 
     },
   ];
 }
-

@@ -204,4 +204,3 @@ export function isTelegramExecApprovalHandlerConfigured(params: {
     approverCount: getTelegramExecApprovalApprovers(params).length,
   });
 }
-

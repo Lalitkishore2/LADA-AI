@@ -15,9 +15,8 @@ const inspectTelegramAccountMock = vi.hoisted(() => vi.fn());
 const lookupTelegramChatIdMock = vi.hoisted(() => vi.fn());
 
 vi.mock("lada/plugin-sdk/runtime", async () => {
-  const actual = await vi.importActual<typeof import("lada/plugin-sdk/runtime")>(
-    "lada/plugin-sdk/runtime",
-  );
+  const actual =
+    await vi.importActual<typeof import("lada/plugin-sdk/runtime")>("lada/plugin-sdk/runtime");
   return {
     ...actual,
     resolveCommandSecretRefsViaGateway: resolveCommandSecretRefsViaGatewayMock,
@@ -276,4 +275,3 @@ describe("telegram doctor", () => {
     expect(warnings[1]).toContain("lada doctor --fix");
   });
 });
-

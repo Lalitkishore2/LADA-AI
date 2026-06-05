@@ -264,4 +264,3 @@ describe("openai video generation provider", () => {
     ).rejects.toThrow("OpenAI video generation supports at most one reference image or video.");
   });
 });
-

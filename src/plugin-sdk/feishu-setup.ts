@@ -17,4 +17,3 @@ export const feishuSetupAdapter: FacadeModule["feishuSetupAdapter"] = createLazy
 export const feishuSetupWizard: FacadeModule["feishuSetupWizard"] = createLazyFacadeObjectValue(
   () => loadFacadeModule()["feishuSetupWizard"] as object,
 ) as FacadeModule["feishuSetupWizard"];
-

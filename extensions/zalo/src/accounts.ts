@@ -58,4 +58,3 @@ export function listEnabledZaloAccounts(cfg: LADAConfig): ResolvedZaloAccount[] 
     .map((accountId) => resolveZaloAccount({ cfg, accountId }))
     .filter((account) => account.enabled);
 }
-

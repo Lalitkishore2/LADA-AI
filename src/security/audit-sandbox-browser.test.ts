@@ -142,4 +142,3 @@ describe("security audit sandbox browser findings", () => {
     ).toBe(false);
   });
 });
-

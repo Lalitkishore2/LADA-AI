@@ -207,4 +207,3 @@ export function resolveOpenShellPluginConfig(value: unknown): ResolvedOpenShellP
         : DEFAULT_TIMEOUT_MS,
   };
 }
-

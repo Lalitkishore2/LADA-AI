@@ -187,4 +187,3 @@ export function isBundledChannelEnabledByChannelConfig(
   }
   return (entry as Record<string, unknown>).enabled === true;
 }
-

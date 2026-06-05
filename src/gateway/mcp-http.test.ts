@@ -148,12 +148,9 @@ describe("createMcpLoopbackServerConfig", () => {
       mcpServers?: Record<string, { url?: string; headers?: Record<string, string> }>;
     };
     expect(config.mcpServers?.lada?.url).toBe("http://127.0.0.1:23119/mcp");
-    expect(config.mcpServers?.lada?.headers?.Authorization).toBe(
-      "Bearer ${LADA_MCP_TOKEN}",
-    );
+    expect(config.mcpServers?.lada?.headers?.Authorization).toBe("Bearer ${LADA_MCP_TOKEN}");
     expect(config.mcpServers?.lada?.headers?.["x-lada-message-channel"]).toBe(
       "${LADA_MCP_MESSAGE_CHANNEL}",
     );
   });
 });
-

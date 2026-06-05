@@ -4,11 +4,7 @@ import {
   normalizeOptionalLowercaseString,
   normalizeOptionalString,
 } from "lada/plugin-sdk/text-runtime";
-import {
-  definePluginEntry,
-  type LADAPluginApi,
-  type LADAPluginService,
-} from "./runtime-api.js";
+import { definePluginEntry, type LADAPluginApi, type LADAPluginService } from "./runtime-api.js";
 
 type ArmGroup = "camera" | "screen" | "writes" | "all";
 
@@ -450,4 +446,3 @@ export default definePluginEntry({
     });
   },
 });
-

@@ -24,4 +24,3 @@ export function resolveMatrixAckReactionConfig(params: {
     "group-mentions") as MatrixAckReactionScope;
   return { ackReaction, ackReactionScope };
 }
-

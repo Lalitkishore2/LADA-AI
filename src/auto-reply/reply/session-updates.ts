@@ -364,4 +364,3 @@ function rewriteSessionFileForNewSessionId(params: {
   }
   return undefined;
 }
-

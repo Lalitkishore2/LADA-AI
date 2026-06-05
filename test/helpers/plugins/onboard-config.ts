@@ -1,5 +1,5 @@
-import type { LADAConfig } from "../../../src/config/types.openclaw.js";
 import type { ModelApi } from "../../../src/config/types.models.js";
+import type { LADAConfig } from "../../../src/config/types.openclaw.js";
 
 export const EXPECTED_FALLBACKS = ["anthropic/lada-opus-4-5"] as const;
 
@@ -44,4 +44,3 @@ export function createConfigWithFallbacks(): LADAConfig {
     },
   };
 }
-

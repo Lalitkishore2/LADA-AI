@@ -89,4 +89,3 @@ export type MusicGenerationProvider = {
   isConfigured?: (ctx: MusicGenerationProviderConfiguredContext) => boolean;
   generateMusic: (req: MusicGenerationRequest) => Promise<MusicGenerationResult>;
 };
-

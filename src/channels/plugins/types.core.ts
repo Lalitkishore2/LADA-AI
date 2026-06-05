@@ -503,10 +503,7 @@ export type ChannelMessagingAdapter = {
     cfg: LADAConfig;
     accountId?: string | null;
   }) => ReplyPayload | null;
-  enableInteractiveReplies?: (params: {
-    cfg: LADAConfig;
-    accountId?: string | null;
-  }) => boolean;
+  enableInteractiveReplies?: (params: { cfg: LADAConfig; accountId?: string | null }) => boolean;
   hasStructuredReplyPayload?: (params: { payload: ReplyPayload }) => boolean;
   targetResolver?: {
     looksLikeId?: (raw: string, normalized?: string) => boolean;
@@ -691,4 +688,3 @@ export type BaseTokenResolution = {
   token: string;
   source: string;
 };
-

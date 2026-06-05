@@ -109,4 +109,3 @@ export function createVideoGenerateDuplicateGuardResult(
     buildStatusDetails: buildVideoGenerationTaskStatusDetails,
   });
 }
-

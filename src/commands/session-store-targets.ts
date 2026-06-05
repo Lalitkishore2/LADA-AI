@@ -21,4 +21,3 @@ export function resolveSessionStoreTargetsOrExit(params: {
     return null;
   }
 }
-

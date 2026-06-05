@@ -63,4 +63,3 @@ export function shouldBypassAcpDispatchForCommand(
 
   return allowTextCommands;
 }
-

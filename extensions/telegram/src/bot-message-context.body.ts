@@ -344,4 +344,3 @@ export async function resolveTelegramInboundBody(params: {
     locationData: locationData ?? undefined,
   };
 }
-

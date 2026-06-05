@@ -2516,4 +2516,3 @@ describe("dispatchTelegramMessage draft streaming", () => {
     expect(bot.api.editForumTopic).not.toHaveBeenCalled();
   });
 });
-

@@ -27,10 +27,7 @@ function normalizeMatrixExecApproverId(value: string | number): string | undefin
   return normalized === "*" ? undefined : normalized;
 }
 
-function resolveMatrixExecApprovalConfig(params: {
-  cfg: LADAConfig;
-  accountId?: string | null;
-}) {
+function resolveMatrixExecApprovalConfig(params: { cfg: LADAConfig; accountId?: string | null }) {
   const account = resolveMatrixAccount(params);
   const config = account.config.execApprovals;
   if (!config) {
@@ -185,4 +182,3 @@ export function shouldSuppressLocalMatrixExecApprovalPrompt(params: {
     request,
   });
 }
-

@@ -125,4 +125,3 @@ describe("resolveSessionKeyForRequest", () => {
     expect(hoisted.loadSessionStoreMock).toHaveBeenCalledTimes(1);
   });
 });
-

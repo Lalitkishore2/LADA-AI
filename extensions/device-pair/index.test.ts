@@ -1,10 +1,7 @@
 import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
-import type {
-  LADAPluginCommandDefinition,
-  PluginCommandContext,
-} from "lada/plugin-sdk/core";
+import type { LADAPluginCommandDefinition, PluginCommandContext } from "lada/plugin-sdk/core";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { createTestPluginApi } from "../../test/helpers/plugins/plugin-api.js";
 import type { LADAPluginApi } from "./api.js";
@@ -779,4 +776,3 @@ describe("device-pair /pair approve", () => {
     expect(result).toEqual({ text: "✅ Paired Victim Phone (ios)." });
   });
 });
-

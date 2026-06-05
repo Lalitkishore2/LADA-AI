@@ -546,9 +546,7 @@ describe("feishu_doc image fetch hardening", () => {
     });
 
     loadWebMediaMock.mockRejectedValueOnce(
-      new Error(
-        "Local media path is not under an allowed directory: /home/admin/.lada/lada.json",
-      ),
+      new Error("Local media path is not under an allowed directory: /home/admin/.lada/lada.json"),
     );
 
     const feishuDocTool = resolveFeishuDocTool();
@@ -563,4 +561,3 @@ describe("feishu_doc image fetch hardening", () => {
     expect(driveUploadAllMock).not.toHaveBeenCalled();
   });
 });
-

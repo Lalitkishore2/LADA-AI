@@ -518,8 +518,7 @@ describe("secrets runtime target coverage", () => {
   it("handles every lada.json registry target when configured as active", async () => {
     const entries = COVERAGE_REGISTRY_ENTRIES.filter(
       (entry) =>
-        entry.configFile === "lada.json" &&
-        !PLUGIN_OWNED_LADA_COVERAGE_EXCLUSIONS.has(entry.id),
+        entry.configFile === "lada.json" && !PLUGIN_OWNED_LADA_COVERAGE_EXCLUSIONS.has(entry.id),
     );
     for (const batch of buildCoverageBatches(entries)) {
       logCoverageBatch("lada.json", batch);
@@ -584,4 +583,3 @@ describe("secrets runtime target coverage", () => {
     }
   });
 });
-

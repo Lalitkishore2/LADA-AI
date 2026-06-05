@@ -128,4 +128,3 @@ describe("local-heavy-check-runtime", () => {
     expect(fs.existsSync(lockDir)).toBe(false);
   });
 });
-

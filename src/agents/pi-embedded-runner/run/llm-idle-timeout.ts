@@ -117,4 +117,3 @@ export function streamWithIdleTimeout(
     return wrapStream(maybeStream);
   };
 }
-

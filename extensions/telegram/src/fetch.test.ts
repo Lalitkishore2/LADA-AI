@@ -795,4 +795,3 @@ describe("resolveTelegramFetch", () => {
     expect(setDefaultAutoSelectFamily).not.toHaveBeenCalled();
   });
 });
-

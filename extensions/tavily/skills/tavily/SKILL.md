@@ -92,4 +92,3 @@ Follow this escalation pattern — start simple, escalate only when needed:
 3. **`tavily_extract`** — Have specific URLs, need their full content or targeted chunks.
 
 Combine search + extract when you need to find pages first, then get their full content.
-

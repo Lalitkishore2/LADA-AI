@@ -108,4 +108,3 @@ Sharp is good. Annoying is not.
 - [Agent workspace](/concepts/agent-workspace)
 - [System prompt](/concepts/system-prompt)
 - [SOUL.md template](/reference/templates/SOUL)
-

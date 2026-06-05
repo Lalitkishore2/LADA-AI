@@ -29,4 +29,3 @@ export const bluebubblesSetupPlugin: ChannelPlugin<ResolvedBlueBubblesAccount> =
   },
   setup: blueBubblesSetupAdapter,
 };
-

@@ -212,9 +212,7 @@ export function collectPublishablePluginPackageErrors(
   const extensions = packageJson.lada?.extensions ?? [];
 
   if (!packageName.startsWith("@lada/")) {
-    errors.push(
-      `package name must start with "@lada/"; found "${packageName || "<missing>"}".`,
-    );
+    errors.push(`package name must start with "@lada/"; found "${packageName || "<missing>"}".`);
   }
   if (packageJson.private === true) {
     errors.push("package.json private must not be true.");
@@ -472,4 +470,3 @@ export function collectPluginReleasePlan(params?: {
     skippedPublished: all.filter((plugin) => plugin.alreadyPublished),
   };
 }
-

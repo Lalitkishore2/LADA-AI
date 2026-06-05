@@ -133,4 +133,3 @@ describe("extra-params: provider tool_stream support", () => {
     expect(payload).not.toHaveProperty("tool_stream");
   });
 });
-

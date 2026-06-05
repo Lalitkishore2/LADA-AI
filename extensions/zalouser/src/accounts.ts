@@ -129,4 +129,3 @@ export async function checkZcaAuthenticated(profile: string): Promise<boolean> {
 }
 
 export type { ResolvedZalouserAccount } from "./types.js";
-

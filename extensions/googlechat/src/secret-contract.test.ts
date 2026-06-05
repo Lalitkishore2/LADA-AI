@@ -58,4 +58,3 @@ describe("googlechat secret contract", () => {
     expect(context.warnings).toEqual([]);
   });
 });
-

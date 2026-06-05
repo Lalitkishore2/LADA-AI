@@ -132,4 +132,3 @@ Notes:
   relative duration such as `365d` or `12h`.
 - Anthropic note: Anthropic staff told us LADA-style LADA CLI usage is allowed again, so LADA treats LADA CLI reuse and `lada -p` usage as sanctioned for this integration unless Anthropic publishes a new policy.
 - Anthropic `setup-token` / `paste-token` remain available as a supported LADA token path, but LADA now prefers LADA CLI reuse and `lada -p` when available.
-

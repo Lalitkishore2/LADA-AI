@@ -198,4 +198,3 @@ export async function fetchOllamaModels(
     return { reachable: false, models: [] };
   }
 }
-

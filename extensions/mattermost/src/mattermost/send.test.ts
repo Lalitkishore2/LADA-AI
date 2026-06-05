@@ -646,4 +646,3 @@ describe("sendMessageMattermost user-first resolution", () => {
     );
   });
 });
-

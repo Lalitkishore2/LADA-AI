@@ -8,4 +8,3 @@ export function buildTogetherProvider(): ModelProviderConfig {
     models: TOGETHER_MODEL_CATALOG.map(buildTogetherModelDefinition),
   };
 }
-

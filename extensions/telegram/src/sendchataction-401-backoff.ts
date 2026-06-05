@@ -1,9 +1,5 @@
 import type { Bot } from "grammy";
-import {
-  computeBackoff,
-  sleepWithAbort,
-  type BackoffPolicy,
-} from "lada/plugin-sdk/runtime-env";
+import { computeBackoff, sleepWithAbort, type BackoffPolicy } from "lada/plugin-sdk/runtime-env";
 
 export type TelegramSendChatActionLogger = (message: string) => void;
 
@@ -138,4 +134,3 @@ export function createTelegramSendChatActionHandler({
     reset,
   };
 }
-

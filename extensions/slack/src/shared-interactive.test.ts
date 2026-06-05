@@ -108,4 +108,3 @@ describe("buildSlackInteractiveBlocks", () => {
     expect(buttonBlock.elements?.[3]).not.toHaveProperty("style");
   });
 });
-

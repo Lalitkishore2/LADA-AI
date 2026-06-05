@@ -309,4 +309,3 @@ describe("resolveMatrixInboundRoute thread-isolated sessions", () => {
     expect(route.sessionKey).not.toContain(":thread:");
   });
 });
-

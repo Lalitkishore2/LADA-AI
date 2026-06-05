@@ -164,4 +164,3 @@ export async function resolveCliAuthEpoch(params: {
   }
   return hashCliAuthEpochPart(parts.join("\n"));
 }
-

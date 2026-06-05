@@ -44,13 +44,10 @@ const PLUGIN_INTERACTIVE_STATE_KEY = Symbol.for("lada.pluginInteractiveState");
 const getState = () =>
   resolveGlobalSingleton<InteractiveState>(PLUGIN_INTERACTIVE_STATE_KEY, () => ({
     interactiveHandlers: new Map<string, RegisteredInteractiveHandler>(),
-    callbackDedupe: resolveGlobalDedupeCache(
-      Symbol.for("lada.pluginInteractiveCallbackDedupe"),
-      {
-        ttlMs: 5 * 60_000,
-        maxSize: 4096,
-      },
-    ),
+    callbackDedupe: resolveGlobalDedupeCache(Symbol.for("lada.pluginInteractiveCallbackDedupe"), {
+      ttlMs: 5 * 60_000,
+      maxSize: 4096,
+    }),
   }));
 
 const getInteractiveHandlers = () => getState().interactiveHandlers;
@@ -147,4 +144,3 @@ export async function dispatchPluginInteractiveHandler<
     duplicate: false,
   };
 }
-

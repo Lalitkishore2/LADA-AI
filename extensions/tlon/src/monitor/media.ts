@@ -2,11 +2,7 @@ import { randomUUID } from "node:crypto";
 import { mkdir, writeFile } from "node:fs/promises";
 import * as path from "node:path";
 import { formatErrorMessage } from "lada/plugin-sdk/error-runtime";
-import {
-  fetchRemoteMedia,
-  MAX_IMAGE_BYTES,
-  saveMediaBuffer,
-} from "lada/plugin-sdk/media-runtime";
+import { fetchRemoteMedia, MAX_IMAGE_BYTES, saveMediaBuffer } from "lada/plugin-sdk/media-runtime";
 import { normalizeLowercaseStringOrEmpty } from "lada/plugin-sdk/text-runtime";
 import { getDefaultSsrFPolicy } from "../urbit/context.js";
 
@@ -170,4 +166,3 @@ export async function downloadMessageImages(
 
   return attachments;
 }
-

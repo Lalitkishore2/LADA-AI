@@ -38,4 +38,3 @@ export function groupSkills(skills: SkillStatusEntry[]): SkillGroup[] {
   }
   return ordered;
 }
-

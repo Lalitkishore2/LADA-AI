@@ -95,4 +95,3 @@ describe("executable path helpers", () => {
     ).toBeUndefined();
   });
 });
-

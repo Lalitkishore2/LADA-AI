@@ -239,11 +239,7 @@ function computeBaseConfigSchemaStablePayload(): BaseConfigSchemaStablePayload {
     applyFieldDocumentation(schemaRoot, buildFieldDocumentation());
   }
   const baseHints = mapSensitivePaths(LADASchema, "", buildBaseHints());
-  const sensitiveUrlPaths = collectMatchingSchemaPaths(
-    LADASchema,
-    "",
-    isSensitiveUrlConfigPath,
-  );
+  const sensitiveUrlPaths = collectMatchingSchemaPaths(LADASchema, "", isSensitiveUrlConfigPath);
   const stablePayload = {
     schema: stripLegacyCompatSchemaPaths(stripChannelSchema(schema)),
     uiHints: stripLegacyCompatHints(
@@ -270,4 +266,3 @@ export function computeBaseConfigSchemaResponse(params?: {
     generatedAt: params?.generatedAt ?? new Date().toISOString(),
   };
 }
-

@@ -375,4 +375,3 @@ Browse [https://clawhub.ai](https://clawhub.ai).
 - [Skills Config](/tools/skills-config) — skill configuration reference
 - [Slash Commands](/tools/slash-commands) — all available slash commands
 - [Plugins](/tools/plugin) — plugin system overview
-

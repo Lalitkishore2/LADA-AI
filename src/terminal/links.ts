@@ -19,4 +19,3 @@ export function formatDocsLink(
     force: opts?.force,
   });
 }
-

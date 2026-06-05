@@ -1,5 +1,1 @@
-export {
-  buildChannelConfigSchema,
-  SlackConfigSchema,
-} from "lada/plugin-sdk/channel-config-schema";
-
+export { buildChannelConfigSchema, SlackConfigSchema } from "lada/plugin-sdk/channel-config-schema";

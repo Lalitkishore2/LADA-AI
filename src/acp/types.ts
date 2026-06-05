@@ -50,4 +50,3 @@ export const ACP_AGENT_INFO = {
   title: "LADA ACP Gateway",
   version: VERSION,
 };
-

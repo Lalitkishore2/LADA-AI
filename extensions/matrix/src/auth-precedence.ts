@@ -59,4 +59,3 @@ export function resolveMatrixAccountStringValues(params: {
 
   return resolved;
 }
-

@@ -8,10 +8,7 @@
  */
 
 import type { IncomingMessage, ServerResponse } from "node:http";
-import {
-  normalizeOptionalLowercaseString,
-  readStringValue,
-} from "lada/plugin-sdk/text-runtime";
+import { normalizeOptionalLowercaseString, readStringValue } from "lada/plugin-sdk/text-runtime";
 import { z } from "lada/plugin-sdk/zod";
 import {
   createFixedWindowRateLimiter,
@@ -583,4 +580,3 @@ async function handleImportProfile(
   });
   return true;
 }
-

@@ -147,4 +147,3 @@ describe("Matrix IndexedDB persistence", () => {
     await drainFileLockStateForTest();
   });
 });
-

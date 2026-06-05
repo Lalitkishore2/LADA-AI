@@ -123,4 +123,3 @@ describe("security audit exec surface findings", () => {
     );
   });
 });
-

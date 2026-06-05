@@ -36,4 +36,3 @@ describe("legacy provider-shaped config snapshots", () => {
     expect(res.ok).toBe(false);
   });
 });
-

@@ -25,4 +25,3 @@ describe("terminal ansi helpers", () => {
     expect(visibleWidth("👨‍👩‍👧‍👦")).toBe(2);
   });
 });
-

@@ -84,4 +84,3 @@ describe("fs pinned write helper", () => {
     await expect(fs.readFile(path.join(root, "stream.txt"), "utf8")).resolves.toBe("streamed");
   });
 });
-

@@ -58,4 +58,3 @@ export function stripModelSpecialTokens(text: string): string {
   out += text.slice(cursor);
   return out;
 }
-

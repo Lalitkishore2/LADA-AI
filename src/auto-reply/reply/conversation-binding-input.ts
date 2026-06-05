@@ -114,4 +114,3 @@ export function resolveConversationBindingThreadIdFromMessage(
 ): string | undefined {
   return resolveBindingThreadId(ctx.MessageThreadId);
 }
-

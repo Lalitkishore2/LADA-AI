@@ -152,4 +152,3 @@ describe("irc inbound behavior", () => {
     );
   });
 });
-

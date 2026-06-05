@@ -16,8 +16,7 @@ type GithubCopilotLoginCommand =
   (typeof import("lada/plugin-sdk/provider-auth-login"))["githubCopilotLoginCommand"];
 type CreateVpsAwareHandlers =
   (typeof import("../../../src/plugins/provider-oauth-flow.js"))["createVpsAwareOAuthHandlers"];
-type EnsureAuthProfileStore =
-  typeof import("lada/plugin-sdk/provider-auth").ensureAuthProfileStore;
+type EnsureAuthProfileStore = typeof import("lada/plugin-sdk/provider-auth").ensureAuthProfileStore;
 type ListProfilesForProvider =
   typeof import("lada/plugin-sdk/provider-auth").listProfilesForProvider;
 
@@ -397,4 +396,3 @@ export function describeGithubCopilotProviderAuthContract() {
     });
   });
 }
-

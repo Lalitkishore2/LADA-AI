@@ -486,4 +486,3 @@ export function resolveFoundryTargetProfileId(config: FoundryConfigShape): strin
     (configuredProfileEntries.length === 1 ? configuredProfileEntries[0]?.[0] : undefined)
   );
 }
-

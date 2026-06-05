@@ -869,4 +869,3 @@ export async function resetTelegramThreadBindingsForTests() {
 export const __testing = {
   resetTelegramThreadBindingsForTests,
 };
-

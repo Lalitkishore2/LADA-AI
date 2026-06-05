@@ -72,4 +72,3 @@ describe("secrets runtime oauth auth-profile SecretRef policy", () => {
     });
   });
 });
-

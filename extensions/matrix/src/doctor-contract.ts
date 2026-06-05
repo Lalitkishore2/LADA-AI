@@ -208,4 +208,3 @@ export function normalizeCompatibilityConfig({
     changes,
   };
 }
-

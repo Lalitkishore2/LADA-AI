@@ -121,4 +121,3 @@ describe("doctor browser readiness", () => {
     expect(String(noteFn.mock.calls[0]?.[0])).toContain("brave://inspect/#remote-debugging");
   });
 });
-

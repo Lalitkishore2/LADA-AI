@@ -169,4 +169,3 @@ export function setTestConfigRoot(root: string): void {
   testConfigRoot.value = root;
   process.env.LADA_CONFIG_PATH = path.join(root, "lada.json");
 }
-

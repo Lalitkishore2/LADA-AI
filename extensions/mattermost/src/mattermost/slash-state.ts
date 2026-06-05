@@ -309,4 +309,3 @@ export function registerSlashCommandRoute(api: LADAPluginApi) {
     api.logger.info?.(`mattermost: registered slash command callback at ${callbackPath}`);
   }
 }
-

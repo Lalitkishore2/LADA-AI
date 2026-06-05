@@ -192,4 +192,3 @@ describe("plugin-sdk facade loader", () => {
     ).toThrow("plugin load failure");
   });
 });
-

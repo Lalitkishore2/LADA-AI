@@ -55,4 +55,3 @@ export function buildGroupWelcomeText(botName?: string): string {
   const name = botName || "LADA";
   return `Hi! I'm ${name}. Mention me with @${name} to get started.`;
 }
-

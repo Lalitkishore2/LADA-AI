@@ -112,4 +112,3 @@ describe("security audit gateway config findings", () => {
     ]);
   });
 });
-

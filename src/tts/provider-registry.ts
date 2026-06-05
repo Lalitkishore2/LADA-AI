@@ -52,4 +52,3 @@ export function canonicalizeSpeechProviderId(
   }
   return getSpeechProvider(normalized, cfg)?.id ?? normalized;
 }
-

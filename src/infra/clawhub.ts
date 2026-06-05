@@ -200,9 +200,7 @@ export class ClawHubRequestError extends Error {
 
 function normalizeBaseUrl(baseUrl?: string): string {
   const envValue =
-    process.env.LADA_CLAWHUB_URL?.trim() ||
-    process.env.CLAWHUB_URL?.trim() ||
-    DEFAULT_CLAWHUB_URL;
+    process.env.LADA_CLAWHUB_URL?.trim() || process.env.CLAWHUB_URL?.trim() || DEFAULT_CLAWHUB_URL;
   const value = (baseUrl?.trim() || envValue).replace(/\/+$/, "");
   return value || DEFAULT_CLAWHUB_URL;
 }
@@ -668,4 +666,3 @@ export function satisfiesGatewayMinimum(
   }
   return isAtLeast(current, minimum);
 }
-

@@ -87,4 +87,3 @@ export function getAgentScopedMediaLocalRootsForSources({
 }): readonly string[] {
   return getAgentScopedMediaLocalRoots(cfg, agentId);
 }
-

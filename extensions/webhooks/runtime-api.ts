@@ -14,4 +14,3 @@ export {
   resolveConfiguredSecretInputString,
   type LADAConfig,
 } from "lada/plugin-sdk/config-runtime";
-

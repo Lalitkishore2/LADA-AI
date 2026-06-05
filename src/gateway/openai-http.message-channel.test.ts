@@ -57,4 +57,3 @@ describe("OpenAI HTTP message channel", () => {
     expect(firstCall?.messageChannel).toBe("webchat");
   });
 });
-

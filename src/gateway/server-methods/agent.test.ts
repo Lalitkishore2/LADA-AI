@@ -1148,4 +1148,3 @@ describe("gateway agent handler", () => {
     );
   });
 });
-

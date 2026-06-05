@@ -110,4 +110,3 @@ export function resolveDiscordGroupToolPolicy(
   }
   return resolveSenderToolsEntry(context.guildEntry, params);
 }
-

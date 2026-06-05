@@ -66,4 +66,3 @@ describe("buildPairingReply", () => {
     expectProfileAwarePairingReply(testCase);
   });
 });
-

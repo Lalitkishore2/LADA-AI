@@ -13,10 +13,7 @@ export function buildNpmResolutionInstallFields(
   return buildNpmResolutionFields(resolution);
 }
 
-export function recordPluginInstall(
-  cfg: LADAConfig,
-  update: PluginInstallUpdate,
-): LADAConfig {
+export function recordPluginInstall(cfg: LADAConfig, update: PluginInstallUpdate): LADAConfig {
   const { pluginId, ...record } = update;
   const installs = {
     ...cfg.plugins?.installs,
@@ -38,4 +35,3 @@ export function recordPluginInstall(
     },
   };
 }
-

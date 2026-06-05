@@ -659,7 +659,7 @@ The "When to use" column is the quick decision guide.
 | --- | --------------------------------- | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1   | `catalog`                         | Publish provider config into `models.providers` during `models.json` generation                                | Provider owns a catalog or base URL defaults                                                                                                |
 | 2   | `applyConfigDefaults`             | Apply provider-owned global config defaults during config materialization                                      | Defaults depend on auth mode, env, or provider model-family semantics                                                                       |
-| --  | _(built-in model lookup)_         | LADA tries the normal registry/catalog path first                                                          | _(not a plugin hook)_                                                                                                                       |
+| --  | _(built-in model lookup)_         | LADA tries the normal registry/catalog path first                                                              | _(not a plugin hook)_                                                                                                                       |
 | 3   | `normalizeModelId`                | Normalize legacy or preview model-id aliases before lookup                                                     | Provider owns alias cleanup before canonical model resolution                                                                               |
 | 4   | `normalizeTransport`              | Normalize provider-family `api` / `baseUrl` before generic model assembly                                      | Provider owns transport cleanup for custom provider ids in the same transport family                                                        |
 | 5   | `normalizeConfig`                 | Normalize `models.providers.<id>` before runtime/provider resolution                                           | Provider needs config cleanup that should live with the plugin; bundled Google-family helpers also backstop supported Google config entries |
@@ -1523,10 +1523,7 @@ If your engine does **not** own the compaction algorithm, keep `compact()`
 implemented and delegate it explicitly:
 
 ```ts
-import {
-  buildMemorySystemPromptAddition,
-  delegateCompactionToRuntime,
-} from "lada/plugin-sdk/core";
+import { buildMemorySystemPromptAddition, delegateCompactionToRuntime } from "lada/plugin-sdk/core";
 
 export default function (api) {
   api.registerContextEngine("my-memory-engine", () => ({
@@ -1638,4 +1635,3 @@ That keeps the rule simple:
 - vendor plugins own vendor implementations
 - feature/channel plugins consume runtime helpers
 - contract tests keep ownership explicit
-

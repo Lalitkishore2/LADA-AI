@@ -1,0 +1,24 @@
+{
+  "id": "kokoro",
+  "contracts": {
+    "speechProviders": ["kokoro"]
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "default": true
+      },
+      "voice": {
+        "type": "string",
+        "default": "af_bella"
+      },
+      "speed": {
+        "type": "number",
+        "default": 1.0
+      }
+    }
+  }
+}

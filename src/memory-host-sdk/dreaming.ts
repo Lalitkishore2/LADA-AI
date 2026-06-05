@@ -622,4 +622,3 @@ export function resolveMemoryDreamingWorkspaces(cfg: LADAConfig): MemoryDreaming
   }
   return [...byWorkspace.values()];
 }
-

@@ -103,4 +103,3 @@ export function resetGlobalHookRunner(): void {
   state.hookRunner = null;
   state.registry = null;
 }
-

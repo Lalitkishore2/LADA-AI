@@ -29,4 +29,3 @@ export async function loadUsageWithAuth<T extends ProviderUsageLoader>(
     config: {} as LADAConfig,
   });
 }
-

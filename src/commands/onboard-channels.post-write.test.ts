@@ -225,4 +225,3 @@ describe("setupChannels post-write hooks", () => {
     expect(runtime.exit).not.toHaveBeenCalled();
   });
 });
-

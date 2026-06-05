@@ -105,4 +105,3 @@ export function registerVirtualTestPlugin(params: {
     register: params.register,
   });
 }
-

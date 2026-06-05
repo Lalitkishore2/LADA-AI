@@ -116,4 +116,3 @@ export function createAllowlistSetupWizardProxy<TGroupResolved>(params: {
     },
   });
 }
-

@@ -45,4 +45,3 @@ export function resolveSkillsInstallPreferences(config?: LADAConfig): SkillsInst
       : "npm";
   return { preferBrew, nodeManager };
 }
-

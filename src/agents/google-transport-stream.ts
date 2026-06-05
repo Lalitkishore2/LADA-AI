@@ -743,4 +743,3 @@ export function createGoogleGenerativeAiTransportStreamFn(): StreamFn {
     return eventStream as unknown as ReturnType<StreamFn>;
   };
 }
-

@@ -282,4 +282,3 @@ export function buildOpenAISpeechProvider(): SpeechProviderPlugin {
     },
   };
 }
-

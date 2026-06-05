@@ -127,10 +127,7 @@ function readFirecrawlPluginApiKey(config: LADAConfig): string | undefined {
   return pluginConfig?.webSearch?.apiKey;
 }
 
-async function runBlankPerplexityKeyEntry(
-  apiKey: string,
-  enabled?: boolean,
-): Promise<LADAConfig> {
+async function runBlankPerplexityKeyEntry(apiKey: string, enabled?: boolean): Promise<LADAConfig> {
   const cfg = createPerplexityConfig(apiKey, enabled);
   const { prompter } = createPrompter({
     selectValue: "perplexity",
@@ -630,4 +627,3 @@ describe("setupSearch", () => {
     );
   });
 });
-

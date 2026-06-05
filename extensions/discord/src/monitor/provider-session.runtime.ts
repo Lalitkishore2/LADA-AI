@@ -10,4 +10,3 @@ export {
   createThreadBindingManager,
   reconcileAcpThreadBindingsOnStartup,
 } from "./thread-bindings.js";
-

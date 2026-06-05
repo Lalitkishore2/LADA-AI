@@ -76,4 +76,3 @@ export function resolveFollowupDeliveryPayloads(params: {
   });
   return suppressMessagingToolReplies ? [] : mediaFilteredPayloads;
 }
-

@@ -380,4 +380,3 @@ function normalizeArtifactContext(value: unknown): DiffArtifactContext | undefin
 
   return Object.values(context).some((entry) => entry !== undefined) ? context : undefined;
 }
-

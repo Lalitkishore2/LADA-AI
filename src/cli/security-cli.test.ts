@@ -215,4 +215,3 @@ describe("security CLI", () => {
     );
   });
 });
-

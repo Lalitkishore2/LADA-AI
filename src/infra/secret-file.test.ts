@@ -187,4 +187,3 @@ describe("readSecretFileSync", () => {
     expect(tryReadSecretFileSync(file, label, options)).toBe((expected as () => undefined)());
   });
 });
-

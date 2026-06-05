@@ -141,4 +141,3 @@ export function ensureLADACliOnPath(opts: EnsureLADAPathOpts = {}) {
     process.env.PATH = merged;
   }
 }
-

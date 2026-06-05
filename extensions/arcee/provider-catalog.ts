@@ -47,4 +47,3 @@ export function buildArceeOpenRouterProvider(): ModelProviderConfig {
     models: buildArceeOpenRouterCatalogModels(),
   };
 }
-

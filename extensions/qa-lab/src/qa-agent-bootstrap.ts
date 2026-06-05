@@ -47,4 +47,3 @@ export function buildQaScenarioPlanMarkdown(): string {
   }
   return lines.join("\n");
 }
-

@@ -203,4 +203,3 @@ describe("subagent registry persistence resume", () => {
     expect(restored?.requesterOrigin?.accountId).toBe("acct-main");
   });
 });
-

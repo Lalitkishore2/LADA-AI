@@ -732,4 +732,3 @@ export function registerFeishuBitableTools(api: LADAPluginApi) {
 
   api.logger.info?.("feishu_bitable: Registered bitable tools");
 }
-

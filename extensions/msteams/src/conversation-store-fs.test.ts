@@ -72,4 +72,3 @@ describe("msteams conversation store (fs-only)", () => {
     ]);
   });
 });
-

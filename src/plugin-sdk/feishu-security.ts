@@ -14,4 +14,3 @@ export const collectFeishuSecurityAuditFindings: SecuritySurface["collectFeishuS
     loadSecuritySurface().collectFeishuSecurityAuditFindings(
       ...args,
     )) as SecuritySurface["collectFeishuSecurityAuditFindings"];
-

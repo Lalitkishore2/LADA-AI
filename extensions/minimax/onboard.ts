@@ -102,4 +102,3 @@ export function applyMinimaxApiConfigCn(
     baseUrl: MINIMAX_CN_API_BASE_URL,
   });
 }
-

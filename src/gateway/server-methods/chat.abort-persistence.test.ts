@@ -144,9 +144,7 @@ describe("chat abort transcript persistence", () => {
   });
 
   it("persists session-scoped abort partials with rpc metadata", async () => {
-    const { transcriptPath, sessionId } = await createTranscriptFixture(
-      "lada-chat-abort-session-",
-    );
+    const { transcriptPath, sessionId } = await createTranscriptFixture("lada-chat-abort-session-");
     const respond = vi.fn();
     const context = createChatAbortContext({
       chatAbortControllers: new Map([
@@ -270,4 +268,3 @@ describe("chat abort transcript persistence", () => {
     expect(persisted).toBeUndefined();
   });
 });
-

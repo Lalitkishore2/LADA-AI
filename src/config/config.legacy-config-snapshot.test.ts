@@ -61,4 +61,3 @@ describe("config strict validation", () => {
     });
   });
 });
-

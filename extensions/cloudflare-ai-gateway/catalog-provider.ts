@@ -1,7 +1,4 @@
-import {
-  coerceSecretRef,
-  resolveNonEnvSecretRefApiKeyMarker,
-} from "lada/plugin-sdk/provider-auth";
+import { coerceSecretRef, resolveNonEnvSecretRefApiKeyMarker } from "lada/plugin-sdk/provider-auth";
 import { normalizeOptionalString } from "lada/plugin-sdk/text-runtime";
 import {
   buildCloudflareAiGatewayModelDefinition,
@@ -73,4 +70,3 @@ export function buildCloudflareAiGatewayCatalogProvider(params: {
     models: [buildCloudflareAiGatewayModelDefinition()],
   };
 }
-

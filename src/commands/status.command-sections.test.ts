@@ -209,4 +209,3 @@ describe("status.command-sections", () => {
     ]);
   });
 });
-

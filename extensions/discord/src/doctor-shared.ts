@@ -44,4 +44,3 @@ export const DISCORD_LEGACY_CONFIG_RULES: ChannelDoctorLegacyConfigRule[] = [
     match: hasLegacyDiscordAccountStreamingAliases,
   },
 ];
-

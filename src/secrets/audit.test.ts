@@ -588,4 +588,3 @@ describe("secrets audit", () => {
     ).toBe(false);
   });
 });
-

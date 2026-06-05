@@ -330,4 +330,3 @@ export function createSessionsListTool(opts?: {
     },
   };
 }
-

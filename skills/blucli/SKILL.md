@@ -45,4 +45,3 @@ Common tasks
 - TuneIn search/play: `blu tunein search "query"`, `blu tunein play "query"`
 
 Prefer `--json` for scripts. Confirm the target device before changing playback.
-

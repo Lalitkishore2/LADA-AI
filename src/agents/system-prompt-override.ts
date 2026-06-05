@@ -25,4 +25,3 @@ export function resolveSystemPromptOverride(params: {
   }
   return trimNonEmpty(config.agents?.defaults?.systemPromptOverride);
 }
-

@@ -1,6 +1,6 @@
-'use client';
+"use client";
 
-import React, { useMemo } from 'react';
+import React, { useMemo } from "react";
 
 interface Model {
   id: string;
@@ -16,25 +16,18 @@ interface ModelSelectorProps {
   onSelect: (modelId: string) => void;
 }
 
-const TIER_ORDER = ['fast', 'balanced', 'smart', 'reasoning', 'coding'];
+const TIER_ORDER = ["fast", "balanced", "smart", "reasoning", "coding"];
 
 const TIER_LABELS: Record<string, string> = {
-  fast: 'Fast',
-  balanced: 'Balanced',
-  smart: 'Smart',
-  reasoning: 'Reasoning',
-  coding: 'Coding',
+  fast: "Fast",
+  balanced: "Balanced",
+  smart: "Smart",
+  reasoning: "Reasoning",
+  coding: "Coding",
 };
 
-export default function ModelSelector({
-  models,
-  selectedModel,
-  onSelect,
-}: ModelSelectorProps) {
-  const hasTiers = useMemo(
-    () => models.some((m) => m.tier),
-    [models]
-  );
+export default function ModelSelector({ models, selectedModel, onSelect }: ModelSelectorProps) {
+  const hasTiers = useMemo(() => models.some((m) => m.tier), [models]);
 
   const groupedByTier = useMemo(() => {
     if (!hasTiers) return null;
@@ -57,18 +50,12 @@ export default function ModelSelector({
   }, [models, hasTiers]);
 
   const renderModelOption = (model: Model) => {
-    const label = model.provider
-      ? `${model.name} (${model.provider})`
-      : model.name;
+    const label = model.provider ? `${model.name} (${model.provider})` : model.name;
 
     return (
-      <option
-        key={model.id}
-        value={model.id}
-        disabled={model.available === false}
-      >
+      <option key={model.id} value={model.id} disabled={model.available === false}>
         {label}
-        {model.available === false ? ' (unavailable)' : ''}
+        {model.available === false ? " (unavailable)" : ""}
       </option>
     );
   };
@@ -91,10 +78,7 @@ export default function ModelSelector({
               if (!tierModels || tierModels.length === 0) return null;
 
               return (
-                <optgroup
-                  key={tier}
-                  label={TIER_LABELS[tier] || tier}
-                >
+                <optgroup key={tier} label={TIER_LABELS[tier] || tier}>
                   {tierModels.map(renderModelOption)}
                 </optgroup>
               );
@@ -114,9 +98,7 @@ export default function ModelSelector({
 
             {/* Ungrouped models */}
             {groupedByTier.ungrouped.length > 0 && (
-              <optgroup label="Other">
-                {groupedByTier.ungrouped.map(renderModelOption)}
-              </optgroup>
+              <optgroup label="Other">{groupedByTier.ungrouped.map(renderModelOption)}</optgroup>
             )}
           </>
         ) : (
@@ -134,11 +116,7 @@ export default function ModelSelector({
           stroke="currentColor"
           strokeWidth={2}
         >
-          <path
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            d="M19 9l-7 7-7-7"
-          />
+          <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
         </svg>
       </div>
     </div>

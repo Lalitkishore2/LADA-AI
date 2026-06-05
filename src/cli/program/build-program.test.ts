@@ -138,4 +138,3 @@ describe("buildProgram", () => {
     expect(process.exitCode).toBe(1);
   });
 });
-

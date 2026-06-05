@@ -301,18 +301,8 @@ describe("update global helpers", () => {
       "--no-audit",
       "--loglevel=error",
     ]);
-    expect(globalInstallArgs("pnpm", "lada@latest")).toEqual([
-      "pnpm",
-      "add",
-      "-g",
-      "lada@latest",
-    ]);
-    expect(globalInstallArgs("bun", "lada@latest")).toEqual([
-      "bun",
-      "add",
-      "-g",
-      "lada@latest",
-    ]);
+    expect(globalInstallArgs("pnpm", "lada@latest")).toEqual(["pnpm", "add", "-g", "lada@latest"]);
+    expect(globalInstallArgs("bun", "lada@latest")).toEqual(["bun", "add", "-g", "lada@latest"]);
 
     expect(globalInstallFallbackArgs("npm", "lada@latest")).toEqual([
       "npm",
@@ -372,4 +362,3 @@ describe("update global helpers", () => {
     });
   });
 });
-

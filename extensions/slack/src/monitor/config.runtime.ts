@@ -11,4 +11,3 @@ export {
   updateLastRoute,
   warnMissingProviderGroupPolicyFallbackOnce,
 } from "lada/plugin-sdk/config-runtime";
-

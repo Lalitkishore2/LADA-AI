@@ -1,7 +1,4 @@
-import type {
-  ChannelAccountSnapshot,
-  ChannelStatusIssue,
-} from "lada/plugin-sdk/channel-contract";
+import type { ChannelAccountSnapshot, ChannelStatusIssue } from "lada/plugin-sdk/channel-contract";
 import {
   appendMatchMetadata,
   asString,
@@ -146,4 +143,3 @@ export function collectTelegramStatusIssues(
   }
   return issues;
 }
-

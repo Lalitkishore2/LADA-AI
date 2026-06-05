@@ -440,4 +440,3 @@ describe("feishu setup wizard status", () => {
     );
   });
 });
-

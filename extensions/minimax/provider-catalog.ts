@@ -84,4 +84,3 @@ export function buildMinimaxPortalProvider(env?: NodeJS.ProcessEnv): ModelProvid
     models: buildMinimaxCatalog(),
   };
 }
-

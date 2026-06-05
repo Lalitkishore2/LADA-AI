@@ -73,4 +73,3 @@ describe("gateway startup log", () => {
     expect(readyMessages).toEqual(["ready (8 plugins, 16.0s)"]);
   });
 });
-

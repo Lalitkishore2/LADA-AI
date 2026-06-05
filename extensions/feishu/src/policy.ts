@@ -1,7 +1,4 @@
-import {
-  normalizeAccountId,
-  resolveMergedAccountConfig,
-} from "lada/plugin-sdk/account-resolution";
+import { normalizeAccountId, resolveMergedAccountConfig } from "lada/plugin-sdk/account-resolution";
 import type { LADAConfig } from "lada/plugin-sdk/core";
 import { evaluateSenderGroupAccessForPolicy } from "lada/plugin-sdk/group-access";
 import { normalizeOptionalLowercaseString } from "lada/plugin-sdk/text-runtime";
@@ -149,4 +146,3 @@ export function resolveFeishuReplyPolicy(params: {
           : params.groupPolicy !== "open",
   };
 }
-

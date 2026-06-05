@@ -20,4 +20,3 @@ export default definePluginEntry({
     });
   },
 });
-

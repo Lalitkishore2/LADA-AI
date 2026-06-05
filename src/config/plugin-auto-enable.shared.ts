@@ -325,10 +325,7 @@ function configMayNeedPluginManifestRegistry(cfg: LADAConfig): boolean {
   return false;
 }
 
-export function configMayNeedPluginAutoEnable(
-  cfg: LADAConfig,
-  env: NodeJS.ProcessEnv,
-): boolean {
+export function configMayNeedPluginAutoEnable(cfg: LADAConfig, env: NodeJS.ProcessEnv): boolean {
   if (hasConfiguredPluginConfigEntry(cfg)) {
     return true;
   }
@@ -624,4 +621,3 @@ export function materializePluginAutoEnableCandidatesInternal(params: {
 
   return { config: next, changes, autoEnabledReasons: autoEnabledReasonRecord };
 }
-

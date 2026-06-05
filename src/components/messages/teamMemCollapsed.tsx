@@ -1,7 +1,7 @@
+import React from "react";
 import { c as _c } from "react/compiler-runtime";
-import React from 'react';
-import { Text } from '../../ink.js';
-import type { CollapsedReadSearchGroup } from '../../types/message.js';
+import { Text } from "../../ink.js";
+import type { CollapsedReadSearchGroup } from "../../types/message.js";
 
 /**
  * Plain function (not a React component) so the React Compiler won't
@@ -9,7 +9,11 @@ import type { CollapsedReadSearchGroup } from '../../types/message.js';
  * is only loaded when feature('TEAMMEM') is true.
  */
 export function checkHasTeamMemOps(message: CollapsedReadSearchGroup): boolean {
-  return (message.teamMemorySearchCount ?? 0) > 0 || (message.teamMemoryReadCount ?? 0) > 0 || (message.teamMemoryWriteCount ?? 0) > 0;
+  return (
+    (message.teamMemorySearchCount ?? 0) > 0 ||
+    (message.teamMemoryReadCount ?? 0) > 0 ||
+    (message.teamMemoryWriteCount ?? 0) > 0
+  );
 }
 
 /**
@@ -19,11 +23,7 @@ export function checkHasTeamMemOps(message: CollapsedReadSearchGroup): boolean {
  */
 export function TeamMemCountParts(t0) {
   const $ = _c(23);
-  const {
-    message,
-    isActiveGroup,
-    hasPrecedingParts
-  } = t0;
+  const { message, isActiveGroup, hasPrecedingParts } = t0;
   const tmReadCount = message.teamMemoryReadCount ?? 0;
   const tmSearchCount = message.teamMemorySearchCount ?? 0;
   const tmWriteCount = message.teamMemoryWriteCount ?? 0;
@@ -31,11 +31,23 @@ export function TeamMemCountParts(t0) {
     return null;
   }
   let t1;
-  if ($[0] !== hasPrecedingParts || $[1] !== isActiveGroup || $[2] !== tmReadCount || $[3] !== tmSearchCount || $[4] !== tmWriteCount) {
+  if (
+    $[0] !== hasPrecedingParts ||
+    $[1] !== isActiveGroup ||
+    $[2] !== tmReadCount ||
+    $[3] !== tmSearchCount ||
+    $[4] !== tmWriteCount
+  ) {
     const nodes = [];
     let count = hasPrecedingParts ? 1 : 0;
     if (tmReadCount > 0) {
-      const verb = isActiveGroup ? count === 0 ? "Recalling" : "recalling" : count === 0 ? "Recalled" : "recalled";
+      const verb = isActiveGroup
+        ? count === 0
+          ? "Recalling"
+          : "recalling"
+        : count === 0
+          ? "Recalled"
+          : "recalled";
       if (count > 0) {
         let t2;
         if ($[6] === Symbol.for("react.memo_cache_sentinel")) {
@@ -57,7 +69,11 @@ export function TeamMemCountParts(t0) {
       const t3 = tmReadCount === 1 ? "memory" : "memories";
       let t4;
       if ($[9] !== t2 || $[10] !== t3 || $[11] !== verb) {
-        t4 = <Text key="team-mem-read">{verb} {t2} team{" "}{t3}</Text>;
+        t4 = (
+          <Text key="team-mem-read">
+            {verb} {t2} team {t3}
+          </Text>
+        );
         $[9] = t2;
         $[10] = t3;
         $[11] = verb;
@@ -69,7 +85,13 @@ export function TeamMemCountParts(t0) {
       count++;
     }
     if (tmSearchCount > 0) {
-      const verb_0 = isActiveGroup ? count === 0 ? "Searching" : "searching" : count === 0 ? "Searched" : "searched";
+      const verb_0 = isActiveGroup
+        ? count === 0
+          ? "Searching"
+          : "searching"
+        : count === 0
+          ? "Searched"
+          : "searched";
       if (count > 0) {
         let t2;
         if ($[13] === Symbol.for("react.memo_cache_sentinel")) {
@@ -93,7 +115,13 @@ export function TeamMemCountParts(t0) {
       count++;
     }
     if (tmWriteCount > 0) {
-      const verb_1 = isActiveGroup ? count === 0 ? "Writing" : "writing" : count === 0 ? "Wrote" : "wrote";
+      const verb_1 = isActiveGroup
+        ? count === 0
+          ? "Writing"
+          : "writing"
+        : count === 0
+          ? "Wrote"
+          : "wrote";
       if (count > 0) {
         let t2;
         if ($[16] === Symbol.for("react.memo_cache_sentinel")) {
@@ -115,7 +143,11 @@ export function TeamMemCountParts(t0) {
       const t3 = tmWriteCount === 1 ? "memory" : "memories";
       let t4;
       if ($[19] !== t2 || $[20] !== t3 || $[21] !== verb_1) {
-        t4 = <Text key="team-mem-write">{verb_1} {t2} team{" "}{t3}</Text>;
+        t4 = (
+          <Text key="team-mem-write">
+            {verb_1} {t2} team {t3}
+          </Text>
+        );
         $[19] = t2;
         $[20] = t3;
         $[21] = verb_1;

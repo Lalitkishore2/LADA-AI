@@ -275,4 +275,3 @@ describe("agentCommand CLI provider handling", () => {
     }
   });
 });
-

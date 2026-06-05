@@ -566,10 +566,7 @@ describe("buildAgentSystemPrompt", () => {
   it("includes model alias guidance when aliases are provided", () => {
     const prompt = buildAgentSystemPrompt({
       workspaceDir: "/tmp/lada",
-      modelAliasLines: [
-        "- Opus: anthropic/lada-opus-4-6",
-        "- Sonnet: anthropic/lada-sonnet-4-6",
-      ],
+      modelAliasLines: ["- Opus: anthropic/lada-opus-4-6", "- Sonnet: anthropic/lada-sonnet-4-6"],
     });
 
     expect(prompt).toContain("## Model Aliases");
@@ -1060,4 +1057,3 @@ describe("buildSubagentSystemPrompt", () => {
     }
   });
 });
-

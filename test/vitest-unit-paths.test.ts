@@ -38,4 +38,3 @@ describe("isUnitConfigTestFile", () => {
     expect(isUnitConfigTestFile("src/infra/git-commit.e2e.test.ts")).toBe(false);
   });
 });
-

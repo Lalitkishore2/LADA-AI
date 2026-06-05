@@ -14,9 +14,109 @@ import os
 import json
 import sys
 import logging
+import re
 from typing import Optional, Dict, Any, List
 
 logger = logging.getLogger(__name__)
+
+
+_THINKING_START = "Thinking..."
+_THINKING_END = "...done thinking."
+
+
+def _strip_thinking_block(text: str) -> str:
+    if not text:
+        return text
+    start = text.find(_THINKING_START)
+    end = text.find(_THINKING_END)
+    if start != -1 and end != -1 and end > start:
+        end2 = end + len(_THINKING_END)
+        return (text[:start] + text[end2:]).lstrip()
+    return text
+
+
+def _looks_like_action_json(text: str) -> bool:
+    t = (text or "").lstrip()
+    if not t.startswith(("{", "[")):
+        return False
+    return any(key in t for key in ('"action"', '"coordinate"', '"element"', '"text_found"', '"tool"', '"parameters"'))
+
+
+def _describe_action_obj(obj: Any) -> Optional[str]:
+    if isinstance(obj, dict):
+        if "action" in obj:
+            action = str(obj.get("action"))
+            coord = obj.get("coordinate")
+            text = obj.get("text")
+            key = obj.get("key")
+            direction = obj.get("direction")
+            amount = obj.get("amount")
+
+            if action in {"left_click", "right_click", "double_click"} and isinstance(coord, list) and len(coord) == 2:
+                return f"Planned action: {action.replace('_', ' ')} at ({coord[0]}, {coord[1]})."
+            if action == "move" and isinstance(coord, list) and len(coord) == 2:
+                return f"Planned action: move mouse to ({coord[0]}, {coord[1]})."
+            if action == "type" and isinstance(text, str):
+                preview = text if len(text) <= 80 else text[:77] + "..."
+                return f"Planned action: type \"{preview}\"."
+            if action == "key" and isinstance(key, str):
+                return f"Planned action: press {key}."
+            if action == "scroll" and isinstance(coord, list) and len(coord) == 2:
+                amt = amount if isinstance(amount, int) else 1
+                dir_txt = direction if isinstance(direction, str) else "down"
+                return f"Planned action: scroll {dir_txt} {amt} step(s) at ({coord[0]}, {coord[1]})."
+            return f"Planned action: {action}."
+
+        if "element" in obj and "coordinate" in obj:
+            element = str(obj.get("element"))
+            coord = obj.get("coordinate")
+            action = obj.get("action")
+            if isinstance(coord, list) and len(coord) == 2:
+                if isinstance(action, str) and action:
+                    return f"Found element: {element} ({action}) at ({coord[0]}, {coord[1]})."
+                return f"Found element: {element} at ({coord[0]}, {coord[1]})."
+
+        if "text_found" in obj:
+            loc = obj.get("location")
+            found = obj.get("text_found")
+            if isinstance(found, str):
+                preview = found if len(found) <= 120 else found[:117] + "..."
+                if isinstance(loc, str) and loc:
+                    return f"OCR found text ({loc}): {preview}"
+                return f"OCR found text: {preview}"
+
+        if "tool" in obj:
+            tool = obj.get("tool")
+            params = obj.get("parameters")
+            return f"Tool request: {tool} {params if params is not None else ''}".rstrip()
+
+        if "error" in obj:
+            reason = obj.get("reason") or obj.get("needs")
+            return f"Error: {obj.get('error')}{(': ' + str(reason)) if reason else ''}"
+
+    if isinstance(obj, list):
+        lines: List[str] = []
+        for item in obj:
+            desc = _describe_action_obj(item)
+            if desc:
+                lines.append(desc)
+        if lines:
+            return "\n".join(lines)
+    return None
+
+
+def _normalize_model_output(text: str) -> str:
+    cleaned = _strip_thinking_block(text)
+    stripped = (cleaned or "").strip()
+    if _looks_like_action_json(stripped):
+        try:
+            obj = json.loads(stripped)
+            described = _describe_action_obj(obj)
+            if described:
+                return described
+        except Exception:
+            pass
+    return cleaned
 
 # Phase 1 modules
 try:
@@ -385,6 +485,7 @@ class HybridAIRouter:
 
         if response:
             logger.info(f"[Router] Response via {self.current_backend_name}")
+            response = _normalize_model_output(response)
             if self.provider_manager:
                 self.provider_manager._add_to_history("assistant", response)
             if use_cache:
@@ -585,12 +686,28 @@ class HybridAIRouter:
                 if not forced_model:
                     self._phase2_forced_model = None
                 logger.info(f"[Router] Using forced model: {model_id}")
-                if not provider:
-                    self.current_backend_name = f"{model_id} (offline)"
-                    return self._forced_model_unavailable_message(model_id)
-                if hasattr(provider, "ensure_available") and not provider.ensure_available():
-                    self.current_backend_name = f"{model_id} (offline)"
-                    return self._forced_model_unavailable_message(model_id)
+                
+                is_available = provider is not None
+                if is_available and hasattr(provider, "ensure_available"):
+                    is_available = provider.ensure_available()
+                    
+                if not is_available:
+                    # Look for cloud fallback (multimodal models)
+                    fallback_model_id = None
+                    if self.model_registry:
+                        for m_id in ['gemini-2.0-flash', 'gemini-2.5-flash', 'gpt-4o-mini', 'gpt-4o']:
+                            m_prov = self.provider_manager.get_provider_for_model(m_id)
+                            if m_prov and m_prov.ensure_available():
+                                fallback_model_id = m_id
+                                provider = m_prov
+                                break
+                    
+                    if fallback_model_id:
+                        logger.warning(f"[Router] Forced model '{model_id}' is offline. Falling back to cloud model '{fallback_model_id}' for visual grounding.")
+                        model_id = fallback_model_id
+                    else:
+                        self.current_backend_name = f"{model_id} (offline)"
+                        return self._forced_model_unavailable_message(model_id)
 
             if not provider:
                 selection = self.provider_manager.get_best_model(prompt)
@@ -639,6 +756,24 @@ class HybridAIRouter:
             response = provider.complete_with_retry(
                 messages, model_id, tools=tools_schema
             )
+            
+            # Local provider failure fallback
+            if not response.success and provider.config.local:
+                logger.warning(f"[Router] Local provider request to '{model_id}' failed: {response.error}. Trying cloud fallback...")
+                fallback_model_id = None
+                if self.model_registry:
+                    for m_id in ['gemini-2.0-flash', 'gemini-2.5-flash', 'gpt-4o-mini', 'gpt-4o']:
+                        m_prov = self.provider_manager.get_provider_for_model(m_id)
+                        if m_prov and m_prov.ensure_available():
+                            fallback_model_id = m_id
+                            provider = m_prov
+                            break
+                if fallback_model_id:
+                    logger.info(f"[Router] Retrying with cloud fallback: {fallback_model_id}")
+                    model_id = fallback_model_id
+                    response = provider.complete_with_retry(
+                        messages, model_id, tools=tools_schema
+                    )
 
             # Tool execution loop (max 3 rounds)
             rounds = 0
@@ -796,6 +931,10 @@ class HybridAIRouter:
                     self.current_backend_name = f"{selection.get('provider_id', '')} ({selection.get('model_name', '')})"
 
             full_response = ""
+            thinking = False
+            json_mode = False
+            json_buffer = ""
+            emitted_any = False
             for chunk in self.provider_manager.stream(
                 prompt, model_id=model_id,
                 system_prompt=self.system_prompt,
@@ -803,14 +942,88 @@ class HybridAIRouter:
             ):
                 chunk_metadata = chunk.metadata if isinstance(chunk.metadata, dict) else {}
                 if chunk.text:
-                    full_response += chunk.text
-                    yield {
-                        'chunk': chunk.text,
-                        'source': chunk.source or 'provider_manager',
-                        'done': False,
-                        'metadata': chunk_metadata,
-                    }
+                    content = chunk.text
+
+                    # Streaming-safe thinking-block suppression.
+                    if thinking:
+                        if _THINKING_END in content:
+                            _, after = content.split(_THINKING_END, 1)
+                            content = after
+                            thinking = False
+                        else:
+                            content = ""
+
+                    if content and _THINKING_START in content:
+                        before, _ = content.split(_THINKING_START, 1)
+                        content = before
+                        thinking = True
+
+                    if not content:
+                        # swallowed by thinking wrapper
+                        pass
+                    else:
+                        # Buffer JSON-only control/vision responses until we can translate them.
+                        model_hint = (model_id or "").lower()
+                        is_controlish_model = ("control" in model_hint) or ("vision" in model_hint)
+                        should_buffer_json = _looks_like_action_json(content) or (is_controlish_model and content.lstrip().startswith(("{", "[")))
+
+                        if not emitted_any and (json_mode or should_buffer_json):
+                            json_mode = True
+                            json_buffer += content
+
+                            candidate = json_buffer.strip()
+                            # Only translate if it matches our known control schema.
+                            if _looks_like_action_json(candidate):
+                                try:
+                                    obj = json.loads(candidate)
+                                    described = _describe_action_obj(obj)
+                                    if described:
+                                        emitted_any = True
+                                        full_response += described
+                                        yield {
+                                            'chunk': described,
+                                            'source': chunk.source or 'provider_manager',
+                                            'done': False,
+                                            'metadata': chunk_metadata,
+                                        }
+                                        continue
+                                except Exception:
+                                    pass
+
+                            # Safety: if buffer grows too large without parsing, flush as-is.
+                            if len(json_buffer) > 8000:
+                                emitted_any = True
+                                flushed = _normalize_model_output(json_buffer)
+                                full_response += flushed
+                                yield {
+                                    'chunk': flushed,
+                                    'source': chunk.source or 'provider_manager',
+                                    'done': False,
+                                    'metadata': chunk_metadata,
+                                }
+                            continue
+
+                        emitted_any = True
+                        normalized = _normalize_model_output(content)
+                        full_response += normalized
+                        yield {
+                            'chunk': normalized,
+                            'source': chunk.source or 'provider_manager',
+                            'done': False,
+                            'metadata': chunk_metadata,
+                        }
                 if chunk.done:
+                    # If we buffered JSON and never emitted anything, translate it now.
+                    if json_mode and not emitted_any and json_buffer.strip():
+                        final_text = _normalize_model_output(json_buffer)
+                        if final_text:
+                            full_response += final_text
+                            yield {
+                                'chunk': final_text,
+                                'source': chunk.source or 'provider_manager',
+                                'done': False,
+                                'metadata': chunk_metadata,
+                            }
                     if self.provider_manager and full_response:
                         self.provider_manager._add_to_history("assistant", full_response)
                     self._store_in_vector_memory(prompt, full_response)

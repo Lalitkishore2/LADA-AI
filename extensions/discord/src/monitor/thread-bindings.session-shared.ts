@@ -57,4 +57,3 @@ export function updateBindingsForTargetSession(
   }
   return updated;
 }
-

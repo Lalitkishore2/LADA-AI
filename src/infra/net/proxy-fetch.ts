@@ -72,4 +72,3 @@ export function resolveProxyFetchFromEnv(
     return undefined;
   }
 }
-

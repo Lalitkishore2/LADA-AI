@@ -211,4 +211,3 @@ describe("agent delivery helpers", () => {
     expect(resolved.resolvedTo).toBe("+1555");
   });
 });
-

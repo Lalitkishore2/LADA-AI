@@ -152,4 +152,3 @@ describe("checkQmdBinaryAvailability", () => {
     ).resolves.toEqual({ available: false, error: "spawn qmd ENOENT" });
   });
 });
-

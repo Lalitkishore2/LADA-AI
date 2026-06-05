@@ -81,9 +81,9 @@ describe("resolvePreferredProviderForAuthChoice", () => {
       choiceLabel: "Anthropic LADA CLI",
     });
 
-    await expect(
-      resolvePreferredProviderForAuthChoice({ choice: "lada-cli", env }),
-    ).resolves.toBe("anthropic");
+    await expect(resolvePreferredProviderForAuthChoice({ choice: "lada-cli", env })).resolves.toBe(
+      "anthropic",
+    );
     expect(resolveManifestDeprecatedProviderAuthChoice).toHaveBeenCalledWith("lada-cli", { env });
   });
 
@@ -102,4 +102,3 @@ describe("resolvePreferredProviderForAuthChoice", () => {
     expect(resolvePluginProviders).not.toHaveBeenCalled();
   });
 });
-

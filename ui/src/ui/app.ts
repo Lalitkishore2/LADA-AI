@@ -793,4 +793,3 @@ export class LADAApp extends LitElement {
 if (!customElements.get("lada-app")) {
   customElements.define("lada-app", LADAApp);
 }
-

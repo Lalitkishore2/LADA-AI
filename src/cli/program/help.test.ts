@@ -142,4 +142,3 @@ describe("configureProgramHelp", () => {
     expectVersionExit({ expectedVersion: "LADA 9.9.9-test" });
   });
 });
-

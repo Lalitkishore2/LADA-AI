@@ -8,4 +8,3 @@ export function buildDeepSeekProvider(): ModelProviderConfig {
     models: DEEPSEEK_MODEL_CATALOG.map(buildDeepSeekModelDefinition),
   };
 }
-

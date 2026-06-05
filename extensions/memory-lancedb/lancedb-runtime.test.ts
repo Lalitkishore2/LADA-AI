@@ -28,10 +28,7 @@ describe("resolveLanceDbDependencySpec", () => {
   });
 
   it("falls back to dist/extensions memory-lancedb manifest for flattened bundles", () => {
-    const modulePath = path.join(
-      "/usr/lib/node_modules/lada/dist",
-      "lancedb-runtime-3m75WU-W.js",
-    );
+    const modulePath = path.join("/usr/lib/node_modules/lada/dist", "lancedb-runtime-3m75WU-W.js");
     const distPackagePath = path.join("/usr/lib/node_modules/lada/dist", "package.json");
     const extensionPackagePath = path.join(
       "/usr/lib/node_modules/lada/dist/extensions/memory-lancedb",
@@ -72,10 +69,7 @@ describe("resolveLanceDbDependencySpec", () => {
   });
 
   it("throws when no candidate package manifest declares @lancedb/lancedb", () => {
-    const modulePath = path.join(
-      "/usr/lib/node_modules/lada/dist",
-      "lancedb-runtime-3m75WU-W.js",
-    );
+    const modulePath = path.join("/usr/lib/node_modules/lada/dist", "lancedb-runtime-3m75WU-W.js");
     const readPackageJson = mapReader([
       [path.join("/usr/lib/node_modules/lada/dist", "package.json"), null],
     ]);
@@ -85,4 +79,3 @@ describe("resolveLanceDbDependencySpec", () => {
     );
   });
 });
-

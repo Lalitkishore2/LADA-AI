@@ -534,4 +534,3 @@ export function createImageTool(options?: {
     },
   };
 }
-

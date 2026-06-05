@@ -423,4 +423,3 @@ export function buildLegacyDmAccountAllowlistAdapter<ResolvedAccount>(params: {
     }),
   });
 }
-

@@ -167,4 +167,3 @@ describe("cli-session helpers", () => {
     expect(hashCliSessionText("")).toBeUndefined();
   });
 });
-

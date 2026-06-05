@@ -164,10 +164,7 @@ type DefinedPluginEntry = {
   description: string;
   configSchema: LADAPluginConfigSchema;
   register: NonNullable<LADAPluginDefinition["register"]>;
-} & Pick<
-  LADAPluginDefinition,
-  "kind" | "reload" | "nodeHostCommands" | "securityAuditCollectors"
->;
+} & Pick<LADAPluginDefinition, "kind" | "reload" | "nodeHostCommands" | "securityAuditCollectors">;
 
 /**
  * Canonical entry helper for non-channel plugins.
@@ -202,4 +199,3 @@ export function definePluginEntry({
     register,
   };
 }
-

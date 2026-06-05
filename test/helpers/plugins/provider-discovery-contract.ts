@@ -1,7 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import type { AuthProfileStore } from "../../../src/agents/auth-profiles/types.js";
-import type { LADAConfig } from "../../../src/config/types.openclaw.js";
 import type { ModelDefinitionConfig } from "../../../src/config/types.models.js";
+import type { LADAConfig } from "../../../src/config/types.openclaw.js";
 import { registerProviders, requireProvider } from "./contracts-testkit.js";
 
 const resolveCopilotApiTokenMock = vi.hoisted(() => vi.fn());
@@ -772,4 +772,3 @@ export function describeCloudflareAiGatewayProviderDiscoveryContract() {
     });
   });
 }
-

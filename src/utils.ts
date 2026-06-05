@@ -212,4 +212,3 @@ export function displayString(input: string): string {
 
 // Configuration root; can be overridden via LADA_STATE_DIR.
 export const CONFIG_DIR = resolveConfigDir();
-

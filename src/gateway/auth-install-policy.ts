@@ -20,10 +20,7 @@ function hasConfiguredGatewayPasswordForInstall(cfg: LADAConfig): boolean {
   return hasConfiguredSecretInput(cfg.gateway?.auth?.password, cfg.secrets?.defaults);
 }
 
-function hasDurableGatewayPasswordEnvForInstall(
-  cfg: LADAConfig,
-  env: NodeJS.ProcessEnv,
-): boolean {
+function hasDurableGatewayPasswordEnvForInstall(cfg: LADAConfig, env: NodeJS.ProcessEnv): boolean {
   const durableServiceEnv = collectDurableServiceEnvVars({ env, config: cfg });
   return Boolean(
     durableServiceEnv.LADA_GATEWAY_PASSWORD?.trim() ||
@@ -52,4 +49,3 @@ export function shouldRequireGatewayTokenForInstall(
 
   return true;
 }
-

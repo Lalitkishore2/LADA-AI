@@ -207,4 +207,3 @@ export const discordChannelConfigUiHints = {
     sensitive: true,
   },
 } satisfies Record<string, ChannelConfigUiHint>;
-

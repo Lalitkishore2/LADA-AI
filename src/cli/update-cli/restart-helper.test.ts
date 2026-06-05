@@ -330,4 +330,3 @@ describe("restart-helper", () => {
     });
   });
 });
-

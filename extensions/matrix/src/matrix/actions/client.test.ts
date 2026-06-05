@@ -213,4 +213,3 @@ describe("action client helpers", () => {
     expect(releaseSharedClientInstanceMock).toHaveBeenCalledWith(sharedClient, "stop");
   });
 });
-

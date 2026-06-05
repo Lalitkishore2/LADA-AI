@@ -78,4 +78,3 @@ describe("channel-inbound-roots contract", () => {
     );
   });
 });
-

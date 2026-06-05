@@ -71,9 +71,9 @@ describe("Nix integration (U3, U5, U9)", () => {
 
     it("STATE_DIR respects LADA_HOME when state override is unset", () => {
       const customHome = path.join(path.sep, "custom", "home");
-      expect(
-        resolveStateDir(envWith({ LADA_HOME: customHome, LADA_STATE_DIR: undefined })),
-      ).toBe(path.join(path.resolve(customHome), ".lada"));
+      expect(resolveStateDir(envWith({ LADA_HOME: customHome, LADA_STATE_DIR: undefined }))).toBe(
+        path.join(path.resolve(customHome), ".lada"),
+      );
     });
 
     it("CONFIG_PATH defaults to LADA_HOME/.lada/lada.json", () => {
@@ -99,9 +99,7 @@ describe("Nix integration (U3, U5, U9)", () => {
 
     it("CONFIG_PATH respects LADA_CONFIG_PATH override", () => {
       expect(
-        resolveConfigPathCandidate(
-          envWith({ LADA_CONFIG_PATH: "/nix/store/abc/lada.json" }),
-        ),
+        resolveConfigPathCandidate(envWith({ LADA_CONFIG_PATH: "/nix/store/abc/lada.json" })),
       ).toBe(path.resolve("/nix/store/abc/lada.json"));
     });
 
@@ -191,9 +189,7 @@ describe("Nix integration (U3, U5, U9)", () => {
         expect(cfg.plugins?.load?.paths?.[0]).toBe(path.join(home, "plugins", "demo-plugin"));
         expect(cfg.agents?.defaults?.workspace).toBe(path.join(home, "ws-default"));
         expect(cfg.agents?.list?.[0]?.workspace).toBe(path.join(home, "ws-agent"));
-        expect(cfg.agents?.list?.[0]?.agentDir).toBe(
-          path.join(home, ".lada", "agents", "main"),
-        );
+        expect(cfg.agents?.list?.[0]?.agentDir).toBe(path.join(home, ".lada", "agents", "main"));
         expect(cfg.agents?.list?.[0]?.sandbox?.workspaceRoot).toBe(path.join(home, "sandbox-root"));
         expect(cfg.channels?.whatsapp?.accounts?.personal?.authDir).toBe(
           path.join(home, ".lada", "credentials", "wa-personal"),
@@ -211,19 +207,13 @@ describe("Nix integration (U3, U5, U9)", () => {
 
     it("prefers LADA_GATEWAY_PORT over config", () => {
       expect(
-        resolveGatewayPort(
-          { gateway: { port: 19002 } },
-          envWith({ LADA_GATEWAY_PORT: "19001" }),
-        ),
+        resolveGatewayPort({ gateway: { port: 19002 } }, envWith({ LADA_GATEWAY_PORT: "19001" })),
       ).toBe(19001);
     });
 
     it("falls back to config when env is invalid", () => {
       expect(
-        resolveGatewayPort(
-          { gateway: { port: 19003 } },
-          envWith({ LADA_GATEWAY_PORT: "nope" }),
-        ),
+        resolveGatewayPort({ gateway: { port: 19003 } }, envWith({ LADA_GATEWAY_PORT: "nope" })),
       ).toBe(19003);
     });
   });
@@ -271,4 +261,3 @@ describe("Nix integration (U3, U5, U9)", () => {
     });
   });
 });
-

@@ -68,4 +68,3 @@ export default defineSingleProviderPluginEntry({
     api.registerWebSearchProvider(createKimiWebSearchProvider());
   },
 });
-

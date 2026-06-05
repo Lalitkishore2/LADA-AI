@@ -114,11 +114,7 @@ describe("config cli integration", () => {
     const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), "lada-config-cli-int-"));
     const configPath = path.join(tempDir, "lada.json");
     const batchPath = path.join(tempDir, "batch.json");
-    const envSnapshot = captureEnv([
-      "LADA_CONFIG_PATH",
-      "LADA_TEST_FAST",
-      "DISCORD_BOT_TOKEN",
-    ]);
+    const envSnapshot = captureEnv(["LADA_CONFIG_PATH", "LADA_TEST_FAST", "DISCORD_BOT_TOKEN"]);
     try {
       fs.writeFileSync(
         configPath,
@@ -202,11 +198,7 @@ describe("config cli integration", () => {
   it("keeps file unchanged when real-file dry-run fails and reports JSON error payload", async () => {
     const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), "lada-config-cli-int-fail-"));
     const configPath = path.join(tempDir, "lada.json");
-    const envSnapshot = captureEnv([
-      "LADA_CONFIG_PATH",
-      "LADA_TEST_FAST",
-      "MISSING_TEST_SECRET",
-    ]);
+    const envSnapshot = captureEnv(["LADA_CONFIG_PATH", "LADA_TEST_FAST", "MISSING_TEST_SECRET"]);
     try {
       fs.writeFileSync(
         configPath,
@@ -315,4 +307,3 @@ describe("config cli integration", () => {
     });
   });
 });
-

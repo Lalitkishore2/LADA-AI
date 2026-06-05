@@ -129,4 +129,3 @@ If the user is vague ("text my mom"), ask for the recipient handle or chat guid 
 - React with a tapback to acknowledge a request.
 - Reply in-thread when a user references a specific message.
 - Send a file attachment with a short caption.
-

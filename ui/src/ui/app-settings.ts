@@ -684,4 +684,3 @@ export async function loadCron(host: SettingsHost) {
     loadCronRuns(app, activeCronJobId),
   ]);
 }
-

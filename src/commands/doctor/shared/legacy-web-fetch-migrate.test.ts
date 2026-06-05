@@ -84,4 +84,3 @@ describe("legacy web fetch config", () => {
     ).toEqual(["tools.web.fetch.firecrawl.apiKey", "tools.web.fetch.firecrawl.maxAgeMs"]);
   });
 });
-

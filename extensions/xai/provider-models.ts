@@ -41,4 +41,3 @@ export function resolveXaiForwardCompatModel(params: {
     } as ProviderRuntimeModel),
   );
 }
-

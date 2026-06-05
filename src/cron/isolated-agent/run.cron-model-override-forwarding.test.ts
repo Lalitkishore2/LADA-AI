@@ -247,4 +247,3 @@ describe("runCronIsolatedAgentTurn — cron model override forwarding (#58065)",
     expect(capturedFallbacksOverride).toEqual(["openai/gpt-4o"]);
   });
 });
-

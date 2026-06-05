@@ -65,10 +65,7 @@ type SecretResolutionSource =
   | WebSearchCredentialResolutionSource
   | WebFetchCredentialResolutionSource;
 
-function hasPluginScopedWebToolConfig(
-  config: LADAConfig,
-  key: "webSearch" | "webFetch",
-): boolean {
+function hasPluginScopedWebToolConfig(config: LADAConfig, key: "webSearch" | "webFetch"): boolean {
   const entries = config.plugins?.entries;
   if (!entries) {
     return false;
@@ -735,4 +732,3 @@ export async function resolveRuntimeWebTools(params: {
     diagnostics,
   };
 }
-

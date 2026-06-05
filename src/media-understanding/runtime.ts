@@ -175,4 +175,3 @@ export async function transcribeAudioFile(params: {
   const result = await runMediaUnderstandingFile({ ...params, cfg, capability: "audio" });
   return { text: result.text };
 }
-

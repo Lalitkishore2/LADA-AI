@@ -100,4 +100,3 @@ export function resolveMarkdownTableMode(params: {
   // keeps runtime delivery on safe text rendering until Slack send support lands.
   return resolved === "block" ? "code" : resolved;
 }
-

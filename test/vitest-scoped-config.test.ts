@@ -669,4 +669,3 @@ describe("scoped vitest configs", () => {
     expect(defaultUtilsConfig.test?.setupFiles).toEqual(["test/setup.ts"]);
   });
 });
-

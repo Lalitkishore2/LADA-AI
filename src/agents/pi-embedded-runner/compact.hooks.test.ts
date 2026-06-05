@@ -856,4 +856,3 @@ describe("compactEmbeddedPiSession hooks (ownsCompaction engine)", () => {
     expect(contextEngineCompactMock).toHaveBeenCalled();
   });
 });
-

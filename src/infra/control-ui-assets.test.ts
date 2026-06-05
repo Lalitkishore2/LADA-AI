@@ -135,9 +135,9 @@ describe("control UI assets helpers (fs-mocked)", () => {
 
   it("uses resolveLADAPackageRoot when available", async () => {
     const pkgRoot = abs("fixtures/lada");
-    (
-      ladaRoot.resolveLADAPackageRoot as unknown as ReturnType<typeof vi.fn>
-    ).mockResolvedValueOnce(pkgRoot);
+    (ladaRoot.resolveLADAPackageRoot as unknown as ReturnType<typeof vi.fn>).mockResolvedValueOnce(
+      pkgRoot,
+    );
 
     await expect(resolveControlUiDistIndexPath(abs("fixtures/bin/lada"))).resolves.toBe(
       path.join(pkgRoot, "dist", "control-ui", "index.html"),
@@ -264,4 +264,3 @@ describe("control UI assets helpers (fs-mocked)", () => {
     ).toBe(false);
   });
 });
-

@@ -41,4 +41,3 @@ export function resolveGatewayStateDir(env: Record<string, string | undefined>):
   const suffix = resolveGatewayProfileSuffix(env.LADA_PROFILE);
   return path.join(home, `.lada${suffix}`);
 }
-

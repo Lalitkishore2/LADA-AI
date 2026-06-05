@@ -59,4 +59,3 @@ describe("status.gateway-connection", () => {
     ).toBe("Node-only mode detected");
   });
 });
-

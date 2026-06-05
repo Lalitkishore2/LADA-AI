@@ -187,4 +187,3 @@ export function createDiscordSetupWizardProxy(loadWizard: () => Promise<ChannelS
       entries.map((input) => ({ input, resolved: false })),
   });
 }
-

@@ -1,9 +1,9 @@
+import { PassThrough } from "stream";
+import * as React from "react";
+import { useLayoutEffect } from "react";
 import { c as _c } from "react/compiler-runtime";
-import * as React from 'react';
-import { useLayoutEffect } from 'react';
-import { PassThrough } from 'stream';
-import stripAnsi from 'strip-ansi';
-import { render, useApp } from '../ink.js';
+import stripAnsi from "strip-ansi";
+import { render, useApp } from "../ink.js";
 
 // This is a workaround for the fact that Ink doesn't support multiple <Static>
 // components in the same render tree. Instead of using a <Static> we just render
@@ -17,12 +17,8 @@ import { render, useApp } from '../ink.js';
  */
 function RenderOnceAndExit(t0) {
   const $ = _c(5);
-  const {
-    children
-  } = t0;
-  const {
-    exit
-  } = useApp();
+  const { children } = t0;
+  const { exit } = useApp();
   let t1;
   let t2;
   if ($[0] !== exit) {
@@ -51,8 +47,8 @@ function RenderOnceAndExit(t0) {
 }
 
 // DEC synchronized update markers used by terminals
-const SYNC_START = '\x1B[?2026h';
-const SYNC_END = '\x1B[?2026l';
+const SYNC_START = "\x1B[?2026h";
+const SYNC_END = "\x1B[?2026l";
 
 /**
  * Extracts content from the first complete frame in Ink's output.
@@ -72,8 +68,8 @@ function extractFirstFrame(output: string): string {
  * Renders a React node to a string with ANSI escape codes (for terminal output).
  */
 export function renderToAnsiString(node: React.ReactNode, columns?: number): Promise<string> {
-  return new Promise(async resolve => {
-    let output = '';
+  return new Promise(async (resolve) => {
+    let output = "";
 
     // Capture all writes. Set .columns so Ink (ink.tsx:~165) picks up a
     // chosen width instead of PassThrough's undefined → 80 fallback —
@@ -81,12 +77,13 @@ export function renderToAnsiString(node: React.ReactNode, columns?: number): Pro
     // match what the user sees on screen.
     const stream = new PassThrough();
     if (columns !== undefined) {
-      ;
-      (stream as unknown as {
-        columns: number;
-      }).columns = columns;
+      (
+        stream as unknown as {
+          columns: number;
+        }
+      ).columns = columns;
     }
-    stream.on('data', chunk => {
+    stream.on("data", (chunk) => {
       output += chunk.toString();
     });
 
@@ -94,7 +91,7 @@ export function renderToAnsiString(node: React.ReactNode, columns?: number): Pro
     // Non-TTY stdout (PassThrough) gives full-frame output instead of diffs
     const instance = await render(<RenderOnceAndExit>{node}</RenderOnceAndExit>, {
       stdout: stream as unknown as NodeJS.WriteStream,
-      patchConsole: false
+      patchConsole: false,
     });
 
     // Wait for the component to exit naturally

@@ -397,4 +397,3 @@ export function parseInteractiveParam(params: Record<string, unknown>): void {
     throw new Error("--interactive must be valid JSON");
   }
 }
-

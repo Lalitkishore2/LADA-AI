@@ -198,4 +198,3 @@ export function getDiscordNativeApprovalAdapter() {
   cachedDiscordNativeApprovalAdapter ??= createDiscordNativeApprovalAdapter();
   return cachedDiscordNativeApprovalAdapter;
 }
-

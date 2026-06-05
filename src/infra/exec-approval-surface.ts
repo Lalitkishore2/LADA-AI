@@ -110,4 +110,3 @@ export function hasConfiguredExecApprovalDmRoute(cfg: LADAConfig): boolean {
       resolveChannelApprovalAdapter(plugin)?.delivery?.hasConfiguredDmRoute?.({ cfg }) ?? false,
   );
 }
-

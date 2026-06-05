@@ -28,4 +28,3 @@ export function resolveChannelAuthorization(
     allowedShips: rule?.allowedShips ?? defaultShips,
   };
 }
-

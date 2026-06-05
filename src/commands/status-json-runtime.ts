@@ -91,4 +91,3 @@ export async function resolveStatusJsonOutput(params: {
     pluginCompatibility: params.includePluginCompatibility ? scan.pluginCompatibility : undefined,
   });
 }
-

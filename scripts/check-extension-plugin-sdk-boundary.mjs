@@ -361,4 +361,3 @@ export async function main(argv = process.argv.slice(2), io) {
 if (path.resolve(process.argv[1] ?? "") === fileURLToPath(import.meta.url)) {
   await main();
 }
-

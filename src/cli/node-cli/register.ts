@@ -26,10 +26,7 @@ export function registerNodeCli(program: Command) {
       "after",
       () =>
         `\n${theme.heading("Examples:")}\n${formatHelpExamples([
-          [
-            "lada node run --host 127.0.0.1 --port 18789",
-            "Run the node host in the foreground.",
-          ],
+          ["lada node run --host 127.0.0.1 --port 18789", "Run the node host in the foreground."],
           ["lada node status", "Check node host service status."],
           ["lada node install", "Install the node host service."],
           ["lada node restart", "Restart the installed node host service."],
@@ -108,4 +105,3 @@ export function registerNodeCli(program: Command) {
       await runNodeDaemonRestart(opts);
     });
 }
-

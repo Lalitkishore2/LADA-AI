@@ -5,4 +5,3 @@ export type {
   PluginCommandContext,
   LADAPluginService,
 } from "lada/plugin-sdk/plugin-entry";
-

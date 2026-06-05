@@ -637,4 +637,3 @@ export async function matchSlashCommand(ctx: SlashCommandContext): Promise<Slash
 export function getPluginVersion(): string {
   return PLUGIN_VERSION;
 }
-

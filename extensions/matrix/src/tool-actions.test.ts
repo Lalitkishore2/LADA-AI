@@ -420,4 +420,3 @@ describe("handleMatrixAction pollVote", () => {
     ).rejects.toThrow("Matrix messages are disabled.");
   });
 });
-

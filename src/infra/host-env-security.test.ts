@@ -936,10 +936,7 @@ describe("git env exploit regression", () => {
       path.join(os.tmpdir(), `lada-git-exec-path-${process.pid}-${Date.now()}-`),
     );
     const helperPath = path.join(helperDir, "git-remote-https");
-    const marker = path.join(
-      os.tmpdir(),
-      `lada-git-exec-path-marker-${process.pid}-${Date.now()}`,
-    );
+    const marker = path.join(os.tmpdir(), `lada-git-exec-path-marker-${process.pid}-${Date.now()}`);
     try {
       clearMarker(marker);
       fs.writeFileSync(helperPath, `#!/bin/sh\ntouch ${JSON.stringify(marker)}\nexit 1\n`, "utf8");
@@ -979,10 +976,7 @@ describe("git env exploit regression", () => {
     const repoDir = fs.mkdtempSync(
       path.join(os.tmpdir(), `lada-git-template-source-${process.pid}-${Date.now()}-`),
     );
-    const cloneDir = path.join(
-      os.tmpdir(),
-      `lada-git-template-clone-${process.pid}-${Date.now()}`,
-    );
+    const cloneDir = path.join(os.tmpdir(), `lada-git-template-clone-${process.pid}-${Date.now()}`);
     const safeCloneDir = path.join(
       os.tmpdir(),
       `lada-git-template-safe-clone-${process.pid}-${Date.now()}`,
@@ -991,10 +985,7 @@ describe("git env exploit regression", () => {
       path.join(os.tmpdir(), `lada-git-template-dir-${process.pid}-${Date.now()}-`),
     );
     const hooksDir = path.join(templateDir, "hooks");
-    const marker = path.join(
-      os.tmpdir(),
-      `lada-git-template-marker-${process.pid}-${Date.now()}`,
-    );
+    const marker = path.join(os.tmpdir(), `lada-git-template-marker-${process.pid}-${Date.now()}`);
 
     try {
       fs.mkdirSync(hooksDir, { recursive: true });
@@ -1201,4 +1192,3 @@ describe("make env exploit regression", () => {
     }
   });
 });
-

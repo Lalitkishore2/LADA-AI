@@ -172,4 +172,3 @@ export function createMatrixDraftStream(params: {
     mustDeliverFinalNormally: () => sendFailed || finalizeInPlaceBlocked,
   };
 }
-

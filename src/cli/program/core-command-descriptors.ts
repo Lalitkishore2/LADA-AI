@@ -105,4 +105,3 @@ export function getCoreCliCommandNames(): string[] {
 export function getCoreCliCommandsWithSubcommands(): string[] {
   return coreCliCommandCatalog.getCommandsWithSubcommands();
 }
-

@@ -1,22 +1,22 @@
+import React, { type ReactNode } from "react";
 import { c as _c } from "react/compiler-runtime";
-import React, { type ReactNode } from 'react';
-import { isAutoMemoryEnabled } from '../../../memdir/paths.js';
-import type { Tools } from '../../../Tool.js';
-import type { AgentDefinition } from '../../../tools/AgentTool/loadAgentsDir.js';
-import { WizardProvider } from '../../wizard/index.js';
-import type { WizardStepComponent } from '../../wizard/types.js';
-import type { AgentWizardData } from './types.js';
-import { ColorStep } from './wizard-steps/ColorStep.js';
-import { ConfirmStepWrapper } from './wizard-steps/ConfirmStepWrapper.js';
-import { DescriptionStep } from './wizard-steps/DescriptionStep.js';
-import { GenerateStep } from './wizard-steps/GenerateStep.js';
-import { LocationStep } from './wizard-steps/LocationStep.js';
-import { MemoryStep } from './wizard-steps/MemoryStep.js';
-import { MethodStep } from './wizard-steps/MethodStep.js';
-import { ModelStep } from './wizard-steps/ModelStep.js';
-import { PromptStep } from './wizard-steps/PromptStep.js';
-import { ToolsStep } from './wizard-steps/ToolsStep.js';
-import { TypeStep } from './wizard-steps/TypeStep.js';
+import { isAutoMemoryEnabled } from "../../../memdir/paths.js";
+import type { Tools } from "../../../Tool.js";
+import type { AgentDefinition } from "../../../tools/AgentTool/loadAgentsDir.js";
+import { WizardProvider } from "../../wizard/index.js";
+import type { WizardStepComponent } from "../../wizard/types.js";
+import type { AgentWizardData } from "./types.js";
+import { ColorStep } from "./wizard-steps/ColorStep.js";
+import { ConfirmStepWrapper } from "./wizard-steps/ConfirmStepWrapper.js";
+import { DescriptionStep } from "./wizard-steps/DescriptionStep.js";
+import { GenerateStep } from "./wizard-steps/GenerateStep.js";
+import { LocationStep } from "./wizard-steps/LocationStep.js";
+import { MemoryStep } from "./wizard-steps/MemoryStep.js";
+import { MethodStep } from "./wizard-steps/MethodStep.js";
+import { ModelStep } from "./wizard-steps/ModelStep.js";
+import { PromptStep } from "./wizard-steps/PromptStep.js";
+import { ToolsStep } from "./wizard-steps/ToolsStep.js";
+import { TypeStep } from "./wizard-steps/TypeStep.js";
 type Props = {
   tools: Tools;
   existingAgents: AgentDefinition[];
@@ -25,12 +25,7 @@ type Props = {
 };
 export function CreateAgentWizard(t0) {
   const $ = _c(17);
-  const {
-    tools,
-    existingAgents,
-    onComplete,
-    onCancel
-  } = t0;
+  const { tools, existingAgents, onComplete, onCancel } = t0;
   let t1;
   if ($[0] !== existingAgents) {
     t1 = () => <TypeStep existingAgents={existingAgents} />;
@@ -56,7 +51,9 @@ export function CreateAgentWizard(t0) {
   }
   let t4;
   if ($[5] !== existingAgents || $[6] !== onComplete || $[7] !== tools) {
-    t4 = () => <ConfirmStepWrapper tools={tools} existingAgents={existingAgents} onComplete={onComplete} />;
+    t4 = () => (
+      <ConfirmStepWrapper tools={tools} existingAgents={existingAgents} onComplete={onComplete} />
+    );
     $[5] = existingAgents;
     $[6] = onComplete;
     $[7] = tools;
@@ -66,7 +63,19 @@ export function CreateAgentWizard(t0) {
   }
   let t5;
   if ($[9] !== t1 || $[10] !== t2 || $[11] !== t4) {
-    t5 = [LocationStep, MethodStep, GenerateStep, t1, PromptStep, DescriptionStep, t2, ModelStep, ColorStep, ...t3, t4];
+    t5 = [
+      LocationStep,
+      MethodStep,
+      GenerateStep,
+      t1,
+      PromptStep,
+      DescriptionStep,
+      t2,
+      ModelStep,
+      ColorStep,
+      ...t3,
+      t4,
+    ];
     $[9] = t1;
     $[10] = t2;
     $[11] = t4;
@@ -84,7 +93,16 @@ export function CreateAgentWizard(t0) {
   }
   let t7;
   if ($[14] !== onCancel || $[15] !== steps) {
-    t7 = <WizardProvider steps={steps} initialData={t6} onComplete={_temp} onCancel={onCancel} title="Create new agent" showStepCounter={false} />;
+    t7 = (
+      <WizardProvider
+        steps={steps}
+        initialData={t6}
+        onComplete={_temp}
+        onCancel={onCancel}
+        title="Create new agent"
+        showStepCounter={false}
+      />
+    );
     $[14] = onCancel;
     $[15] = steps;
     $[16] = t7;

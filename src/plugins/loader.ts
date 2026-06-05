@@ -2120,4 +2120,3 @@ function resolveCliMetadataEntrySource(rootDir: string): string | null {
   }
   return null;
 }
-

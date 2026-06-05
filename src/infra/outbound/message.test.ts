@@ -137,4 +137,3 @@ describe("sendMessage", () => {
     expect(mocks.resolveRuntimePluginRegistry).toHaveBeenCalledTimes(1);
   });
 });
-

@@ -174,7 +174,7 @@ Built-in commands intercepted before the AI queue:
 | Command        | Description                          |
 | -------------- | ------------------------------------ |
 | `/bot-ping`    | Latency test                         |
-| `/bot-version` | Show the LADA framework version  |
+| `/bot-version` | Show the LADA framework version      |
 | `/bot-help`    | List all commands                    |
 | `/bot-upgrade` | Show the QQBot upgrade guide link    |
 | `/bot-logs`    | Export recent gateway logs as a file |
@@ -191,4 +191,3 @@ Append `?` to any command for usage help (for example `/bot-upgrade ?`).
 - **Proactive messages not arriving:** QQ may intercept bot-initiated messages if
   the user hasn't interacted recently.
 - **Voice not transcribed:** ensure STT is configured and the provider is reachable.
-

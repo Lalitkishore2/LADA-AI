@@ -1,62 +1,64 @@
+import { toString as qrToString } from "qrcode";
+import * as React from "react";
+import { useCallback, useEffect, useState } from "react";
 import { c as _c } from "react/compiler-runtime";
-import { toString as qrToString } from 'qrcode';
-import * as React from 'react';
-import { useCallback, useEffect, useState } from 'react';
-import { Pane } from '../../components/design-system/Pane.js';
-import type { KeyboardEvent } from '../../ink/events/keyboard-event.js';
-import { Box, Text } from '../../ink.js';
-import { useKeybinding } from '../../keybindings/useKeybinding.js';
-import type { LocalJSXCommandOnDone } from '../../types/command.js';
-type Platform = 'ios' | 'android';
+import { Pane } from "../../components/design-system/Pane.js";
+import { Box, Text } from "../../ink.js";
+import type { KeyboardEvent } from "../../ink/events/keyboard-event.js";
+import { useKeybinding } from "../../keybindings/useKeybinding.js";
+import type { LocalJSXCommandOnDone } from "../../types/command.js";
+type Platform = "ios" | "android";
 type Props = {
   onDone: () => void;
 };
-const PLATFORMS: Record<Platform, {
-  url: string;
-}> = {
+const PLATFORMS: Record<
+  Platform,
+  {
+    url: string;
+  }
+> = {
   ios: {
-    url: 'https://apps.apple.com/app/lada-by-anthropic/id6473753684'
+    url: "https://apps.apple.com/app/lada-by-anthropic/id6473753684",
   },
   android: {
-    url: 'https://play.google.com/store/apps/details?id=com.anthropic.lada'
-  }
+    url: "https://play.google.com/store/apps/details?id=com.anthropic.lada",
+  },
 };
 function MobileQRCode(t0) {
   const $ = _c(52);
-  const {
-    onDone
-  } = t0;
+  const { onDone } = t0;
   const [platform, setPlatform] = useState("ios");
   let t1;
   if ($[0] === Symbol.for("react.memo_cache_sentinel")) {
     t1 = {
       ios: "",
-      android: ""
+      android: "",
     };
     $[0] = t1;
   } else {
     t1 = $[0];
   }
   const [qrCodes, setQrCodes] = useState(t1);
-  const {
-    url
-  } = PLATFORMS[platform];
+  const { url } = PLATFORMS[platform];
   const qrCode = qrCodes[platform];
   let t2;
   let t3;
   if ($[1] === Symbol.for("react.memo_cache_sentinel")) {
     t2 = () => {
       const generateQRCodes = async function generateQRCodes() {
-        const [ios, android] = await Promise.all([qrToString(PLATFORMS.ios.url, {
-          type: "utf8",
-          errorCorrectionLevel: "L"
-        }), qrToString(PLATFORMS.android.url, {
-          type: "utf8",
-          errorCorrectionLevel: "L"
-        })]);
+        const [ios, android] = await Promise.all([
+          qrToString(PLATFORMS.ios.url, {
+            type: "utf8",
+            errorCorrectionLevel: "L",
+          }),
+          qrToString(PLATFORMS.android.url, {
+            type: "utf8",
+            errorCorrectionLevel: "L",
+          }),
+        ]);
         setQrCodes({
           ios,
-          android
+          android,
         });
       };
       generateQRCodes().catch(_temp);
@@ -83,7 +85,7 @@ function MobileQRCode(t0) {
   let t5;
   if ($[5] === Symbol.for("react.memo_cache_sentinel")) {
     t5 = {
-      context: "Confirmation"
+      context: "Confirmation",
     };
     $[5] = t5;
   } else {
@@ -93,7 +95,7 @@ function MobileQRCode(t0) {
   let t6;
   if ($[6] !== onDone) {
     t6 = function handleKeyDown(e) {
-      if (e.key === "q" || e.ctrl && e.key === "c") {
+      if (e.key === "q" || (e.ctrl && e.key === "c")) {
         e.preventDefault();
         onDone();
         return;
@@ -173,7 +175,11 @@ function MobileQRCode(t0) {
   const t17 = platform === "ios";
   let t18;
   if ($[23] !== t16 || $[24] !== t17) {
-    t18 = <Text bold={t16} underline={t17}>iOS</Text>;
+    t18 = (
+      <Text bold={t16} underline={t17}>
+        iOS
+      </Text>
+    );
     $[23] = t16;
     $[24] = t17;
     $[25] = t18;
@@ -191,7 +197,11 @@ function MobileQRCode(t0) {
   const t21 = platform === "android";
   let t22;
   if ($[27] !== t20 || $[28] !== t21) {
-    t22 = <Text bold={t20} underline={t21}>Android</Text>;
+    t22 = (
+      <Text bold={t20} underline={t21}>
+        Android
+      </Text>
+    );
     $[27] = t20;
     $[28] = t21;
     $[29] = t22;
@@ -200,7 +210,13 @@ function MobileQRCode(t0) {
   }
   let t23;
   if ($[30] !== t18 || $[31] !== t22) {
-    t23 = <Text>{t18}{t19}{t22}</Text>;
+    t23 = (
+      <Text>
+        {t18}
+        {t19}
+        {t22}
+      </Text>
+    );
     $[30] = t18;
     $[31] = t22;
     $[32] = t23;
@@ -216,7 +232,12 @@ function MobileQRCode(t0) {
   }
   let t25;
   if ($[34] !== t23) {
-    t25 = <Box flexDirection="row" gap={2}>{t23}{t24}</Box>;
+    t25 = (
+      <Box flexDirection="row" gap={2}>
+        {t23}
+        {t24}
+      </Box>
+    );
     $[34] = t23;
     $[35] = t25;
   } else {
@@ -231,8 +252,29 @@ function MobileQRCode(t0) {
     t26 = $[37];
   }
   let t27;
-  if ($[38] !== T0 || $[39] !== t10 || $[40] !== t11 || $[41] !== t12 || $[42] !== t13 || $[43] !== t25 || $[44] !== t26 || $[45] !== t7 || $[46] !== t8 || $[47] !== t9) {
-    t27 = <T0 flexDirection={t7} tabIndex={t8} autoFocus={t9} onKeyDown={t10}>{t11}{t12}{t13}{t14}{t15}{t25}{t26}</T0>;
+  if (
+    $[38] !== T0 ||
+    $[39] !== t10 ||
+    $[40] !== t11 ||
+    $[41] !== t12 ||
+    $[42] !== t13 ||
+    $[43] !== t25 ||
+    $[44] !== t26 ||
+    $[45] !== t7 ||
+    $[46] !== t8 ||
+    $[47] !== t9
+  ) {
+    t27 = (
+      <T0 flexDirection={t7} tabIndex={t8} autoFocus={t9} onKeyDown={t10}>
+        {t11}
+        {t12}
+        {t13}
+        {t14}
+        {t15}
+        {t25}
+        {t26}
+      </T0>
+    );
     $[38] = T0;
     $[39] = t10;
     $[40] = t11;

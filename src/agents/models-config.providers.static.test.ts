@@ -84,4 +84,3 @@ describe("models-config bundled provider catalogs", () => {
     expect(exports.buildDoubaoCodingProvider).toBeTypeOf("function");
   });
 });
-

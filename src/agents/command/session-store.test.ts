@@ -81,4 +81,3 @@ describe("updateSessionStoreAfterAgentRun", () => {
     expect(persisted[sessionKey]?.ladaCliSessionId).toBe("cli-session-123");
   });
 });
-

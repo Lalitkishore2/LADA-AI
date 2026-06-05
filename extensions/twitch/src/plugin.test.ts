@@ -75,4 +75,3 @@ describe("twitchPlugin.config", () => {
     expect(twitchPlugin.config.resolveAccount(cfg).accountId).toBe("secondary");
   });
 });
-

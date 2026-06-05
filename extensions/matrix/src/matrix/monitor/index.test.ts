@@ -627,4 +627,3 @@ describe("matrix plugin registration", () => {
     });
   }, 240_000);
 });
-

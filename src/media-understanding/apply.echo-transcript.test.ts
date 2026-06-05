@@ -315,4 +315,3 @@ describe("applyMediaUnderstanding – echo transcript", () => {
     expect(mockDeliverOutboundPayloads).not.toHaveBeenCalled();
   });
 });
-

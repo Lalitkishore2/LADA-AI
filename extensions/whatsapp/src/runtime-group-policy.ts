@@ -14,4 +14,3 @@ export function resolveWhatsAppRuntimeGroupPolicy(params: {
     defaultGroupPolicy: params.defaultGroupPolicy,
   });
 }
-

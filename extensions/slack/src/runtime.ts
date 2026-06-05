@@ -18,4 +18,3 @@ const {
   getRuntime: getSlackRuntime,
 } = createPluginRuntimeStore<SlackRuntime>("Slack runtime not initialized");
 export { clearSlackRuntime, getOptionalSlackRuntime, getSlackRuntime, setSlackRuntime };
-

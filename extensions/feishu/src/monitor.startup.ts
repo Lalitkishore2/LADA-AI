@@ -79,4 +79,3 @@ export async function fetchBotOpenIdForMonitor(
   const identity = await fetchBotIdentityForMonitor(account, options);
   return identity.botOpenId;
 }
-

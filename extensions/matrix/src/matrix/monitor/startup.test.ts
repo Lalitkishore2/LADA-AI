@@ -175,9 +175,7 @@ describe("runMatrixStartupMaintenance", () => {
     params.auth.encryption = true;
     vi.mocked(deps.summarizeMatrixDeviceHealth).mockReturnValue({
       currentDeviceId: null,
-      staleLADADevices: [
-        { deviceId: "DEV123", displayName: "LADA Device", current: false },
-      ],
+      staleLADADevices: [{ deviceId: "DEV123", displayName: "LADA Device", current: false }],
       currentLADADevices: [],
     });
     vi.mocked(deps.ensureMatrixStartupVerification).mockResolvedValue(
@@ -236,4 +234,3 @@ describe("runMatrixStartupMaintenance", () => {
     );
   });
 });
-

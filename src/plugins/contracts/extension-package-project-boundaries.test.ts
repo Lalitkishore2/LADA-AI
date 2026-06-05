@@ -180,4 +180,3 @@ describe("opt-in extension package boundaries", () => {
     );
   });
 });
-

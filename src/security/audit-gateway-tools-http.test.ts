@@ -57,4 +57,3 @@ describe("security audit gateway HTTP tool findings", () => {
     },
   );
 });
-

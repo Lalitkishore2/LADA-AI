@@ -98,4 +98,3 @@ Enable it:
 ```
 systemctl --user enable --now lada-gateway[-<profile>].service
 ```
-

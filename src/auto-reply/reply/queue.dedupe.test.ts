@@ -387,4 +387,3 @@ describe("followup queue deduplication", () => {
     expect(second).toBe(false);
   });
 });
-

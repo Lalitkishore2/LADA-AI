@@ -378,4 +378,3 @@ describe("memory index", () => {
     expect(noResults.length).toBe(0);
   });
 });
-

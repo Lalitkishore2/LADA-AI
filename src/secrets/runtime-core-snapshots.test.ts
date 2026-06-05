@@ -362,12 +362,11 @@ describe("secrets runtime snapshot core lanes", () => {
     const prepared = await prepareOpenAiRuntimeSnapshot();
     activateSecretsRuntimeSnapshot(prepared);
 
-    expect(
-      ensureAuthProfileStore("/tmp/lada-agent-main").profiles["openai:default"],
-    ).toMatchObject({
-      type: "api_key",
-      key: "sk-runtime",
-    });
+    expect(ensureAuthProfileStore("/tmp/lada-agent-main").profiles["openai:default"]).toMatchObject(
+      {
+        type: "api_key",
+        key: "sk-runtime",
+      },
+    );
   });
 });
-

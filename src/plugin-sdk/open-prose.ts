@@ -3,4 +3,3 @@
 
 export { definePluginEntry } from "./plugin-entry.js";
 export type { LADAPluginApi } from "../plugins/types.js";
-

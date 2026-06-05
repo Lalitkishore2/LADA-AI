@@ -456,8 +456,7 @@ export function registerHooksCli(program: Command): void {
     .description("Manage internal agent hooks")
     .addHelpText(
       "after",
-      () =>
-        `\n${theme.muted("Docs:")} ${formatDocsLink("/cli/hooks", "docs.lada.ai/cli/hooks")}\n`,
+      () => `\n${theme.muted("Docs:")} ${formatDocsLink("/cli/hooks", "docs.lada.ai/cli/hooks")}\n`,
     );
 
   hooks
@@ -550,4 +549,3 @@ export function registerHooksCli(program: Command): void {
     }),
   );
 }
-

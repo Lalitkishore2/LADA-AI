@@ -376,4 +376,3 @@ export function setBlueBubblesParticipantContactDepsForTest(
   participantContactNameDepsForTest = deps;
   participantContactNameCache.clear();
 }
-

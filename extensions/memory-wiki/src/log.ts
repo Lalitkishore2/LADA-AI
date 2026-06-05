@@ -15,4 +15,3 @@ export async function appendMemoryWikiLog(
   await fs.mkdir(path.dirname(logPath), { recursive: true });
   await fs.appendFile(logPath, `${JSON.stringify(entry)}\n`, "utf8");
 }
-

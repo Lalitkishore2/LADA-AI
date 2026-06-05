@@ -174,4 +174,3 @@ function normalizeTitleContextField(raw: string | undefined, maxChars: number): 
   }
   return `${singleLine.slice(0, maxChars)}...`;
 }
-

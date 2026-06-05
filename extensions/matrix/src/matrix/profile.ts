@@ -179,4 +179,3 @@ export async function syncMatrixOwnProfile(params: {
     convertedAvatarFromHttp: avatar.convertedAvatarFromHttp,
   };
 }
-

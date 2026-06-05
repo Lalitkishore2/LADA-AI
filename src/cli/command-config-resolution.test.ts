@@ -80,4 +80,3 @@ describe("resolveCommandConfigWithSecrets", () => {
     expect(result.effectiveConfig).toBe(effectiveConfig);
   });
 });
-

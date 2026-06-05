@@ -1,3 +1,11 @@
+---
+summary: "Technical guide for routing IDE prompts over the Agent Client Protocol (ACP) bridge"
+read_when:
+  - You want to integrate LADA with an editor that supports ACP (like Zed)
+  - You want to study the session mapping and execution model of the ACP bridge
+title: "LADA ACP Bridge"
+---
+
 # LADA ACP Bridge
 
 This document describes how the LADA ACP (Agent Client Protocol) bridge works,
@@ -34,7 +42,7 @@ session with predictable session mapping and basic streaming updates.
 | Session modes                                                         | Partial     | `session/set_mode` is supported and the bridge exposes initial Gateway-backed session controls for thought level, tool verbosity, reasoning, usage detail, and elevated actions. Broader ACP-native mode/config surfaces are still out of scope. |
 | Session info and usage updates                                        | Partial     | The bridge emits `session_info_update` and best-effort `usage_update` notifications from cached Gateway session snapshots. Usage is approximate and only sent when Gateway token totals are marked fresh.                                        |
 | Tool streaming                                                        | Partial     | `tool_call` / `tool_call_update` events include raw I/O, text content, and best-effort file locations when Gateway tool args/results expose them. Embedded terminals and richer diff-native output are still not exposed.                        |
-| Per-session MCP servers (`mcpServers`)                                | Unsupported | Bridge mode rejects per-session MCP server requests. Configure MCP on the LADA gateway or agent instead.                                                                                                                                     |
+| Per-session MCP servers (`mcpServers`)                                | Unsupported | Bridge mode rejects per-session MCP server requests. Configure MCP on the LADA gateway or agent instead.                                                                                                                                         |
 | Client filesystem methods (`fs/read_text_file`, `fs/write_text_file`) | Unsupported | The bridge does not call ACP client filesystem methods.                                                                                                                                                                                          |
 | Client terminal methods (`terminal/*`)                                | Unsupported | The bridge does not create ACP client terminals or stream terminal ids through tool calls.                                                                                                                                                       |
 | Session plans / thought streaming                                     | Unsupported | The bridge currently emits output text and tool status, not ACP plan or thought updates.                                                                                                                                                         |
@@ -242,4 +250,3 @@ updates. Terminal Gateway states map to ACP `done` with stop reasons:
 - CLI usage: `docs/cli/acp.md`
 - Session model: `docs/concepts/session.md`
 - Session management internals: `docs/reference/session-management-compaction.md`
-

@@ -73,4 +73,3 @@ describe("gateway startup channel maintenance wiring", () => {
     }
   });
 });
-

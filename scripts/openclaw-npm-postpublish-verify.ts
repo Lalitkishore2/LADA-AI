@@ -122,9 +122,7 @@ function verifyScenario(version: string, scenario: PublishedInstallScenario): vo
 function main(): void {
   const version = process.argv[2]?.trim();
   if (!version) {
-    throw new Error(
-      "Usage: node --import tsx scripts/lada-npm-postpublish-verify.ts <version>",
-    );
+    throw new Error("Usage: node --import tsx scripts/lada-npm-postpublish-verify.ts <version>");
   }
 
   const scenarios = buildPublishedInstallScenarios(version);
@@ -132,9 +130,7 @@ function main(): void {
     verifyScenario(version, scenario);
   }
 
-  console.log(
-    `lada-npm-postpublish-verify: verified published npm install paths for ${version}.`,
-  );
+  console.log(`lada-npm-postpublish-verify: verified published npm install paths for ${version}.`);
 }
 
 const entrypoint = process.argv[1] ? pathToFileURL(process.argv[1]).href : null;
@@ -146,4 +142,3 @@ if (entrypoint !== null && import.meta.url === entrypoint) {
     process.exitCode = 1;
   }
 }
-

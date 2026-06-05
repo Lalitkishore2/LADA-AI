@@ -124,4 +124,3 @@ export async function loadQaRunnerModelOptions(params: { repoRoot: string }) {
     await fs.rm(tempRoot, { recursive: true, force: true });
   }
 }
-

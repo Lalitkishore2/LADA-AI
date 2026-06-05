@@ -8,10 +8,7 @@ import {
   type SessionBindingRecord,
 } from "lada/plugin-sdk/conversation-runtime";
 import { normalizeAccountId, resolveAgentIdFromSessionKey } from "lada/plugin-sdk/routing";
-import {
-  getRuntimeConfigSnapshot,
-  type LADAConfig,
-} from "lada/plugin-sdk/runtime-config-snapshot";
+import { getRuntimeConfigSnapshot, type LADAConfig } from "lada/plugin-sdk/runtime-config-snapshot";
 import { logVerbose } from "lada/plugin-sdk/runtime-env";
 import { normalizeOptionalString } from "lada/plugin-sdk/text-runtime";
 import { createDiscordRestClient } from "../client.js";
@@ -724,4 +721,3 @@ export const __testing = {
     }
   },
 };
-

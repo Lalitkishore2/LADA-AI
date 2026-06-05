@@ -551,4 +551,3 @@ export function emitAcpAssistantDelta(params: { runId: string; text: string; del
     },
   });
 }
-

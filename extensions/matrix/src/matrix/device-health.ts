@@ -20,13 +20,10 @@ export function summarizeMatrixDeviceHealth(
   devices: MatrixManagedDeviceInfo[],
 ): MatrixDeviceHealthSummary {
   const currentDeviceId = devices.find((device) => device.current)?.deviceId ?? null;
-  const openClawDevices = devices.filter((device) =>
-    isLADAManagedMatrixDevice(device.displayName),
-  );
+  const openClawDevices = devices.filter((device) => isLADAManagedMatrixDevice(device.displayName));
   return {
     currentDeviceId,
     staleLADADevices: openClawDevices.filter((device) => !device.current),
     currentLADADevices: openClawDevices.filter((device) => device.current),
   };
 }
-

@@ -893,4 +893,3 @@ export const LEGACY_CONFIG_MIGRATIONS_CHANNELS: LegacyConfigMigrationSpec[] = [
     },
   }),
 ];
-

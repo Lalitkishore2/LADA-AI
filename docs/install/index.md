@@ -210,4 +210,3 @@ export PATH="$(npm prefix -g)/bin:$PATH"
 ```
 
 Then open a new terminal. See [Node setup](/install/node) for more details.
-

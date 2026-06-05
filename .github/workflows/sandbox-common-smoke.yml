@@ -62,4 +62,3 @@ jobs:
 
           u="$(docker run --rm lada-sandbox-common-smoke:bookworm-slim sh -lc 'id -un')"
           test "$u" = "sandbox"
-

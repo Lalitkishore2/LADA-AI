@@ -8,4 +8,3 @@ export const bluebubblesDoctor: ChannelDoctorAdapter = {
   legacyConfigRules: BLUEBUBBLES_LEGACY_CONFIG_RULES,
   normalizeCompatibilityConfig: normalizeBlueBubblesCompatibilityConfig,
 };
-

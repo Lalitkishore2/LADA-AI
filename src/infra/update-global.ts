@@ -146,8 +146,7 @@ export function resolveGlobalInstallSpec(params: {
   env?: NodeJS.ProcessEnv;
 }): string {
   const override =
-    params.env?.LADA_UPDATE_PACKAGE_SPEC?.trim() ||
-    process.env.LADA_UPDATE_PACKAGE_SPEC?.trim();
+    params.env?.LADA_UPDATE_PACKAGE_SPEC?.trim() || process.env.LADA_UPDATE_PACKAGE_SPEC?.trim();
   if (override) {
     return override;
   }
@@ -440,4 +439,3 @@ export async function cleanupGlobalRenameDirs(params: {
   }
   return { removed };
 }
-

@@ -179,4 +179,3 @@ export async function resolveRequiredConfiguredSecretRefInputString(params: {
   }
   throw new Error(resolved.unresolvedRefReason ?? `${params.path} resolved to an empty value.`);
 }
-

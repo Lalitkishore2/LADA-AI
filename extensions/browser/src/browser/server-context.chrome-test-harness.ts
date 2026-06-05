@@ -13,4 +13,3 @@ vi.mock("./chrome.js", () => ({
   resolveLADAUserDataDir: vi.fn(() => chromeUserDataDir.dir),
   stopLADAChrome: vi.fn(async () => {}),
 }));
-

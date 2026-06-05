@@ -263,4 +263,3 @@ describe("unreactMessageMSTeams", () => {
     ).rejects.toThrow('Invalid reaction type "clap"');
   });
 });
-

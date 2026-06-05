@@ -337,4 +337,3 @@ Then recheck with:
 ```bash
 lada models list
 ```
-

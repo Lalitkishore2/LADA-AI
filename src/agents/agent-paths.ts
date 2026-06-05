@@ -22,4 +22,3 @@ export function ensureLADAAgentEnv(): string {
   }
   return dir;
 }
-

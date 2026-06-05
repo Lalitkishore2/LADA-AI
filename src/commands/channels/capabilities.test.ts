@@ -224,4 +224,3 @@ describe("channelsCapabilitiesCommand", () => {
     expect(logs.join("\n")).toContain("Probe: linked");
   });
 });
-

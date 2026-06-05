@@ -458,4 +458,3 @@ describe("feishuOutbound.sendMedia renderMode", () => {
     );
   });
 });
-

@@ -90,10 +90,7 @@ function buildCfg(): LADAConfig {
   };
 }
 
-function buildPluginsParams(
-  commandBodyNormalized: string,
-  cfg: LADAConfig,
-): HandleCommandsParams {
+function buildPluginsParams(commandBodyNormalized: string, cfg: LADAConfig): HandleCommandsParams {
   return {
     cfg,
     ctx: {
@@ -236,4 +233,3 @@ describe("handlePluginsCommand", () => {
     });
   });
 });
-

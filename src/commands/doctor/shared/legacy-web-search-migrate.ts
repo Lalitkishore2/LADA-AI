@@ -253,4 +253,3 @@ export function resolvePluginWebSearchConfig(
   const webSearch = pluginConfig.webSearch;
   return isRecord(webSearch) ? webSearch : undefined;
 }
-

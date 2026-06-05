@@ -139,4 +139,3 @@ describe("slackOutbound sendPayload", () => {
     expect(sendMock).not.toHaveBeenCalled();
   });
 });
-

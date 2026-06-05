@@ -89,11 +89,7 @@ function formatTokenHint(token: string, opts: { showSecrets: boolean }): string 
   return `${head}…${tail} · len ${t.length}`;
 }
 
-async function inspectChannelAccount(
-  plugin: ChannelPlugin,
-  cfg: LADAConfig,
-  accountId: string,
-) {
+async function inspectChannelAccount(plugin: ChannelPlugin, cfg: LADAConfig, accountId: string) {
   return (
     plugin.config.inspectAccount?.(cfg, accountId) ??
     (await inspectReadOnlyChannelAccount({
@@ -659,4 +655,3 @@ export async function buildChannelsTable(
     details,
   };
 }
-

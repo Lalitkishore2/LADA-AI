@@ -196,4 +196,3 @@ export async function updateNpmInstalledHookPacks(params: {
 
   return { config: next, changed, outcomes };
 }
-

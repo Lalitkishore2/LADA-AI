@@ -141,4 +141,3 @@ describe("buildSlackSlashCommandMatcher", () => {
     expect(matcher.test("lada-bot")).toBe(false);
   });
 });
-

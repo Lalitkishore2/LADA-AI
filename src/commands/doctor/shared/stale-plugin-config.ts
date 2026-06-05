@@ -34,10 +34,7 @@ function collectPluginRegistryState(
   };
 }
 
-export function isStalePluginAutoRepairBlocked(
-  cfg: LADAConfig,
-  env?: NodeJS.ProcessEnv,
-): boolean {
+export function isStalePluginAutoRepairBlocked(cfg: LADAConfig, env?: NodeJS.ProcessEnv): boolean {
   return collectPluginRegistryState(cfg, env).hasDiscoveryErrors;
 }
 
@@ -167,4 +164,3 @@ export function maybeRepairStalePluginConfig(
 
   return { config: next, changes };
 }
-

@@ -39,4 +39,3 @@ export function resolveRuntimeSyntheticAuthProviderRefs(): string[] {
   }
   return uniqueProviderRefs(BUNDLED_SYNTHETIC_AUTH_PROVIDER_REFS);
 }
-

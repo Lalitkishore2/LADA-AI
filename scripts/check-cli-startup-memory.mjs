@@ -48,9 +48,7 @@ const cases = [
     id: "statusJson",
     label: "status --json",
     args: ["lada.mjs", "status", "--json"],
-    limitMb: Number(
-      process.env.LADA_STARTUP_MEMORY_STATUS_JSON_MB ?? DEFAULT_LIMITS_MB.statusJson,
-    ),
+    limitMb: Number(process.env.LADA_STARTUP_MEMORY_STATUS_JSON_MB ?? DEFAULT_LIMITS_MB.statusJson),
   },
   {
     id: "gatewayStatus",
@@ -182,4 +180,3 @@ try {
 } finally {
   rmSync(tmpHome, { recursive: true, force: true });
 }
-

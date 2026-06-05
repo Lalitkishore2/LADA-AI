@@ -152,4 +152,3 @@ export function maybeRepairOpenPolicyAllowFrom(cfg: LADAConfig): {
   }
   return { config: next, changes };
 }
-

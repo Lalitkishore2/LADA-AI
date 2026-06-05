@@ -59,4 +59,3 @@ export {
   type OutboundReplyPayload,
 } from "lada/plugin-sdk/reply-payload";
 export { resolvePreferredLADATmpDir } from "lada/plugin-sdk/browser-security-runtime";
-

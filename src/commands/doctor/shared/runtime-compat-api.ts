@@ -23,4 +23,3 @@ export function applyRuntimeLegacyConfigMigrations(raw: unknown): {
   }
   return { next, changes };
 }
-

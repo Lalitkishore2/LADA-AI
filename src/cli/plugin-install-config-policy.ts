@@ -211,4 +211,3 @@ export function resolvePluginInstallInvalidConfigPolicy(
   }
   return request.allowInvalidConfigRecovery === true ? "allow-bundled-recovery" : "deny";
 }
-

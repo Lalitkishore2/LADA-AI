@@ -141,4 +141,3 @@ The bundled plugin currently exposes one known-good default voice and returns MP
 - [Provider Directory](/providers/index)
 - [Image Generation](/tools/image-generation)
 - [Video Generation](/tools/video-generation)
-

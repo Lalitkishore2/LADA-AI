@@ -72,10 +72,7 @@ const MANAGED_DAILY_DREAMING_BLOCKS = [
   },
 ] as const;
 
-function resolveWorkspaces(params: {
-  cfg?: LADAConfig;
-  fallbackWorkspaceDir?: string;
-}): string[] {
+function resolveWorkspaces(params: { cfg?: LADAConfig; fallbackWorkspaceDir?: string }): string[] {
   const workspaceCandidates = params.cfg
     ? resolveMemoryDreamingWorkspaces(params.cfg).map((entry) => entry.workspaceDir)
     : [];
@@ -1599,4 +1596,3 @@ export const __testing = {
     REM_SLEEP_EVENT_TEXT,
   },
 };
-

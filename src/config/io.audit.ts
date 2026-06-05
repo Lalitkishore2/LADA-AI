@@ -335,4 +335,3 @@ export function appendConfigAuditRecordSync(params: ConfigAuditAppendParams): vo
     // best-effort
   }
 }
-

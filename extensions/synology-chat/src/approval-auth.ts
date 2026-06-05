@@ -20,4 +20,3 @@ export const synologyChatApprovalAuth = createResolvedApproverActionAuthAdapter(
   },
   normalizeSenderId: (value) => normalizeSynologyChatApproverId(value),
 });
-

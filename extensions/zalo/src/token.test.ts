@@ -90,4 +90,3 @@ describe("resolveZaloToken", () => {
     fs.rmSync(dir, { recursive: true, force: true });
   });
 });
-

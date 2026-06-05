@@ -7,10 +7,7 @@ import {
   resolveInteractiveTextFallback,
   type InteractiveReply,
 } from "lada/plugin-sdk/interactive-runtime";
-import {
-  resolveOutboundSendDep,
-  type OutboundIdentity,
-} from "lada/plugin-sdk/outbound-runtime";
+import { resolveOutboundSendDep, type OutboundIdentity } from "lada/plugin-sdk/outbound-runtime";
 import { getGlobalHookRunner } from "lada/plugin-sdk/plugin-runtime";
 import {
   resolvePayloadMediaUrls,
@@ -282,4 +279,3 @@ export const slackOutbound: ChannelOutboundAdapter = {
       }),
   }),
 };
-

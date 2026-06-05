@@ -663,4 +663,3 @@ describe("matrix onboarding", () => {
     expect(status.selectionHint).toBe("set defaultAccount");
   });
 });
-

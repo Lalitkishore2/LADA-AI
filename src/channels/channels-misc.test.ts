@@ -66,4 +66,3 @@ describe("WA_WEB_AUTH_DIR", () => {
     expect(resolveWebChannelAuthDir).toHaveBeenCalledTimes(1);
   });
 });
-

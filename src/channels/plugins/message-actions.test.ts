@@ -228,4 +228,3 @@ describe("message action capability checks", () => {
     expect(errorSpy).toHaveBeenCalledTimes(1);
   });
 });
-

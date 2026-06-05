@@ -62,10 +62,6 @@ function listWhatsAppAuthDirs(
   return [...authDirs];
 }
 
-export function hasAnyWhatsAppAuth(
-  cfg: LADAConfig,
-  env: NodeJS.ProcessEnv = process.env,
-): boolean {
+export function hasAnyWhatsAppAuth(cfg: LADAConfig, env: NodeJS.ProcessEnv = process.env): boolean {
   return listWhatsAppAuthDirs(cfg, env).some((authDir) => hasWebCredsSync(authDir));
 }
-

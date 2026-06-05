@@ -15,4 +15,3 @@ export {
   type SsrFPolicy,
 } from "lada/plugin-sdk/ssrf-runtime";
 export { SsrFBlockedError } from "lada/plugin-sdk/browser-security-runtime";
-

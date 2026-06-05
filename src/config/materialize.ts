@@ -75,4 +75,3 @@ export function materializeRuntimeConfig(
   normalizeExecSafeBinProfilesInConfig(next);
   return asRuntimeConfig(next);
 }
-

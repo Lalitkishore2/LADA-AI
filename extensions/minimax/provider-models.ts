@@ -19,4 +19,3 @@ const MINIMAX_MODERN_MODEL_MATCHERS = ["minimax-m2.7"] as const;
 export function isMiniMaxModernModelId(modelId: string): boolean {
   return matchesExactOrPrefix(modelId, MINIMAX_MODERN_MODEL_MATCHERS);
 }
-

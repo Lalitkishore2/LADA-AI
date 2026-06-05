@@ -87,4 +87,3 @@ describe("shouldWarnOnTouchedVersion", () => {
     expect(shouldWarnOnTouchedVersion("2026.3.23", "2027.1.1")).toBe(true);
   });
 });
-

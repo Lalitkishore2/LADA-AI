@@ -174,4 +174,3 @@ export function getStatusCommandSecretTargetIds(): Set<string> {
 export function getSecurityAuditCommandSecretTargetIds(): Set<string> {
   return toTargetIdSet(getCommandSecretTargets().securityAudit);
 }
-

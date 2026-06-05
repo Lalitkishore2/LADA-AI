@@ -45,4 +45,3 @@ describe("consumeRootOptionToken", () => {
     expect(consumeRootOptionToken(args, index)).toBe(expected);
   });
 });
-

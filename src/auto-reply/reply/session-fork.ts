@@ -24,4 +24,3 @@ export async function forkSessionFromParent(params: {
   const runtime = await import("./session-fork.runtime.js");
   return runtime.forkSessionFromParentRuntime(params);
 }
-

@@ -22,4 +22,3 @@ export function ensureRuntimePluginsLoaded(params: {
   };
   resolveRuntimePluginRegistry(loadOptions);
 }
-

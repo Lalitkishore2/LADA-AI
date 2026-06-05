@@ -179,4 +179,3 @@ describe("vLLM provider", () => {
     expect(provider.models).toHaveLength(1);
   });
 });
-

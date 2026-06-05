@@ -16,4 +16,3 @@ paths-ignore:
   - "**/*.test.tsx"
   - "**/*.e2e.test.ts"
   - "**/*.e2e.test.tsx"
-

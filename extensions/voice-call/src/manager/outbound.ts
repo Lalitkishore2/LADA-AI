@@ -388,4 +388,3 @@ export async function endCall(
     return { success: false, error: formatErrorMessage(err) };
   }
 }
-

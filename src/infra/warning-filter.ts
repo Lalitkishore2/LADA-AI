@@ -97,4 +97,3 @@ export function installProcessWarningFilter(): void {
   process.emitWarning = wrappedEmitWarning;
   state.installed = true;
 }
-

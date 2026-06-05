@@ -85,4 +85,3 @@ export class MatrixAuthedHttpClient {
     return buffer;
   }
 }
-

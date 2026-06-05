@@ -94,4 +94,3 @@ describe("google-vertex provider normalization", () => {
     expect(normalized).toBe(providers);
   });
 });
-

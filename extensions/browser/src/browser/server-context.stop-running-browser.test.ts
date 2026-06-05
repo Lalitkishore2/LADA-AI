@@ -71,4 +71,3 @@ describe("createProfileAvailability.stopRunningBrowser", () => {
     expect(pwAiMocks.closePlaywrightBrowserConnection).not.toHaveBeenCalled();
   });
 });
-

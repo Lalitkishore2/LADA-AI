@@ -570,4 +570,3 @@ function renderSkillDetail(skill: SkillStatusEntry, props: SkillsProps) {
     </dialog>
   `;
 }
-

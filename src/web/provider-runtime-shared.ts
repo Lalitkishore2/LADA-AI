@@ -163,4 +163,3 @@ export function resolveWebProviderDefinition<
   }
   return { provider, definition };
 }
-

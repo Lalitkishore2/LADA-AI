@@ -20,7 +20,7 @@ optional chat channels — they just differ in how you interact with the setup.
 | **Interface**  | Terminal wizard                        | Guided UI in the app      |
 | **Best for**   | Servers, headless, full control        | Desktop Mac, visual setup |
 | **Automation** | `--non-interactive` for scripts        | Manual only               |
-| **Command**    | `lada onboard`                     | Launch the app            |
+| **Command**    | `lada onboard`                         | Launch the app            |
 
 Most users should start with **CLI onboarding** — it works everywhere and gives
 you the most control.
@@ -67,4 +67,3 @@ enter:
 - Model ID and optional alias
 
 Multiple custom endpoints can coexist — each gets its own endpoint ID.
-

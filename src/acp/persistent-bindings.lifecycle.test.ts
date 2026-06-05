@@ -178,4 +178,3 @@ describe("resetAcpSessionInPlace", () => {
     expect(managerMocks.initializeSession).not.toHaveBeenCalled();
   });
 });
-

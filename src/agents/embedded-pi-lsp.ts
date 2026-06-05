@@ -21,4 +21,3 @@ export function loadEmbeddedPiLspConfig(params: {
     diagnostics: bundleLsp.diagnostics,
   };
 }
-

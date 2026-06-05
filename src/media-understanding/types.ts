@@ -145,4 +145,3 @@ export type MediaUnderstandingProvider = {
   describeImage?: (req: ImageDescriptionRequest) => Promise<ImageDescriptionResult>;
   describeImages?: (req: ImagesDescriptionRequest) => Promise<ImagesDescriptionResult>;
 };
-

@@ -17,4 +17,3 @@ export async function readResponseWithLimit(
         new Error(`Matrix media download stalled: no data received for ${chunkTimeoutMs}ms`)),
   });
 }
-

@@ -30,4 +30,3 @@ describe("LADASchema logging levels", () => {
     ).toThrow();
   });
 });
-

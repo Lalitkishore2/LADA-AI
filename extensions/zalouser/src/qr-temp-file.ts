@@ -13,11 +13,7 @@ export async function writeQrDataUrlToTempFile(
     return null;
   }
   const safeProfile = profile.replace(/[^a-zA-Z0-9_-]+/g, "-") || "default";
-  const filePath = path.join(
-    resolvePreferredLADATmpDir(),
-    `lada-zalouser-qr-${safeProfile}.png`,
-  );
+  const filePath = path.join(resolvePreferredLADATmpDir(), `lada-zalouser-qr-${safeProfile}.png`);
   await fsp.writeFile(filePath, Buffer.from(base64, "base64"));
   return filePath;
 }
-

@@ -63,8 +63,7 @@ function resolveSourceFirstPublicSurfacePath(params: {
   artifactBasename: string;
 }): string | null {
   const sourceBaseName = params.artifactBasename.replace(/\.js$/u, "");
-  const sourceRoot =
-    params.bundledPluginsDir ?? path.resolve(getLADAPackageRoot(), "extensions");
+  const sourceRoot = params.bundledPluginsDir ?? path.resolve(getLADAPackageRoot(), "extensions");
   for (const ext of PUBLIC_SURFACE_SOURCE_EXTENSIONS) {
     const candidate = path.resolve(sourceRoot, params.dirName, `${sourceBaseName}${ext}`);
     if (fs.existsSync(candidate)) {
@@ -310,4 +309,3 @@ export function setFacadeLoaderJitiFactoryForTest(
 ): void {
   facadeLoaderJitiFactory = factory;
 }
-

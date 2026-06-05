@@ -1,19 +1,20 @@
+import React from "react";
 import { c as _c } from "react/compiler-runtime";
-import React from 'react';
-import { stringWidth } from '../ink/stringWidth.js';
-import { Box, Text } from '../ink.js';
-import type { NormalizedMessage } from '../types/message.js';
+import { Box, Text } from "../ink.js";
+import { stringWidth } from "../ink/stringWidth.js";
+import type { NormalizedMessage } from "../types/message.js";
 type Props = {
   message: NormalizedMessage;
   isTranscriptMode: boolean;
 };
 export function MessageModel(t0) {
   const $ = _c(5);
-  const {
-    message,
-    isTranscriptMode
-  } = t0;
-  const shouldShowModel = isTranscriptMode && message.type === "assistant" && message.message.model && message.message.content.some(_temp);
+  const { message, isTranscriptMode } = t0;
+  const shouldShowModel =
+    isTranscriptMode &&
+    message.type === "assistant" &&
+    message.message.model &&
+    message.message.content.some(_temp);
   if (!shouldShowModel) {
     return null;
   }

@@ -38,4 +38,3 @@ export async function closeActiveMemorySearchManagers(cfg?: LADAConfig): Promise
   const runtime = getMemoryRuntime();
   await runtime?.closeAllMemorySearchManagers?.();
 }
-

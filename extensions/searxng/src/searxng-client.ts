@@ -13,10 +13,7 @@ import {
   wrapWebContent,
   writeCache,
 } from "lada/plugin-sdk/provider-web-search";
-import {
-  assertHttpUrlTargetsPrivateNetwork,
-  type LookupFn,
-} from "lada/plugin-sdk/ssrf-runtime";
+import { assertHttpUrlTargetsPrivateNetwork, type LookupFn } from "lada/plugin-sdk/ssrf-runtime";
 import {
   resolveSearxngBaseUrl,
   resolveSearxngCategories,
@@ -234,4 +231,3 @@ export const __testing = {
   validateSearxngBaseUrl,
   SEARXNG_SEARCH_CACHE,
 };
-

@@ -121,4 +121,3 @@ export function setImportedSourceEntry(params: {
 }): void {
   params.state.entries[params.syncKey] = params.entry;
 }
-

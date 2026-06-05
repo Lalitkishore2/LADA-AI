@@ -409,4 +409,3 @@ describe("watch-node script", () => {
     });
   });
 });
-

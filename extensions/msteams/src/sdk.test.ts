@@ -289,4 +289,3 @@ describe("createBotFrameworkJwtValidator", () => {
     expect(jwtValidatorState.calls).toHaveLength(0);
   });
 });
-

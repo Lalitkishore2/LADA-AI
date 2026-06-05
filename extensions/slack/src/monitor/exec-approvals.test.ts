@@ -232,4 +232,3 @@ describe("SlackExecApprovalHandler", () => {
     expect(handler.shouldHandle(buildRequest())).toBe(true);
   });
 });
-

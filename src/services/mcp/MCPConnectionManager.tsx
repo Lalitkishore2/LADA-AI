@@ -1,9 +1,9 @@
+import React, { createContext, type ReactNode, useContext, useMemo } from "react";
 import { c as _c } from "react/compiler-runtime";
-import React, { createContext, type ReactNode, useContext, useMemo } from 'react';
-import type { Command } from '../../commands.js';
-import type { Tool } from '../../Tool.js';
-import type { MCPServerConnection, ScopedMcpServerConfig, ServerResource } from './types.js';
-import { useManageMCPConnections } from './useManageMCPConnections.js';
+import type { Command } from "../../commands.js";
+import type { Tool } from "../../Tool.js";
+import type { MCPServerConnection, ScopedMcpServerConfig, ServerResource } from "./types.js";
+import { useManageMCPConnections } from "./useManageMCPConnections.js";
 interface MCPConnectionContextValue {
   reconnectMcpServer: (serverName: string) => Promise<{
     client: MCPServerConnection;
@@ -37,20 +37,16 @@ interface MCPConnectionManagerProps {
 // TODO (ollie): We may be able to get rid of this context by putting these function on app state
 export function MCPConnectionManager(t0) {
   const $ = _c(6);
-  const {
-    children,
+  const { children, dynamicMcpConfig, isStrictMcpConfig } = t0;
+  const { reconnectMcpServer, toggleMcpServer } = useManageMCPConnections(
     dynamicMcpConfig,
-    isStrictMcpConfig
-  } = t0;
-  const {
-    reconnectMcpServer,
-    toggleMcpServer
-  } = useManageMCPConnections(dynamicMcpConfig, isStrictMcpConfig);
+    isStrictMcpConfig,
+  );
   let t1;
   if ($[0] !== reconnectMcpServer || $[1] !== toggleMcpServer) {
     t1 = {
       reconnectMcpServer,
-      toggleMcpServer
+      toggleMcpServer,
     };
     $[0] = reconnectMcpServer;
     $[1] = toggleMcpServer;

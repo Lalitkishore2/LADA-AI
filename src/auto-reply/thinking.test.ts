@@ -153,9 +153,9 @@ describe("resolveThinkingDefaultForModel", () => {
         provider === "anthropic" && context.modelId === "lada-opus-4-6" ? "adaptive" : undefined,
     );
 
-    expect(
-      resolveThinkingDefaultForModel({ provider: "anthropic", model: "lada-opus-4-6" }),
-    ).toBe("adaptive");
+    expect(resolveThinkingDefaultForModel({ provider: "anthropic", model: "lada-opus-4-6" })).toBe(
+      "adaptive",
+    );
   });
 
   it("uses provider-advertised adaptive defaults for Bedrock aliases", () => {
@@ -172,9 +172,9 @@ describe("resolveThinkingDefaultForModel", () => {
   });
 
   it("does not assume adaptive defaults without provider runtime", () => {
-    expect(
-      resolveThinkingDefaultForModel({ provider: "anthropic", model: "lada-opus-4-6" }),
-    ).toBe("off");
+    expect(resolveThinkingDefaultForModel({ provider: "anthropic", model: "lada-opus-4-6" })).toBe(
+      "off",
+    );
     expect(
       resolveThinkingDefaultForModel({ provider: "aws-bedrock", model: "lada-sonnet-4-6" }),
     ).toBe("off");
@@ -217,4 +217,3 @@ describe("normalizeReasoningLevel", () => {
     expect(normalizeReasoningLevel("streaming")).toBe("stream");
   });
 });
-

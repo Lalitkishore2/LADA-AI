@@ -22,4 +22,3 @@ export function resolveEffectiveAgentSkillFilter(
   }
   return normalizeSkillFilter(cfg.agents?.defaults?.skills);
 }
-

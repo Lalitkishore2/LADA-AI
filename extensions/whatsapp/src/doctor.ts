@@ -54,4 +54,3 @@ export function normalizeCompatibilityConfig({
 export const whatsappDoctor: ChannelDoctorAdapter = {
   normalizeCompatibilityConfig,
 };
-

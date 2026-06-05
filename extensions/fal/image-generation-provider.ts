@@ -427,4 +427,3 @@ export function buildFalImageGenerationProvider(): ImageGenerationProvider {
     },
   };
 }
-

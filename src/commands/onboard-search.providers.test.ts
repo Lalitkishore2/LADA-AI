@@ -279,4 +279,3 @@ describe("onboard-search provider resolution", () => {
     ]);
   });
 });
-

@@ -80,4 +80,3 @@ export function extractReplyText(
     .trim();
   return text || undefined;
 }
-

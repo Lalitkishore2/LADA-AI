@@ -1,9 +1,9 @@
+import figures from "figures";
+import React, { useState } from "react";
 import { c as _c } from "react/compiler-runtime";
-import figures from 'figures';
-import React, { useState } from 'react';
-import { Box, Text } from '../ink.js';
-import { useKeybinding } from '../keybindings/useKeybinding.js';
-import TextInput from './TextInput.js';
+import { Box, Text } from "../ink.js";
+import { useKeybinding } from "../keybindings/useKeybinding.js";
+import TextInput from "./TextInput.js";
 type Props = {
   initialLanguage: string | undefined;
   onComplete: (language: string | undefined) => void;
@@ -11,17 +11,13 @@ type Props = {
 };
 export function LanguagePicker(t0) {
   const $ = _c(13);
-  const {
-    initialLanguage,
-    onComplete,
-    onCancel
-  } = t0;
+  const { initialLanguage, onComplete, onCancel } = t0;
   const [language, setLanguage] = useState(initialLanguage);
   const [cursorOffset, setCursorOffset] = useState((initialLanguage ?? "").length);
   let t1;
   if ($[0] === Symbol.for("react.memo_cache_sentinel")) {
     t1 = {
-      context: "Settings"
+      context: "Settings",
     };
     $[0] = t1;
   } else {
@@ -58,7 +54,22 @@ export function LanguagePicker(t0) {
   const t5 = language ?? "";
   let t6;
   if ($[6] !== cursorOffset || $[7] !== handleSubmit || $[8] !== t5) {
-    t6 = <Box flexDirection="row" gap={1}>{t4}<TextInput value={t5} onChange={setLanguage} onSubmit={handleSubmit} focus={true} showCursor={true} placeholder={`e.g., Japanese, 日本語, Español${figures.ellipsis}`} columns={60} cursorOffset={cursorOffset} onChangeCursorOffset={setCursorOffset} /></Box>;
+    t6 = (
+      <Box flexDirection="row" gap={1}>
+        {t4}
+        <TextInput
+          value={t5}
+          onChange={setLanguage}
+          onSubmit={handleSubmit}
+          focus={true}
+          showCursor={true}
+          placeholder={`e.g., Japanese, 日本語, Español${figures.ellipsis}`}
+          columns={60}
+          cursorOffset={cursorOffset}
+          onChangeCursorOffset={setCursorOffset}
+        />
+      </Box>
+    );
     $[6] = cursorOffset;
     $[7] = handleSubmit;
     $[8] = t5;
@@ -75,7 +86,13 @@ export function LanguagePicker(t0) {
   }
   let t8;
   if ($[11] !== t6) {
-    t8 = <Box flexDirection="column" gap={1}>{t3}{t6}{t7}</Box>;
+    t8 = (
+      <Box flexDirection="column" gap={1}>
+        {t3}
+        {t6}
+        {t7}
+      </Box>
+    );
     $[11] = t6;
     $[12] = t8;
   } else {

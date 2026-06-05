@@ -25,4 +25,3 @@ export function applyOpencodeGoModelDefault(
     changed: true,
   };
 }
-

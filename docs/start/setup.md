@@ -170,4 +170,3 @@ user service (no lingering needed). See [Gateway runbook](/gateway) for the syst
 - [Discord](/channels/discord) and [Telegram](/channels/telegram) (reply tags + replyToMode settings)
 - [LADA assistant setup](/start/lada)
 - [macOS app](/platforms/macos) (gateway lifecycle)
-

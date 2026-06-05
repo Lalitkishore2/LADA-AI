@@ -31,4 +31,3 @@ export { resolveWhatsAppHeartbeatRecipients } from "../runtime-api.js";
 export { sendMessageWhatsApp } from "../send.js";
 export { formatError } from "../session.js";
 export { whatsappHeartbeatLog } from "./loggers.js";
-

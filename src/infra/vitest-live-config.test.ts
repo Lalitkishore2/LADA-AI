@@ -21,4 +21,3 @@ describe("live vitest config", () => {
     expect(liveConfig.test?.setupFiles).toContain("test/setup-lada-runtime.ts");
   });
 });
-

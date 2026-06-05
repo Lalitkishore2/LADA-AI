@@ -4,4 +4,3 @@
 export { definePluginEntry } from "./plugin-entry.js";
 export { resolveStateDir } from "./state-paths.js";
 export type { LADAPluginApi } from "../plugins/types.js";
-

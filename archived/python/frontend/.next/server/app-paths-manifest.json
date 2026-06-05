@@ -1,0 +1,7 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/models/page": "app/models/page.js",
+  "/settings/page": "app/settings/page.js",
+  "/page": "app/page.js",
+  "/remote/page": "app/remote/page.js"
+}

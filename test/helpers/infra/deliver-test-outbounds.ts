@@ -234,10 +234,7 @@ function withIMessageChannel(
   };
 }
 
-function resolveIMessageMaxBytes(
-  cfg: LADAConfig,
-  accountId?: string | null,
-): number | undefined {
+function resolveIMessageMaxBytes(cfg: LADAConfig, accountId?: string | null): number | undefined {
   return resolveChannelMediaMaxBytes({
     cfg,
     resolveChannelLimitMb: ({ cfg, accountId }) =>
@@ -267,4 +264,3 @@ export const imessageOutboundForTest: ChannelOutboundAdapter = {
       }),
     ),
 };
-

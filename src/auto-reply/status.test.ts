@@ -1086,14 +1086,7 @@ describe("buildStatusMessage", () => {
     await withTempHome(
       async (dir) => {
         const sessionId = "sess-cache-delivery-mirror";
-        const logPath = path.join(
-          dir,
-          ".lada",
-          "agents",
-          "main",
-          "sessions",
-          `${sessionId}.jsonl`,
-        );
+        const logPath = path.join(dir, ".lada", "agents", "main", "sessions", `${sessionId}.jsonl`);
         fs.mkdirSync(path.dirname(logPath), { recursive: true });
         fs.writeFileSync(
           logPath,
@@ -1546,4 +1539,3 @@ describe("buildCommandsMessagePaginated", () => {
     expect(pluginPage?.text).toContain("/plugin_cmd (demo-plugin) - Plugin command");
   });
 });
-

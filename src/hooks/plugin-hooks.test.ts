@@ -156,4 +156,3 @@ describe("bundle plugin hooks", () => {
     expect(entries).toHaveLength(0);
   });
 });
-

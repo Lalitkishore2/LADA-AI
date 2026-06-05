@@ -18,4 +18,3 @@ export function jsonRpcResult(id: JsonRpcId, result: unknown) {
 export function jsonRpcError(id: JsonRpcId, code: number, message: string) {
   return { jsonrpc: "2.0" as const, id: id ?? null, error: { code, message } };
 }
-

@@ -34,4 +34,3 @@ export function hasConfiguredWebSearchCredential(params: {
     return provider.envVars.some((envVar) => hasConfiguredCredentialValue(params.env?.[envVar]));
   });
 }
-

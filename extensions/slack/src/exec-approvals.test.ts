@@ -269,4 +269,3 @@ describe("slack exec approvals", () => {
     ).toBe(true);
   });
 });
-

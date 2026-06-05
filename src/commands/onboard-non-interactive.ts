@@ -39,4 +39,3 @@ export async function runNonInteractiveSetup(
 
   await runNonInteractiveLocalSetup({ opts, runtime, baseConfig, baseHash: snapshot.hash });
 }
-

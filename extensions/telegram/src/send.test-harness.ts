@@ -188,4 +188,3 @@ export async function importTelegramSendModule() {
   vi.resetModules();
   return await import("./send.js");
 }
-

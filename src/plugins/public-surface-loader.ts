@@ -171,4 +171,3 @@ export function resetBundledPluginPublicArtifactLoaderForTest(): void {
   jitiLoaders.clear();
   sharedBundledPublicSurfaceJitiLoaders.clear();
 }
-

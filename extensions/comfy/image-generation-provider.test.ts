@@ -353,4 +353,3 @@ describe("comfy image-generation provider", () => {
     });
   });
 });
-

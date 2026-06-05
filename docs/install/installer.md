@@ -11,11 +11,11 @@ title: "Installer Internals"
 
 LADA ships three installer scripts, served from `lada.ai`.
 
-| Script                             | Platform             | What it does                                                                                                   |
-| ---------------------------------- | -------------------- | -------------------------------------------------------------------------------------------------------------- |
-| [`install.sh`](#installsh)         | macOS / Linux / WSL  | Installs Node if needed, installs LADA via npm (default) or git, and can run onboarding.                   |
+| Script                             | Platform             | What it does                                                                                           |
+| ---------------------------------- | -------------------- | ------------------------------------------------------------------------------------------------------ |
+| [`install.sh`](#installsh)         | macOS / Linux / WSL  | Installs Node if needed, installs LADA via npm (default) or git, and can run onboarding.               |
 | [`install-cli.sh`](#install-clish) | macOS / Linux / WSL  | Installs Node + LADA into a local prefix (`~/.lada`) with npm or git checkout modes. No root required. |
-| [`install.ps1`](#installps1)       | Windows (PowerShell) | Installs Node if needed, installs LADA via npm (default) or git, and can run onboarding.                   |
+| [`install.ps1`](#installps1)       | Windows (PowerShell) | Installs Node if needed, installs LADA via npm (default) or git, and can run onboarding.               |
 
 ## Quick commands
 
@@ -141,7 +141,7 @@ The script exits with code `2` for invalid method selection or invalid `--instal
 | `--git`                               | Shortcut for git method. Alias: `--github`                 |
 | `--version <version\|dist-tag\|spec>` | npm version, dist-tag, or package spec (default: `latest`) |
 | `--beta`                              | Use beta dist-tag if available, else fallback to `latest`  |
-| `--git-dir <path>`                    | Checkout directory (default: `~/lada`). Alias: `--dir` |
+| `--git-dir <path>`                    | Checkout directory (default: `~/lada`). Alias: `--dir`     |
 | `--no-git-update`                     | Skip `git pull` for existing checkout                      |
 | `--no-prompt`                         | Disable prompts                                            |
 | `--no-onboard`                        | Skip onboarding                                            |
@@ -154,8 +154,8 @@ The script exits with code `2` for invalid method selection or invalid `--instal
 
   <Accordion title="Environment variables reference">
 
-| Variable                                                | Description                                   |
-| ------------------------------------------------------- | --------------------------------------------- |
+| Variable                                            | Description                                   |
+| --------------------------------------------------- | --------------------------------------------- |
 | `LADA_INSTALL_METHOD=git\|npm`                      | Install method                                |
 | `LADA_VERSION=latest\|next\|main\|<semver>\|<spec>` | npm version, dist-tag, or package spec        |
 | `LADA_BETA=0\|1`                                    | Use beta if available                         |
@@ -166,7 +166,7 @@ The script exits with code `2` for invalid method selection or invalid `--instal
 | `LADA_DRY_RUN=1`                                    | Dry run mode                                  |
 | `LADA_VERBOSE=1`                                    | Debug mode                                    |
 | `LADA_NPM_LOGLEVEL=error\|warn\|notice`             | npm log level                                 |
-| `SHARP_IGNORE_GLOBAL_LIBVIPS=0\|1`                      | Control sharp/libvips behavior (default: `1`) |
+| `SHARP_IGNORE_GLOBAL_LIBVIPS=0\|1`                  | Control sharp/libvips behavior (default: `1`) |
 
   </Accordion>
 </AccordionGroup>
@@ -238,15 +238,15 @@ by default, plus git-checkout installs under the same prefix flow.
 
 | Flag                        | Description                                                                     |
 | --------------------------- | ------------------------------------------------------------------------------- |
-| `--prefix <path>`           | Install prefix (default: `~/.lada`)                                         |
+| `--prefix <path>`           | Install prefix (default: `~/.lada`)                                             |
 | `--install-method npm\|git` | Choose install method (default: `npm`). Alias: `--method`                       |
 | `--npm`                     | Shortcut for npm method                                                         |
 | `--git`, `--github`         | Shortcut for git method                                                         |
-| `--git-dir <path>`          | Git checkout directory (default: `~/lada`). Alias: `--dir`                  |
-| `--version <ver>`           | LADA version or dist-tag (default: `latest`)                                |
+| `--git-dir <path>`          | Git checkout directory (default: `~/lada`). Alias: `--dir`                      |
+| `--version <ver>`           | LADA version or dist-tag (default: `latest`)                                    |
 | `--node-version <ver>`      | Node version (default: `22.22.0`)                                               |
 | `--json`                    | Emit NDJSON events                                                              |
-| `--onboard`                 | Run `lada onboard` after install                                            |
+| `--onboard`                 | Run `lada onboard` after install                                                |
 | `--no-onboard`              | Skip onboarding (default)                                                       |
 | `--set-npm-prefix`          | On Linux, force npm prefix to `~/.npm-global` if current prefix is not writable |
 | `--help`                    | Show usage (`-h`)                                                               |
@@ -255,17 +255,17 @@ by default, plus git-checkout installs under the same prefix flow.
 
   <Accordion title="Environment variables reference">
 
-| Variable                                    | Description                                   |
-| ------------------------------------------- | --------------------------------------------- |
+| Variable                                | Description                                   |
+| --------------------------------------- | --------------------------------------------- |
 | `LADA_PREFIX=<path>`                    | Install prefix                                |
 | `LADA_INSTALL_METHOD=git\|npm`          | Install method                                |
-| `LADA_VERSION=<ver>`                    | LADA version or dist-tag                  |
+| `LADA_VERSION=<ver>`                    | LADA version or dist-tag                      |
 | `LADA_NODE_VERSION=<ver>`               | Node version                                  |
 | `LADA_GIT_DIR=<path>`                   | Git checkout directory for git installs       |
 | `LADA_GIT_UPDATE=0\|1`                  | Toggle git updates for existing checkouts     |
 | `LADA_NO_ONBOARD=1`                     | Skip onboarding                               |
 | `LADA_NPM_LOGLEVEL=error\|warn\|notice` | npm log level                                 |
-| `SHARP_IGNORE_GLOBAL_LIBVIPS=0\|1`          | Control sharp/libvips behavior (default: `1`) |
+| `SHARP_IGNORE_GLOBAL_LIBVIPS=0\|1`      | Control sharp/libvips behavior (default: `1`) |
 
   </Accordion>
 </AccordionGroup>
@@ -341,7 +341,7 @@ by default, plus git-checkout installs under the same prefix flow.
 | --------------------------- | ---------------------------------------------------------- |
 | `-InstallMethod npm\|git`   | Install method (default: `npm`)                            |
 | `-Tag <tag\|version\|spec>` | npm dist-tag, version, or package spec (default: `latest`) |
-| `-GitDir <path>`            | Checkout directory (default: `%USERPROFILE%\lada`)     |
+| `-GitDir <path>`            | Checkout directory (default: `%USERPROFILE%\lada`)         |
 | `-NoOnboard`                | Skip onboarding                                            |
 | `-NoGitUpdate`              | Skip `git pull`                                            |
 | `-DryRun`                   | Print actions only                                         |
@@ -350,8 +350,8 @@ by default, plus git-checkout installs under the same prefix flow.
 
   <Accordion title="Environment variables reference">
 
-| Variable                           | Description        |
-| ---------------------------------- | ------------------ |
+| Variable                       | Description        |
+| ------------------------------ | ------------------ |
 | `LADA_INSTALL_METHOD=git\|npm` | Install method     |
 | `LADA_GIT_DIR=<path>`          | Checkout directory |
 | `LADA_NO_ONBOARD=1`            | Skip onboarding    |
@@ -441,4 +441,3 @@ Use non-interactive flags/env vars for predictable runs.
     Usually a PATH issue. See [Node.js troubleshooting](/install/node#troubleshooting).
   </Accordion>
 </AccordionGroup>
-

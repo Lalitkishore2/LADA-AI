@@ -74,4 +74,3 @@ describe("gateway auth mode policy", () => {
     );
   });
 });
-

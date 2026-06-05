@@ -233,4 +233,3 @@ describe("doctor preview warnings", () => {
     expect(warnings[0]).not.toContain("first-time setup mode");
   });
 });
-

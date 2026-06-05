@@ -60,4 +60,3 @@ export function basenameFromMediaSource(source?: string): string | undefined {
   }
   return path.basename(source) || undefined;
 }
-

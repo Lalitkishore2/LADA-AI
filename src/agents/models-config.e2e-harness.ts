@@ -408,4 +408,3 @@ export const CUSTOM_PROXY_MODELS_CONFIG: LADAConfig = {
     },
   },
 };
-

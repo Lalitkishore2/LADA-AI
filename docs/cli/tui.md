@@ -28,4 +28,3 @@ lada tui --session main --deliver
 # when run inside an agent workspace, infers that agent automatically
 lada tui --session bugfix
 ```
-

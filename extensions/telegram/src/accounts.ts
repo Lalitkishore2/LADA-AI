@@ -10,14 +10,8 @@ import {
   resolveAccountWithDefaultFallback,
   type LADAConfig,
 } from "lada/plugin-sdk/account-core";
-import type {
-  TelegramAccountConfig,
-  TelegramActionConfig,
-} from "lada/plugin-sdk/config-runtime";
-import {
-  listBoundAccountIds,
-  resolveDefaultAgentBoundAccountId,
-} from "lada/plugin-sdk/routing";
+import type { TelegramAccountConfig, TelegramActionConfig } from "lada/plugin-sdk/config-runtime";
+import { listBoundAccountIds, resolveDefaultAgentBoundAccountId } from "lada/plugin-sdk/routing";
 import { formatSetExplicitDefaultInstruction } from "lada/plugin-sdk/routing";
 import { createSubsystemLogger, isTruthyEnvValue } from "lada/plugin-sdk/runtime-env";
 import { normalizeOptionalString } from "lada/plugin-sdk/text-runtime";
@@ -247,4 +241,3 @@ export function listEnabledTelegramAccounts(cfg: LADAConfig): ResolvedTelegramAc
     .map((accountId) => resolveTelegramAccount({ cfg, accountId }))
     .filter((account) => account.enabled);
 }
-

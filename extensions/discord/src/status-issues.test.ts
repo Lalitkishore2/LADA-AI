@@ -68,4 +68,3 @@ describe("collectDiscordStatusIssues", () => {
     expect(issues[0]?.message).toContain("guilds.ops.channels");
   });
 });
-

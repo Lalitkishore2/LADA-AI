@@ -546,4 +546,3 @@ export function renderAgentFiles(params: {
     </section>
   `;
 }
-

@@ -156,4 +156,3 @@ export function markdownToSlackMrkdwnChunks(
     measureRendered: (rendered) => rendered.length,
   }).map(({ rendered }) => rendered);
 }
-

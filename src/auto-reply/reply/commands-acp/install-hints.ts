@@ -42,4 +42,3 @@ export function resolveAcpInstallCommandHint(cfg: LADAConfig): string {
   }
   return `Install and enable the plugin that provides ACP backend "${backendId}".`;
 }
-

@@ -38,4 +38,3 @@ export class DashboardHeader extends LitElement {
 if (!customElements.get("dashboard-header")) {
   customElements.define("dashboard-header", DashboardHeader);
 }
-

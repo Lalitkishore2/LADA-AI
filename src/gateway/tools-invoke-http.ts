@@ -225,9 +225,7 @@ export async function handleToolsInvokeHttpRequest(
     !rawSessionKey || rawSessionKey === "main" ? resolveMainSessionKey(cfg) : rawSessionKey;
 
   // Resolve message channel/account hints (optional headers) for policy inheritance.
-  const messageChannel = normalizeMessageChannel(
-    getHeader(req, "x-lada-message-channel") ?? "",
-  );
+  const messageChannel = normalizeMessageChannel(getHeader(req, "x-lada-message-channel") ?? "");
   const accountId = normalizeOptionalString(getHeader(req, "x-lada-account-id"));
   const agentTo = normalizeOptionalString(getHeader(req, "x-lada-message-to"));
   const agentThreadId = normalizeOptionalString(getHeader(req, "x-lada-thread-id"));
@@ -302,4 +300,3 @@ export async function handleToolsInvokeHttpRequest(
 
   return true;
 }
-

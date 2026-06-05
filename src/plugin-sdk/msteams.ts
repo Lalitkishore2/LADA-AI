@@ -139,4 +139,3 @@ const msteamsSetup = createOptionalChannelSetupSurface({
 
 export const msteamsSetupWizard = msteamsSetup.setupWizard;
 export const msteamsSetupAdapter = msteamsSetup.setupAdapter;
-

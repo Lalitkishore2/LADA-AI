@@ -211,4 +211,3 @@ export const telegramOutbound: ChannelOutboundAdapter = {
     return attachChannelToResult("telegram", result);
   },
 };
-

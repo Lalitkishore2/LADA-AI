@@ -53,4 +53,3 @@ describe("resolveLinkChannelContext", () => {
     expect(result).toBeNull();
   });
 });
-

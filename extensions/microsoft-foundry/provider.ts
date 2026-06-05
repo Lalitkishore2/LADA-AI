@@ -1,8 +1,5 @@
 import type { ProviderNormalizeResolvedModelContext } from "lada/plugin-sdk/core";
-import type {
-  ModelProviderConfig,
-  ProviderPlugin,
-} from "lada/plugin-sdk/provider-model-shared";
+import type { ModelProviderConfig, ProviderPlugin } from "lada/plugin-sdk/provider-model-shared";
 import { apiKeyAuthMethod, entraIdAuthMethod } from "./auth.js";
 import { prepareFoundryRuntimeAuth } from "./runtime.js";
 import {
@@ -116,4 +113,3 @@ export function buildMicrosoftFoundryProvider(): ProviderPlugin {
     prepareRuntimeAuth: prepareFoundryRuntimeAuth,
   };
 }
-

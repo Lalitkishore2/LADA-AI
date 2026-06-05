@@ -570,4 +570,3 @@ describe("matrix exec approvals", () => {
     ).toBe(false);
   });
 });
-

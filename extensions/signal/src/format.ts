@@ -265,4 +265,3 @@ export function markdownToSignalTextChunks(
     measureRendered: (rendered) => rendered.text.length,
   }).map(({ rendered }) => rendered);
 }
-

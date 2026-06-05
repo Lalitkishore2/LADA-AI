@@ -110,4 +110,3 @@ export const qaChannelPlugin: ChannelPlugin<ResolvedQaChannelAccount> = createCh
     },
   },
 });
-

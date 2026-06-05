@@ -1100,4 +1100,3 @@ describe("classifyFailoverReason", () => {
     ).toBe("auth_permanent");
   });
 });
-

@@ -59,4 +59,3 @@ describe("device identity crypto helpers", () => {
     });
   });
 });
-

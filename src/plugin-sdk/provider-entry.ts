@@ -166,4 +166,3 @@ export function defineSingleProviderPluginEntry(options: SingleProviderPluginOpt
     },
   });
 }
-

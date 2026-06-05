@@ -122,4 +122,3 @@ export type MatrixFormattedContent = MessageEventContent & {
 };
 
 export type MatrixExtraContentFields = Record<string, unknown>;
-

@@ -98,4 +98,3 @@ describe("security audit slack command findings", () => {
     });
   });
 });
-

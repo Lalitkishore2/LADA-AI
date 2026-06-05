@@ -1,8 +1,5 @@
 import { ensureModelAllowlistEntry } from "lada/plugin-sdk/provider-onboard";
-import {
-  applyAgentDefaultModelPrimary,
-  type LADAConfig,
-} from "lada/plugin-sdk/provider-onboard";
+import { applyAgentDefaultModelPrimary, type LADAConfig } from "lada/plugin-sdk/provider-onboard";
 
 export const OPENAI_DEFAULT_MODEL = "openai/gpt-5.4";
 export const OPENAI_CODEX_DEFAULT_MODEL = "openai-codex/gpt-5.4";
@@ -38,4 +35,3 @@ export function applyOpenAIProviderConfig(cfg: LADAConfig): LADAConfig {
 export function applyOpenAIConfig(cfg: LADAConfig): LADAConfig {
   return applyAgentDefaultModelPrimary(applyOpenAIProviderConfig(cfg), OPENAI_DEFAULT_MODEL);
 }
-

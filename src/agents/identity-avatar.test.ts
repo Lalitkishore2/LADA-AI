@@ -234,4 +234,3 @@ describe("resolveAgentAvatar", () => {
     await expectLocalAvatarPath(cfg, workspace, "ui-avatar.png", { includeUiOverride: true });
   });
 });
-

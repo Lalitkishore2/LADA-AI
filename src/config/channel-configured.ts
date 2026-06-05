@@ -25,4 +25,3 @@ export function isChannelConfigured(
   const plugin = getBootstrapChannelPlugin(channelId);
   return Boolean(plugin?.config?.hasConfiguredState?.({ cfg, env }));
 }
-

@@ -35,9 +35,7 @@ describe("bundled plugin build entries", () => {
     expect(artifacts).toContain("dist/extensions/image-generation-core/runtime-api.js");
     expect(artifacts).not.toContain("dist/extensions/image-generation-core/lada.plugin.json");
     expect(artifacts).toContain("dist/extensions/media-understanding-core/runtime-api.js");
-    expect(artifacts).not.toContain(
-      "dist/extensions/media-understanding-core/lada.plugin.json",
-    );
+    expect(artifacts).not.toContain("dist/extensions/media-understanding-core/lada.plugin.json");
     expect(artifacts).toContain("dist/extensions/speech-core/runtime-api.js");
     expect(artifacts).not.toContain("dist/extensions/speech-core/lada.plugin.json");
   });
@@ -48,4 +46,3 @@ describe("bundled plugin build entries", () => {
     expect(artifacts).toContain("dist/extensions/matrix/plugin-entry.handlers.runtime.js");
   });
 });
-

@@ -293,10 +293,7 @@ function createTempPluginRepo(
   const extensionId = options.extensionId ?? "demo-plugin";
   const extensionIds = [extensionId, ...(options.extraExtensionIds ?? [])];
 
-  writeFileSync(
-    join(repoDir, "package.json"),
-    JSON.stringify({ name: "lada-test-root" }, null, 2),
-  );
+  writeFileSync(join(repoDir, "package.json"), JSON.stringify({ name: "lada-test-root" }, null, 2));
   writeFileSync(join(repoDir, "pnpm-lock.yaml"), "lockfileVersion: '9.0'\n");
   for (const currentExtensionId of extensionIds) {
     mkdirSync(join(repoDir, "extensions", currentExtensionId), { recursive: true });
@@ -354,4 +351,3 @@ function git(cwd: string, args: string[]) {
     stdio: ["ignore", "pipe", "pipe"],
   }).trim();
 }
-

@@ -192,4 +192,3 @@ The plugin intentionally scrubs owner/session metadata from webhook responses.
 - [Plugin runtime SDK](/plugins/sdk-runtime)
 - [Hooks and webhooks overview](/automation/hooks)
 - [CLI webhooks](/cli/webhooks)
-

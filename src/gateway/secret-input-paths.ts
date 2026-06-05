@@ -67,4 +67,3 @@ export function assignResolvedGatewaySecretInput(params: {
 export function isTokenGatewaySecretInputPath(path: SupportedGatewaySecretInputPath): boolean {
   return path === "gateway.auth.token" || path === "gateway.remote.token";
 }
-

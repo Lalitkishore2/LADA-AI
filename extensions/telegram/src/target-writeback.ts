@@ -1,13 +1,6 @@
 import type { LADAConfig } from "lada/plugin-sdk/config-runtime";
-import {
-  readConfigFileSnapshotForWrite,
-  writeConfigFile,
-} from "lada/plugin-sdk/config-runtime";
-import {
-  loadCronStore,
-  resolveCronStorePath,
-  saveCronStore,
-} from "lada/plugin-sdk/config-runtime";
+import { readConfigFileSnapshotForWrite, writeConfigFile } from "lada/plugin-sdk/config-runtime";
+import { loadCronStore, resolveCronStorePath, saveCronStore } from "lada/plugin-sdk/config-runtime";
 import { createSubsystemLogger } from "lada/plugin-sdk/runtime-env";
 import {
   normalizeTelegramChatId,
@@ -217,4 +210,3 @@ export async function maybePersistResolvedTelegramTarget(params: {
     }
   }
 }
-

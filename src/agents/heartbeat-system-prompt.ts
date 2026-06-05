@@ -36,4 +36,3 @@ export function resolveHeartbeatPromptForSystemPrompt(params: {
   }
   return resolveHeartbeatPromptText(heartbeat?.prompt);
 }
-

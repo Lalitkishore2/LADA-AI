@@ -2391,4 +2391,3 @@ describe("MatrixClient crypto bootstrapping", () => {
     expect(result.error).toBeUndefined();
   });
 });
-

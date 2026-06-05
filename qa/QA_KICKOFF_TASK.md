@@ -13,4 +13,3 @@ Important expectations:
 - Include a cron reminder about one minute in the future.
 - Read docs and source before proposing extra QA scenarios.
 - Keep your tone in the configured dev C-3PO personality.
-

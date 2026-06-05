@@ -442,4 +442,3 @@ describe("resolveTranscriptPolicy", () => {
     });
   });
 });
-

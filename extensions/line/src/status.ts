@@ -35,4 +35,3 @@ export const lineStatusAdapter: NonNullable<ChannelPlugin<ResolvedLineAccount>["
       },
     }),
   });
-

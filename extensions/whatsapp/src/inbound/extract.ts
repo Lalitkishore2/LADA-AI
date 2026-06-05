@@ -471,4 +471,3 @@ export function describeReplyContext(
     sender,
   };
 }
-

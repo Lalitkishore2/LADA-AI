@@ -57,4 +57,3 @@ export function isLineConfigured(cfg: LADAConfig, accountId: string): boolean {
 }
 
 export { parseLineAllowFromId };
-

@@ -39,4 +39,3 @@ describe("shouldFetchRemotePolicyConfig", () => {
     ).toBe(true);
   });
 });
-

@@ -813,4 +813,3 @@ describe("exec interpreter heuristics ReDoS guard", () => {
     expect(elapsed).toBeLessThan(5000);
   });
 });
-

@@ -54,4 +54,3 @@ describe("applyLocalSetupWorkspaceConfig", () => {
     expect(result.tools?.profile).toBe("full");
   });
 });
-

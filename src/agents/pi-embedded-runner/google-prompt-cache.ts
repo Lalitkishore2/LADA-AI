@@ -178,7 +178,7 @@ async function updateGooglePromptCacheTtl(params: {
   baseUrl: string;
   cacheRetention: CacheRetention;
   cachedContent: string;
-  fetchImpl: typeof fetch;
+  fetchImpl: (input: RequestInfo | URL, init?: RequestInit) => Promise<Response>;
   headers?: Record<string, string>;
   signal?: AbortSignal;
 }): Promise<{ expireTime?: string } | null> {
@@ -204,7 +204,7 @@ async function createGooglePromptCache(params: {
   apiKey: string;
   baseUrl: string;
   cacheRetention: CacheRetention;
-  fetchImpl: typeof fetch;
+  fetchImpl: (input: RequestInfo | URL, init?: RequestInit) => Promise<Response>;
   headers?: Record<string, string>;
   modelId: string;
   signal?: AbortSignal;
@@ -395,4 +395,3 @@ export async function prepareGooglePromptCacheStreamFn(
       },
     );
 }
-

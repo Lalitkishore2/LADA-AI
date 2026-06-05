@@ -58,4 +58,3 @@ runtime:
 
 - `vercel-ai-gateway/lada-opus-4.6` -> `vercel-ai-gateway/anthropic/lada-opus-4.6`
 - `vercel-ai-gateway/opus-4.6` -> `vercel-ai-gateway/anthropic/lada-opus-4-6`
-

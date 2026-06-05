@@ -197,4 +197,3 @@ describe("before_install hook merger", () => {
     expect(skipped).not.toHaveBeenCalled();
   });
 });
-

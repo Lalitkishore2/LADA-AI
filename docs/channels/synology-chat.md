@@ -183,4 +183,3 @@ but duplicate exact paths are still rejected fail-closed. Prefer explicit per-ac
 - [Groups](/channels/groups) — group chat behavior and mention gating
 - [Channel Routing](/channels/channel-routing) — session routing for messages
 - [Security](/gateway/security) — access model and hardening
-

@@ -149,4 +149,3 @@ MiniMax image generation is available through both bundled MiniMax auth paths:
 - [Vydra](/providers/vydra) — Vydra image, video, and speech setup
 - [Configuration Reference](/gateway/configuration-reference#agent-defaults) — `imageGenerationModel` config
 - [Models](/concepts/models) — model configuration and failover
-

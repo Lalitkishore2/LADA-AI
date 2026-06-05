@@ -86,4 +86,3 @@ export const BlueBubblesConfigSchema = buildCatchallMultiAccountChannelSchema(
 export const BlueBubblesChannelConfigSchema = buildChannelConfigSchema(BlueBubblesConfigSchema, {
   uiHints: bluebubblesChannelConfigUiHints,
 });
-

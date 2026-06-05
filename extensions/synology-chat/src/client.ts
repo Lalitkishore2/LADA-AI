@@ -303,4 +303,3 @@ function doPost(url: string, body: string, allowInsecureSsl = false): Promise<bo
 function sleep(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
-

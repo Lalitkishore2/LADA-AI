@@ -1590,4 +1590,3 @@ export function registerFeishuDocTools(api: LADAPluginApi) {
     api.logger.info?.(`feishu_doc: Registered ${registered.join(", ")}`);
   }
 }
-

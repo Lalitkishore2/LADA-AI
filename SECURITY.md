@@ -14,6 +14,7 @@
 **Current:** Encrypted vault system with Fernet (AES-128) encryption
 
 **Implementation:**
+
 - **File:** `modules/secure_vault.py`
 - **Features:**
   - Master key from `LADA_MASTER_KEY` environment variable
@@ -23,6 +24,7 @@
   - Audit logging for all key access
 
 **Usage:**
+
 ```python
 from modules.secure_vault import get_secure_vault
 
@@ -32,6 +34,7 @@ api_key = vault.get("OPENAI_API_KEY")
 ```
 
 **Setup:**
+
 ```bash
 # Generate master key
 python -c "from modules.secure_vault import SecureVault; print(SecureVault.generate_master_key())"
@@ -51,10 +54,12 @@ python -c "from modules.secure_vault import init_vault_with_env_migration; init_
 **Current:** Requires `LADA_WEB_PASSWORD` env var or generates secure random password
 
 **Impact:**
+
 - ❌ OLD: Anyone could access web UI with default password
 - ✅ NEW: Each instance has unique password
 
 **Setup:**
+
 ```bash
 # Set custom password
 $env:LADA_WEB_PASSWORD="your-strong-password-here"
@@ -68,11 +73,13 @@ $env:LADA_WEB_PASSWORD="your-strong-password-here"
 **Current:** Secure JSON and numpy npz formats
 
 **Files Fixed:**
+
 - `modules/google_calendar.py` - OAuth tokens now stored as JSON
 - `modules/face_recognition.py` - Face data now stored as numpy npz
 - `modules/agents/calendar_agent.py` - Uses JSON
 
 **Migration:**
+
 - Old `.pickle` files are incompatible
 - Users must re-authenticate Google Calendar
 - Users must re-enroll face recognition
@@ -85,6 +92,7 @@ $env:LADA_WEB_PASSWORD="your-strong-password-here"
 **Current:** Specific allowed origins from environment variable
 
 **Configuration:**
+
 ```bash
 # Production: Set specific origins
 $env:LADA_CORS_ORIGINS="https://your-domain.com,https://app.your-domain.com"
@@ -101,11 +109,13 @@ $env:LADA_CORS_ORIGINS="https://your-domain.com,https://app.your-domain.com"
 **Current:** Thread-safe double-check locking pattern
 
 **Implementation:**
+
 - **File:** `modules/singleton_utils.py`
 - **Decorator:** `@thread_safe_singleton`
 - **Metaclass:** `SingletonMeta` for class-based singletons
 
 **Usage:**
+
 ```python
 from modules.singleton_utils import thread_safe_singleton
 
@@ -125,6 +135,7 @@ def get_my_service():
 **Current:** Coordinated shutdown with cleanup
 
 **Implementation:**
+
 - **File:** `modules/shutdown_manager.py`
 - **Features:**
   - Signal handlers for SIGINT/SIGTERM
@@ -134,6 +145,7 @@ def get_my_service():
   - atexit integration
 
 **Usage:**
+
 ```python
 from modules.shutdown_manager import start_managed_thread, register_cleanup
 
@@ -158,6 +170,7 @@ register_cleanup(close_database, description="Close DB connection")
 **Current:** Sanitized errors with proper HTTP status codes
 
 **Implementation:**
+
 - **File:** `modules/error_sanitizer.py`
 - **Features:**
   - Sensitive data redaction (API keys, paths, IPs)
@@ -167,6 +180,7 @@ register_cleanup(close_database, description="Close DB connection")
   - External responses with safe messages
 
 **Usage:**
+
 ```python
 from modules.error_sanitizer import safe_error_response, SafeErrorResponse
 
@@ -232,12 +246,12 @@ $env:LADA_DEBUG_MODE="0"                         # Production = 0
 
 ## 📊 Security Audit Summary
 
-| Category | Total Issues | Fixed | Remaining |
-|----------|-------------|-------|-----------|
-| **Critical** | 10 | 6 | 4 |
-| **High** | 9 | 5 | 4 |
-| **Medium** | 12 | 2 | 10 |
-| **Low** | 5 | 0 | 5 |
+| Category     | Total Issues | Fixed | Remaining |
+| ------------ | ------------ | ----- | --------- |
+| **Critical** | 10           | 6     | 4         |
+| **High**     | 9            | 5     | 4         |
+| **Medium**   | 12           | 2     | 10        |
+| **Low**      | 5            | 0     | 5         |
 
 ### Fixed (11 Critical/High Issues)
 
@@ -258,7 +272,7 @@ $env:LADA_DEBUG_MODE="0"                         # Production = 0
 ⚠️ Code execution sandbox escapable  
 ⚠️ No plugin signature verification  
 ⚠️ No API rate limiting on endpoints  
-⚠️ WebSocket message size limits missing  
+⚠️ WebSocket message size limits missing
 
 ---
 
@@ -289,7 +303,7 @@ If security breach suspected:
 ## 📞 Security Contact
 
 For security vulnerabilities, please do NOT create public GitHub issues.  
-Email security concerns to: svlalitk2k@gmail.com 
+Email security concerns to: svlalitk2k@gmail.com
 
 > **Note:** This is a project-specific security contact. If no dedicated security email exists for your deployment, consider setting up a dedicated mailbox monitored by your security team.
 

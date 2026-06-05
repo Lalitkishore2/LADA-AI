@@ -11,9 +11,8 @@ const LIVE_EXTERNAL_AUTH_DIRS = [".lada", ".codex", ".gemini", ".minimax"] as co
 const LIVE_EXTERNAL_AUTH_FILES = [".lada.json"] as const;
 const requireFromHere = createRequire(import.meta.url);
 
-type LegacyConfigCompatApi = typeof import(
-  "../src/commands/doctor/shared/legacy-config-migrate.js"
-);
+type LegacyConfigCompatApi =
+  typeof import("../src/commands/doctor/shared/legacy-config-migrate.js");
 type ConfigValidationApi = typeof import("../src/config/validation.js");
 
 let cachedLegacyConfigCompatApi: LegacyConfigCompatApi | undefined;
@@ -53,7 +52,9 @@ function loadLegacyConfigCompatApi(): LegacyConfigCompatApi {
 }
 
 function loadConfigValidationApi(): ConfigValidationApi {
-  cachedConfigValidationApi ??= requireFromHere("../src/config/validation.js") as ConfigValidationApi;
+  cachedConfigValidationApi ??= requireFromHere(
+    "../src/config/validation.js",
+  ) as ConfigValidationApi;
   return cachedConfigValidationApi;
 }
 
@@ -373,11 +374,7 @@ function stageLiveTestState(params: {
     : path.join(realStateDir, "lada.json");
   if (fs.existsSync(realConfigPath)) {
     const rawConfig = fs.readFileSync(realConfigPath, "utf8");
-    fs.writeFileSync(
-      path.join(tempStateDir, "lada.json"),
-      sanitizeLiveConfig(rawConfig),
-      "utf8",
-    );
+    fs.writeFileSync(path.join(tempStateDir, "lada.json"), sanitizeLiveConfig(rawConfig), "utf8");
   }
 
   copyDirIfExists(path.join(realStateDir, "credentials"), path.join(tempStateDir, "credentials"));
@@ -429,4 +426,3 @@ export function withIsolatedTestHome(options?: { loadProfileEnv?: boolean }): {
 } {
   return installTestEnv(options);
 }
-

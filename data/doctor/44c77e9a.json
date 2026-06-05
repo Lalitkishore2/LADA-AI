@@ -17,10 +17,7 @@
       "passed": true,
       "message": "2 AI provider key(s) configured",
       "details": {
-        "configured_providers": [
-          "GEMINI_API_KEY",
-          "GROQ_API_KEY"
-        ],
+        "configured_providers": ["GEMINI_API_KEY", "GROQ_API_KEY"],
         "warnings": []
       },
       "duration_ms": 0.06270408630371094,

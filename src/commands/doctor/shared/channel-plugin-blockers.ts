@@ -95,4 +95,3 @@ export function isWarningBlockedByChannelPlugin(
     return warning.includes(`${prefix}:`) || warning.includes(`${prefix}.`);
   });
 }
-

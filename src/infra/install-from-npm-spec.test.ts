@@ -75,4 +75,3 @@ describe("installFromValidatedNpmSpecArchive", () => {
     expect(finalizeNpmSpecArchiveInstallMock).toHaveBeenCalledWith(flowResult);
   });
 });
-

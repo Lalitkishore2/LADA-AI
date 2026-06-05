@@ -80,4 +80,3 @@ export function applyStepFunPlanConfigCn(cfg: LADAConfig): LADAConfig {
 export function applyStepFunPlanConfig(cfg: LADAConfig): LADAConfig {
   return stepFunPlanPresetAppliers.applyConfig(cfg, STEPFUN_PLAN_INTL_BASE_URL);
 }
-

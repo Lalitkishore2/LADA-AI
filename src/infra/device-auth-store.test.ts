@@ -107,4 +107,3 @@ describe("infra/device-auth-store", () => {
     });
   });
 });
-

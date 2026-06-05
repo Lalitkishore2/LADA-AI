@@ -113,4 +113,3 @@ extract_lada_semver() {
     },
   );
 });
-

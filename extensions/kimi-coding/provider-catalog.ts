@@ -48,4 +48,3 @@ export const KIMI_CODING_BASE_URL = KIMI_BASE_URL;
 export const KIMI_CODING_DEFAULT_MODEL_ID = KIMI_DEFAULT_MODEL_ID;
 export const KIMI_CODING_LEGACY_MODEL_ID = KIMI_LEGACY_MODEL_ID;
 export const buildKimiProvider = buildKimiCodingProvider;
-

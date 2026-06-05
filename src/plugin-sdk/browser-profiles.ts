@@ -13,4 +13,3 @@ export type {
   ResolvedBrowserConfig,
   ResolvedBrowserProfile,
 } from "../../extensions/browser/browser-profiles.js";
-

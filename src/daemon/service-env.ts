@@ -366,4 +366,3 @@ function resolveSharedServiceEnvironmentFields(
     nodeUseSystemCa: startupTlsEnv.NODE_USE_SYSTEM_CA,
   };
 }
-

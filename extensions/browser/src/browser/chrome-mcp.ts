@@ -644,4 +644,3 @@ export async function resetChromeMcpSessionsForTest(): Promise<void> {
   pendingSessions.clear();
   await stopAllChromeMcpSessions();
 }
-

@@ -27,4 +27,3 @@ describe("buildCommandContext", () => {
     expect(result.commandBodyNormalized).toBe("/whoami");
   });
 });
-

@@ -133,4 +133,3 @@ export async function listDiscordDirectoryPeersLive(
 
   return rows;
 }
-

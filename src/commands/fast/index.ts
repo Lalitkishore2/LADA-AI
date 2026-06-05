@@ -1,27 +1,23 @@
-import type { Command } from '../../commands.js'
-import {
-  FAST_MODE_MODEL_DISPLAY,
-  isFastModeEnabled,
-} from '../../utils/fastMode.js'
-import { shouldInferenceConfigCommandBeImmediate } from '../../utils/immediateCommand.js'
+import type { Command } from "../../commands.js";
+import { FAST_MODE_MODEL_DISPLAY, isFastModeEnabled } from "../../utils/fastMode.js";
+import { shouldInferenceConfigCommandBeImmediate } from "../../utils/immediateCommand.js";
 
 const fast = {
-  type: 'local-jsx',
-  name: 'fast',
+  type: "local-jsx",
+  name: "fast",
   get description() {
-    return `Toggle fast mode (${FAST_MODE_MODEL_DISPLAY} only)`
+    return `Toggle fast mode (${FAST_MODE_MODEL_DISPLAY} only)`;
   },
-  availability: ['lada-ai', 'console'],
+  availability: ["lada-ai", "console"],
   isEnabled: () => isFastModeEnabled(),
   get isHidden() {
-    return !isFastModeEnabled()
+    return !isFastModeEnabled();
   },
-  argumentHint: '[on|off]',
+  argumentHint: "[on|off]",
   get immediate() {
-    return shouldInferenceConfigCommandBeImmediate()
+    return shouldInferenceConfigCommandBeImmediate();
   },
-  load: () => import('./fast.js'),
-} satisfies Command
+  load: () => import("./fast.js"),
+} satisfies Command;
 
-export default fast
-
+export default fast;

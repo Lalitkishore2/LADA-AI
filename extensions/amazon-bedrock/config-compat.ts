@@ -105,4 +105,3 @@ export function migrateAmazonBedrockLegacyConfig<T>(raw: T): { config: T; change
   changes.push(`Removed ${LEGACY_PATH} (${TARGET_PATH} already set).`);
   return { config: nextRoot as T, changes };
 }
-

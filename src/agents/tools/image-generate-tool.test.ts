@@ -999,4 +999,3 @@ describe("createImageGenerateTool", () => {
     );
   });
 });
-

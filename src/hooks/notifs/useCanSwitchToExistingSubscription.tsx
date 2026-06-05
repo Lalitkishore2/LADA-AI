@@ -1,10 +1,10 @@
-import * as React from 'react';
-import { getOauthProfileFromApiKey } from 'src/services/oauth/getOauthProfile.js';
-import { isLADAAISubscriber } from 'src/utils/auth.js';
-import { Text } from '../../ink.js';
-import { logEvent } from '../../services/analytics/index.js';
-import { getGlobalConfig, saveGlobalConfig } from '../../utils/config.js';
-import { useStartupNotification } from './useStartupNotification.js';
+import * as React from "react";
+import { getOauthProfileFromApiKey } from "src/services/oauth/getOauthProfile.js";
+import { isLADAAISubscriber } from "src/utils/auth.js";
+import { Text } from "../../ink.js";
+import { logEvent } from "../../services/analytics/index.js";
+import { getGlobalConfig, saveGlobalConfig } from "../../utils/config.js";
+import { useStartupNotification } from "./useStartupNotification.js";
 const MAX_SHOW_COUNT = 3;
 
 /**
@@ -30,17 +30,25 @@ async function _temp2() {
   logEvent("tengu_switch_to_subscription_notice_shown", {});
   return {
     key: "switch-to-subscription",
-    jsx: <Text color="suggestion">Use your existing LADA {subscriptionType} plan with LADA<Text color="text" dimColor={true}>{" "}· /login to activate</Text></Text>,
-    priority: "low"
+    jsx: (
+      <Text color="suggestion">
+        Use your existing LADA {subscriptionType} plan with LADA
+        <Text color="text" dimColor={true}>
+          {" "}
+          · /login to activate
+        </Text>
+      </Text>
+    ),
+    priority: "low",
   };
 }
 function _temp(current) {
   return {
     ...current,
-    subscriptionNoticeCount: (current.subscriptionNoticeCount ?? 0) + 1
+    subscriptionNoticeCount: (current.subscriptionNoticeCount ?? 0) + 1,
   };
 }
-async function getExistingLADASubscription(): Promise<'Max' | 'Pro' | null> {
+async function getExistingLADASubscription(): Promise<"Max" | "Pro" | null> {
   // If already using subscription auth, there is nothing to switch to
   if (isLADAAISubscriber()) {
     return null;
@@ -50,10 +58,10 @@ async function getExistingLADASubscription(): Promise<'Max' | 'Pro' | null> {
     return null;
   }
   if (profile.account.has_lada_max) {
-    return 'Max';
+    return "Max";
   }
   if (profile.account.has_lada_pro) {
-    return 'Pro';
+    return "Pro";
   }
   return null;
 }

@@ -33,11 +33,7 @@ export function writeJsonFile(filePath, value) {
   fs.writeFileSync(filePath, `${JSON.stringify(value, null, 2)}\n`);
 }
 
-export function runVitestJsonReport({
-  config,
-  reportPath = "",
-  prefix = "lada-vitest-report",
-}) {
+export function runVitestJsonReport({ config, reportPath = "", prefix = "lada-vitest-report" }) {
   const resolvedReportPath = reportPath || path.join(os.tmpdir(), `${prefix}-${Date.now()}.json`);
 
   if (!(reportPath && fs.existsSync(resolvedReportPath))) {
@@ -82,4 +78,3 @@ export function collectVitestFileDurations(report, normalizeFile = (value) => va
     })
     .filter((entry) => entry.file.length > 0 && entry.durationMs > 0);
 }
-

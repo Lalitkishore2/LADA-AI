@@ -542,4 +542,3 @@ export const zalouserPlugin: ChannelPlugin<ResolvedZalouserAccount, ZalouserProb
   });
 
 export type { ResolvedZalouserAccount };
-

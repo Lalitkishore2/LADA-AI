@@ -57,4 +57,3 @@ describe("resolveBlueBubblesConversationRoute", () => {
     expect(touch).toHaveBeenCalledWith("default:+15555550123", undefined);
   });
 });
-

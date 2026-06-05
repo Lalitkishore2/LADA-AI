@@ -78,4 +78,3 @@ describe("pickSandboxToolPolicy", () => {
     expect(resolveEffectiveToolFsRootExpansionAllowed({ cfg, agentId: "main" })).toBe(true);
   });
 });
-

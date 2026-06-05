@@ -151,4 +151,3 @@ export {
 } from "../video-generation/dashscope-compatible.js";
 
 export type { DashscopeVideoGenerationResponse } from "../video-generation/dashscope-compatible.js";
-

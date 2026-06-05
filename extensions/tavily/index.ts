@@ -13,4 +13,3 @@ export default definePluginEntry({
     api.registerTool(createTavilyExtractTool(api) as AnyAgentTool);
   },
 });
-

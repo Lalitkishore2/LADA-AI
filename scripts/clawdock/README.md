@@ -98,7 +98,7 @@ clawdock-approve <request-id>
 | Command                   | Description                                    |
 | ------------------------- | ---------------------------------------------- |
 | `clawdock-shell`          | Interactive shell inside the gateway container |
-| `clawdock-cli <command>`  | Run LADA CLI commands                      |
+| `clawdock-cli <command>`  | Run LADA CLI commands                          |
 | `clawdock-exec <command>` | Execute arbitrary commands in the container    |
 
 ### Web UI & Devices
@@ -129,8 +129,8 @@ clawdock-approve <request-id>
 | ---------------------- | ----------------------------------------- |
 | `clawdock-health`      | Run gateway health check                  |
 | `clawdock-token`       | Display the gateway authentication token  |
-| `clawdock-cd`          | Jump to the LADA project directory    |
-| `clawdock-config`      | Open the LADA config directory        |
+| `clawdock-cd`          | Jump to the LADA project directory        |
+| `clawdock-config`      | Open the LADA config directory            |
 | `clawdock-show-config` | Print config files with redacted values   |
 | `clawdock-workspace`   | Open the workspace directory              |
 | `clawdock-help`        | Show all available commands with examples |
@@ -141,21 +141,21 @@ The Docker setup uses three config files on the host. The container never stores
 
 ### Docker Files
 
-| File                       | Purpose                                                                    |
-| -------------------------- | -------------------------------------------------------------------------- |
-| `Dockerfile`               | Builds the `lada:local` image (Node 22, pnpm, non-root `node` user)    |
-| `docker-compose.yml`       | Defines `lada-gateway` and `lada-cli` services, bind-mounts, ports |
-| `docker-setup.sh`          | First-time setup — builds image, creates `.env` from `.env.example`        |
-| `.env.example`             | Template for `<project>/.env` with all supported vars and docs             |
-| `docker-compose.extra.yml` | Optional overrides — auto-loaded by ClawDock helpers if present            |
+| File                       | Purpose                                                             |
+| -------------------------- | ------------------------------------------------------------------- |
+| `Dockerfile`               | Builds the `lada:local` image (Node 22, pnpm, non-root `node` user) |
+| `docker-compose.yml`       | Defines `lada-gateway` and `lada-cli` services, bind-mounts, ports  |
+| `docker-setup.sh`          | First-time setup — builds image, creates `.env` from `.env.example` |
+| `.env.example`             | Template for `<project>/.env` with all supported vars and docs      |
+| `docker-compose.extra.yml` | Optional overrides — auto-loaded by ClawDock helpers if present     |
 
 ### Config Files
 
-| File                        | Purpose                                          | Examples                                                            |
-| --------------------------- | ------------------------------------------------ | ------------------------------------------------------------------- |
-| `<project>/.env`            | **Docker infra** — image, ports, gateway token   | `LADA_GATEWAY_TOKEN`, `LADA_IMAGE`, `LADA_GATEWAY_PORT` |
-| `~/.lada/.env`          | **Secrets** — API keys and bot tokens            | `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `TELEGRAM_BOT_TOKEN`         |
-| `~/.lada/lada.json` | **Behavior config** — models, channels, policies | Model selection, WhatsApp allowlists, agent settings                |
+| File                | Purpose                                          | Examples                                                    |
+| ------------------- | ------------------------------------------------ | ----------------------------------------------------------- |
+| `<project>/.env`    | **Docker infra** — image, ports, gateway token   | `LADA_GATEWAY_TOKEN`, `LADA_IMAGE`, `LADA_GATEWAY_PORT`     |
+| `~/.lada/.env`      | **Secrets** — API keys and bot tokens            | `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `TELEGRAM_BOT_TOKEN` |
+| `~/.lada/lada.json` | **Behavior config** — models, channels, policies | Model selection, WhatsApp allowlists, agent settings        |
 
 **Do NOT** put API keys or bot tokens in `lada.json`. Use `~/.lada/.env` for all secrets.
 
@@ -353,4 +353,3 @@ Then run any command to trigger auto-detect:
 ```bash
 clawdock-start
 ```
-

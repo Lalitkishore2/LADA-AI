@@ -12,4 +12,3 @@ export const CLAUDE_CLI_BACKEND_ID: FacadeModule["CLAUDE_CLI_BACKEND_ID"] =
   loadFacadeModule()["CLAUDE_CLI_BACKEND_ID"];
 export const isLADACliProvider: FacadeModule["isLADACliProvider"] = ((...args) =>
   loadFacadeModule()["isLADACliProvider"](...args)) as FacadeModule["isLADACliProvider"];
-

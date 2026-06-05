@@ -214,4 +214,3 @@ describe("Feishu ACP-init failure lifecycle", () => {
     expect(lastRuntime?.error).not.toHaveBeenCalled();
   });
 });
-

@@ -29,4 +29,3 @@ export function applyVeniceProviderConfig(cfg: LADAConfig): LADAConfig {
 export function applyVeniceConfig(cfg: LADAConfig): LADAConfig {
   return venicePresetAppliers.applyConfig(cfg);
 }
-

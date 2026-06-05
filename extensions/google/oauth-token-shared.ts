@@ -40,4 +40,3 @@ export function parseGoogleUsageToken(apiKey: string): string {
   // Keep the raw token when the stored credential is not a project-aware JSON payload.
   return apiKey;
 }
-

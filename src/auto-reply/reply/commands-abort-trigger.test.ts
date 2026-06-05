@@ -101,4 +101,3 @@ describe("handleAbortTrigger", () => {
     expect(setAbortMemoryMock).not.toHaveBeenCalled();
   });
 });
-

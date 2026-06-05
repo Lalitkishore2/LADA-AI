@@ -10,9 +10,9 @@ import type {
   ChannelOutboundAdapter,
   ChannelPlugin,
 } from "../src/channels/plugins/types.js";
-import type { LADAConfig } from "../src/config/types.openclaw.js";
 import { clearSessionStoreCaches } from "../src/config/sessions/store-cache.js";
 import { drainSessionStoreLockQueuesForTest } from "../src/config/sessions/store-lock-state.js";
+import type { LADAConfig } from "../src/config/types.openclaw.js";
 import { drainFileLockStateForTest, resetFileLockStateForTest } from "../src/infra/file-lock.js";
 import type { OutboundSendDeps } from "../src/infra/outbound/deliver.js";
 import { clearPluginDiscoveryCache } from "../src/plugins/discovery.js";
@@ -346,4 +346,3 @@ afterAll(async () => {
   clearPluginDiscoveryCache();
   clearPluginManifestRegistryCache();
 });
-

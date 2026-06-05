@@ -4,11 +4,12 @@ import type {
 } from "lada/plugin-sdk/plugin-entry";
 import { describe, expect, it, vi } from "vitest";
 
-const { readLADACliCredentialsForSetup, readLADACliCredentialsForSetupNonInteractive } =
-  vi.hoisted(() => ({
+const { readLADACliCredentialsForSetup, readLADACliCredentialsForSetupNonInteractive } = vi.hoisted(
+  () => ({
     readLADACliCredentialsForSetup: vi.fn(),
     readLADACliCredentialsForSetupNonInteractive: vi.fn(),
-  }));
+  }),
+);
 
 vi.mock("./cli-auth-seam.js", async (importActual) => {
   const actual = await importActual<typeof import("./cli-auth-seam.js")>();
@@ -343,4 +344,3 @@ describe("anthropic cli migration", () => {
     expect(ctx.runtime.exit).toHaveBeenCalledWith(1);
   });
 });
-

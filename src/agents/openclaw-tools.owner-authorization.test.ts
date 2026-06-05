@@ -20,4 +20,3 @@ describe("createLADATools owner authorization", () => {
     expect(tools.get("canvas")?.ownerOnly).not.toBe(true);
   });
 });
-

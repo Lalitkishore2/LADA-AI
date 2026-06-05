@@ -144,4 +144,3 @@ describe("shared/node-match", () => {
     ).toThrow(/unknown node: nope.*known: 100.0.0.1, pi-456/);
   });
 });
-

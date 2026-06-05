@@ -1,10 +1,7 @@
 import type { Message, ReactionTypeEmoji } from "@grammyjs/types";
 import { resolveChannelConfigWrites } from "lada/plugin-sdk/channel-config-helpers";
 import { shouldDebounceTextInbound } from "lada/plugin-sdk/channel-inbound";
-import {
-  createInboundDebouncer,
-  resolveInboundDebounceMs,
-} from "lada/plugin-sdk/channel-inbound";
+import { createInboundDebouncer, resolveInboundDebounceMs } from "lada/plugin-sdk/channel-inbound";
 import {
   buildCommandsMessagePaginated,
   resolveStoredModelOverride,
@@ -1875,4 +1872,3 @@ export const registerTelegramHandlers = ({
     });
   });
 };
-

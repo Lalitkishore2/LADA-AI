@@ -50,4 +50,3 @@ export function looksLikeMattermostTargetId(raw: string, _normalized?: string): 
   // Mattermost IDs: 26-char alnum, or DM channels like "abc123__xyz789" (53 chars)
   return /^[a-z0-9]{26}$/i.test(trimmed) || /^[a-z0-9]{26}__[a-z0-9]{26}$/i.test(trimmed);
 }
-

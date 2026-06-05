@@ -32,4 +32,3 @@ export { evaluateZaloGroupAccess, resolveZaloRuntimeGroupPolicy } from "./src/gr
 export const zaloSetupWizard: SetupSurfaceModule["zaloSetupWizard"] = createLazyObjectValue(
   () => loadSetupSurfaceModule().zaloSetupWizard as object,
 ) as SetupSurfaceModule["zaloSetupWizard"];
-

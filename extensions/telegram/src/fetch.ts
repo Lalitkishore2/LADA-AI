@@ -602,4 +602,3 @@ export function resolveTelegramApiBase(apiRoot?: string): string {
   const trimmed = apiRoot?.trim();
   return trimmed ? trimmed.replace(/\/+$/, "") : `https://${TELEGRAM_API_HOSTNAME}`;
 }
-

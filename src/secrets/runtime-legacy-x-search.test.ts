@@ -218,4 +218,3 @@ describe("secrets runtime snapshot legacy x_search", () => {
     expect(resolvePluginWebSearchProvidersMock).not.toHaveBeenCalled();
   });
 });
-

@@ -120,4 +120,3 @@ export type ChannelSetupWizardAdapter = {
   onAccountRecorded?: (accountId: string, options?: SetupChannelsOptions) => void;
   disable?: (cfg: LADAConfig) => LADAConfig;
 };
-

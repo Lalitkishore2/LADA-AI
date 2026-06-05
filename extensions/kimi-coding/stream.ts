@@ -184,4 +184,3 @@ export function createKimiToolCallMarkupWrapper(baseStreamFn: StreamFn | undefin
 export function wrapKimiProviderStream(ctx: ProviderWrapStreamFnContext): StreamFn {
   return createKimiToolCallMarkupWrapper(ctx.streamFn);
 }
-

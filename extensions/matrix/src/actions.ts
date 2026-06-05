@@ -330,4 +330,3 @@ export const matrixMessageActions: ChannelMessageActionAdapter = {
     throw new Error(`Action ${action} is not supported for provider matrix.`);
   },
 };
-

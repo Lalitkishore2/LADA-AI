@@ -221,4 +221,3 @@ export async function noteAuthProfileHealth(params: {
     note(issueLines.join("\n"), "Model auth");
   }
 }
-

@@ -1,1 +1,14 @@
-{"Chennai,IN": {"timestamp": 1777200460.01843, "data": {"city": "Chennai", "temp": 33, "feels_like": 40, "humidity": 60, "description": "few clouds", "icon": "02d", "wind_speed": 22}}}
+{
+  "Chennai,IN": {
+    "timestamp": 1777263414.552498,
+    "data": {
+      "city": "Chennai",
+      "temp": 33,
+      "feels_like": 40,
+      "humidity": 68,
+      "description": "scattered clouds",
+      "icon": "03d",
+      "wind_speed": 19
+    }
+  }
+}

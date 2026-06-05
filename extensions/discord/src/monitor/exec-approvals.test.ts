@@ -1182,4 +1182,3 @@ describe("DiscordExecApprovalHandler gateway auth resolution", () => {
     }
   });
 });
-

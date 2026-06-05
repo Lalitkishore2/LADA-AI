@@ -41,8 +41,7 @@ describe("registerPluginCliCommands browser plugin integration", () => {
       env: {
         ...process.env,
         LADA_DISABLE_BUNDLED_PLUGINS: undefined,
-        LADA_BUNDLED_PLUGINS_DIR:
-          bundledFixture?.rootDir ?? path.join(process.cwd(), "extensions"),
+        LADA_BUNDLED_PLUGINS_DIR: bundledFixture?.rootDir ?? path.join(process.cwd(), "extensions"),
       } as NodeJS.ProcessEnv,
     });
 
@@ -65,12 +64,10 @@ describe("registerPluginCliCommands browser plugin integration", () => {
       env: {
         ...process.env,
         LADA_DISABLE_BUNDLED_PLUGINS: undefined,
-        LADA_BUNDLED_PLUGINS_DIR:
-          bundledFixture?.rootDir ?? path.join(process.cwd(), "extensions"),
+        LADA_BUNDLED_PLUGINS_DIR: bundledFixture?.rootDir ?? path.join(process.cwd(), "extensions"),
       } as NodeJS.ProcessEnv,
     });
 
     expect(registry.cliRegistrars.flatMap((entry) => entry.commands)).not.toContain("browser");
   });
 });
-

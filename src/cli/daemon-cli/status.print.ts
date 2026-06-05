@@ -258,9 +258,7 @@ export function printDaemonStatus(status: DaemonStatus, opts: { json: boolean })
         `LaunchAgent label cached but plist missing. Clear with: launchctl bootout gui/$UID/${labelValue}`,
       ),
     );
-    defaultRuntime.error(
-      errorText(`Then reinstall: ${formatCliCommand("lada gateway install")}`),
-    );
+    defaultRuntime.error(errorText(`Then reinstall: ${formatCliCommand("lada gateway install")}`));
     spacer();
   }
 
@@ -335,4 +333,3 @@ export function printDaemonStatus(status: DaemonStatus, opts: { json: boolean })
   defaultRuntime.log(`${label("Troubles:")} run ${formatCliCommand("lada status")}`);
   defaultRuntime.log(`${label("Troubleshooting:")} https://docs.lada.ai/troubleshooting`);
 }
-

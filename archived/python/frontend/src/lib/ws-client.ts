@@ -2,14 +2,14 @@
 // LADA Reconnecting WebSocket Client
 // ---------------------------------------------------------------------------
 
+import { createRequestId, getApiBaseUrl, getStoredAuthToken } from "@/lib/lada-api";
 import type {
   ClientMessage,
   ServerMessage,
   ServerMessageType,
   ServerMessageByType,
   MessageId,
-} from '@/types/ws-protocol';
-import { createRequestId, getApiBaseUrl, getStoredAuthToken } from '@/lib/lada-api';
+} from "@/types/ws-protocol";
 
 // ---- Types ----------------------------------------------------------------
 
@@ -43,9 +43,9 @@ export function generateId(): MessageId {
 }
 
 function toWsUrl(base: string): string {
-  if (base.startsWith('ws://') || base.startsWith('wss://')) return base;
-  if (base.startsWith('http://')) return `ws://${base.slice('http://'.length)}`;
-  if (base.startsWith('https://')) return `wss://${base.slice('https://'.length)}`;
+  if (base.startsWith("ws://") || base.startsWith("wss://")) return base;
+  if (base.startsWith("http://")) return `ws://${base.slice("http://".length)}`;
+  if (base.startsWith("https://")) return `wss://${base.slice("https://".length)}`;
   return base;
 }
 
@@ -85,13 +85,13 @@ export class WSClient {
   constructor(options: WSClientOptions = {}) {
     this.url = options.url ?? defaultWsUrl();
     this.authTokenProvider =
-      typeof options.authToken === 'function'
+      typeof options.authToken === "function"
         ? options.authToken
-        : () => (typeof options.authToken === 'string' ? options.authToken : getStoredAuthToken());
+        : () => (typeof options.authToken === "string" ? options.authToken : getStoredAuthToken());
     this.reconnectDelay = options.reconnectDelay ?? 3000;
     this.pingInterval = options.pingInterval ?? 30000;
     this.autoReconnect = options.autoReconnect ?? true;
-    this.requestIdPrefix = options.requestIdPrefix ?? 'ws';
+    this.requestIdPrefix = options.requestIdPrefix ?? "ws";
   }
 
   // ---- Public getters -----------------------------------------------------
@@ -129,15 +129,15 @@ export class WSClient {
 
       // Request model list immediately after connecting
       this.send({
-        type: 'system',
+        type: "system",
         id: generateId(),
-        data: { action: 'models' },
+        data: { action: "models" },
       });
 
       this.send({
-        type: 'system',
+        type: "system",
         id: generateId(),
-        data: { action: 'status' },
+        data: { action: "status" },
       });
 
       this.connectHandlers.forEach((h) => h());
@@ -153,7 +153,7 @@ export class WSClient {
       }
 
       // Track session id
-      if (msg.type === 'system.connected') {
+      if (msg.type === "system.connected") {
         this._sessionId = msg.data.session_id;
       }
 
@@ -188,15 +188,14 @@ export class WSClient {
   /** Send a typed client message over the socket. */
   send(msg: ClientMessage): void {
     if (!this.ws || this.ws.readyState !== WebSocket.OPEN) {
-      console.warn('[WSClient] Cannot send -- socket is not open');
+      console.warn("[WSClient] Cannot send -- socket is not open");
       return;
     }
 
     const payload = {
       ...msg,
       request_id:
-        (msg as ClientMessage & { request_id?: string }).request_id ??
-        this.nextRequestId(),
+        (msg as ClientMessage & { request_id?: string }).request_id ?? this.nextRequestId(),
     };
     this.ws.send(JSON.stringify(payload));
   }
@@ -210,7 +209,7 @@ export class WSClient {
   ): MessageId {
     const id = generateId();
     this.send({
-      type: 'chat',
+      type: "chat",
       id,
       data: {
         message,
@@ -280,10 +279,7 @@ export class WSClient {
       this.ws.onclose = null;
       this.ws.onerror = null;
 
-      if (
-        this.ws.readyState === WebSocket.OPEN ||
-        this.ws.readyState === WebSocket.CONNECTING
-      ) {
+      if (this.ws.readyState === WebSocket.OPEN || this.ws.readyState === WebSocket.CONNECTING) {
         this.ws.close();
       }
       this.ws = null;
@@ -294,8 +290,8 @@ export class WSClient {
 
   private withAuthToken(url: string, token: string): string {
     if (!token) return url;
-    if (url.includes('token=')) return url;
-    return `${url}${url.includes('?') ? '&' : '?'}token=${encodeURIComponent(token)}`;
+    if (url.includes("token=")) return url;
+    return `${url}${url.includes("?") ? "&" : "?"}token=${encodeURIComponent(token)}`;
   }
 
   private nextRequestId(): string {
@@ -305,7 +301,7 @@ export class WSClient {
   private startPing(): void {
     this.stopPing();
     this.pingTimer = setInterval(() => {
-      this.send({ type: 'ping' });
+      this.send({ type: "ping" });
     }, this.pingInterval);
   }
 

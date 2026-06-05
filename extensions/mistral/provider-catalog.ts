@@ -8,4 +8,3 @@ export function buildMistralProvider(): ModelProviderConfig {
     models: buildMistralCatalogModels(),
   };
 }
-

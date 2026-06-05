@@ -300,4 +300,3 @@ Supported embedding models include Amazon Titan Embed (v1, v2), Amazon Nova
 Embed, Cohere Embed (v3, v4), and TwelveLabs Marengo. See
 [Memory configuration reference — Bedrock](/reference/memory-config#bedrock-embedding-config)
 for the full model list and dimension options.
-

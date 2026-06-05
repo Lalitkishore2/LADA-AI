@@ -62,4 +62,3 @@ describe("security audit channel read-only resolution", () => {
     expect(finding?.detail).toContain("missing SecretRef");
   });
 });
-

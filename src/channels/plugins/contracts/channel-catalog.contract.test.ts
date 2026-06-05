@@ -36,4 +36,3 @@ describeOfficialFallbackChannelCatalogContract({
   externalNpmSpec: "@vendor/whatsapp-fork",
   externalLabel: "WhatsApp Fork",
 });
-

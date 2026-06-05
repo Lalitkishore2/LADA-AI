@@ -322,13 +322,11 @@ describe("resolvePluginWebSearchProviders", () => {
           ? R
           : never,
       );
-    loadLADAPluginsMock = vi
-      .spyOn(loaderModule, "loadLADAPlugins")
-      .mockImplementation((params) => {
-        const registry = createEmptyPluginRegistry();
-        registry.webSearchProviders = buildMockedWebSearchProviders(params);
-        return registry;
-      });
+    loadLADAPluginsMock = vi.spyOn(loaderModule, "loadLADAPlugins").mockImplementation((params) => {
+      const registry = createEmptyPluginRegistry();
+      registry.webSearchProviders = buildMockedWebSearchProviders(params);
+      return registry;
+    });
     setActivePluginRegistry(createEmptyPluginRegistry());
     vi.useRealTimers();
   });
@@ -724,4 +722,3 @@ describe("resolvePluginWebSearchProviders", () => {
     expectRuntimeProviderResolution(providers, expected);
   });
 });
-

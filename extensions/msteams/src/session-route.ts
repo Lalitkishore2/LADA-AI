@@ -38,4 +38,3 @@ export function resolveMSTeamsOutboundSessionRoute(params: ChannelOutboundSessio
     to: isUser ? `user:${conversationId}` : `conversation:${conversationId}`,
   });
 }
-

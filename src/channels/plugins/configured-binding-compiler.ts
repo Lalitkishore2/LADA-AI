@@ -31,10 +31,7 @@ type CachedCompiledConfiguredBindingRegistry = {
   registry: CompiledConfiguredBindingRegistry;
 };
 
-const compiledRegistryCache = new WeakMap<
-  LADAConfig,
-  CachedCompiledConfiguredBindingRegistry
->();
+const compiledRegistryCache = new WeakMap<LADAConfig, CachedCompiledConfiguredBindingRegistry>();
 
 function resolveLoadedChannelPlugin(channel: string) {
   const normalized = normalizeOptionalLowercaseString(channel);
@@ -177,9 +174,7 @@ function compileConfiguredBindingRegistry(params: {
   };
 }
 
-export function resolveCompiledBindingRegistry(
-  cfg: LADAConfig,
-): CompiledConfiguredBindingRegistry {
+export function resolveCompiledBindingRegistry(cfg: LADAConfig): CompiledConfiguredBindingRegistry {
   const activeRegistry = requireActivePluginChannelRegistry();
   const registryVersion = getActivePluginChannelRegistryVersion();
   const cached = compiledRegistryCache.get(cfg);
@@ -198,9 +193,7 @@ export function resolveCompiledBindingRegistry(
   return registry;
 }
 
-export function primeCompiledBindingRegistry(
-  cfg: LADAConfig,
-): CompiledConfiguredBindingRegistry {
+export function primeCompiledBindingRegistry(cfg: LADAConfig): CompiledConfiguredBindingRegistry {
   const activeRegistry = requireActivePluginChannelRegistry();
   const registry = compileConfiguredBindingRegistry({ cfg });
   compiledRegistryCache.set(cfg, {
@@ -223,4 +216,3 @@ export function countCompiledBindingRegistry(registry: CompiledConfiguredBinding
     channelCount: registry.rulesByChannel.size,
   };
 }
-

@@ -70,11 +70,7 @@ describe("doctor command", () => {
     const legacyPath = path.join("/Users/steipete", "lada");
     const legacyAgentsPath = path.join(legacyPath, "AGENTS.md");
     const existsSpy = vi.spyOn(fs, "existsSync").mockImplementation((value) => {
-      if (
-        value === "/Users/steipete/lada" ||
-        value === legacyPath ||
-        value === legacyAgentsPath
-      ) {
+      if (value === "/Users/steipete/lada" || value === legacyPath || value === legacyAgentsPath) {
         return true;
       }
       return realExists(value as never);
@@ -90,4 +86,3 @@ describe("doctor command", () => {
     existsSpy.mockRestore();
   });
 });
-

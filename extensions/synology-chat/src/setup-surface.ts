@@ -317,4 +317,3 @@ export const synologyChatSetupWizard: ChannelSetupWizard = {
   },
   disable: (cfg) => setSetupChannelEnabled(cfg, channel, false),
 };
-

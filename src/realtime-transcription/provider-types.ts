@@ -31,4 +31,3 @@ export type RealtimeTranscriptionSession = {
   close(): void;
   isConnected(): boolean;
 };
-

@@ -186,4 +186,3 @@ describe("whatsapp react action messageId resolution", () => {
     expect((err as Error).name).toBe("ToolInputError");
   });
 });
-

@@ -22,4 +22,3 @@ export const buildOpenrouterProvider: FacadeModule["buildOpenrouterProvider"] = 
   )) as FacadeModule["buildOpenrouterProvider"];
 export const OPENROUTER_DEFAULT_MODEL_REF: FacadeModule["OPENROUTER_DEFAULT_MODEL_REF"] =
   loadFacadeModule()["OPENROUTER_DEFAULT_MODEL_REF"];
-

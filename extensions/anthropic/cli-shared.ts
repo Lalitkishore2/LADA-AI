@@ -173,4 +173,3 @@ export function normalizeLADABackendConfig(config: CliBackendConfig): CliBackend
     resumeArgs: normalizeLADAPermissionArgs(normalizeLADASettingSourcesArgs(config.resumeArgs)),
   };
 }
-

@@ -42,4 +42,3 @@ export const msTeamsApprovalAuth = createResolvedApproverActionAuthAdapter({
     return MSTEAMS_ID_RE.test(trimmed) ? trimmed : undefined;
   },
 });
-

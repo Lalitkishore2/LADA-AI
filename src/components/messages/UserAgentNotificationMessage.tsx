@@ -1,34 +1,29 @@
+import type { TextBlockParam } from "@anthropic-ai/sdk/resources/index.mjs";
+import * as React from "react";
 import { c as _c } from "react/compiler-runtime";
-import type { TextBlockParam } from '@anthropic-ai/sdk/resources/index.mjs';
-import * as React from 'react';
-import { BLACK_CIRCLE } from '../../constants/figures.js';
-import { Box, Text, type TextProps } from '../../ink.js';
-import { extractTag } from '../../utils/messages.js';
+import { BLACK_CIRCLE } from "../../constants/figures.js";
+import { Box, Text, type TextProps } from "../../ink.js";
+import { extractTag } from "../../utils/messages.js";
 type Props = {
   addMargin: boolean;
   param: TextBlockParam;
 };
-function getStatusColor(status: string | null): TextProps['color'] {
+function getStatusColor(status: string | null): TextProps["color"] {
   switch (status) {
-    case 'completed':
-      return 'success';
-    case 'failed':
-      return 'error';
-    case 'killed':
-      return 'warning';
+    case "completed":
+      return "success";
+    case "failed":
+      return "error";
+    case "killed":
+      return "warning";
     default:
-      return 'text';
+      return "text";
   }
 }
 export function UserAgentNotificationMessage(t0) {
   const $ = _c(12);
-  const {
-    addMargin,
-    param: t1
-  } = t0;
-  const {
-    text
-  } = t1;
+  const { addMargin, param: t1 } = t0;
+  const { text } = t1;
   let t2;
   if ($[0] !== text) {
     t2 = extractTag(text, "summary");
@@ -62,7 +57,11 @@ export function UserAgentNotificationMessage(t0) {
   }
   let t6;
   if ($[6] !== summary || $[7] !== t5) {
-    t6 = <Text>{t5} {summary}</Text>;
+    t6 = (
+      <Text>
+        {t5} {summary}
+      </Text>
+    );
     $[6] = summary;
     $[7] = t5;
     $[8] = t6;

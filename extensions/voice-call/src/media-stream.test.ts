@@ -398,4 +398,3 @@ describe("MediaStreamHandler security hardening", () => {
     }
   });
 });
-

@@ -32,4 +32,3 @@ export function normalizeCompatibilityConfig({ cfg }: { cfg: LADAConfig }): {
 }
 
 export { ELEVENLABS_TALK_PROVIDER_ID };
-

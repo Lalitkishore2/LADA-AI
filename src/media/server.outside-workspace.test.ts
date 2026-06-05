@@ -105,4 +105,3 @@ describe("media server outside-workspace mapping", () => {
     await expectOutsideWorkspaceServerResponse(`http://127.0.0.1:${port}/media/ok-id`);
   });
 });
-

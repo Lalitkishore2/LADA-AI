@@ -359,9 +359,7 @@ describe("promptModelAllowlist", () => {
     });
 
     const options = multiselect.mock.calls[0]?.[0]?.options ?? [];
-    expect(options.map((opt: { value: string }) => opt.value)).toEqual([
-      "anthropic/lada-opus-4-6",
-    ]);
+    expect(options.map((opt: { value: string }) => opt.value)).toEqual(["anthropic/lada-opus-4-6"]);
   });
 
   it("scopes the initial allowlist picker to the preferred provider", async () => {
@@ -504,4 +502,3 @@ describe("applyModelFallbacksFromSelection", () => {
     });
   });
 });
-

@@ -260,4 +260,3 @@ describe("push-apns.relay", () => {
     });
   });
 });
-

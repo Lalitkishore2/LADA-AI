@@ -22,4 +22,3 @@ export function expectPairingReplyText(
   expect(text).toContain(`pairing approve ${params.channel} ${code}`);
   return code;
 }
-

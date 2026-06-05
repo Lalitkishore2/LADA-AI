@@ -47,4 +47,3 @@ export const channelSecrets = {
   secretTargetRegistryEntries,
   collectRuntimeConfigAssignments,
 };
-

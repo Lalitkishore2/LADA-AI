@@ -354,6 +354,29 @@
   {
     "source": "Testing",
     "target": "测试"
+  },
+  {
+    "source": "LADA Max API Proxy",
+    "target": "LADA Max API Proxy"
+  },
+  {
+    "source": "Anthropic provider",
+    "target": "Anthropic 提供商"
+  },
+  {
+    "source": "OpenAI provider",
+    "target": "OpenAI 提供商"
+  },
+  {
+    "source": "Personal Assistant Setup",
+    "target": "个人助手设置"
+  },
+  {
+    "source": "LADA ACP Bridge",
+    "target": "LADA ACP Bridge"
+  },
+  {
+    "source": "Project Vision",
+    "target": "项目愿景"
   }
 ]
-

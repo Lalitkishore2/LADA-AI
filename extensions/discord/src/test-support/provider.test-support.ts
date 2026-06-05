@@ -501,4 +501,3 @@ vi.mock(buildDiscordSourceModuleId("monitor/thread-bindings.js"), () => ({
   reconcileAcpThreadBindingsOnStartup: reconcileAcpThreadBindingsOnStartupMock,
   resolveThreadBindingIdleTimeoutMs: vi.fn(() => 24 * 60 * 60 * 1000),
 }));
-

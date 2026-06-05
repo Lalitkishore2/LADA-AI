@@ -71,4 +71,3 @@ export async function approvePendingPairingRequest(params: {
   }
   return formatApprovedPairingReply(approved);
 }
-

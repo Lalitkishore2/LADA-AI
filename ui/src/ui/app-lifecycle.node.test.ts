@@ -44,4 +44,3 @@ describe("handleDisconnected", () => {
     removeSpy.mockRestore();
   });
 });
-

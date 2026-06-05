@@ -199,4 +199,3 @@ describe("restart sentinel message dedup", () => {
     );
   });
 });
-

@@ -111,4 +111,3 @@ export const AcpxPluginConfigSchema = z.strictObject({
 export function createAcpxPluginConfigSchema(): LADAPluginConfigSchema {
   return buildPluginConfigSchema(AcpxPluginConfigSchema);
 }
-

@@ -220,4 +220,3 @@ describe("setup-registry getJiti", () => {
     expect(mocks.createJiti).toHaveBeenCalledTimes(1);
   });
 });
-

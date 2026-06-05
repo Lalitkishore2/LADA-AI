@@ -247,4 +247,3 @@ export async function handleFeishuCommentEvent(
       `(queuedFinal=${queuedFinal}, replies=${counts.final}, session=${commentSessionKey})`,
   );
 }
-

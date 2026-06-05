@@ -24,4 +24,3 @@ export function applyChannelDoctorCompatibilityMigrations(cfg: Record<string, un
     changes: compat.changes,
   };
 }
-

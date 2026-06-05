@@ -267,4 +267,3 @@ export function formatThreadBindingSpawnDisabledError(params: {
   const spawnFlagKey = resolveSpawnFlagKey(params.kind);
   return `Thread-bound ${params.kind} spawns are disabled for ${params.channel} (set channels.${params.channel}.threadBindings.${spawnFlagKey}=true to enable).`;
 }
-

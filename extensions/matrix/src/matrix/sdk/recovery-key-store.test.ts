@@ -383,4 +383,3 @@ describe("MatrixRecoveryKeyStore", () => {
     expect(persisted.encodedPrivateKey).toBe(storedEncoded);
   });
 });
-

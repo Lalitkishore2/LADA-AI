@@ -38,4 +38,3 @@ export function resolveIMessageGroupToolPolicy(
     senderE164: params.senderE164,
   });
 }
-

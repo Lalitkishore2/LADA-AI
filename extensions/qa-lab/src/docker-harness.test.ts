@@ -60,9 +60,7 @@ describe("qa docker harness", () => {
     expect(compose).toContain('      - "/opt/lada-qa-lab-ui"');
     expect(compose).toContain(":/opt/lada-repo:ro");
     expect(compose).toContain("./state:/opt/lada-scaffold:ro");
-    expect(compose).toContain(
-      "cp -R /opt/lada-scaffold/seed-workspace/. /tmp/lada/workspace/",
-    );
+    expect(compose).toContain("cp -R /opt/lada-scaffold/seed-workspace/. /tmp/lada/workspace/");
     expect(compose).toContain("LADA_CONFIG_PATH: /tmp/lada/lada.json");
     expect(compose).toContain("LADA_STATE_DIR: /tmp/lada/state");
     expect(compose).toContain('LADA_NO_RESPAWN: "1"');
@@ -114,4 +112,3 @@ describe("qa docker harness", () => {
     ]);
   });
 });
-

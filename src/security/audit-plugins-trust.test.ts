@@ -345,4 +345,3 @@ describe("security audit extension tool reachability findings", () => {
     );
   });
 });
-

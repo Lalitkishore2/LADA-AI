@@ -246,4 +246,3 @@ export async function waitForCredsSaveQueueWithTimeout(
 export function newConnectionId() {
   return randomUUID();
 }
-

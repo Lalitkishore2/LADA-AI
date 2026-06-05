@@ -40,4 +40,3 @@ export async function incrementRunCompactionCount(
     newSessionId: params.newSessionId,
   });
 }
-

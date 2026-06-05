@@ -52,4 +52,3 @@ export function createTestPluginApi(api: TestPluginApiInput = {}): LADAPluginApi
     ...api,
   };
 }
-

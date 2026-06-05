@@ -29,4 +29,3 @@ export function applyMistralProviderConfig(cfg: LADAConfig): LADAConfig {
 export function applyMistralConfig(cfg: LADAConfig): LADAConfig {
   return mistralPresetAppliers.applyConfig(cfg);
 }
-

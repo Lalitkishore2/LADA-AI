@@ -6,4 +6,3 @@ declare module "@mariozechner/pi-coding-agent" {
     source: string;
   }
 }
-

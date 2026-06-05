@@ -171,9 +171,9 @@ describe("isProfileInCooldown", () => {
     // Different model bypasses the cooldown
     expect(isProfileInCooldown(store, "github-copilot:github", undefined, "gpt-4.1")).toBe(false);
     // Same model is still blocked
-    expect(
-      isProfileInCooldown(store, "github-copilot:github", undefined, "lada-sonnet-4.6"),
-    ).toBe(true);
+    expect(isProfileInCooldown(store, "github-copilot:github", undefined, "lada-sonnet-4.6")).toBe(
+      true,
+    );
     // No model specified — blocked (conservative)
     expect(isProfileInCooldown(store, "github-copilot:github")).toBe(true);
   });
@@ -186,9 +186,9 @@ describe("isProfileInCooldown", () => {
         cooldownModel: undefined,
       },
     });
-    expect(
-      isProfileInCooldown(store, "github-copilot:github", undefined, "lada-sonnet-4.6"),
-    ).toBe(true);
+    expect(isProfileInCooldown(store, "github-copilot:github", undefined, "lada-sonnet-4.6")).toBe(
+      true,
+    );
     expect(isProfileInCooldown(store, "github-copilot:github", undefined, "gpt-4.1")).toBe(true);
   });
 
@@ -1127,4 +1127,3 @@ describe("markAuthProfileFailure — per-model cooldown metadata", () => {
     expect(stats?.cooldownModel).toBeUndefined();
   });
 });
-

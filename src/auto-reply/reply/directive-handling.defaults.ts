@@ -22,4 +22,3 @@ export function resolveDefaultModel(params: { cfg: LADAConfig; agentId?: string 
   });
   return { defaultProvider, defaultModel, aliasIndex };
 }
-

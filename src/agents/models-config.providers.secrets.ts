@@ -474,4 +474,3 @@ function resolveConfigBackedProviderAuth(params: { provider: string; config?: LA
         source: "config",
       };
 }
-

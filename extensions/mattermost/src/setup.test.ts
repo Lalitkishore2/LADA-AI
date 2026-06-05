@@ -362,4 +362,3 @@ describe("mattermost setup", () => {
 function registerEnvDefaults() {
   vi.unstubAllEnvs();
 }
-

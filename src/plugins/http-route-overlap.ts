@@ -42,4 +42,3 @@ export function findOverlappingPluginHttpRoute<
 >(routes: readonly T[], candidate: PluginHttpRouteLike): T | undefined {
   return routes.find((route) => doPluginHttpRoutesOverlap(route, candidate));
 }
-

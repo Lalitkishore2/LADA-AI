@@ -461,4 +461,3 @@ describe("device bootstrap tokens", () => {
     });
   });
 });
-

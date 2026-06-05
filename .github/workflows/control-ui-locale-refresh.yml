@@ -170,4 +170,3 @@ jobs:
 
           echo "Failed to push ${LOCALE} locale update after retries."
           exit 1
-

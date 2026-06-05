@@ -1,10 +1,7 @@
 import { DEFAULT_ACCOUNT_ID, normalizeAccountId } from "lada/plugin-sdk/account-id";
 import { listCombinedAccountIds } from "lada/plugin-sdk/account-resolution";
 import type { LADAConfig } from "lada/plugin-sdk/config-runtime";
-import {
-  hasConfiguredSecretInput,
-  normalizeSecretInputString,
-} from "lada/plugin-sdk/secret-input";
+import { hasConfiguredSecretInput, normalizeSecretInputString } from "lada/plugin-sdk/secret-input";
 import { resolveDefaultDiscordAccountId } from "./accounts.js";
 import { mergeDiscordAccountConfig, resolveDiscordAccountConfig } from "./accounts.js";
 import type { DiscordAccountConfig } from "./runtime-api.js";
@@ -142,4 +139,3 @@ export function inspectDiscordSetupAccount(params: {
     config,
   };
 }
-

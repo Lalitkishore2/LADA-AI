@@ -18,14 +18,13 @@ type RegisterPluginCliOptions = {
 
 const logger = createPluginCliLogger();
 
-export const loadValidatedConfigForPluginRegistration =
-  async (): Promise<LADAConfig | null> => {
-    const snapshot = await readConfigFileSnapshot();
-    if (!snapshot.valid) {
-      return null;
-    }
-    return loadConfig();
-  };
+export const loadValidatedConfigForPluginRegistration = async (): Promise<LADAConfig | null> => {
+  const snapshot = await readConfigFileSnapshot();
+  if (!snapshot.valid) {
+    return null;
+  }
+  return loadConfig();
+};
 
 export async function getPluginCliCommandDescriptors(
   cfg?: LADAConfig,
@@ -70,4 +69,3 @@ export async function registerPluginCliCommandsFromValidatedConfig(
   await registerPluginCliCommands(program, config, env, loaderOptions, options);
   return config;
 }
-

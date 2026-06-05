@@ -166,4 +166,3 @@ See [Plugin hooks](/plugins/architecture#provider-runtime-hooks) for the hook AP
 - [Compaction](/concepts/compaction) — how long conversations are summarized
 - [Exec Approvals](/tools/exec-approvals) — approval gates for shell commands
 - [Thinking](/tools/thinking) — thinking/reasoning level configuration
-

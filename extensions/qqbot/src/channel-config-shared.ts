@@ -189,4 +189,3 @@ export const qqbotSetupAdapterShared = {
     input: ChannelSetupInput;
   }) => applyQQBotSetupAccountConfig({ cfg, accountId, input }),
 };
-

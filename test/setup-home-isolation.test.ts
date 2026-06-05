@@ -11,4 +11,3 @@ describe("shared test setup home isolation", () => {
     expect(createConfigIO().configPath).toBe(path.join(testHome!, ".lada", "lada.json"));
   });
 });
-

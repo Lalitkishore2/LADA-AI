@@ -89,4 +89,3 @@ export async function ensureConfiguredBindingRouteReady(params: {
 }): Promise<{ ok: true } | { ok: false; error: string }> {
   return await ensureConfiguredBindingTargetReady(params);
 }
-

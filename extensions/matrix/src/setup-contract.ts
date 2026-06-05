@@ -87,4 +87,3 @@ export function resolveSingleAccountPromotionTarget(params: {
   }
   return DEFAULT_ACCOUNT_ID;
 }
-

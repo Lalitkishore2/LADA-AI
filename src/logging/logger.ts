@@ -2,10 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { Logger as TsLogger } from "tslog";
 import type { LADAConfig } from "../config/types.js";
-import {
-  POSIX_LADA_TMP_DIR,
-  resolvePreferredLADATmpDir,
-} from "../infra/tmp-lada-dir.js";
+import { POSIX_LADA_TMP_DIR, resolvePreferredLADATmpDir } from "../infra/tmp-lada-dir.js";
 import { readLoggingConfig, shouldSkipMutatingLoggingConfigRead } from "./config.js";
 import type { ConsoleStyle } from "./console.js";
 import { resolveEnvLogLevelOverride } from "./env-log-level.js";
@@ -35,9 +32,7 @@ function resolveDefaultLogDir(): string {
 }
 
 function resolveDefaultLogFile(defaultLogDir: string): string {
-  return canUseNodeFs()
-    ? path.join(defaultLogDir, "lada.log")
-    : `${POSIX_LADA_TMP_DIR}/lada.log`;
+  return canUseNodeFs() ? path.join(defaultLogDir, "lada.log") : `${POSIX_LADA_TMP_DIR}/lada.log`;
 }
 
 export const DEFAULT_LOG_DIR = resolveDefaultLogDir();
@@ -376,4 +371,3 @@ function pruneOldRollingLogs(dir: string): void {
     // ignore missing dir or read errors
   }
 }
-

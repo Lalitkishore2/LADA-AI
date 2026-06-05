@@ -102,4 +102,3 @@ export function resolveAgentAvatar(
   }
   return { kind: "local", filePath: resolved.filePath };
 }
-

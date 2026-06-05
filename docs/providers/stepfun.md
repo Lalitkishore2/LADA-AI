@@ -150,4 +150,3 @@ Step Plan provider:
 - A single auth flow writes region-matched profiles for both `stepfun` and `stepfun-plan`, so both surfaces can be discovered together.
 - Use `lada models list` and `lada models set <provider/model>` to inspect or switch models.
 - For the broader provider overview, see [Model providers](/concepts/model-providers).
-

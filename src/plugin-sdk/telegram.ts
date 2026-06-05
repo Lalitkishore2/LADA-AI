@@ -29,4 +29,3 @@ export const mergeTelegramAccountConfig: FacadeModule["mergeTelegramAccountConfi
   loadFacadeModule().mergeTelegramAccountConfig(
     ...args,
   )) as FacadeModule["mergeTelegramAccountConfig"];
-

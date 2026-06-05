@@ -6,7 +6,7 @@
     "esModuleInterop": true,
     "experimentalDecorators": true,
     "forceConsistentCasingInFileNames": true,
-    "lib": ["DOM", "DOM.Iterable", "ES2023", "ScriptHost"],
+    "lib": ["DOM", "DOM.Iterable", "ES2024", "ScriptHost"],
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
     "noEmit": true,
@@ -16,8 +16,11 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2023",
+    "jsx": "react-jsx",
+    "types": ["node", "bun"],
     "useDefineForClassFields": false,
     "paths": {
+      "src/*": ["./src/*"],
       "lada/extension-api": ["./src/extensionAPI.ts"],
       "lada/plugin-sdk": ["./src/plugin-sdk/index.ts"],
       "lada/plugin-sdk/*": ["./src/plugin-sdk/*.ts"],
@@ -30,4 +33,3 @@
   "include": ["src/**/*", "ui/**/*", "extensions/**/*", "packages/**/*"],
   "exclude": ["node_modules", "dist"]
 }
-

@@ -30,4 +30,3 @@ describe("createLADACodingTools deferred follow-up guidance", () => {
     expect(process.description).not.toContain("use cron for scheduled follow-ups");
   });
 });
-

@@ -48,4 +48,3 @@ describe("prepareSecretsRuntimeSnapshot loadable plugin origins", () => {
     expect(loadPluginManifestRegistry).not.toHaveBeenCalled();
   });
 });
-

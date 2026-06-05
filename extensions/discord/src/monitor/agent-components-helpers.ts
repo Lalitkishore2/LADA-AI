@@ -860,4 +860,3 @@ export function resolveComponentCommandAuthorized(params: {
 }
 
 export { resolveDiscordGuildEntry, resolvePinnedMainDmOwnerFromAllowlist };
-

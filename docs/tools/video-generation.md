@@ -320,4 +320,3 @@ lada config set agents.defaults.videoGenerationModel.primary "qwen/wan2.6-t2v"
 - [xAI](/providers/xai)
 - [Configuration Reference](/gateway/configuration-reference#agent-defaults)
 - [Models](/concepts/models)
-

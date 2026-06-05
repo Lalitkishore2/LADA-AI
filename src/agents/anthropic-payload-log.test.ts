@@ -47,4 +47,3 @@ describe("createAnthropicPayloadLogger", () => {
     expect(event.payloadDigest).toBeDefined();
   });
 });
-

@@ -37,4 +37,3 @@ export function applyOpencodeGoConfig(cfg: LADAConfig): LADAConfig {
     OPENCODE_GO_DEFAULT_MODEL_REF,
   );
 }
-

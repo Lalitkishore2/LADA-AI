@@ -19,4 +19,3 @@ describe("e2e vitest config", () => {
     expect(e2eConfig.test?.setupFiles).toContain("test/setup-lada-runtime.ts");
   });
 });
-

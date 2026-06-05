@@ -38,4 +38,3 @@ describe("classifyCompactionReason", () => {
     ).toBe("guard_blocked");
   });
 });
-

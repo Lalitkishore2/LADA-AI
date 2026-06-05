@@ -20,11 +20,7 @@ import {
 import type { ModelRow } from "./list.types.js";
 import { isLocalBaseUrl, modelKey } from "./shared.js";
 
-const hasAuthForProvider = (
-  provider: string,
-  cfg?: LADAConfig,
-  authStore?: AuthProfileStore,
-) => {
+const hasAuthForProvider = (provider: string, cfg?: LADAConfig, authStore?: AuthProfileStore) => {
   if (!cfg || !authStore) {
     return false;
   }
@@ -97,10 +93,7 @@ function loadAvailableModels(registry: ModelRegistry): Model<Api>[] {
   }
 }
 
-export async function loadModelRegistry(
-  _cfg: LADAConfig,
-  _opts?: { sourceConfig?: LADAConfig },
-) {
+export async function loadModelRegistry(_cfg: LADAConfig, _opts?: { sourceConfig?: LADAConfig }) {
   const agentDir = resolveLADAAgentDir();
   const authStorage = discoverAuthStorage(agentDir);
   const registry = discoverModels(authStorage, agentDir);
@@ -196,4 +189,3 @@ export function toModelRow(params: {
     missing: false,
   };
 }
-

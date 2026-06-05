@@ -173,4 +173,3 @@ describe("zalo setup wizard", () => {
     expect(configured).toBe(false);
   });
 });
-

@@ -70,4 +70,3 @@ describe("xai responses tool helpers", () => {
     });
   });
 });
-

@@ -7,4 +7,3 @@ export default defineBundledChannelSetupEntry({
     exportName: "synologyChatPlugin",
   },
 });
-

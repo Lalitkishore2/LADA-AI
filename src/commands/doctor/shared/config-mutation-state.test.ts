@@ -67,4 +67,3 @@ describe("doctor config mutation state", () => {
     ).toBe(state);
   });
 });
-

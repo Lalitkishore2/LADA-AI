@@ -8,4 +8,3 @@ runExtensionOxlint({
   tempDirPrefix: "lada-extension-channel-oxlint-",
   emptyMessage: "No extension channel files found.",
 });
-

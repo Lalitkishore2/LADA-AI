@@ -1364,4 +1364,3 @@ async function deliverDiscordInteractionReply(params: {
     await sendMessage(chunk, undefined, firstMessageComponents);
   }
 }
-

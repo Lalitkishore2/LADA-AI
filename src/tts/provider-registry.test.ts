@@ -148,4 +148,3 @@ describe("speech provider registry", () => {
     expect(canonicalizeSpeechProviderId("edge")).toBe("microsoft");
   });
 });
-

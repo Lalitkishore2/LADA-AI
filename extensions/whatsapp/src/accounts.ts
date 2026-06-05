@@ -166,4 +166,3 @@ export function listEnabledWhatsAppAccounts(cfg: LADAConfig): ResolvedWhatsAppAc
     .map((accountId) => resolveWhatsAppAccount({ cfg, accountId }))
     .filter((account) => account.enabled);
 }
-

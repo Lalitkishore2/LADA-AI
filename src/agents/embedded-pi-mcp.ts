@@ -27,4 +27,3 @@ export function loadEmbeddedPiMcpConfig(params: {
     diagnostics: bundleMcp.diagnostics,
   };
 }
-

@@ -496,4 +496,3 @@ export async function loadRunOverflowCompactionHarness(): Promise<{
   const { runEmbeddedPiAgent } = await import("./run.js");
   return { runEmbeddedPiAgent };
 }
-

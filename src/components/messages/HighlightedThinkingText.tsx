@@ -1,12 +1,16 @@
+import figures from "figures";
+import * as React from "react";
+import { useContext } from "react";
 import { c as _c } from "react/compiler-runtime";
-import figures from 'figures';
-import * as React from 'react';
-import { useContext } from 'react';
-import { useQueuedMessage } from '../../context/QueuedMessageContext.js';
-import { Box, Text } from '../../ink.js';
-import { formatBriefTimestamp } from '../../utils/formatBriefTimestamp.js';
-import { findThinkingTriggerPositions, getRainbowColor, isUltrathinkEnabled } from '../../utils/thinking.js';
-import { MessageActionsSelectedContext } from '../messageActions.js';
+import { useQueuedMessage } from "../../context/QueuedMessageContext.js";
+import { Box, Text } from "../../ink.js";
+import { formatBriefTimestamp } from "../../utils/formatBriefTimestamp.js";
+import {
+  findThinkingTriggerPositions,
+  getRainbowColor,
+  isUltrathinkEnabled,
+} from "../../utils/thinking.js";
+import { MessageActionsSelectedContext } from "../messageActions.js";
 type Props = {
   text: string;
   useBriefLayout?: boolean;
@@ -14,11 +18,7 @@ type Props = {
 };
 export function HighlightedThinkingText(t0) {
   const $ = _c(31);
-  const {
-    text,
-    useBriefLayout,
-    timestamp
-  } = t0;
+  const { text, useBriefLayout, timestamp } = t0;
   const isQueued = useQueuedMessage()?.isQueued ?? false;
   const isSelected = useContext(MessageActionsSelectedContext);
   const pointerColor = isSelected ? "suggestion" : "subtle";
@@ -51,7 +51,12 @@ export function HighlightedThinkingText(t0) {
     }
     let t5;
     if ($[6] !== t3 || $[7] !== t4) {
-      t5 = <Box flexDirection="row">{t3}{t4}</Box>;
+      t5 = (
+        <Box flexDirection="row">
+          {t3}
+          {t4}
+        </Box>
+      );
       $[6] = t3;
       $[7] = t4;
       $[8] = t5;
@@ -70,7 +75,12 @@ export function HighlightedThinkingText(t0) {
     }
     let t8;
     if ($[12] !== t5 || $[13] !== t7) {
-      t8 = <Box flexDirection="column" paddingLeft={2}>{t5}{t7}</Box>;
+      t8 = (
+        <Box flexDirection="column" paddingLeft={2}>
+          {t5}
+          {t7}
+        </Box>
+      );
       $[12] = t5;
       $[13] = t7;
       $[14] = t8;
@@ -104,7 +114,12 @@ export function HighlightedThinkingText(t0) {
         }
         let t4;
         if ($[23] !== t2 || $[24] !== t3) {
-          t4 = <Text>{t2}{t3}</Text>;
+          t4 = (
+            <Text>
+              {t2}
+              {t3}
+            </Text>
+          );
           $[23] = t2;
           $[24] = t3;
           $[25] = t4;
@@ -118,15 +133,27 @@ export function HighlightedThinkingText(t0) {
       let cursor = 0;
       for (const t of triggers) {
         if (t.start > cursor) {
-          parts.push(<Text key={`plain-${cursor}`} color="text">{text.slice(cursor, t.start)}</Text>);
+          parts.push(
+            <Text key={`plain-${cursor}`} color="text">
+              {text.slice(cursor, t.start)}
+            </Text>,
+          );
         }
         for (let i = t.start; i < t.end; i++) {
-          parts.push(<Text key={`rb-${i}`} color={getRainbowColor(i - t.start)}>{text[i]}</Text>);
+          parts.push(
+            <Text key={`rb-${i}`} color={getRainbowColor(i - t.start)}>
+              {text[i]}
+            </Text>,
+          );
         }
         cursor = t.end;
       }
       if (cursor < text.length) {
-        parts.push(<Text key={`plain-${cursor}`} color="text">{text.slice(cursor)}</Text>);
+        parts.push(
+          <Text key={`plain-${cursor}`} color="text">
+            {text.slice(cursor)}
+          </Text>,
+        );
       }
     }
     $[15] = pointerColor;
@@ -150,7 +177,12 @@ export function HighlightedThinkingText(t0) {
   }
   let t3;
   if ($[28] !== parts || $[29] !== t2) {
-    t3 = <Text>{t2}{parts}</Text>;
+    t3 = (
+      <Text>
+        {t2}
+        {parts}
+      </Text>
+    );
     $[28] = parts;
     $[29] = t2;
     $[30] = t3;

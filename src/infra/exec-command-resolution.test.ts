@@ -456,4 +456,3 @@ describe("exec-command-resolution", () => {
     ).toBeUndefined();
   });
 });
-

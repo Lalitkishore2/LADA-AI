@@ -90,4 +90,3 @@ export function createZalouserPluginBase(params: {
     setup: params.setup,
   };
 }
-

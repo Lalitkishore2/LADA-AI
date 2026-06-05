@@ -226,4 +226,3 @@ describe("initSessionState - heartbeat should not trigger session reset", () => 
     expect(result.sessionId).toBe("exec-session-id-fghij");
   });
 });
-

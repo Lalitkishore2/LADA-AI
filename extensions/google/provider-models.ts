@@ -185,4 +185,3 @@ export function isModernGoogleModel(modelId: string): boolean {
     lower.startsWith("gemini-2.5") || lower.startsWith("gemini-3") || lower.startsWith(GEMMA_PREFIX)
   );
 }
-

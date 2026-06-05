@@ -19,4 +19,3 @@ export function applyFalConfig(cfg: LADAConfig): LADAConfig {
     },
   };
 }
-

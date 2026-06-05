@@ -21,4 +21,3 @@ describe("isLiveProfileKeyModeEnabled", () => {
     expect(isLiveProfileKeyModeEnabled({ LIVE: "1" })).toBe(false);
   });
 });
-

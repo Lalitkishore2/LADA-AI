@@ -1065,4 +1065,3 @@ describe("loadPluginManifestRegistry", () => {
     ).toBe(false);
   });
 });
-

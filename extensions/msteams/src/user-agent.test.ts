@@ -84,4 +84,3 @@ describe("buildUserAgent", () => {
     expect(custom.get("User-Agent")).toBe("custom-agent/2.0");
   });
 });
-

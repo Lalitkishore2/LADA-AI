@@ -106,4 +106,3 @@ describe("openExternalUrlSafe", () => {
     expect(openedLikeProxy.opener).toBeNull();
   });
 });
-

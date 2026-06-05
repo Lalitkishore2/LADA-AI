@@ -43,4 +43,3 @@ export const parseFeishuConversationId: FacadeModule["parseFeishuConversationId"
   )) as FacadeModule["parseFeishuConversationId"];
 export const parseFeishuTargetId: FacadeModule["parseFeishuTargetId"] = ((...args) =>
   loadFacadeModule()["parseFeishuTargetId"](...args)) as FacadeModule["parseFeishuTargetId"];
-

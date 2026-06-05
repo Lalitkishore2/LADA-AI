@@ -56,4 +56,3 @@ export async function createBrowserCliUtilsMockModule() {
 export async function createBrowserCliRuntimeMockModule() {
   return await mockBrowserCliDefaultRuntime();
 }
-

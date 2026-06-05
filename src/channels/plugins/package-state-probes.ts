@@ -11,10 +11,7 @@ import {
   resolveExistingPluginModulePath,
 } from "./module-loader.js";
 
-type ChannelPackageStateChecker = (params: {
-  cfg: LADAConfig;
-  env?: NodeJS.ProcessEnv;
-}) => boolean;
+type ChannelPackageStateChecker = (params: { cfg: LADAConfig; env?: NodeJS.ProcessEnv }) => boolean;
 
 type ChannelPackageStateMetadata = {
   specifier?: string;
@@ -128,4 +125,3 @@ export function hasBundledChannelPackageState(params: {
   });
   return checker ? Boolean(checker({ cfg: params.cfg, env: params.env })) : false;
 }
-

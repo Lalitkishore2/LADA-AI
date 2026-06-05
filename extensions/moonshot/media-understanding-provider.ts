@@ -82,4 +82,3 @@ export const moonshotMediaUnderstandingProvider: MediaUnderstandingProvider = {
   describeImages: describeImagesWithModel,
   describeVideo: describeMoonshotVideo,
 };
-

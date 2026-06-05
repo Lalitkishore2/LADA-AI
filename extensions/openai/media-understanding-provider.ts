@@ -38,4 +38,3 @@ export const openaiCodexMediaUnderstandingProvider: MediaUnderstandingProvider =
   describeImage: describeImageWithModel,
   describeImages: describeImagesWithModel,
 };
-

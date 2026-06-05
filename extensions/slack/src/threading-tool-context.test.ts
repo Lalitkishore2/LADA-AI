@@ -176,4 +176,3 @@ describe("buildSlackThreadingToolContext", () => {
     expect(result.currentChannelId).toBeUndefined();
   });
 });
-

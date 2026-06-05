@@ -259,4 +259,3 @@ export function resetAgentEventsForTest() {
   state.listeners.clear();
   state.runContextById.clear();
 }
-

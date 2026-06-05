@@ -217,9 +217,7 @@ describe("video-generation runtime", () => {
     ];
     mocks.listVideoGenerationProviders.mockReturnValue(providers);
 
-    expect(listRuntimeVideoGenerationProviders({ config: {} as LADAConfig })).toEqual(
-      providers,
-    );
+    expect(listRuntimeVideoGenerationProviders({ config: {} as LADAConfig })).toEqual(providers);
     expect(mocks.listVideoGenerationProviders).toHaveBeenCalledWith({} as LADAConfig);
   });
 
@@ -424,4 +422,3 @@ describe("video-generation runtime", () => {
     await expect(promise).rejects.toThrow("motion-one: MOTION_ONE_API_KEY");
   });
 });
-

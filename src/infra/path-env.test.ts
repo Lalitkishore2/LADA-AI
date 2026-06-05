@@ -346,4 +346,3 @@ describe("ensureLADACliOnPath", () => {
     expectPathsAfter(updated, anchor, expectedPaths);
   });
 });
-

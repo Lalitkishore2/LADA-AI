@@ -22,10 +22,7 @@ let runtimeConfigSourceSnapshot: LADAConfig | null = null;
 let runtimeConfigSnapshotRefreshHandler: RuntimeConfigSnapshotRefreshHandler | null = null;
 const runtimeConfigWriteListeners = new Set<(event: RuntimeConfigWriteNotification) => void>();
 
-export function setRuntimeConfigSnapshot(
-  config: LADAConfig,
-  sourceConfig?: LADAConfig,
-): void {
+export function setRuntimeConfigSnapshot(config: LADAConfig, sourceConfig?: LADAConfig): void {
   runtimeConfigSnapshot = config;
   runtimeConfigSourceSnapshot = sourceConfig ?? null;
 }
@@ -129,4 +126,3 @@ export async function finalizeRuntimeSnapshotWrite(params: {
   setRuntimeConfigSnapshot(params.loadFreshConfig());
   params.notifyCommittedWrite();
 }
-

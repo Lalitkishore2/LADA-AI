@@ -311,4 +311,3 @@ describe("Discord native slash commands with commands.allowFrom", () => {
     expect(interaction.followUp).not.toHaveBeenCalled();
   });
 });
-

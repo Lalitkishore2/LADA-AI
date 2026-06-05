@@ -1,13 +1,13 @@
+import * as React from "react";
 import { c as _c } from "react/compiler-runtime";
-import * as React from 'react';
-import { useInterval } from 'usehooks-ts';
-import { getIsRemoteMode, getIsScrollDraining } from '../../bootstrap/state.js';
-import { useNotifications } from '../../context/notifications.js';
-import { Text } from '../../ink.js';
-import { getInitializationStatus, getLspServerManager } from '../../services/lsp/manager.js';
-import { useSetAppState } from '../../state/AppState.js';
-import { logForDebugging } from '../../utils/debug.js';
-import { isEnvTruthy } from '../../utils/envUtils.js';
+import { useInterval } from "usehooks-ts";
+import { getIsRemoteMode, getIsScrollDraining } from "../../bootstrap/state.js";
+import { useNotifications } from "../../context/notifications.js";
+import { Text } from "../../ink.js";
+import { getInitializationStatus, getLspServerManager } from "../../services/lsp/manager.js";
+import { useSetAppState } from "../../state/AppState.js";
+import { logForDebugging } from "../../utils/debug.js";
+import { isEnvTruthy } from "../../utils/envUtils.js";
 const LSP_POLL_INTERVAL_MS = 5000;
 
 /**
@@ -21,9 +21,7 @@ const LSP_POLL_INTERVAL_MS = 5000;
  */
 export function useLspInitializationNotification() {
   const $ = _c(10);
-  const {
-    addNotification
-  } = useNotifications();
+  const { addNotification } = useNotifications();
   const setAppState = useSetAppState();
   const [shouldPoll, setShouldPoll] = React.useState(_temp);
   let t0;
@@ -43,7 +41,7 @@ export function useLspInitializationNotification() {
       }
       notifiedErrorsRef.current.add(errorKey);
       logForDebugging(`LSP error: ${source} - ${errorMessage}`);
-      setAppState(prev => {
+      setAppState((prev) => {
         const existingKeys = new Set(prev.plugins.errors.map(_temp2));
         const stateErrorKey = `generic-error:${source}:${errorMessage}`;
         if (existingKeys.has(stateErrorKey)) {
@@ -53,20 +51,28 @@ export function useLspInitializationNotification() {
           ...prev,
           plugins: {
             ...prev.plugins,
-            errors: [...prev.plugins.errors, {
-              type: "generic-error" as const,
-              source,
-              error: errorMessage
-            }]
-          }
+            errors: [
+              ...prev.plugins.errors,
+              {
+                type: "generic-error" as const,
+                source,
+                error: errorMessage,
+              },
+            ],
+          },
         };
       });
-      const displayName = source.startsWith("plugin:") ? source.split(":")[1] ?? source : source;
+      const displayName = source.startsWith("plugin:") ? (source.split(":")[1] ?? source) : source;
       addNotification({
         key: `lsp-error-${source}`,
-        jsx: <><Text color="error">LSP for {displayName} failed</Text><Text dimColor={true}> · /plugin for details</Text></>,
+        jsx: (
+          <>
+            <Text color="error">LSP for {displayName} failed</Text>
+            <Text dimColor={true}> · /plugin for details</Text>
+          </>
+        ),
         priority: "medium",
-        timeoutMs: 8000
+        timeoutMs: 8000,
       });
     };
     $[1] = addNotification;

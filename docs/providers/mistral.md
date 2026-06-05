@@ -77,4 +77,3 @@ Other bundled Mistral catalog models do not use this parameter; keep using `magi
 - Media-understanding default audio model for Mistral is `voxtral-mini-latest`.
 - Media transcription path uses `/v1/audio/transcriptions`.
 - Memory embeddings path uses `/v1/embeddings` (default model: `mistral-embed`).
-

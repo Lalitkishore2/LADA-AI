@@ -160,4 +160,3 @@ export async function unsetConfiguredMcpServer(params: {
     removed: true,
   };
 }
-

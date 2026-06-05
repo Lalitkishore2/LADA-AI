@@ -16023,4 +16023,3 @@ export const GENERATED_BUNDLED_CHANNEL_CONFIG_METADATA = [
     },
   },
 ] as const;
-

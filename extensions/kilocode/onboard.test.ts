@@ -2,10 +2,7 @@ import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import type { LADAConfig } from "lada/plugin-sdk/config-runtime";
-import {
-  resolveApiKeyForProvider,
-  resolveEnvApiKey,
-} from "lada/plugin-sdk/provider-auth-runtime";
+import { resolveApiKeyForProvider, resolveEnvApiKey } from "lada/plugin-sdk/provider-auth-runtime";
 import { resolveAgentModelPrimaryValue } from "lada/plugin-sdk/provider-onboard";
 import { captureEnv } from "lada/plugin-sdk/testing";
 import { describe, expect, it } from "vitest";
@@ -193,4 +190,3 @@ describe("Kilo Gateway provider config", () => {
     });
   });
 });
-

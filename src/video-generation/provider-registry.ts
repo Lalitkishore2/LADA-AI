@@ -19,9 +19,7 @@ function isSafeVideoGenerationProviderId(id: string | undefined): id is string {
   return Boolean(id && !UNSAFE_PROVIDER_IDS.has(id));
 }
 
-function resolvePluginVideoGenerationProviders(
-  cfg?: LADAConfig,
-): VideoGenerationProviderPlugin[] {
+function resolvePluginVideoGenerationProviders(cfg?: LADAConfig): VideoGenerationProviderPlugin[] {
   return resolvePluginCapabilityProviders({
     key: "videoGenerationProviders",
     cfg,
@@ -59,9 +57,7 @@ function buildProviderMaps(cfg?: LADAConfig): {
   return { canonical, aliases };
 }
 
-export function listVideoGenerationProviders(
-  cfg?: LADAConfig,
-): VideoGenerationProviderPlugin[] {
+export function listVideoGenerationProviders(cfg?: LADAConfig): VideoGenerationProviderPlugin[] {
   return [...buildProviderMaps(cfg).canonical.values()];
 }
 
@@ -75,4 +71,3 @@ export function getVideoGenerationProvider(
   }
   return buildProviderMaps(cfg).aliases.get(normalized);
 }
-

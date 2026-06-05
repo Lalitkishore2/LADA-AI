@@ -103,4 +103,3 @@ describe("secrets runtime snapshot auth integration", () => {
     });
   });
 });
-

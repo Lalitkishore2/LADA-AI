@@ -148,4 +148,3 @@ describe("graceful plugin initialization failure", () => {
     expect(summary).toContain("lada plugins list");
   });
 });
-

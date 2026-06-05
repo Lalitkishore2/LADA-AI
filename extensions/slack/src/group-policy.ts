@@ -75,4 +75,3 @@ export function resolveSlackGroupToolPolicy(
 ): GroupToolPolicyConfig | undefined {
   return resolveSenderToolsEntry(resolveSlackChannelPolicyEntry(params), params);
 }
-

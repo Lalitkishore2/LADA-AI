@@ -333,4 +333,3 @@ export async function setGroupIconBlueBubbles(
 
   await assertMultipartActionOk(res, "setGroupIcon");
 }
-

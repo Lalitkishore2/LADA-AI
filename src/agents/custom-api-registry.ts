@@ -33,4 +33,3 @@ export function ensureCustomApiRegistered(api: Api, streamFn: StreamFn): boolean
   );
   return true;
 }
-

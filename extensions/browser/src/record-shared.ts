@@ -18,4 +18,3 @@ export function normalizeString(value: unknown): string | undefined {
   }
   return undefined;
 }
-

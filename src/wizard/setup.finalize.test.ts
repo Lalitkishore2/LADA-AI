@@ -607,4 +607,3 @@ describe("finalizeSetupWizard", () => {
     );
   });
 });
-

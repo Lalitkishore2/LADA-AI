@@ -28,4 +28,3 @@ describe("agents/context eager warmup", () => {
     expect(loadConfigMock).not.toHaveBeenCalled();
   });
 });
-

@@ -1,11 +1,11 @@
+import React, { useCallback } from "react";
 import { c as _c } from "react/compiler-runtime";
-import React, { useCallback } from 'react';
-import { logEvent } from 'src/services/analytics/index.js';
-import { Box, Link, Text } from '../ink.js';
-import type { ExternalLADAMdInclude } from '../utils/ladamd.js';
-import { saveCurrentProjectConfig } from '../utils/config.js';
-import { Select } from './CustomSelect/index.js';
-import { Dialog } from './design-system/Dialog.js';
+import { logEvent } from "src/services/analytics/index.js";
+import { Box, Link, Text } from "../ink.js";
+import { saveCurrentProjectConfig } from "../utils/config.js";
+import type { ExternalLADAMdInclude } from "../utils/ladamd.js";
+import { Select } from "./CustomSelect/index.js";
+import { Dialog } from "./design-system/Dialog.js";
 type Props = {
   onDone(): void;
   isStandaloneDialog?: boolean;
@@ -13,11 +13,7 @@ type Props = {
 };
 export function LADAMdExternalIncludesDialog(t0) {
   const $ = _c(18);
-  const {
-    onDone,
-    isStandaloneDialog,
-    externalIncludes
-  } = t0;
+  const { onDone, isStandaloneDialog, externalIncludes } = t0;
   let t1;
   if ($[0] === Symbol.for("react.memo_cache_sentinel")) {
     t1 = [];
@@ -28,7 +24,7 @@ export function LADAMdExternalIncludesDialog(t0) {
   React.useEffect(_temp, t1);
   let t2;
   if ($[1] !== onDone) {
-    t2 = value => {
+    t2 = (value) => {
       if (value === "no") {
         logEvent("tengu_lada_md_external_includes_dialog_declined", {});
         saveCurrentProjectConfig(_temp2);
@@ -59,14 +55,24 @@ export function LADAMdExternalIncludesDialog(t0) {
   const t5 = !isStandaloneDialog;
   let t6;
   if ($[5] === Symbol.for("react.memo_cache_sentinel")) {
-    t6 = <Text>This project's CLAUDE.md imports files outside the current working directory. Never allow this for third-party repositories.</Text>;
+    t6 = (
+      <Text>
+        This project's CLAUDE.md imports files outside the current working directory. Never allow
+        this for third-party repositories.
+      </Text>
+    );
     $[5] = t6;
   } else {
     t6 = $[5];
   }
   let t7;
   if ($[6] !== externalIncludes) {
-    t7 = externalIncludes && externalIncludes.length > 0 && <Box flexDirection="column"><Text dimColor={true}>External imports:</Text>{externalIncludes.map(_temp4)}</Box>;
+    t7 = externalIncludes && externalIncludes.length > 0 && (
+      <Box flexDirection="column">
+        <Text dimColor={true}>External imports:</Text>
+        {externalIncludes.map(_temp4)}
+      </Box>
+    );
     $[6] = externalIncludes;
     $[7] = t7;
   } else {
@@ -74,27 +80,35 @@ export function LADAMdExternalIncludesDialog(t0) {
   }
   let t8;
   if ($[8] === Symbol.for("react.memo_cache_sentinel")) {
-    t8 = <Text dimColor={true}>Important: Only use LADA with files you trust. Accessing untrusted files may pose security risks{" "}<Link url="https://code.lada.com/docs/en/security" />{" "}</Text>;
+    t8 = (
+      <Text dimColor={true}>
+        Important: Only use LADA with files you trust. Accessing untrusted files may pose security
+        risks <Link url="https://code.lada.com/docs/en/security" />{" "}
+      </Text>
+    );
     $[8] = t8;
   } else {
     t8 = $[8];
   }
   let t9;
   if ($[9] === Symbol.for("react.memo_cache_sentinel")) {
-    t9 = [{
-      label: "Yes, allow external imports",
-      value: "yes"
-    }, {
-      label: "No, disable external imports",
-      value: "no"
-    }];
+    t9 = [
+      {
+        label: "Yes, allow external imports",
+        value: "yes",
+      },
+      {
+        label: "No, disable external imports",
+        value: "no",
+      },
+    ];
     $[9] = t9;
   } else {
     t9 = $[9];
   }
   let t10;
   if ($[10] !== handleSelection) {
-    t10 = <Select options={t9} onChange={value_0 => handleSelection(value_0 as 'yes' | 'no')} />;
+    t10 = <Select options={t9} onChange={(value_0) => handleSelection(value_0 as "yes" | "no")} />;
     $[10] = handleSelection;
     $[11] = t10;
   } else {
@@ -102,7 +116,20 @@ export function LADAMdExternalIncludesDialog(t0) {
   }
   let t11;
   if ($[12] !== handleEscape || $[13] !== t10 || $[14] !== t4 || $[15] !== t5 || $[16] !== t7) {
-    t11 = <Dialog title="Allow external CLAUDE.md file imports?" color="warning" onCancel={handleEscape} hideBorder={t4} hideInputGuide={t5}>{t6}{t7}{t8}{t10}</Dialog>;
+    t11 = (
+      <Dialog
+        title="Allow external CLAUDE.md file imports?"
+        color="warning"
+        onCancel={handleEscape}
+        hideBorder={t4}
+        hideInputGuide={t5}
+      >
+        {t6}
+        {t7}
+        {t8}
+        {t10}
+      </Dialog>
+    );
     $[12] = handleEscape;
     $[13] = t10;
     $[14] = t4;
@@ -115,20 +142,25 @@ export function LADAMdExternalIncludesDialog(t0) {
   return t11;
 }
 function _temp4(include, i) {
-  return <Text key={i} dimColor={true}>{"  "}{include.path}</Text>;
+  return (
+    <Text key={i} dimColor={true}>
+      {"  "}
+      {include.path}
+    </Text>
+  );
 }
 function _temp3(current_0) {
   return {
     ...current_0,
     hasLADAMdExternalIncludesApproved: true,
-    hasLADAMdExternalIncludesWarningShown: true
+    hasLADAMdExternalIncludesWarningShown: true,
   };
 }
 function _temp2(current) {
   return {
     ...current,
     hasLADAMdExternalIncludesApproved: false,
-    hasLADAMdExternalIncludesWarningShown: true
+    hasLADAMdExternalIncludesWarningShown: true,
   };
 }
 function _temp() {

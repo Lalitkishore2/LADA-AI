@@ -32,4 +32,3 @@ describe("tool cards", () => {
     expect(container.textContent).toContain("Bash");
   });
 });
-

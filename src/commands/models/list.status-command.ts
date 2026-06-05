@@ -669,4 +669,3 @@ export async function modelsStatusCommand(
     runtime.exit(checkStatus);
   }
 }
-

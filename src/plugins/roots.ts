@@ -44,4 +44,3 @@ export function resolvePluginCacheInputs(params: {
     .map((entry) => resolveUserPath(entry, env));
   return { roots, loadPaths };
 }
-

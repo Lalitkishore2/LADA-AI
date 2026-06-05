@@ -309,4 +309,3 @@ Signal setup behavior:
 - Onboarding hub: [Onboarding (CLI)](/start/wizard)
 - Automation and scripts: [CLI Automation](/start/wizard-cli-automation)
 - Command reference: [`lada onboard`](/cli/onboard)
-

@@ -223,4 +223,3 @@ Generic media sends fall back to the existing image-only route when a LINE-speci
 - [Groups](/channels/groups) — group chat behavior and mention gating
 - [Channel Routing](/channels/channel-routing) — session routing for messages
 - [Security](/gateway/security) — access model and hardening
-

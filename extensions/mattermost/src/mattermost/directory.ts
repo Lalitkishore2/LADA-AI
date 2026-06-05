@@ -178,4 +178,3 @@ export async function listMattermostDirectoryPeers(
     return [];
   }
 }
-

@@ -19,4 +19,3 @@ export function resolveIMessageConfigDefaultTo(params: {
   const normalized = String(defaultTo).trim();
   return normalized || undefined;
 }
-

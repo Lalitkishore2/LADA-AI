@@ -351,4 +351,3 @@ if (typeof document !== "undefined") {
     void main();
   }
 }
-

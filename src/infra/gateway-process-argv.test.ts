@@ -71,4 +71,3 @@ describe("isGatewayArgv", () => {
     expect(isGatewayArgv(["python", "gateway", "script.py"])).toBe(false);
   });
 });
-

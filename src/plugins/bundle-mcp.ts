@@ -293,4 +293,3 @@ export function loadEnabledBundleMcpConfig(params: {
     createDiagnostic: (pluginId, message) => ({ pluginId, message }),
   });
 }
-

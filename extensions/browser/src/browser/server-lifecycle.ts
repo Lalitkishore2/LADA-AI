@@ -45,4 +45,3 @@ export async function stopKnownBrowserProfiles(params: {
     params.onWarn(`lada browser stop failed: ${String(err)}`);
   }
 }
-

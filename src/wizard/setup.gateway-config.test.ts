@@ -318,4 +318,3 @@ describe("configureGatewayForSetup", () => {
     expect(result.settings.gatewayToken).toBe("token-from-exec");
   });
 });
-

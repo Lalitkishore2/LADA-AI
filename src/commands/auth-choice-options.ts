@@ -149,4 +149,3 @@ export function buildAuthChoiceGroups(params: {
 
   return { groups, skipOption };
 }
-

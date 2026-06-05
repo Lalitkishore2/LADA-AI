@@ -52,4 +52,3 @@ When ACPX integration changes here, prefer this sequence:
 ## Boundary Rule
 
 If a change feels like shared ACP runtime behavior instead of LADA-specific glue, move it to `lada/acpx` and consume it from here instead of re-implementing it inside `extensions/acpx`.
-

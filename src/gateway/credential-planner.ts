@@ -164,4 +164,3 @@ export function createGatewayCredentialPlan(params: {
     remotePasswordActive: remoteConfiguredSurface || remotePasswordFallbackActive,
   };
 }
-

@@ -348,4 +348,3 @@ One public example: a “second brain” CLI + Lobster pipelines that manage thr
 - [Automation & Tasks](/automation) — scheduling Lobster workflows
 - [Automation Overview](/automation) — all automation mechanisms
 - [Tools Overview](/tools) — all available agent tools
-

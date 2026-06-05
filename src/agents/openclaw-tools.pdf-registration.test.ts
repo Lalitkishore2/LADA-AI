@@ -31,4 +31,3 @@ describe("createLADATools PDF registration", () => {
     });
   });
 });
-

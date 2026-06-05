@@ -726,4 +726,3 @@ describe("msteams monitor handler authz", () => {
     });
   });
 });
-

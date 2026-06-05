@@ -535,4 +535,3 @@ describe("config view", () => {
     expect(onFormPatch).toHaveBeenCalledWith(["gateway", "mode"], "local");
   });
 });
-

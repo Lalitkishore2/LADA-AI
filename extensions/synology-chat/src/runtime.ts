@@ -6,4 +6,3 @@ const { setRuntime: setSynologyRuntime, getRuntime: getSynologyRuntime } =
     "Synology Chat runtime not initialized - plugin not registered",
   );
 export { getSynologyRuntime, setSynologyRuntime };
-

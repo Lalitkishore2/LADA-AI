@@ -1,10 +1,6 @@
 import { Type } from "@sinclair/typebox";
 import { formatErrorMessage } from "lada/plugin-sdk/error-runtime";
-import {
-  definePluginEntry,
-  type GatewayRequestHandlerOptions,
-  type LADAPluginApi,
-} from "./api.js";
+import { definePluginEntry, type GatewayRequestHandlerOptions, type LADAPluginApi } from "./api.js";
 import { createVoiceCallRuntime, type VoiceCallRuntime } from "./runtime-entry.js";
 import { registerVoiceCallCli } from "./src/cli.js";
 import {
@@ -551,4 +547,3 @@ export default definePluginEntry({
     });
   },
 });
-

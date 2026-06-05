@@ -104,4 +104,3 @@ describe("ensureSkillSnapshot", () => {
     expect(resolveAgentIdFromSessionKeyMock).not.toHaveBeenCalled();
   });
 });
-

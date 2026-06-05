@@ -40,4 +40,3 @@ export function createMiniMaxWebSearchProvider(): WebSearchProviderPlugin {
     createTool: () => null,
   };
 }
-

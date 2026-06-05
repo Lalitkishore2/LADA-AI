@@ -263,9 +263,7 @@ export function noteLADACliHealth(
       )} to rewrite the profile cleanly.`,
     );
   } else {
-    lines.push(
-      `- LADA auth profile: ${CLAUDE_CLI_PROFILE_ID} (provider ${CLAUDE_CLI_PROVIDER}).`,
-    );
+    lines.push(`- LADA auth profile: ${CLAUDE_CLI_PROFILE_ID} (provider ${CLAUDE_CLI_PROVIDER}).`);
   }
 
   lines.push(formatWorkspaceHealthLine(workspaceDir, workspaceHealth));
@@ -290,4 +288,3 @@ export function noteLADACliHealth(
 
   (deps?.noteFn ?? note)(lines.join("\n"), "LADA CLI");
 }
-

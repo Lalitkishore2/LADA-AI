@@ -117,4 +117,3 @@ describe("runtime web tools state", () => {
     expect(second?.search.selectedProvider).toBe("gemini");
   });
 });
-

@@ -52,4 +52,3 @@ export async function listZalouserDirectoryGroupMembers(
   );
   return typeof params.limit === "number" && params.limit > 0 ? rows.slice(0, params.limit) : rows;
 }
-

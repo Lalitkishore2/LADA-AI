@@ -126,4 +126,3 @@
 ### Changes
 
 - Version alignment with core LADA release numbers.
-

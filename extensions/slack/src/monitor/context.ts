@@ -1,9 +1,6 @@
 import type { App } from "@slack/bolt";
 import { formatAllowlistMatchMeta } from "lada/plugin-sdk/allow-from";
-import type {
-  LADAConfig,
-  SlackReactionNotificationMode,
-} from "lada/plugin-sdk/config-runtime";
+import type { LADAConfig, SlackReactionNotificationMode } from "lada/plugin-sdk/config-runtime";
 import type { SessionScope } from "lada/plugin-sdk/config-runtime";
 import type { DmPolicy, GroupPolicy } from "lada/plugin-sdk/config-runtime";
 import { createDedupeCache } from "lada/plugin-sdk/core";
@@ -437,4 +434,3 @@ export function createSlackMonitorContext(params: {
     setSlackThreadStatus,
   };
 }
-

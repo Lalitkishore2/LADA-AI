@@ -89,4 +89,3 @@ export function resolveRuntimeWebFetchProviders(params: {
     mapRegistryProviders: mapRegistryWebFetchProviders,
   });
 }
-

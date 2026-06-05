@@ -252,4 +252,3 @@ describe("runMessageAction send validation", () => {
     ).rejects.toThrow(/use action "poll" instead of "send"/i);
   });
 });
-

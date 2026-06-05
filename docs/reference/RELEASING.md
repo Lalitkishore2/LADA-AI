@@ -136,4 +136,3 @@ documented and operator-visible.
 Maintainers use the private release docs in
 [`lada/maintainers/release/README.md`](https://github.com/lada/maintainers/blob/main/release/README.md)
 for the actual runbook.
-

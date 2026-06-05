@@ -126,4 +126,3 @@ describe("chat context notice", () => {
     expect(icon.querySelector("path")).not.toBeNull();
   });
 });
-

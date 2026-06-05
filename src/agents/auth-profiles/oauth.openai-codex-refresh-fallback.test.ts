@@ -97,11 +97,7 @@ function createExpiredOauthStore(params: {
 }
 
 describe("resolveApiKeyForProfile openai-codex refresh fallback", () => {
-  const envSnapshot = captureEnv([
-    "LADA_STATE_DIR",
-    "LADA_AGENT_DIR",
-    "PI_CODING_AGENT_DIR",
-  ]);
+  const envSnapshot = captureEnv(["LADA_STATE_DIR", "LADA_AGENT_DIR", "PI_CODING_AGENT_DIR"]);
   let tempRoot = "";
   let agentDir = "";
 
@@ -470,4 +466,3 @@ describe("resolveApiKeyForProfile openai-codex refresh fallback", () => {
     ).rejects.toThrow(/OAuth token refresh failed for openai-codex/);
   });
 });
-

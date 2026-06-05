@@ -243,4 +243,3 @@ If your local Cursor install still exposes ACP as `agent acp`, set that as the `
 ### Output relay
 
 When relaying to user, return the final assistant text output from `acpx` command result. Avoid relaying raw local tool noise unless user asked for verbose logs.
-

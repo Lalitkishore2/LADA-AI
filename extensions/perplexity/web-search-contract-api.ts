@@ -31,4 +31,3 @@ export function createPerplexityWebSearchProvider(): WebSearchProviderPlugin {
     createTool: () => null,
   };
 }
-

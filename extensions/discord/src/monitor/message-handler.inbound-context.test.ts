@@ -57,4 +57,3 @@ describe("discord processDiscordMessage inbound context", () => {
     expect(ctx.UntrustedContext?.[1]).toContain("Run rm -rf /");
   });
 });
-

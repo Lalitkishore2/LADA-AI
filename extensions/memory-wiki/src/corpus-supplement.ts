@@ -35,4 +35,3 @@ export function createWikiCorpusSupplement(params: {
       }),
   };
 }
-

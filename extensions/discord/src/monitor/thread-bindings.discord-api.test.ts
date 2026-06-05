@@ -184,4 +184,3 @@ describe("maybeSendBindingMessage", () => {
     expect(sendMessageDiscord).not.toHaveBeenCalled();
   });
 });
-

@@ -8,10 +8,7 @@ import {
   resolveDiscordEffectiveRoute,
 } from "./route-resolution.js";
 
-function buildWorkerBindingConfig(peer: {
-  kind: "channel" | "direct";
-  id: string;
-}): LADAConfig {
+function buildWorkerBindingConfig(peer: { kind: "channel" | "direct"; id: string }): LADAConfig {
   return {
     agents: {
       list: [{ id: "worker" }],
@@ -137,4 +134,3 @@ describe("discord route resolution helpers", () => {
     });
   });
 });
-

@@ -37,4 +37,3 @@ export function resolveConfiguredProviderFallback(params: {
   const [provider, providerCfg] = availableProvider;
   return { provider, model: providerCfg.models[0].id };
 }
-

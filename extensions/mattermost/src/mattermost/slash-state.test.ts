@@ -64,4 +64,3 @@ describe("slash-state token routing", () => {
     expect(match.accountIds?.toSorted()).toEqual(["a1", "a2"]);
   });
 });
-

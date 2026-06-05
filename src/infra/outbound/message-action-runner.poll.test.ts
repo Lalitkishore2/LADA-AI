@@ -288,4 +288,3 @@ describe("runMessageAction poll handling", () => {
     expect(call?.maxSelections).toBe(1);
   });
 });
-

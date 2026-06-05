@@ -12,10 +12,7 @@ export function persistGeneratedOwnerDisplaySecret(params: {
   generatedSecret?: string;
   logger: Pick<typeof console, "warn">;
   state: OwnerDisplaySecretPersistState;
-  persistConfig: (
-    config: LADAConfig,
-    options: { expectedConfigPath: string },
-  ) => Promise<unknown>;
+  persistConfig: (config: LADAConfig, options: { expectedConfigPath: string }) => Promise<unknown>;
 }): LADAConfig {
   const { config, configPath, generatedSecret, logger, state, persistConfig } = params;
   if (!generatedSecret) {
@@ -47,4 +44,3 @@ export function persistGeneratedOwnerDisplaySecret(params: {
 
   return config;
 }
-

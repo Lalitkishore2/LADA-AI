@@ -257,4 +257,3 @@ This applies whenever LADA regenerates `models.json`, including command-driven p
 - [Music Generation](/tools/music-generation) — music model configuration
 - [Video Generation](/tools/video-generation) — video model configuration
 - [Configuration Reference](/gateway/configuration-reference#agent-defaults) — model config keys
-

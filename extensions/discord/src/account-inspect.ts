@@ -1,8 +1,5 @@
 import { DEFAULT_ACCOUNT_ID, normalizeAccountId } from "lada/plugin-sdk/account-id";
-import {
-  hasConfiguredSecretInput,
-  normalizeSecretInputString,
-} from "lada/plugin-sdk/secret-input";
+import { hasConfiguredSecretInput, normalizeSecretInputString } from "lada/plugin-sdk/secret-input";
 import { normalizeOptionalString } from "lada/plugin-sdk/text-runtime";
 import {
   mergeDiscordAccountConfig,
@@ -130,4 +127,3 @@ export function inspectDiscordAccount(params: {
     config: merged,
   };
 }
-

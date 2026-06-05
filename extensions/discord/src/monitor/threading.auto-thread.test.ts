@@ -323,4 +323,3 @@ describe("maybeCreateDiscordAutoThread autoThreadName", () => {
     expect(postMock).not.toHaveBeenCalled();
   });
 });
-

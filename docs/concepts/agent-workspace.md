@@ -244,4 +244,3 @@ Suggested `.gitignore` starter:
 - [Heartbeat](/gateway/heartbeat) — HEARTBEAT.md workspace file
 - [Session](/concepts/session) — session storage paths
 - [Sandboxing](/gateway/sandboxing) — workspace access in sandboxed environments
-

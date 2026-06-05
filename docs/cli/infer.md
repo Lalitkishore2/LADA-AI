@@ -104,8 +104,8 @@ Benefits:
 
 This table maps common inference tasks to the corresponding infer command.
 
-| Task                    | Command                                                                | Notes                                                |
-| ----------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------- |
+| Task                    | Command                                                            | Notes                                                |
+| ----------------------- | ------------------------------------------------------------------ | ---------------------------------------------------- |
 | Run a text/model prompt | `lada infer model run --prompt "..." --json`                       | Uses the normal local path by default                |
 | Generate an image       | `lada infer image generate --prompt "..." --json`                  | Use `image edit` when starting from an existing file |
 | Describe an image file  | `lada infer image describe --file ./image.png --json`              | `--model` must be `<provider/model>`                 |
@@ -278,4 +278,3 @@ lada infer audio transcribe --file ./memo.m4a --model openai/whisper-1 --json
 ## Notes
 
 - `lada capability ...` is an alias for `lada infer ...`.
-

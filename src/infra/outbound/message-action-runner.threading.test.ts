@@ -165,4 +165,3 @@ describe("message action threading helpers", () => {
     expect(actionParams.threadId).toBe("thread-777");
   });
 });
-

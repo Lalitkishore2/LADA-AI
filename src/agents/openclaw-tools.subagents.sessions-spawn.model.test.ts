@@ -152,4 +152,3 @@ describe("subagent spawn model + thinking plan", () => {
     ).toBe(2);
   });
 });
-

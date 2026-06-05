@@ -127,4 +127,3 @@ Run a persistent LADA Gateway on a DigitalOcean Droplet.
 - [Channels](/channels) -- connect Telegram, WhatsApp, Discord, and more
 - [Gateway configuration](/gateway/configuration) -- all config options
 - [Updating](/install/updating) -- keep LADA up to date
-

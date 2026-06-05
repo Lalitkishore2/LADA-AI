@@ -120,4 +120,3 @@ describe("status-all diagnosis port checks", () => {
     expect(output).not.toContain("Gateway health:");
   });
 });
-

@@ -173,4 +173,3 @@ export function registerFeishuPermTools(api: LADAPluginApi) {
 
   api.logger.info?.(`feishu_perm: Registered feishu_perm tool`);
 }
-

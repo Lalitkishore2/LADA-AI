@@ -1,7 +1,7 @@
 import type { AgentMessage } from "@mariozechner/pi-agent-core";
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import type { MemoryCitationsMode } from "../config/types.memory.js";
 import type { LADAConfig } from "../config/types.lada.js";
+import type { MemoryCitationsMode } from "../config/types.memory.js";
 import { clearMemoryPluginState, registerMemoryPromptSection } from "../plugins/memory-state.js";
 // ---------------------------------------------------------------------------
 // We dynamically import the registry so we can get a fresh module per test
@@ -936,4 +936,3 @@ describe("Bundle chunk isolation (#40096)", () => {
     }
   });
 });
-

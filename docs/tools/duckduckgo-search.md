@@ -100,4 +100,3 @@ parameters override config values per-query.
 - [Web Search overview](/tools/web) -- all providers and auto-detection
 - [Brave Search](/tools/brave-search) -- structured results with free tier
 - [Exa Search](/tools/exa-search) -- neural search with content extraction
-

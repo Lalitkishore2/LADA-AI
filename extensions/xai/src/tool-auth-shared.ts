@@ -93,4 +93,3 @@ export function isXaiToolEnabled(params: {
   }
   return Boolean(resolveXaiToolApiKey(params));
 }
-

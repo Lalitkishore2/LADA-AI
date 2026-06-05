@@ -2,4 +2,3 @@ import { asOptionalObjectRecord, readStringField } from "lada/plugin-sdk/text-ru
 
 export const asRecord = asOptionalObjectRecord;
 export const readString = readStringField;
-

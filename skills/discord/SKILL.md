@@ -195,4 +195,3 @@ Presence (often gated):
 - Short, conversational, low ceremony.
 - No markdown tables.
 - Mention users as `<@USER_ID>`.
-

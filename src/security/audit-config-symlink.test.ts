@@ -60,4 +60,3 @@ describe("security audit config symlink findings", () => {
     );
   });
 });
-

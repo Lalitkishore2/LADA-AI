@@ -21,4 +21,3 @@ describe("hasAnthropicVertexAvailableAuth", () => {
     ).toBe(true);
   });
 });
-

@@ -3418,4 +3418,3 @@ describe("convertMessagesToInputItems — phase inheritance", () => {
     expect((assistantItems[3] as Record<string, unknown>).phase).toBeUndefined();
   });
 });
-

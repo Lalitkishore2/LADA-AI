@@ -155,4 +155,3 @@ export const VERSION = resolveBinaryVersion({
   injectedVersion: typeof __LADA_VERSION__ === "string" ? __LADA_VERSION__ : undefined,
   bundledVersion: process.env.LADA_BUNDLED_VERSION,
 });
-

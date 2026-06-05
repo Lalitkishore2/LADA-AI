@@ -83,4 +83,3 @@ export async function resolveGatewayAuthToken(params: {
     unresolvedRefReason: resolved.unresolvedRefReason,
   };
 }
-

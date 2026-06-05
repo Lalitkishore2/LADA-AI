@@ -38,4 +38,3 @@ The macOS app surfaces LADA skills via the gateway; it does not parse skills loc
 ## Remote mode
 
 - Install + config updates happen on the gateway host (not the local Mac).
-

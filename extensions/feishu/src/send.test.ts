@@ -459,4 +459,3 @@ describe("buildMarkdownCard", () => {
     expect(card.config.wide_screen_mode).toBeUndefined();
   });
 });
-

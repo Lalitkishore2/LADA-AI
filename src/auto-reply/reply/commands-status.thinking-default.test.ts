@@ -74,4 +74,3 @@ describe("buildStatusReply", () => {
     expect(reply?.text).toContain("Think: xhigh");
   });
 });
-

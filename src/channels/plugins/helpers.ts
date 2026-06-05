@@ -67,4 +67,3 @@ export function buildAccountScopedDmSecurityPolicy(params: {
     normalizeEntry: params.normalizeEntry,
   };
 }
-

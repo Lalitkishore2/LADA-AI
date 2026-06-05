@@ -7,4 +7,3 @@ runExtensionOxlint({
   tempDirPrefix: "lada-bundled-extension-oxlint-",
   emptyMessage: "No bundled extension files found.",
 });
-

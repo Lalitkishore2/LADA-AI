@@ -108,4 +108,3 @@ describe("secrets runtime snapshot inline auth-store refs", () => {
     expect(profile.key).toBe("primary-key-value");
   });
 });
-

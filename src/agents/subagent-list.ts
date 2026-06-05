@@ -275,4 +275,3 @@ export function buildSubagentList(params: {
     text: buildListText({ active, recent, recentMinutes: params.recentMinutes }),
   };
 }
-

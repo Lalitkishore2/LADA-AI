@@ -63,4 +63,3 @@ export function resolveEffectiveToolFsRootExpansionAllowed(params: {
   const agentPolicy = pickSandboxToolPolicy(agentTools);
   return isToolAllowedByPolicies("read", [profilePolicy, globalPolicy, agentPolicy]);
 }
-

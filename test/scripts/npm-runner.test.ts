@@ -139,4 +139,3 @@ describe("resolveNpmRunner", () => {
     ).toThrow("LADA refuses to shell out to bare npm on Windows");
   });
 });
-

@@ -57,4 +57,3 @@ Usage is hidden when no usable provider usage auth can be resolved. Providers
 can supply plugin-specific usage auth logic; otherwise LADA falls back to
 matching OAuth/API-key credentials from auth profiles, environment variables,
 or config.
-

@@ -57,4 +57,3 @@ lada onboard --auth-choice openrouter-api-key
   `openrouter/auto` skip that reasoning injection.
 - If you pass OpenRouter provider routing under model params, LADA forwards
   it as OpenRouter routing metadata before the shared stream wrappers run.
-

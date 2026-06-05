@@ -50,4 +50,3 @@ describe("resolveCliChannelOptions", () => {
     delete process.env.LADA_PLUGIN_CATALOG_PATHS;
   });
 });
-

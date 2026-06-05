@@ -65,11 +65,7 @@ function patchFeishuConfig(
   });
 }
 
-function setFeishuAllowFrom(
-  cfg: LADAConfig,
-  accountId: string,
-  allowFrom: string[],
-): LADAConfig {
+function setFeishuAllowFrom(cfg: LADAConfig, accountId: string, allowFrom: string[]): LADAConfig {
   return patchFeishuConfig(cfg, accountId, { allowFrom });
 }
 
@@ -501,4 +497,3 @@ export const feishuSetupWizard: ChannelSetupWizard = {
       patch: { enabled: false },
     }),
 };
-

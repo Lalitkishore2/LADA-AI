@@ -115,9 +115,7 @@ describe("lookupContextTokens", () => {
     }));
 
     const { lookupContextTokens } = await importContextModule();
-    expect(lookupContextTokens("openrouter/lada-sonnet", { allowAsyncLoad: false })).toBe(
-      321_000,
-    );
+    expect(lookupContextTokens("openrouter/lada-sonnet", { allowAsyncLoad: false })).toBe(321_000);
   });
 
   it("prefers config contextTokens over contextWindow on first lookup", async () => {
@@ -148,9 +146,7 @@ describe("lookupContextTokens", () => {
     mockContextModuleDeps(firstLoadConfigMock);
 
     let { lookupContextTokens } = await importContextModule();
-    expect(lookupContextTokens("openrouter/lada-sonnet", { allowAsyncLoad: false })).toBe(
-      321_000,
-    );
+    expect(lookupContextTokens("openrouter/lada-sonnet", { allowAsyncLoad: false })).toBe(321_000);
     expect(firstLoadConfigMock).toHaveBeenCalledTimes(1);
 
     vi.resetModules();
@@ -161,9 +157,7 @@ describe("lookupContextTokens", () => {
     mockContextModuleDeps(secondLoadConfigMock);
 
     ({ lookupContextTokens } = await importContextModule());
-    expect(lookupContextTokens("openrouter/lada-sonnet", { allowAsyncLoad: false })).toBe(
-      321_000,
-    );
+    expect(lookupContextTokens("openrouter/lada-sonnet", { allowAsyncLoad: false })).toBe(321_000);
     expect(secondLoadConfigMock).not.toHaveBeenCalled();
   });
 
@@ -437,4 +431,3 @@ describe("lookupContextTokens", () => {
     expect(result).toBe(256_000);
   });
 });
-

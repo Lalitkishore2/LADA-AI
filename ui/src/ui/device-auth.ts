@@ -72,4 +72,3 @@ export function clearDeviceAuthToken(params: { deviceId: string; role: string })
     role: params.role,
   });
 }
-

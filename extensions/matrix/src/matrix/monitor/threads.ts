@@ -83,4 +83,3 @@ export function resolveMatrixThreadRootId(params: {
 export function resolveMatrixReplyToEventId(content: RoomMessageEventContent): string | undefined {
   return resolveMatrixRelatedReplyToEventId(content["m.relates_to"]);
 }
-

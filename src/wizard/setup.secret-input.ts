@@ -39,4 +39,3 @@ export async function resolveSetupSecretInputString(params: {
 
   return normalizeSecretInputString(params.value);
 }
-

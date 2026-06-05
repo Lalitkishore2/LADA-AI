@@ -668,4 +668,3 @@ describe("gateway server hooks", () => {
     });
   });
 });
-

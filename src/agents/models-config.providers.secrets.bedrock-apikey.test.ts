@@ -156,4 +156,3 @@ describe("resolveAwsSdkApiKeyVarName", () => {
     ).toBe("AWS_PROFILE");
   });
 });
-

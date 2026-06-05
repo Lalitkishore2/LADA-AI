@@ -44,10 +44,7 @@ export {
   createScopedChannelConfigBase,
   createTopLevelChannelConfigAdapter,
 } from "lada/plugin-sdk/channel-config-helpers";
-export {
-  createAccountActionGate,
-  createAccountListHelpers,
-} from "lada/plugin-sdk/account-helpers";
+export { createAccountActionGate, createAccountListHelpers } from "lada/plugin-sdk/account-helpers";
 export { DEFAULT_ACCOUNT_ID, normalizeAccountId } from "lada/plugin-sdk/account-id";
 export {
   emptyPluginConfigSchema,
@@ -62,4 +59,3 @@ export {
 } from "lada/plugin-sdk/secret-input";
 export { getChatChannelMeta } from "./channel-api.js";
 export { resolveDiscordOutboundSessionRoute } from "./outbound-session-route.js";
-

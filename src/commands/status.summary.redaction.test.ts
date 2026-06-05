@@ -92,4 +92,3 @@ describe("redactSensitiveStatusSummary", () => {
     expect(redacted.taskAudit).toEqual(input.taskAudit);
   });
 });
-

@@ -222,4 +222,3 @@ export function writeGatewayStatusText(params: {
     params.runtime.exit(1);
   }
 }
-

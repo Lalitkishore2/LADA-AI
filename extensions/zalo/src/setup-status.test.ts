@@ -31,4 +31,3 @@ describe("zalo setup wizard status", () => {
     expect(status.configured).toBe(true);
   });
 });
-

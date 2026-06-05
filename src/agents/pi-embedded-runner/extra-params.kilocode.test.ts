@@ -175,4 +175,3 @@ describe("extra-params: Kilocode kilo/auto reasoning", () => {
     expect(capturedPayload).not.toHaveProperty("reasoning_effort");
   });
 });
-

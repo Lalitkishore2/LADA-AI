@@ -328,4 +328,3 @@ describe("generateAndAppendDreamNarrative", () => {
     expect(subagent.deleteSession).toHaveBeenCalled();
   });
 });
-

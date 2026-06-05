@@ -75,4 +75,3 @@ export function resolveCopilotForwardCompatModel(
     maxTokens: DEFAULT_MAX_TOKENS,
   } as ProviderRuntimeModel);
 }
-

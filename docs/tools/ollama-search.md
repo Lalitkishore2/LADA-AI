@@ -98,4 +98,3 @@ for web-search requests too.
 
 - [Web Search overview](/tools/web) -- all providers and auto-detection
 - [Ollama](/providers/ollama) -- Ollama model setup and cloud/local modes
-

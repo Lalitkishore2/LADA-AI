@@ -435,4 +435,3 @@ export const ircSetupWizard: ChannelSetupWizard = {
 };
 
 export { ircSetupAdapter };
-

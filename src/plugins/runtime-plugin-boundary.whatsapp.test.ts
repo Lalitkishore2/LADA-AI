@@ -114,4 +114,3 @@ describe("runtime plugin boundary whatsapp seam", () => {
     expectSharedWhatsAppListenerState(createBundledWhatsAppRuntimeFixture(), "work");
   });
 });
-

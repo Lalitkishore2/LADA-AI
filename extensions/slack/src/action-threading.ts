@@ -33,4 +33,3 @@ export function resolveSlackAutoThreadId(params: {
   }
   return context.currentThreadTs;
 }
-

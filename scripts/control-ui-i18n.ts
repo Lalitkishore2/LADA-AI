@@ -1321,4 +1321,3 @@ await main().catch((error) => {
   console.error(formatErrorMessage(error));
   process.exit(1);
 });
-

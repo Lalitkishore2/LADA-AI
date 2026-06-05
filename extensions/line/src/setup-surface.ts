@@ -227,4 +227,3 @@ export const lineSetupWizard: ChannelSetupWizard = {
   },
   disable: (cfg) => setSetupChannelEnabled(cfg, channel, false),
 };
-

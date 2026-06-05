@@ -149,4 +149,3 @@ export function resolveAccount(
     allowInsecureSsl: merged.allowInsecureSsl ?? false,
   };
 }
-

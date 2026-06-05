@@ -31,4 +31,3 @@ export function createGeminiWebSearchProvider(): WebSearchProviderPlugin {
     createTool: () => null,
   };
 }
-

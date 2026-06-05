@@ -23,4 +23,3 @@ const {
   getRuntime: getTelegramRuntime,
 } = createPluginRuntimeStore<TelegramRuntime>("Telegram runtime not initialized");
 export { clearTelegramRuntime, getTelegramRuntime, setTelegramRuntime };
-

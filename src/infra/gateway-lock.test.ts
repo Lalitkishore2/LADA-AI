@@ -420,4 +420,3 @@ describe("gateway lock", () => {
     connectSpy.mockRestore();
   });
 });
-

@@ -29,4 +29,3 @@ export function resolveMatrixConfigFieldPath(
   }
   return `${resolveMatrixConfigPath(cfg, accountId)}.${suffix}`;
 }
-

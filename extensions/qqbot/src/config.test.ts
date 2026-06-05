@@ -400,4 +400,3 @@ describe("qqbot config", () => {
     ).toEqual({});
   });
 });
-

@@ -184,4 +184,3 @@ describe("relaunchGatewayScheduledTask", () => {
     expect(script).toContain(taskScriptPath);
   });
 });
-

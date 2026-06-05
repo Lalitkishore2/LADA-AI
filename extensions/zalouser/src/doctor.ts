@@ -186,4 +186,3 @@ export const zalouserDoctor: ChannelDoctorAdapter = {
   normalizeCompatibilityConfig,
   collectMutableAllowlistWarnings: collectZalouserMutableAllowlistWarnings,
 };
-

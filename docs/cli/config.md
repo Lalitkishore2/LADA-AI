@@ -351,4 +351,3 @@ gateway.
 lada config validate
 lada config validate --json
 ```
-

@@ -123,4 +123,3 @@ describe("gateway cli backend live helpers", () => {
     expect(shouldRunCliModelSwitchProbe("lada-cli", "lada-cli/lada-sonnet-4-6")).toBe(false);
   });
 });
-

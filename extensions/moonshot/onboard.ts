@@ -44,4 +44,3 @@ export function applyMoonshotConfig(cfg: LADAConfig): LADAConfig {
 export function applyMoonshotConfigCn(cfg: LADAConfig): LADAConfig {
   return moonshotPresetAppliers.applyConfig(cfg, MOONSHOT_CN_BASE_URL);
 }
-

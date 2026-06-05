@@ -66,4 +66,3 @@ ${theme.muted("Docs:")} ${formatDocsLink("/cli/message", "docs.lada.ai/cli/messa
   registerMessageStickerCommands(message, helpers);
   registerMessageDiscordAdminCommands(message, helpers);
 }
-

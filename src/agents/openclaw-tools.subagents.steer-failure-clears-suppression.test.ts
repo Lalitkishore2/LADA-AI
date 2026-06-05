@@ -78,4 +78,3 @@ describe("lada-tools: subagents steer failure", () => {
     expect(runs[0].suppressAnnounceReason).toBeUndefined();
   });
 });
-

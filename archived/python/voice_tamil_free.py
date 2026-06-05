@@ -828,8 +828,18 @@ class FreeNaturalVoice:
             
             # Save audio to file
             audio_path = self.temp_dir / f"lada_kokoro_{os.getpid()}.wav"
-            import scipy.io.wavfile
-            scipy.io.wavfile.write(str(audio_path), sample_rate, audio_data)
+            try:
+                import scipy.io.wavfile
+                scipy.io.wavfile.write(str(audio_path), sample_rate, audio_data)
+            except ImportError:
+                import wave
+                import numpy as np
+                audio_int16 = (audio_data * 32767).astype(np.int16)
+                with wave.open(str(audio_path), 'wb') as wf:
+                    wf.setnchannels(1)
+                    wf.setsampwidth(2) # 16-bit PCM
+                    wf.setframerate(sample_rate)
+                    wf.writeframes(audio_int16.tobytes())
             
             # Play audio
             self._play_audio(str(audio_path))

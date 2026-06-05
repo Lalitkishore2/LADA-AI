@@ -260,4 +260,3 @@ metadata: { "lada": { "emoji": "📡", "requires": { "config": ["channels.qqbot"
 8. **子频道分组**（type=4）的 `position` 必须 >= 2
 9. **日程操作**有频率限制：单个管理员每天 10 次，单个频道每天 100 次
 10. **头像/图标展示**：成员 `user.avatar` 和频道 `icon` 等图片 URL 必须使用 Markdown 图片语法 `![描述](URL)` 展示，禁止作为纯文本或超链接展示
-

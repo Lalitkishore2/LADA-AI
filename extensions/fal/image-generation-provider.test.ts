@@ -415,4 +415,3 @@ describe("fal image-generation provider", () => {
     );
   });
 });
-

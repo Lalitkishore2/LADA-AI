@@ -54,10 +54,7 @@ function buildRow(params: {
   });
 }
 
-export async function loadListModelRegistry(
-  cfg: LADAConfig,
-  opts?: { sourceConfig?: LADAConfig },
-) {
+export async function loadListModelRegistry(cfg: LADAConfig, opts?: { sourceConfig?: LADAConfig }) {
   const loaded = await loadModelRegistry(cfg, opts);
   return {
     ...loaded,
@@ -180,4 +177,3 @@ export function appendConfiguredRows(params: {
     );
   }
 }
-

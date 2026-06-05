@@ -142,4 +142,3 @@ describe("resolveCliAuthEpoch", () => {
     expect(third).not.toBe(second);
   });
 });
-

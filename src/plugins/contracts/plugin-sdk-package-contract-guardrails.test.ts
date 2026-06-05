@@ -388,4 +388,3 @@ describe("plugin-sdk package contract guardrails", () => {
     expect(collectExtensionCoreImportLeaks()).toEqual([]);
   });
 });
-

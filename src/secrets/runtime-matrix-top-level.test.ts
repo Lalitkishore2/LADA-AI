@@ -159,4 +159,3 @@ describe("secrets runtime snapshot matrix access token", () => {
     expect(snapshot.config.channels?.matrix?.accessToken).toBe("default-matrix-token");
   });
 });
-

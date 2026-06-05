@@ -86,4 +86,3 @@ describe("hooks cli formatting", () => {
     expect(output).toContain("Managed by plugin");
   });
 });
-

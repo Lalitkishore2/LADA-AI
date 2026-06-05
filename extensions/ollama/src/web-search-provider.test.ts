@@ -246,4 +246,3 @@ describe("ollama web search provider", () => {
     expect(notes[0]?.message).toContain("https://ollama.com/signin");
   });
 });
-

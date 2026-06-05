@@ -69,4 +69,3 @@ describe("ClawHub plugin docs", () => {
     expect(extractNamedJsonBlock(sdkSetup, "lada-clawhub-package.json")).toEqual(snippet);
   });
 });
-

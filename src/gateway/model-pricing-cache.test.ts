@@ -174,14 +174,14 @@ describe("model-pricing-cache", () => {
 
     await refreshGatewayModelPricingCache({ config, fetchImpl });
 
-    expect(
-      getCachedGatewayModelPricing({ provider: "anthropic", model: "lada-opus-4-6" }),
-    ).toEqual({
-      input: 5,
-      output: 25,
-      cacheRead: 0.5,
-      cacheWrite: 6.25,
-    });
+    expect(getCachedGatewayModelPricing({ provider: "anthropic", model: "lada-opus-4-6" })).toEqual(
+      {
+        input: 5,
+        output: 25,
+        cacheRead: 0.5,
+        cacheWrite: 6.25,
+      },
+    );
     expect(
       getCachedGatewayModelPricing({
         provider: "openrouter",
@@ -261,4 +261,3 @@ describe("model-pricing-cache", () => {
     });
   });
 });
-

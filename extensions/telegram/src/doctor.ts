@@ -366,4 +366,3 @@ export const telegramDoctor: ChannelDoctorAdapter = {
   collectEmptyAllowlistExtraWarnings: collectTelegramEmptyAllowlistExtraWarnings,
   shouldSkipDefaultEmptyGroupAllowlistWarning: (params) => params.channelName === "telegram",
 };
-

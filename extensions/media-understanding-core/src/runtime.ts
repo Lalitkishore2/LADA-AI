@@ -7,4 +7,3 @@ export {
   type RunMediaUnderstandingFileParams,
   type RunMediaUnderstandingFileResult,
 } from "lada/plugin-sdk/media-understanding-runtime";
-

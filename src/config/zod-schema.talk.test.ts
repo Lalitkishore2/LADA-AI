@@ -58,4 +58,3 @@ describe("LADASchema talk validation", () => {
     ).toThrow(/talk\.provider|required/i);
   });
 });
-

@@ -410,4 +410,3 @@ describe("subagent-orphan-recovery", () => {
     expect(sessions.updateSessionStore).toHaveBeenCalledOnce();
   });
 });
-

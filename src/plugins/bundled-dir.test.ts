@@ -313,4 +313,3 @@ describe("resolveBundledPluginsDir", () => {
     expectInstalledBundledDirScenarioCase(createScenario);
   });
 });
-

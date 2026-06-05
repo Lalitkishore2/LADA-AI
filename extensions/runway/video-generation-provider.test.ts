@@ -160,4 +160,3 @@ describe("runway video generation provider", () => {
     expect(postJsonRequestMock).not.toHaveBeenCalled();
   });
 });
-

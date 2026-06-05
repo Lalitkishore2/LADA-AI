@@ -91,4 +91,3 @@ describe("PlivoProvider", () => {
     expect(callbackMap.get("call-uuid")).toBe("https://voice.lada.ai/voice/webhook");
   });
 });
-

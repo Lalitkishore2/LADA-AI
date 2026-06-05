@@ -472,4 +472,3 @@ export function mergeImplicitBedrockProvider(params: {
         : implicit.models,
   };
 }
-

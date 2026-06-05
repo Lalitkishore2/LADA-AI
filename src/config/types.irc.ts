@@ -65,4 +65,3 @@ declare module "./types.channels.js" {
     irc?: IrcConfig;
   }
 }
-

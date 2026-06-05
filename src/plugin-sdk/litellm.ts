@@ -26,4 +26,3 @@ export const LITELLM_DEFAULT_MODEL_ID: FacadeModule["LITELLM_DEFAULT_MODEL_ID"] 
   loadFacadeModule()["LITELLM_DEFAULT_MODEL_ID"];
 export const LITELLM_DEFAULT_MODEL_REF: FacadeModule["LITELLM_DEFAULT_MODEL_REF"] =
   loadFacadeModule()["LITELLM_DEFAULT_MODEL_REF"];
-

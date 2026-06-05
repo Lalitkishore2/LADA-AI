@@ -58,4 +58,3 @@ describe("resolveTelegramGroupToolPolicy", () => {
     ).toEqual({ allow: ["message.send"] });
   });
 });
-

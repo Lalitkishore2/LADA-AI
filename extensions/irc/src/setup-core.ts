@@ -137,4 +137,3 @@ export const ircSetupAdapter: ChannelSetupAdapter = {
     }) as CoreConfig;
   },
 };
-

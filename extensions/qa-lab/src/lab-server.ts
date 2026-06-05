@@ -890,4 +890,3 @@ function serializeSelfCheck(result: QaSelfCheckResult) {
     scenario: result.scenarioResult,
   };
 }
-

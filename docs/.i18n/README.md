@@ -70,4 +70,3 @@ Fields:
 - Source repo secret: `LADA_DOCS_SYNC_TOKEN`
 - Publish repo secret: `LADA_DOCS_I18N_OPENAI_API_KEY`
 - If locale output looks stale, check the matching `Translate <locale>` workflow in `lada/docs` first.
-

@@ -93,4 +93,3 @@ describe("doctor config flow steps", () => {
     expect(result.state.fixHints).toContain('Run "lada doctor --fix" to remove these keys.');
   });
 });
-

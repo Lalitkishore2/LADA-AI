@@ -551,4 +551,3 @@ describe("createVideoGenerateTool", () => {
     expect(result.details).not.toHaveProperty("watermark");
   });
 });
-

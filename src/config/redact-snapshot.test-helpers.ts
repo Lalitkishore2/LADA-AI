@@ -41,4 +41,3 @@ export function restoreRedactedValues<TOriginal>(
   expect(result.ok).toBe(true);
   return result.result as TOriginal;
 }
-

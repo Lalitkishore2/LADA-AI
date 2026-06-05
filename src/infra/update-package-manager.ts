@@ -246,4 +246,3 @@ export function managerInstallIgnoreScriptsArgs(manager: BuildManager): string[]
   }
   return ["npm", "install", "--ignore-scripts"];
 }
-

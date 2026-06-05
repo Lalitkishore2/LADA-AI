@@ -169,4 +169,3 @@ describe("thread-ownership plugin", () => {
     });
   });
 });
-

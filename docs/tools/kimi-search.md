@@ -96,4 +96,3 @@ Provider-specific filters are not currently supported.
 - [Moonshot AI](/providers/moonshot) -- Moonshot model + Kimi Coding provider docs
 - [Gemini Search](/tools/gemini-search) -- AI-synthesized answers via Google grounding
 - [Grok Search](/tools/grok-search) -- AI-synthesized answers via xAI grounding
-

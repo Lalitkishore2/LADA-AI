@@ -231,4 +231,3 @@ export function resolveBundledPluginCompatibleActivationInputs(params: {
     compatPluginIds,
   };
 }
-

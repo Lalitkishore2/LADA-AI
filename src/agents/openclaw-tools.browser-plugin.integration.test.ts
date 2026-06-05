@@ -68,4 +68,3 @@ describe("createLADATools browser plugin integration", () => {
     expect(tools.map((tool) => tool.name)).not.toContain("browser");
   });
 });
-

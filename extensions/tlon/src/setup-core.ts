@@ -228,4 +228,3 @@ export const tlonSetupAdapter: ChannelSetupAdapter = {
       input: input as TlonSetupInput,
     }),
 };
-

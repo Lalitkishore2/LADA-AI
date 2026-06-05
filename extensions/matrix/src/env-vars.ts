@@ -90,4 +90,3 @@ export function listMatrixEnvAccountIds(env: NodeJS.ProcessEnv = process.env): s
   }
   return Array.from(ids).toSorted((a, b) => a.localeCompare(b));
 }
-

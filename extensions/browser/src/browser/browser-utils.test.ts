@@ -243,4 +243,3 @@ describe("browser server-context listKnownProfileNames", () => {
     expect(listKnownProfileNames(state).toSorted()).toEqual(["lada", "stale-removed", "user"]);
   });
 });
-

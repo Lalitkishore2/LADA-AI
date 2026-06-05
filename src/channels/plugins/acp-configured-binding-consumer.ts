@@ -158,4 +158,3 @@ export const acpConfiguredBindingConsumer: ConfiguredBindingConsumer = {
   matchesSessionKey: ({ sessionKey, materializedTarget }) =>
     materializedTarget.record.targetSessionKey === sessionKey,
 };
-

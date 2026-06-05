@@ -79,4 +79,3 @@ describe("resolvePluginConfigContractsById", () => {
     expect(mocks.findBundledPluginMetadataById).not.toHaveBeenCalled();
   });
 });
-

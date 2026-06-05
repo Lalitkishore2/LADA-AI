@@ -59,4 +59,3 @@ describe("shared/entry-metadata", () => {
     ).toEqual({});
   });
 });
-

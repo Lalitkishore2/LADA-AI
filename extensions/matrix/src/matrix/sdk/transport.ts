@@ -342,4 +342,3 @@ export async function performMatrixRequest(params: {
     await release();
   }
 }
-

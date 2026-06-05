@@ -51,4 +51,3 @@ is available to that process (for example, in `~/.lada/.env` or via
 Both bundled models currently advertise streaming usage compatibility in source.
 
 Get your API key at [platform.deepseek.com](https://platform.deepseek.com/api_keys).
-

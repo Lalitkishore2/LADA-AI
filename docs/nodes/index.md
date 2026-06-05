@@ -406,4 +406,3 @@ Notes:
 
 - The macOS menubar app connects to the Gateway WS server as a node (so `lada nodes …` works against this Mac).
 - In remote mode, the app opens an SSH tunnel for the Gateway port and connects to `localhost`.
-

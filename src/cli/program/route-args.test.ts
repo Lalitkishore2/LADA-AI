@@ -13,13 +13,13 @@ import {
 
 describe("route-args", () => {
   it("parses health and status route args", () => {
-    expect(
-      parseHealthRouteArgs(["node", "lada", "health", "--json", "--timeout", "5000"]),
-    ).toEqual({
-      json: true,
-      verbose: false,
-      timeoutMs: 5000,
-    });
+    expect(parseHealthRouteArgs(["node", "lada", "health", "--json", "--timeout", "5000"])).toEqual(
+      {
+        json: true,
+        verbose: false,
+        timeoutMs: 5000,
+      },
+    );
     expect(
       parseStatusRouteArgs([
         "node",
@@ -208,4 +208,3 @@ describe("route-args", () => {
     ).toBeNull();
   });
 });
-

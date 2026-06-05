@@ -928,8 +928,7 @@ export abstract class MemoryManagerSyncOps {
       reason: params?.reason,
       progress: progress ?? undefined,
       useUnsafeReindex:
-        process.env.LADA_TEST_FAST === "1" &&
-        process.env.LADA_TEST_MEMORY_UNSAFE_REINDEX === "1",
+        process.env.LADA_TEST_FAST === "1" && process.env.LADA_TEST_MEMORY_UNSAFE_REINDEX === "1",
       sessionsDirtyFiles: this.sessionsDirtyFiles,
       syncSessionFiles: async (targetedParams) => {
         await this.syncSessionFiles(targetedParams);
@@ -1308,4 +1307,3 @@ export abstract class MemoryManagerSyncOps {
     this.lastMetaSerialized = value;
   }
 }
-

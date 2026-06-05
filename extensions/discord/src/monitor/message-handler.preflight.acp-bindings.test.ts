@@ -150,9 +150,7 @@ function createBasePreflightParams(overrides?: Record<string, unknown>) {
       cfg: DEFAULT_PREFLIGHT_CFG,
       discordConfig: {
         allowBots: true,
-      } as NonNullable<
-        import("lada/plugin-sdk/config-runtime").LADAConfig["channels"]
-      >["discord"],
+      } as NonNullable<import("lada/plugin-sdk/config-runtime").LADAConfig["channels"]>["discord"],
       data: createGuildEvent({
         channelId: CHANNEL_ID,
         guildId: GUILD_ID,
@@ -164,9 +162,7 @@ function createBasePreflightParams(overrides?: Record<string, unknown>) {
     }),
     discordConfig: {
       allowBots: true,
-    } as NonNullable<
-      import("lada/plugin-sdk/config-runtime").LADAConfig["channels"]
-    >["discord"],
+    } as NonNullable<import("lada/plugin-sdk/config-runtime").LADAConfig["channels"]>["discord"],
     ...overrides,
   } satisfies Parameters<typeof preflightDiscordMessage>[0];
 }
@@ -367,4 +363,3 @@ describe("preflightDiscordMessage configured ACP bindings", () => {
     expect(ensureConfiguredBindingRouteReadyMock).toHaveBeenCalledTimes(1);
   });
 });
-

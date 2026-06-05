@@ -30,4 +30,3 @@ export function resolvePositiveIntegerToolConfig(
   const normalized = Math.trunc(raw);
   return normalized > 0 ? normalized : undefined;
 }
-

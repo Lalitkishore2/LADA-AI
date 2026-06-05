@@ -194,4 +194,3 @@ describe("native command auth in groups", () => {
     );
   });
 });
-

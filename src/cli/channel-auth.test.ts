@@ -390,4 +390,3 @@ describe("channel-auth", () => {
     );
   });
 });
-

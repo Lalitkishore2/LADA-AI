@@ -120,4 +120,3 @@ export function applyPiAutoCompactionGuard(params: {
   params.settingsManager.setCompactionEnabled!(false);
   return { supported: true, disabled: true };
 }
-

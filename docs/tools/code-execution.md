@@ -88,4 +88,3 @@ the full analysis request and any inline data in one prompt.
 - [Web tools](/tools/web)
 - [Exec](/tools/exec)
 - [xAI](/providers/xai)
-

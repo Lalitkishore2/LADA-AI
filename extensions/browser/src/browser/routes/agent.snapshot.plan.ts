@@ -95,4 +95,3 @@ export function resolveSnapshotPlan(params: {
 }
 
 export { shouldUsePlaywrightForAriaSnapshot, shouldUsePlaywrightForScreenshot };
-

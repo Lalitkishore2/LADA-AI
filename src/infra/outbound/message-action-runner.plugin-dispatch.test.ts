@@ -806,4 +806,3 @@ describe("runMessageAction plugin dispatch", () => {
     });
   });
 });
-

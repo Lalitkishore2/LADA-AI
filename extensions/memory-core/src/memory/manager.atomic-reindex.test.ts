@@ -81,4 +81,3 @@ function readChunkMarker(dbPath: string): string | undefined {
     db.close();
   }
 }
-

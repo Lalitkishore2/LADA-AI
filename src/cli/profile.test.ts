@@ -5,13 +5,7 @@ import { applyCliProfileEnv, parseCliProfileArgs } from "./profile.js";
 
 describe("parseCliProfileArgs", () => {
   it("leaves gateway --dev for subcommands", () => {
-    const res = parseCliProfileArgs([
-      "node",
-      "lada",
-      "gateway",
-      "--dev",
-      "--allow-unconfigured",
-    ]);
+    const res = parseCliProfileArgs(["node", "lada", "gateway", "--dev", "--allow-unconfigured"]);
     if (!res.ok) {
       throw new Error(res.error);
     }
@@ -136,9 +130,7 @@ describe("applyCliProfileEnv", () => {
 
     const resolvedHome = path.resolve("/srv/lada-home");
     expect(env.LADA_STATE_DIR).toBe(path.join(resolvedHome, ".lada-work"));
-    expect(env.LADA_CONFIG_PATH).toBe(
-      path.join(resolvedHome, ".lada-work", "lada.json"),
-    );
+    expect(env.LADA_CONFIG_PATH).toBe(path.join(resolvedHome, ".lada-work", "lada.json"));
   });
 });
 
@@ -197,9 +189,7 @@ describe("formatCliCommand", () => {
   });
 
   it("handles command with no args after lada", () => {
-    expect(formatCliCommand("lada", { LADA_PROFILE: "test" })).toBe(
-      "lada --profile test",
-    );
+    expect(formatCliCommand("lada", { LADA_PROFILE: "test" })).toBe("lada --profile test");
   });
 
   it("handles pnpm wrapper", () => {
@@ -209,9 +199,9 @@ describe("formatCliCommand", () => {
   });
 
   it("inserts --container when a container hint is set", () => {
-    expect(
-      formatCliCommand("lada gateway status --deep", { LADA_CONTAINER_HINT: "demo" }),
-    ).toBe("lada --container demo gateway status --deep");
+    expect(formatCliCommand("lada gateway status --deep", { LADA_CONTAINER_HINT: "demo" })).toBe(
+      "lada --container demo gateway status --deep",
+    );
   });
 
   it("preserves both --container and --profile hints", () => {
@@ -224,12 +214,9 @@ describe("formatCliCommand", () => {
   });
 
   it("does not prepend --container for update commands", () => {
-    expect(formatCliCommand("lada update", { LADA_CONTAINER_HINT: "demo" })).toBe(
-      "lada update",
-    );
+    expect(formatCliCommand("lada update", { LADA_CONTAINER_HINT: "demo" })).toBe("lada update");
     expect(
       formatCliCommand("pnpm lada update --channel beta", { LADA_CONTAINER_HINT: "demo" }),
     ).toBe("pnpm lada update --channel beta");
   });
 });
-

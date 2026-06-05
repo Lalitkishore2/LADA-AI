@@ -1,8 +1,5 @@
 import { hasControlCommand } from "lada/plugin-sdk/command-auth";
-import {
-  createInboundDebouncer,
-  resolveInboundDebounceMs,
-} from "lada/plugin-sdk/reply-runtime";
+import { createInboundDebouncer, resolveInboundDebounceMs } from "lada/plugin-sdk/reply-runtime";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { createNonExitingTypedRuntimeEnv } from "../../../test/helpers/plugins/runtime-env.js";
 import type { ClawdbotConfig, PluginRuntime, RuntimeEnv } from "../runtime-api.js";
@@ -534,4 +531,3 @@ describe("drive.notice.comment_add_v1 monitor handler", () => {
     expect(handleFeishuCommentEventMock).not.toHaveBeenCalled();
   });
 });
-

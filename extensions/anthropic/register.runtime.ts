@@ -476,8 +476,7 @@ export function registerAnthropicPlugin(api: LADAPluginApi): void {
         ? "adaptive"
         : undefined,
     resolveUsageAuth: async (ctx) => await ctx.resolveOAuthToken(),
-    fetchUsageSnapshot: async (ctx) =>
-      await fetchLADAUsage(ctx.token, ctx.timeoutMs, ctx.fetchFn),
+    fetchUsageSnapshot: async (ctx) => await fetchLADAUsage(ctx.token, ctx.timeoutMs, ctx.fetchFn),
     isCacheTtlEligible: () => true,
     buildAuthDoctorHint: (ctx) =>
       buildAnthropicAuthDoctorHint({
@@ -488,4 +487,3 @@ export function registerAnthropicPlugin(api: LADAPluginApi): void {
   });
   api.registerMediaUnderstandingProvider(anthropicMediaUnderstandingProvider);
 }
-

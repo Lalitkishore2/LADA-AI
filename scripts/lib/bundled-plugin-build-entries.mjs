@@ -183,4 +183,3 @@ export function listBundledPluginRuntimeDependencies(params = {}) {
 
   return [...runtimeDependencies].toSorted((left, right) => left.localeCompare(right));
 }
-

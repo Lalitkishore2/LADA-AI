@@ -936,4 +936,3 @@ describe("loadGatewayPlugins", () => {
     expect(getLastDispatchedContext()).toBe(freshContext);
   });
 });
-

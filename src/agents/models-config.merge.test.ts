@@ -324,4 +324,3 @@ describe("models-config merge helpers", () => {
     expect(merged.custom?.baseUrl).toBe("https://config.example/v1");
   });
 });
-

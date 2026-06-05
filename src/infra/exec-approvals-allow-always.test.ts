@@ -1009,4 +1009,3 @@ $0 \\"$1\\"" touch {marker}`,
     expect(second.allowlistSatisfied).toBe(true);
   });
 });
-

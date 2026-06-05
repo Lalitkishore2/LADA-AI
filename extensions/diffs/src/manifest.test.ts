@@ -20,4 +20,3 @@ describe("diffs package manifest", () => {
     expect(packageJson.lada?.bundle?.stageRuntimeDependencies).toBe(true);
   });
 });
-

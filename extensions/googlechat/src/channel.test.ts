@@ -106,10 +106,7 @@ vi.mock("./channel.deps.runtime.js", () => {
     PAIRING_APPROVED_MESSAGE: "approved",
     resolveChannelMediaMaxBytes: (params: {
       cfg: LADAConfig;
-      resolveChannelLimitMb: (args: {
-        cfg: LADAConfig;
-        accountId?: string;
-      }) => number | undefined;
+      resolveChannelLimitMb: (args: { cfg: LADAConfig; accountId?: string }) => number | undefined;
       accountId?: string;
     }) => {
       const limitMb = params.resolveChannelLimitMb({
@@ -727,4 +724,3 @@ describe("googlechatPlugin security", () => {
     expect(normalizeAllowEntry!("  users/Alice@Example.com  ")).toBe("alice@example.com");
   });
 });
-

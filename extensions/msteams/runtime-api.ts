@@ -3,4 +3,3 @@
 
 export * from "lada/plugin-sdk/msteams";
 export { setMSTeamsRuntime } from "./src/runtime.js";
-

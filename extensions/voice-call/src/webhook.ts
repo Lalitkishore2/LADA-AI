@@ -162,8 +162,7 @@ export class VoiceCallWebhookServer {
    */
   private async initializeMediaStreaming(): Promise<void> {
     const streaming = this.config.streaming;
-    const pluginConfig =
-      this.fullConfig ?? (this.coreConfig as unknown as LADAConfig | undefined);
+    const pluginConfig = this.fullConfig ?? (this.coreConfig as unknown as LADAConfig | undefined);
     const { getRealtimeTranscriptionProvider, listRealtimeTranscriptionProviders } =
       await import("./realtime-transcription.runtime.js");
     const resolution = resolveConfiguredCapabilityProvider({
@@ -719,4 +718,3 @@ export class VoiceCallWebhookServer {
     }
   }
 }
-

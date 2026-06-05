@@ -119,4 +119,3 @@ export function createQaSelfCheckScenario(cfg: LADAConfig): QaScenarioDefinition
     ],
   };
 }
-

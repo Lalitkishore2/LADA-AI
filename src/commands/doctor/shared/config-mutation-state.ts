@@ -32,4 +32,3 @@ export function applyDoctorConfigMutation(params: {
         : params.state.fixHints,
   };
 }
-

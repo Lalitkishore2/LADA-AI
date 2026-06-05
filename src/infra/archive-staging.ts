@@ -216,4 +216,3 @@ export async function mergeExtractedTreeIntoDestination(params: {
 export function createArchiveSymlinkTraversalError(originalPath: string): ArchiveSecurityError {
   return symlinkTraversalError(originalPath);
 }
-

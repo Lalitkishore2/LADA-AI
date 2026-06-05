@@ -104,4 +104,3 @@ export function clearDiscordComponentEntries(): void {
   getComponentEntries().clear();
   getModalEntries().clear();
 }
-

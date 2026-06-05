@@ -238,4 +238,3 @@ describe("comfy video-generation provider", () => {
     });
   });
 });
-

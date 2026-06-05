@@ -938,4 +938,3 @@ describe("VoiceCallWebhookServer barge-in suppression during initial message", (
     }
   });
 });
-

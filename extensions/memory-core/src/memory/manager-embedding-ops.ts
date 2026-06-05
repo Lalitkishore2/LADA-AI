@@ -663,4 +663,3 @@ export abstract class MemoryManagerEmbeddingOps extends MemoryManagerSyncOps {
     this.writeChunks(entry, options.source, this.provider.model, chunks, embeddings, vectorReady);
   }
 }
-

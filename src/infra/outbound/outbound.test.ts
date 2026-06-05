@@ -125,4 +125,3 @@ describe("buildOutboundResultEnvelope", () => {
     expect(buildOutboundResultEnvelope(input)).toEqual(expected);
   });
 });
-

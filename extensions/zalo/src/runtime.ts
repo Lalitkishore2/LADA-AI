@@ -4,4 +4,3 @@ import type { PluginRuntime } from "./runtime-api.js";
 const { setRuntime: setZaloRuntime, getRuntime: getZaloRuntime } =
   createPluginRuntimeStore<PluginRuntime>("Zalo runtime not initialized");
 export { getZaloRuntime, setZaloRuntime };
-

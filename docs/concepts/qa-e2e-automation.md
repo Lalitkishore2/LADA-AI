@@ -87,4 +87,3 @@ The report should answer:
 - [Testing](/help/testing)
 - [QA Channel](/channels/qa-channel)
 - [Dashboard](/web/dashboard)
-

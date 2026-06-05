@@ -353,4 +353,3 @@ describe("createDiscordNativeCommand option wiring", () => {
     expect(requireOption(command, "input").description).toBe("x".repeat(100));
   });
 });
-

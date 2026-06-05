@@ -32,4 +32,3 @@ export function applyXaiResponsesApiConfig(cfg: LADAConfig): LADAConfig {
 export function applyXaiConfig(cfg: LADAConfig): LADAConfig {
   return xaiPresetAppliers.applyConfig(cfg, "openai-responses");
 }
-

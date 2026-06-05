@@ -475,4 +475,3 @@ export const __testing = {
   extractKimiCitations,
   extractKimiToolResultContent,
 } as const;
-

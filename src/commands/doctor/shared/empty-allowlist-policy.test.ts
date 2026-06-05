@@ -50,4 +50,3 @@ describe("doctor empty allowlist policy warnings", () => {
     expect(warnings).toEqual([]);
   });
 });
-

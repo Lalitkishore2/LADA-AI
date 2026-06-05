@@ -1,15 +1,15 @@
+import React from "react";
 import { c as _c } from "react/compiler-runtime";
-import React from 'react';
-import type { DeepImmutable } from 'src/types/utils.js';
-import { useElapsedTime } from '../../hooks/useElapsedTime.js';
-import type { KeyboardEvent } from '../../ink/events/keyboard-event.js';
-import { Box, Text } from '../../ink.js';
-import { useKeybindings } from '../../keybindings/useKeybinding.js';
-import type { DreamTaskState } from '../../tasks/DreamTask/DreamTask.js';
-import { plural } from '../../utils/stringUtils.js';
-import { Byline } from '../design-system/Byline.js';
-import { Dialog } from '../design-system/Dialog.js';
-import { KeyboardShortcutHint } from '../design-system/KeyboardShortcutHint.js';
+import type { DeepImmutable } from "src/types/utils.js";
+import { useElapsedTime } from "../../hooks/useElapsedTime.js";
+import { Box, Text } from "../../ink.js";
+import type { KeyboardEvent } from "../../ink/events/keyboard-event.js";
+import { useKeybindings } from "../../keybindings/useKeybinding.js";
+import type { DreamTaskState } from "../../tasks/DreamTask/DreamTask.js";
+import { plural } from "../../utils/stringUtils.js";
+import { Byline } from "../design-system/Byline.js";
+import { Dialog } from "../design-system/Dialog.js";
+import { KeyboardShortcutHint } from "../design-system/KeyboardShortcutHint.js";
 type Props = {
   task: DeepImmutable<DreamTaskState>;
   onDone: () => void;
@@ -21,17 +21,12 @@ type Props = {
 const VISIBLE_TURNS = 6;
 export function DreamDetailDialog(t0) {
   const $ = _c(70);
-  const {
-    task,
-    onDone,
-    onBack,
-    onKill
-  } = t0;
+  const { task, onDone, onBack, onKill } = t0;
   const elapsedTime = useElapsedTime(task.startTime, task.status === "running", 1000, 0);
   let t1;
   if ($[0] !== onDone) {
     t1 = {
-      "confirm:yes": onDone
+      "confirm:yes": onDone,
     };
     $[0] = onDone;
     $[1] = t1;
@@ -41,7 +36,7 @@ export function DreamDetailDialog(t0) {
   let t2;
   if ($[2] === Symbol.for("react.memo_cache_sentinel")) {
     t2 = {
-      context: "Confirmation"
+      context: "Confirmation",
     };
     $[2] = t2;
   } else {
@@ -50,7 +45,7 @@ export function DreamDetailDialog(t0) {
   useKeybindings(t1, t2);
   let t3;
   if ($[3] !== onBack || $[4] !== onDone || $[5] !== onKill || $[6] !== task.status) {
-    t3 = e => {
+    t3 = (e) => {
       if (e.key === " ") {
         e.preventDefault();
         onDone();
@@ -91,7 +86,17 @@ export function DreamDetailDialog(t0) {
   let t7;
   let t8;
   let t9;
-  if ($[8] !== elapsedTime || $[9] !== handleKeyDown || $[10] !== onBack || $[11] !== onDone || $[12] !== onKill || $[13] !== task.filesTouched.length || $[14] !== task.sessionsReviewing || $[15] !== task.status || $[16] !== task.turns) {
+  if (
+    $[8] !== elapsedTime ||
+    $[9] !== handleKeyDown ||
+    $[10] !== onBack ||
+    $[11] !== onDone ||
+    $[12] !== onKill ||
+    $[13] !== task.filesTouched.length ||
+    $[14] !== task.sessionsReviewing ||
+    $[15] !== task.status ||
+    $[16] !== task.turns
+  ) {
     const visibleTurns = task.turns.filter(_temp);
     const shown = visibleTurns.slice(-VISIBLE_TURNS);
     const hidden = visibleTurns.length - shown.length;
@@ -113,14 +118,29 @@ export function DreamDetailDialog(t0) {
     }
     let t19;
     if ($[35] !== task.filesTouched.length) {
-      t19 = task.filesTouched.length > 0 && <>{" "}· {task.filesTouched.length}{" "}{plural(task.filesTouched.length, "file")} touched</>;
+      t19 = task.filesTouched.length > 0 && (
+        <>
+          {" "}
+          · {task.filesTouched.length} {plural(task.filesTouched.length, "file")} touched
+        </>
+      );
       $[35] = task.filesTouched.length;
       $[36] = t19;
     } else {
       t19 = $[36];
     }
-    if ($[37] !== elapsedTime || $[38] !== t18 || $[39] !== t19 || $[40] !== task.sessionsReviewing) {
-      t9 = <Text dimColor={true}>{elapsedTime} · reviewing {t17}{" "}{t18}{t19}</Text>;
+    if (
+      $[37] !== elapsedTime ||
+      $[38] !== t18 ||
+      $[39] !== t19 ||
+      $[40] !== task.sessionsReviewing
+    ) {
+      t9 = (
+        <Text dimColor={true}>
+          {elapsedTime} · reviewing {t17} {t18}
+          {t19}
+        </Text>
+      );
       $[37] = elapsedTime;
       $[38] = t18;
       $[39] = t19;
@@ -132,7 +152,18 @@ export function DreamDetailDialog(t0) {
     t10 = onDone;
     t11 = "background";
     if ($[42] !== onBack || $[43] !== onKill || $[44] !== task.status) {
-      t12 = exitState => exitState.pending ? <Text>Press {exitState.keyName} again to exit</Text> : <Byline>{onBack && <KeyboardShortcutHint shortcut={"\u2190"} action="go back" />}<KeyboardShortcutHint shortcut="Esc/Enter/Space" action="close" />{task.status === "running" && onKill && <KeyboardShortcutHint shortcut="x" action="stop" />}</Byline>;
+      t12 = (exitState) =>
+        exitState.pending ? (
+          <Text>Press {exitState.keyName} again to exit</Text>
+        ) : (
+          <Byline>
+            {onBack && <KeyboardShortcutHint shortcut={"\u2190"} action="go back" />}
+            <KeyboardShortcutHint shortcut="Esc/Enter/Space" action="close" />
+            {task.status === "running" && onKill && (
+              <KeyboardShortcutHint shortcut="x" action="stop" />
+            )}
+          </Byline>
+        );
       $[42] = onBack;
       $[43] = onKill;
       $[44] = task.status;
@@ -151,13 +182,38 @@ export function DreamDetailDialog(t0) {
       t20 = $[46];
     }
     if ($[47] !== task.status) {
-      t6 = <Text>{t20}{" "}{task.status === "running" ? <Text color="background">running</Text> : task.status === "completed" ? <Text color="success">{task.status}</Text> : <Text color="error">{task.status}</Text>}</Text>;
+      t6 = (
+        <Text>
+          {t20}{" "}
+          {task.status === "running" ? (
+            <Text color="background">running</Text>
+          ) : task.status === "completed" ? (
+            <Text color="success">{task.status}</Text>
+          ) : (
+            <Text color="error">{task.status}</Text>
+          )}
+        </Text>
+      );
       $[47] = task.status;
       $[48] = t6;
     } else {
       t6 = $[48];
     }
-    t7 = shown.length === 0 ? <Text dimColor={true}>{task.status === "running" ? "Starting\u2026" : "(no text output)"}</Text> : <>{hidden > 0 && <Text dimColor={true}>({hidden} earlier {plural(hidden, "turn")})</Text>}{shown.map(_temp2)}</>;
+    t7 =
+      shown.length === 0 ? (
+        <Text dimColor={true}>
+          {task.status === "running" ? "Starting\u2026" : "(no text output)"}
+        </Text>
+      ) : (
+        <>
+          {hidden > 0 && (
+            <Text dimColor={true}>
+              ({hidden} earlier {plural(hidden, "turn")})
+            </Text>
+          )}
+          {shown.map(_temp2)}
+        </>
+      );
     $[8] = elapsedTime;
     $[9] = handleKeyDown;
     $[10] = onBack;
@@ -203,7 +259,12 @@ export function DreamDetailDialog(t0) {
   }
   let t17;
   if ($[49] !== T0 || $[50] !== t4 || $[51] !== t5 || $[52] !== t6 || $[53] !== t7) {
-    t17 = <T0 flexDirection={t4} gap={t5}>{t6}{t7}</T0>;
+    t17 = (
+      <T0 flexDirection={t4} gap={t5}>
+        {t6}
+        {t7}
+      </T0>
+    );
     $[49] = T0;
     $[50] = t4;
     $[51] = t5;
@@ -214,8 +275,20 @@ export function DreamDetailDialog(t0) {
     t17 = $[54];
   }
   let t18;
-  if ($[55] !== T1 || $[56] !== t10 || $[57] !== t11 || $[58] !== t12 || $[59] !== t17 || $[60] !== t8 || $[61] !== t9) {
-    t18 = <T1 title={t8} subtitle={t9} onCancel={t10} color={t11} inputGuide={t12}>{t17}</T1>;
+  if (
+    $[55] !== T1 ||
+    $[56] !== t10 ||
+    $[57] !== t11 ||
+    $[58] !== t12 ||
+    $[59] !== t17 ||
+    $[60] !== t8 ||
+    $[61] !== t9
+  ) {
+    t18 = (
+      <T1 title={t8} subtitle={t9} onCancel={t10} color={t11} inputGuide={t12}>
+        {t17}
+      </T1>
+    );
     $[55] = T1;
     $[56] = t10;
     $[57] = t11;
@@ -228,8 +301,19 @@ export function DreamDetailDialog(t0) {
     t18 = $[62];
   }
   let t19;
-  if ($[63] !== T2 || $[64] !== t13 || $[65] !== t14 || $[66] !== t15 || $[67] !== t16 || $[68] !== t18) {
-    t19 = <T2 flexDirection={t13} tabIndex={t14} autoFocus={t15} onKeyDown={t16}>{t18}</T2>;
+  if (
+    $[63] !== T2 ||
+    $[64] !== t13 ||
+    $[65] !== t14 ||
+    $[66] !== t15 ||
+    $[67] !== t16 ||
+    $[68] !== t18
+  ) {
+    t19 = (
+      <T2 flexDirection={t13} tabIndex={t14} autoFocus={t15} onKeyDown={t16}>
+        {t18}
+      </T2>
+    );
     $[63] = T2;
     $[64] = t13;
     $[65] = t14;
@@ -243,7 +327,16 @@ export function DreamDetailDialog(t0) {
   return t19;
 }
 function _temp2(turn, i) {
-  return <Box key={i} flexDirection="column"><Text wrap="wrap">{turn.text}</Text>{turn.toolUseCount > 0 && <Text dimColor={true}>{"  "}({turn.toolUseCount}{" "}{plural(turn.toolUseCount, "tool")})</Text>}</Box>;
+  return (
+    <Box key={i} flexDirection="column">
+      <Text wrap="wrap">{turn.text}</Text>
+      {turn.toolUseCount > 0 && (
+        <Text dimColor={true}>
+          {"  "}({turn.toolUseCount} {plural(turn.toolUseCount, "tool")})
+        </Text>
+      )}
+    </Box>
+  );
 }
 function _temp(t) {
   return t.text !== "";

@@ -38,11 +38,7 @@ function makeRemoteGatewayConfig(remote: { token?: string; password?: string }):
 }
 
 function withGatewayAuthEnv<T>(env: NodeJS.ProcessEnv, fn: () => T): T {
-  const keys = [
-    "LADA_GATEWAY_TOKEN",
-    "LADA_GATEWAY_PASSWORD",
-    "LADA_SERVICE_KIND",
-  ] as const;
+  const keys = ["LADA_GATEWAY_TOKEN", "LADA_GATEWAY_PASSWORD", "LADA_SERVICE_KIND"] as const;
   const previous = new Map<string, string | undefined>();
   for (const key of keys) {
     previous.set(key, process.env[key]);
@@ -166,4 +162,3 @@ describe("gateway credential precedence coverage", () => {
     expect({ token: auth.token, password: auth.password }).toEqual(expected.auth);
   });
 });
-

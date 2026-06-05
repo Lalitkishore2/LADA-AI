@@ -67,4 +67,3 @@ export function createBundledBrowserPluginFixture(): { rootDir: string; cleanup:
     },
   };
 }
-

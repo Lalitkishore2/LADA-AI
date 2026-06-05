@@ -41,4 +41,3 @@ export const matrixConfigAdapter = createScopedChannelConfigAdapter<
   resolveAllowFrom: (account) => account.dm?.allowFrom,
   formatAllowFrom: (allowFrom) => normalizeMatrixAllowList(allowFrom),
 });
-

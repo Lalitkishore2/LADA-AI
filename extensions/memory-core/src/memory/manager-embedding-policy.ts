@@ -129,4 +129,3 @@ export function buildTextEmbeddingInputs<T extends MemoryEmbeddingChunk>(
 ): MemoryEmbeddingInput[] {
   return chunks.map((chunk) => chunk.embeddingInput ?? { text: chunk.text });
 }
-

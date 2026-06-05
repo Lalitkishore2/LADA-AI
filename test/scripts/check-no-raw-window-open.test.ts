@@ -37,4 +37,3 @@ describe("check-no-raw-window-open", () => {
     expect(findRawWindowOpenLines(source)).toEqual([4]);
   });
 });
-

@@ -92,4 +92,3 @@ export function formatAgentInternalEventsForPrompt(events?: AgentInternalEvent[]
     INTERNAL_RUNTIME_CONTEXT_END,
   ].join("\n");
 }
-

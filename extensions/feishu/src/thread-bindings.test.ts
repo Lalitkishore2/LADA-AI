@@ -92,4 +92,3 @@ describe("Feishu thread bindings", () => {
     ).toBeNull();
   });
 });
-

@@ -132,10 +132,7 @@ export async function createStatusScanBootstrap<TAgentStatus, TSummary>(params: 
     includeRegistry: boolean;
   }) => Promise<UpdateCheckResult>;
   getAgentLocalStatuses: (cfg: LADAConfig) => Promise<TAgentStatus>;
-  getStatusSummary: (params: {
-    config: LADAConfig;
-    sourceConfig: LADAConfig;
-  }) => Promise<TSummary>;
+  getStatusSummary: (params: { config: LADAConfig; sourceConfig: LADAConfig }) => Promise<TSummary>;
 }) {
   const core = await createStatusScanCoreBootstrap<TAgentStatus>({
     coldStart: params.coldStart,
@@ -157,4 +154,3 @@ export async function createStatusScanBootstrap<TAgentStatus, TSummary>(params: 
     summaryPromise,
   };
 }
-

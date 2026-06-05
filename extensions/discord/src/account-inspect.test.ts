@@ -124,4 +124,3 @@ describe("inspectDiscordAccount", () => {
     expect(namedInspected.configured).toBe(false);
   });
 });
-

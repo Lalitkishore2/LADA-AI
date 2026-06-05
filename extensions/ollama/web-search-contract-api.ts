@@ -22,4 +22,3 @@ export function createOllamaWebSearchProvider(): WebSearchProviderPlugin {
     createTool: () => null,
   };
 }
-

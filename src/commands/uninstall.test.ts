@@ -64,4 +64,3 @@ describe("uninstallCommand", () => {
     expect(runtime.log).not.toHaveBeenCalledWith(expect.stringContaining("lada backup create"));
   });
 });
-

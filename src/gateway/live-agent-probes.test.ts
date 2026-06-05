@@ -56,4 +56,3 @@ describe("live-agent-probes", () => {
     ).not.toThrow();
   });
 });
-

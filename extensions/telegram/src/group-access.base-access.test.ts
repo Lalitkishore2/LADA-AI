@@ -277,4 +277,3 @@ describe("evaluateTelegramGroupPolicyAccess", () => {
     expect(result).toEqual({ allowed: true, groupPolicy: "allowlist" });
   });
 });
-

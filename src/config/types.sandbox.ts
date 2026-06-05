@@ -121,4 +121,3 @@ export type SandboxSshSettings = {
   /** Inline or SecretRef-backed known_hosts contents. */
   knownHostsData?: SecretInput;
 };
-

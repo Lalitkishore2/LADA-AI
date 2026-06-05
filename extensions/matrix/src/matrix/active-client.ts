@@ -24,4 +24,3 @@ export function getActiveMatrixClient(accountId?: string | null): MatrixClient |
   const key = resolveAccountKey(accountId);
   return activeClients.get(key) ?? null;
 }
-

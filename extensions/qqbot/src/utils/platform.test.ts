@@ -176,4 +176,3 @@ describe("qqbot local media path remapping", () => {
     expect(resolveQQBotPayloadLocalFilePath(missingWorkspacePath)).toBe(mediaFile);
   });
 });
-

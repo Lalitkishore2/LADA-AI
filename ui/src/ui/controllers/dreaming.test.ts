@@ -341,4 +341,3 @@ describe("dreaming controller", () => {
     expect(state.dreamDiaryLoading).toBe(false);
   });
 });
-

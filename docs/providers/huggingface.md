@@ -191,4 +191,3 @@ You can append `:fastest` or `:cheapest` to the model id. Set your default order
   },
 }
 ```
-

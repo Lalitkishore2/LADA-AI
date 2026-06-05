@@ -1132,4 +1132,3 @@ export function describeTtsAutoApplyContract() {
     });
   });
 }
-

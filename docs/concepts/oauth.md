@@ -177,4 +177,3 @@ Related docs:
 - [Authentication](/gateway/authentication) — model provider auth overview
 - [Secrets](/gateway/secrets) — credential storage and SecretRef
 - [Configuration Reference](/gateway/configuration-reference#auth-storage) — auth config keys
-

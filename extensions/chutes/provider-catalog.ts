@@ -19,4 +19,3 @@ export async function buildChutesProvider(accessToken?: string): Promise<ModelPr
     models: models.length > 0 ? models : CHUTES_MODEL_CATALOG.map(buildChutesModelDefinition),
   };
 }
-

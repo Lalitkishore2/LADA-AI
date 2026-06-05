@@ -84,4 +84,3 @@ describe("resolveFollowupDeliveryPayloads", () => {
     ).toEqual([{ text: "hello world!" }]);
   });
 });
-

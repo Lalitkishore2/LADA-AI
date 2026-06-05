@@ -141,4 +141,3 @@ export function shouldSkipPreferredPluginAutoEnable(params: {
   }
   return false;
 }
-

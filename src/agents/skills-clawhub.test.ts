@@ -362,4 +362,3 @@ describe("skills-clawhub", () => {
     expect(listClawHubSkillsMock).not.toHaveBeenCalled();
   });
 });
-

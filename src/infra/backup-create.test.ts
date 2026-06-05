@@ -83,4 +83,3 @@ describe("formatBackupCreateSummary", () => {
     expect(formatBackupCreateSummary(result)).toEqual(expected);
   });
 });
-

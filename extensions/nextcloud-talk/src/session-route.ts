@@ -25,4 +25,3 @@ export function resolveNextcloudTalkOutboundSessionRoute(
     to: `nextcloud-talk:${roomId}`,
   });
 }
-

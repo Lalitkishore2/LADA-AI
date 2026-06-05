@@ -33,4 +33,3 @@ export function registerProviderStreamForModel<TApi extends Api>(params: {
   ensureCustomApiRegistered(params.model.api, streamFn);
   return streamFn;
 }
-

@@ -161,4 +161,3 @@ export function resolveNodeIdFromCandidates(nodes: NodeMatchCandidate[], query: 
     `ambiguous node: ${q} (matches: ${matches.map((match) => formatNodeCandidateLabel(match.node)).join(", ")})`,
   );
 }
-

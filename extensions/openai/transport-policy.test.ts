@@ -127,4 +127,3 @@ describe("openai transport policy", () => {
     });
   });
 });
-

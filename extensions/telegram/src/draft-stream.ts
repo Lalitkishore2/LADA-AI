@@ -477,4 +477,3 @@ export const __testing = {
     getDraftStreamState().nextDraftId = 0;
   },
 };
-

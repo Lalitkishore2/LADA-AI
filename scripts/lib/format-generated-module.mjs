@@ -39,4 +39,3 @@ export function formatGeneratedModule(source, { repoRoot, outputPath, errorLabel
     fs.rmSync(tempDir, { recursive: true, force: true });
   }
 }
-

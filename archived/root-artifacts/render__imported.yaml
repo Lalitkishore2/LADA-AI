@@ -17,4 +17,3 @@ services:
       name: lada-data
       mountPath: /data
       sizeGB: 1
-

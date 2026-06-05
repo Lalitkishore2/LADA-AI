@@ -240,4 +240,3 @@ export function resolveLegacyMatrixFlatStoreTarget(params: {
     selectionNote: resolveMatrixFlatStoreSelectionNote(params.cfg, accountId),
   };
 }
-

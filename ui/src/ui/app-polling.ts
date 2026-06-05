@@ -67,4 +67,3 @@ export function stopDebugPolling(host: PollingHost) {
   clearInterval(host.debugPollInterval);
   host.debugPollInterval = null;
 }
-

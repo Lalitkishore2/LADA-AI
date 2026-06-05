@@ -51,10 +51,7 @@ export function clearPluginCommandsForPlugin(pluginId: string): void {
   }
 }
 
-function resolvePluginNativeName(
-  command: LADAPluginCommandDefinition,
-  provider?: string,
-): string {
+function resolvePluginNativeName(command: LADAPluginCommandDefinition, provider?: string): string {
   const providerName = normalizeOptionalLowercaseString(provider);
   const providerOverride = providerName ? command.nativeNames?.[providerName] : undefined;
   if (typeof providerOverride === "string" && providerOverride.trim()) {
@@ -85,4 +82,3 @@ export function getPluginCommandSpecs(provider?: string): Array<{
     acceptsArgs: cmd.acceptsArgs ?? false,
   }));
 }
-

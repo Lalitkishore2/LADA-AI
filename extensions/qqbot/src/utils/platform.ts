@@ -475,4 +475,3 @@ export async function runDiagnostics(): Promise<DiagnosticReport> {
 
   return report;
 }
-

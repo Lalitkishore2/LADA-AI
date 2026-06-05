@@ -1,4 +1,7 @@
 import { EventEmitter } from "node:events";
+import { KeyedAsyncQueue } from "lada/plugin-sdk/core";
+import type { PinnedDispatcherPolicy } from "lada/plugin-sdk/infra-runtime";
+import { normalizeNullableString } from "lada/plugin-sdk/text-runtime";
 import {
   ClientEvent,
   MatrixEventEvent,
@@ -8,9 +11,6 @@ import {
   type MatrixEvent,
 } from "matrix-js-sdk/lib/matrix.js";
 import { VerificationMethod } from "matrix-js-sdk/lib/types.js";
-import { KeyedAsyncQueue } from "lada/plugin-sdk/core";
-import type { PinnedDispatcherPolicy } from "lada/plugin-sdk/infra-runtime";
-import { normalizeNullableString } from "lada/plugin-sdk/text-runtime";
 import type { SsrFPolicy } from "../runtime-api.js";
 import { resolveMatrixRoomKeyBackupReadinessError } from "./backup-health.js";
 import { FileBackedMatrixSyncStore } from "./client/file-sync-store.js";
@@ -1655,4 +1655,3 @@ export class MatrixClient {
     return true;
   }
 }
-

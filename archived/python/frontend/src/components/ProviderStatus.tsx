@@ -1,6 +1,6 @@
-'use client';
+"use client";
 
-import React from 'react';
+import React from "react";
 
 interface Provider {
   name: string;
@@ -19,18 +19,14 @@ function StatusDot({ active }: { active: boolean }) {
     <span
       className={`inline-block w-2 h-2 rounded-full flex-shrink-0 ${
         active
-          ? 'bg-[var(--accent-hover)] shadow-[0_0_6px_rgba(25,187,147,0.5)]'
-          : 'bg-red-400 shadow-[0_0_6px_rgba(248,113,113,0.4)]'
+          ? "bg-[var(--accent-hover)] shadow-[0_0_6px_rgba(25,187,147,0.5)]"
+          : "bg-red-400 shadow-[0_0_6px_rgba(248,113,113,0.4)]"
       }`}
     />
   );
 }
 
-export default function ProviderStatus({
-  connected,
-  sessionId,
-  providers,
-}: ProviderStatusProps) {
+export default function ProviderStatus({ connected, sessionId, providers }: ProviderStatusProps) {
   const truncatedSession = sessionId
     ? sessionId.length > 8
       ? sessionId.slice(0, 8)
@@ -72,7 +68,7 @@ export default function ProviderStatus({
                 <StatusDot active={provider.available} />
                 <span
                   className={`text-xs ${
-                    provider.available ? 'text-[var(--text-dim)]' : 'text-[var(--text-faint)]'
+                    provider.available ? "text-[var(--text-dim)]" : "text-[var(--text-faint)]"
                   }`}
                 >
                   {provider.name}

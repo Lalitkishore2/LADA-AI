@@ -58,9 +58,7 @@ describe("diffs tool", () => {
       mode: "view",
     });
 
-    expect(readTextContent(result, 0)).toContain(
-      "https://example.com/lada/plugins/diffs/view/",
-    );
+    expect(readTextContent(result, 0)).toContain("https://example.com/lada/plugins/diffs/view/");
     expect((result?.details as Record<string, unknown>).viewerUrl).toEqual(
       expect.stringContaining("https://example.com/lada/plugins/diffs/view/"),
     );
@@ -570,4 +568,3 @@ function readTextContent(result: unknown, index: number): string {
   const entry = content?.[index];
   return entry?.type === "text" ? (entry.text ?? "") : "";
 }
-

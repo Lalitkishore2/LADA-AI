@@ -23,4 +23,3 @@ export function resolveNostrOutboundSessionRoute(params: ChannelOutboundSessionR
     to: `nostr:${target}`,
   });
 }
-

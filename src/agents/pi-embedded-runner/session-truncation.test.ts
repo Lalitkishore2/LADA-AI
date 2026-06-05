@@ -366,4 +366,3 @@ describe("truncateSessionAfterCompaction", () => {
     expect(allAfter.length).toBeLessThan(entriesBefore.length);
   });
 });
-

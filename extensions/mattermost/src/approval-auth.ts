@@ -28,4 +28,3 @@ export const mattermostApprovalAuth = createResolvedApproverActionAuthAdapter({
   },
   normalizeSenderId: (value) => normalizeMattermostApproverId(value),
 });
-

@@ -10,4 +10,3 @@ export const bluebubblesChannelConfigUiHints = {
     help: 'Direct message access control ("pairing" recommended). "open" requires channels.bluebubbles.allowFrom=["*"].',
   },
 } satisfies Record<string, ChannelConfigUiHint>;
-

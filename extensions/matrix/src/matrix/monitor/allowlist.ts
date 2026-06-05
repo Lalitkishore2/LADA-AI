@@ -1,7 +1,4 @@
-import {
-  resolveAllowlistMatchByCandidates,
-  type AllowlistMatch,
-} from "lada/plugin-sdk/allow-from";
+import { resolveAllowlistMatchByCandidates, type AllowlistMatch } from "lada/plugin-sdk/allow-from";
 import { normalizeStringEntries } from "lada/plugin-sdk/string-normalization-runtime";
 
 function normalizeAllowList(list?: Array<string | number>) {
@@ -95,4 +92,3 @@ export function resolveMatrixAllowListMatch(params: {
 export function resolveMatrixAllowListMatches(params: { allowList: string[]; userId?: string }) {
   return resolveMatrixAllowListMatch(params).allowed;
 }
-

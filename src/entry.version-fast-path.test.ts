@@ -155,4 +155,3 @@ describe("entry root version fast path", () => {
     errorSpy.mockRestore();
   });
 });
-

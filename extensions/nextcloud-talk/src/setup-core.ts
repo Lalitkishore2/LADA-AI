@@ -243,4 +243,3 @@ export const nextcloudTalkSetupAdapter: ChannelSetupAdapter = {
     return setNextcloudTalkAccountConfig(next as CoreConfig, accountId, patch);
   },
 };
-

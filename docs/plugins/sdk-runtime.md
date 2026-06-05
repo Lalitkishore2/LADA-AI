@@ -408,7 +408,7 @@ Beyond `api.runtime`, the API object also provides:
 | ------------------------ | ------------------------- | ------------------------------------------------------------------------------------------- |
 | `api.id`                 | `string`                  | Plugin id                                                                                   |
 | `api.name`               | `string`                  | Plugin display name                                                                         |
-| `api.config`             | `LADAConfig`          | Current config snapshot (active in-memory runtime snapshot when available)                  |
+| `api.config`             | `LADAConfig`              | Current config snapshot (active in-memory runtime snapshot when available)                  |
 | `api.pluginConfig`       | `Record<string, unknown>` | Plugin-specific config from `plugins.entries.<id>.config`                                   |
 | `api.logger`             | `PluginLogger`            | Scoped logger (`debug`, `info`, `warn`, `error`)                                            |
 | `api.registrationMode`   | `PluginRegistrationMode`  | Current load mode; `"setup-runtime"` is the lightweight pre-full-entry startup/setup window |
@@ -419,4 +419,3 @@ Beyond `api.runtime`, the API object also provides:
 - [SDK Overview](/plugins/sdk-overview) -- subpath reference
 - [SDK Entry Points](/plugins/sdk-entrypoints) -- `definePluginEntry` options
 - [Plugin Internals](/plugins/architecture) -- capability model and registry
-

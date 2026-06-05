@@ -1,19 +1,16 @@
+import figures from "figures";
+import * as React from "react";
 import { c as _c } from "react/compiler-runtime";
-import figures from 'figures';
-import * as React from 'react';
-import { Box, color, Text, useTheme } from '../../ink.js';
-import { plural } from '../../utils/stringUtils.js';
-import type { UnifiedInstalledItem } from './unifiedTypes.js';
+import { Box, color, Text, useTheme } from "../../ink.js";
+import { plural } from "../../utils/stringUtils.js";
+import type { UnifiedInstalledItem } from "./unifiedTypes.js";
 type Props = {
   item: UnifiedInstalledItem;
   isSelected: boolean;
 };
 export function UnifiedInstalledCell(t0) {
   const $ = _c(142);
-  const {
-    item,
-    isSelected
-  } = t0;
+  const { item, isSelected } = t0;
   const [theme] = useTheme();
   if (item.type === "plugin") {
     let statusIcon;
@@ -107,7 +104,7 @@ export function UnifiedInstalledCell(t0) {
     }
     let t8;
     if ($[17] !== t6) {
-      t8 = <Text dimColor={t6}>{" "}{t7}</Text>;
+      t8 = <Text dimColor={t6}> {t7}</Text>;
       $[17] = t6;
       $[18] = t8;
     } else {
@@ -142,8 +139,24 @@ export function UnifiedInstalledCell(t0) {
       t13 = $[26];
     }
     let t14;
-    if ($[27] !== t11 || $[28] !== t13 || $[29] !== t3 || $[30] !== t5 || $[31] !== t8 || $[32] !== t9) {
-      t14 = <Box>{t3}{t5}{t8}{t9}{t11}{t13}</Box>;
+    if (
+      $[27] !== t11 ||
+      $[28] !== t13 ||
+      $[29] !== t3 ||
+      $[30] !== t5 ||
+      $[31] !== t8 ||
+      $[32] !== t9
+    ) {
+      t14 = (
+        <Box>
+          {t3}
+          {t5}
+          {t8}
+          {t9}
+          {t11}
+          {t13}
+        </Box>
+      );
       $[27] = t11;
       $[28] = t13;
       $[29] = t3;
@@ -197,7 +210,7 @@ export function UnifiedInstalledCell(t0) {
     }
     let t9;
     if ($[43] !== t7) {
-      t9 = <Text dimColor={t7}>{" "}{t8}</Text>;
+      t9 = <Text dimColor={t7}> {t8}</Text>;
       $[43] = t7;
       $[44] = t9;
     } else {
@@ -231,8 +244,24 @@ export function UnifiedInstalledCell(t0) {
       t14 = $[51];
     }
     let t15;
-    if ($[52] !== t10 || $[53] !== t12 || $[54] !== t14 || $[55] !== t4 || $[56] !== t6 || $[57] !== t9) {
-      t15 = <Box>{t4}{t6}{t9}{t10}{t12}{t14}</Box>;
+    if (
+      $[52] !== t10 ||
+      $[53] !== t12 ||
+      $[54] !== t14 ||
+      $[55] !== t4 ||
+      $[56] !== t6 ||
+      $[57] !== t9
+    ) {
+      t15 = (
+        <Box>
+          {t4}
+          {t6}
+          {t9}
+          {t10}
+          {t12}
+          {t14}
+        </Box>
+      );
       $[52] = t10;
       $[53] = t12;
       $[54] = t14;
@@ -296,7 +325,7 @@ export function UnifiedInstalledCell(t0) {
     }
     let t11;
     if ($[70] !== t9) {
-      t11 = <Text dimColor={t9}>{" "}{t10}</Text>;
+      t11 = <Text dimColor={t9}> {t10}</Text>;
       $[70] = t9;
       $[71] = t11;
     } else {
@@ -331,8 +360,24 @@ export function UnifiedInstalledCell(t0) {
       t16 = $[79];
     }
     let t17;
-    if ($[80] !== t11 || $[81] !== t12 || $[82] !== t14 || $[83] !== t16 || $[84] !== t6 || $[85] !== t8) {
-      t17 = <Box>{t6}{t8}{t11}{t12}{t14}{t16}</Box>;
+    if (
+      $[80] !== t11 ||
+      $[81] !== t12 ||
+      $[82] !== t14 ||
+      $[83] !== t16 ||
+      $[84] !== t6 ||
+      $[85] !== t8
+    ) {
+      t17 = (
+        <Box>
+          {t6}
+          {t8}
+          {t11}
+          {t12}
+          {t14}
+          {t16}
+        </Box>
+      );
       $[80] = t11;
       $[81] = t12;
       $[82] = t14;
@@ -450,7 +495,7 @@ export function UnifiedInstalledCell(t0) {
     }
     let t10;
     if ($[106] !== t8) {
-      t10 = <Text dimColor={t8}>{" "}{t9}</Text>;
+      t10 = <Text dimColor={t8}> {t9}</Text>;
       $[106] = t8;
       $[107] = t10;
     } else {
@@ -477,8 +522,24 @@ export function UnifiedInstalledCell(t0) {
       t14 = $[113];
     }
     let t15;
-    if ($[114] !== t10 || $[115] !== t12 || $[116] !== t14 || $[117] !== t3 || $[118] !== t5 || $[119] !== t7) {
-      t15 = <Box>{t3}{t5}{t7}{t10}{t12}{t14}</Box>;
+    if (
+      $[114] !== t10 ||
+      $[115] !== t12 ||
+      $[116] !== t14 ||
+      $[117] !== t3 ||
+      $[118] !== t5 ||
+      $[119] !== t7
+    ) {
+      t15 = (
+        <Box>
+          {t3}
+          {t5}
+          {t7}
+          {t10}
+          {t12}
+          {t14}
+        </Box>
+      );
       $[114] = t10;
       $[115] = t12;
       $[116] = t14;
@@ -522,7 +583,7 @@ export function UnifiedInstalledCell(t0) {
   }
   let t8;
   if ($[128] !== t6) {
-    t8 = <Text dimColor={t6}>{" "}{t7}</Text>;
+    t8 = <Text dimColor={t6}> {t7}</Text>;
     $[128] = t6;
     $[129] = t8;
   } else {
@@ -550,7 +611,15 @@ export function UnifiedInstalledCell(t0) {
   }
   let t13;
   if ($[136] !== t10 || $[137] !== t12 || $[138] !== t3 || $[139] !== t5 || $[140] !== t8) {
-    t13 = <Box>{t3}{t5}{t8}{t10}{t12}</Box>;
+    t13 = (
+      <Box>
+        {t3}
+        {t5}
+        {t8}
+        {t10}
+        {t12}
+      </Box>
+    );
     $[136] = t10;
     $[137] = t12;
     $[138] = t3;

@@ -84,4 +84,3 @@ export async function wakeVideoGenerationTaskCompletion(params: {
     completionLabel: "video",
   });
 }
-

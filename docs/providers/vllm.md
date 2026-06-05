@@ -101,4 +101,3 @@ OpenAI endpoint.
   OpenAI reasoning-compat payload shaping
 - hidden LADA attribution headers (`originator`, `version`, `User-Agent`)
   are not injected on custom vLLM base URLs
-

@@ -733,4 +733,3 @@ describe("exec backgrounded onUpdate suppression", () => {
     isWin ? 15_000 : 5_000,
   );
 });
-

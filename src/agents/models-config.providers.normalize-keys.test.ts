@@ -260,4 +260,3 @@ describe("normalizeProviders", () => {
     expect(enforced?.moonshot?.apiKey).toBe("MOONSHOT_API_KEY"); // pragma: allowlist secret
   });
 });
-

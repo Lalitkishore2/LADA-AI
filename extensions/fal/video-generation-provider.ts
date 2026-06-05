@@ -347,4 +347,3 @@ export function buildFalVideoGenerationProvider(): VideoGenerationProvider {
     },
   };
 }
-

@@ -65,4 +65,3 @@ export function buildProviderAuthRecoveryHint(params: {
   }
   return `${parts[0]}, ${parts[1]}, or ${parts[2]}.`;
 }
-

@@ -566,4 +566,3 @@ describe("runDiscordGatewayLifecycle", () => {
     }
   });
 });
-

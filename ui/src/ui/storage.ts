@@ -337,4 +337,3 @@ function persistSettings(next: UiSettings) {
     // prevent in-memory settings and visual updates from being applied
   }
 }
-

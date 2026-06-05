@@ -457,4 +457,3 @@ export function loadBundledCapabilityRuntimeRegistry(params: {
 
   return registry;
 }
-

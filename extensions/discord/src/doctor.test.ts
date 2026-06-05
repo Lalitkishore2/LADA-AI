@@ -156,4 +156,3 @@ describe("discord doctor", () => {
     expect(warnings[1]).toContain("lada doctor --fix");
   });
 });
-

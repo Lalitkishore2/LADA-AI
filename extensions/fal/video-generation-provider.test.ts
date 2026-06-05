@@ -116,4 +116,3 @@ describe("fal video generation provider", () => {
     });
   });
 });
-

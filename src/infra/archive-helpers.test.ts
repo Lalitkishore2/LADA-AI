@@ -165,4 +165,3 @@ describe("archive helpers", () => {
     await expect(fileExists(path.join(dir, "missing.json"))).resolves.toBe(false);
   });
 });
-

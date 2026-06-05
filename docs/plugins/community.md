@@ -133,12 +133,12 @@ We welcome community plugins that are useful, documented, and safe to operate.
 
 ## Quality bar
 
-| Requirement                 | Why                                           |
-| --------------------------- | --------------------------------------------- |
-| Published on ClawHub or npm | Users need `lada plugins install` to work |
-| Public GitHub repo          | Source review, issue tracking, transparency   |
-| Setup and usage docs        | Users need to know how to configure it        |
-| Active maintenance          | Recent updates or responsive issue handling   |
+| Requirement                 | Why                                         |
+| --------------------------- | ------------------------------------------- |
+| Published on ClawHub or npm | Users need `lada plugins install` to work   |
+| Public GitHub repo          | Source review, issue tracking, transparency |
+| Setup and usage docs        | Users need to know how to configure it      |
+| Active maintenance          | Recent updates or responsive issue handling |
 
 Low-effort wrappers, unclear ownership, or unmaintained packages may be declined.
 
@@ -147,4 +147,3 @@ Low-effort wrappers, unclear ownership, or unmaintained packages may be declined
 - [Install and Configure Plugins](/tools/plugin) — how to install any plugin
 - [Building Plugins](/plugins/building-plugins) — create your own
 - [Plugin Manifest](/plugins/manifest) — manifest schema
-

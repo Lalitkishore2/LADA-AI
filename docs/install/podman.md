@@ -208,4 +208,3 @@ Quadlet note:
 - [Docker](/install/docker)
 - [Gateway background process](/gateway/background-process)
 - [Gateway troubleshooting](/gateway/troubleshooting)
-

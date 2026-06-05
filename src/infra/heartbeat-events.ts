@@ -66,4 +66,3 @@ export function resetHeartbeatEventsForTest(): void {
   state.lastHeartbeat = null;
   state.listeners.clear();
 }
-

@@ -352,4 +352,3 @@ export const __test__ = {
   collectMatchingSchemaPaths,
   mapSensitivePaths,
 };
-

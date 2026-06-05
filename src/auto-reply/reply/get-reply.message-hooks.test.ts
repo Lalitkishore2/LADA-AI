@@ -222,4 +222,3 @@ describe("getReplyFromConfig message hooks", () => {
     expect(mocks.applyLinkUnderstanding).not.toHaveBeenCalled();
   });
 });
-

@@ -65,4 +65,3 @@ describe("resolveFastModeState", () => {
     expect(state.source).toBe("default");
   });
 });
-

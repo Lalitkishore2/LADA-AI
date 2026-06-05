@@ -208,4 +208,3 @@ export function createZalouserTool(context?: ZalouserToolContext): AnyAgentTool 
       await executeZalouserTool(toolCallId, params as ToolParams, signal, onUpdate, context),
   } satisfies AnyAgentTool;
 }
-

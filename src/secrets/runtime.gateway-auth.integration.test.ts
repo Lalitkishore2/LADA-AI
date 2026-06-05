@@ -126,4 +126,3 @@ describe("secrets runtime snapshot gateway-auth integration", () => {
     SECRETS_RUNTIME_INTEGRATION_TIMEOUT_MS,
   );
 });
-

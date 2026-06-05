@@ -20,4 +20,3 @@ export function resetPluginCommandMocks() {
   pluginCommandMocks.executePluginCommand.mockClear();
   pluginCommandMocks.executePluginCommand.mockResolvedValue({ text: "ok" });
 }
-

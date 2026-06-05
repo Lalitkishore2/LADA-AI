@@ -440,4 +440,3 @@ export type GatewayConfig = {
    */
   channelMaxRestartsPerHour?: number;
 };
-

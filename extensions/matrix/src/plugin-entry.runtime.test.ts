@@ -106,4 +106,3 @@ it("loads the packaged runtime wrapper without recursing through the stable root
     handleVerificationStatus: expect.any(Function),
   });
 }, 240_000);
-

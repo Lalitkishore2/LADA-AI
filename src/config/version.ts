@@ -132,4 +132,3 @@ function releaseRank(version: LADAVersion): number {
   }
   return 1;
 }
-

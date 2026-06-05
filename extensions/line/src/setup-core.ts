@@ -147,4 +147,3 @@ export const lineSetupAdapter: ChannelSetupAdapter = {
 };
 
 export { listLineAccountIds };
-

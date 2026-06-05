@@ -161,4 +161,3 @@ gh issue list --repo owner/repo --state open --json number,title,labels,createdA
 - Always specify `--repo owner/repo` when not in a git directory
 - Use URLs directly: `gh pr view https://github.com/owner/repo/pull/55`
 - Rate limits apply; use `gh api --cache 1h` for repeated queries
-

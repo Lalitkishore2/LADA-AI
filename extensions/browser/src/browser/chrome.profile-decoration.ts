@@ -1,9 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import {
-  DEFAULT_LADA_BROWSER_COLOR,
-  DEFAULT_LADA_BROWSER_PROFILE_NAME,
-} from "./constants.js";
+import { DEFAULT_LADA_BROWSER_COLOR, DEFAULT_LADA_BROWSER_PROFILE_NAME } from "./constants.js";
 
 function decoratedMarkerPath(userDataDir: string) {
   return path.join(userDataDir, ".lada-profile-decorated");
@@ -126,10 +123,7 @@ export function isProfileDecorated(
  * Best-effort profile decoration (name + lobster-orange). Chrome preference keys
  * vary by version; we keep this conservative and idempotent.
  */
-export function decorateLADAProfile(
-  userDataDir: string,
-  opts?: { name?: string; color?: string },
-) {
+export function decorateLADAProfile(userDataDir: string, opts?: { name?: string; color?: string }) {
   const desiredName = opts?.name ?? DEFAULT_LADA_BROWSER_PROFILE_NAME;
   const desiredColor = (opts?.color ?? DEFAULT_LADA_BROWSER_COLOR).toUpperCase();
   const desiredColorInt = parseHexRgbToSignedArgbInt(desiredColor);
@@ -196,4 +190,3 @@ export function ensureProfileCleanExit(userDataDir: string) {
   setDeep(prefs, ["exited_cleanly"], true);
   safeWriteJson(preferencesPath, prefs);
 }
-

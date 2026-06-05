@@ -1262,4 +1262,3 @@ describe("short-term promotion", () => {
     ).toEqual(expect.arrayContaining(["障害対応", "ルーター", "バックアップ", "路由器", "备份"]));
   });
 });
-

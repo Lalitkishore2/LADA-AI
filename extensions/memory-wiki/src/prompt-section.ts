@@ -233,4 +233,3 @@ export const buildWikiPromptSection: MemoryPromptSectionBuilder = ({ availableTo
       context: { includeCompiledDigestPrompt: false },
     }),
   )({ availableTools });
-

@@ -192,4 +192,3 @@ describe("Feishu reply-once lifecycle", () => {
     expectFeishuReplyDispatcherSentFinalReplyOnce({ createFeishuReplyDispatcherMock });
   });
 });
-

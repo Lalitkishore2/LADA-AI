@@ -55,9 +55,9 @@ MINIMAL_PACKAGES = [
     "python-dotenv",
     "requests",
     "psutil",
-    "google-generativeai",
     "fastapi",
     "uvicorn[standard]",
+    "httpx",
 ]
 
 # Core modules to verify after install
@@ -222,13 +222,8 @@ def create_venv():
 def upgrade_pip():
     """Upgrade pip in venv."""
     py = get_python()
-    args = [py, "-m", "pip", "install", "--upgrade", "pip", "--quiet"] if isinstance(py, str) else py + ["-m", "pip", "install", "--upgrade", "pip", "--quiet"]
-    if isinstance(py, str):
-        run_cmd([py, "-m", "pip", "install", "--upgrade", "pip", "--quiet"],
-                desc="Upgrading pip", check=False, capture=True)
-    else:
-        run_cmd(py + ["install", "--upgrade", "pip", "--quiet"],
-                desc="Upgrading pip", check=False, capture=True)
+    run_cmd([py, "-m", "pip", "install", "--upgrade", "pip", "--quiet"],
+            desc="Upgrading pip", check=False, capture=True)
 
 
 def install_dependencies(minimal=False):
@@ -239,16 +234,10 @@ def install_dependencies(minimal=False):
     if minimal:
         info(f"Installing {len(MINIMAL_PACKAGES)} minimal packages...")
         for pkg in MINIMAL_PACKAGES:
-            if isinstance(py, str):
-                result = run_cmd(
-                    [py, "-m", "pip", "install", pkg, "--quiet"],
-                    check=False, capture=True,
-                )
-            else:
-                result = run_cmd(
-                    [sys.executable, "-m", "pip", "install", pkg, "--quiet"],
-                    check=False, capture=True,
-                )
+            result = run_cmd(
+                [py, "-m", "pip", "install", pkg, "--quiet"],
+                check=False, capture=True,
+            )
             if result and result.returncode == 0:
                 ok(f"Installed {pkg}")
             else:
@@ -259,18 +248,11 @@ def install_dependencies(minimal=False):
             return False
         info(f"Installing all dependencies from requirements.txt...")
         info("This may take several minutes on first run.")
-        if isinstance(py, str):
-            result = run_cmd(
-                [py, "-m", "pip", "install", "-r", str(REQUIREMENTS), "--quiet"],
-                desc="pip install -r requirements.txt",
-                check=False, capture=True,
-            )
-        else:
-            result = run_cmd(
-                [sys.executable, "-m", "pip", "install", "-r", str(REQUIREMENTS), "--quiet"],
-                desc="pip install -r requirements.txt",
-                check=False, capture=True,
-            )
+        result = run_cmd(
+            [py, "-m", "pip", "install", "-r", str(REQUIREMENTS), "--quiet"],
+            desc="pip install -r requirements.txt",
+            check=False, capture=True,
+        )
         if result and result.returncode == 0:
             ok("All dependencies installed")
         else:

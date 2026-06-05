@@ -62,4 +62,3 @@ export function setChannelConversationBindingMaxAgeBySessionKey(params: {
     maxAgeMs: params.maxAgeMs,
   });
 }
-

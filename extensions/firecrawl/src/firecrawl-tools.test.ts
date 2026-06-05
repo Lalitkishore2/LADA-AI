@@ -580,4 +580,3 @@ describe("firecrawl tools", () => {
     ).toThrow("Firecrawl scrape returned no content.");
   });
 });
-

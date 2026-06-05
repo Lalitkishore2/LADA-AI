@@ -113,4 +113,3 @@ describe("createMatrixClient", () => {
     });
   });
 });
-

@@ -569,4 +569,3 @@ function pickDisplay(
   }
   return login;
 }
-

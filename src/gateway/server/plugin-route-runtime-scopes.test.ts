@@ -46,4 +46,3 @@ describe("resolvePluginRouteRuntimeOperatorScopes", () => {
     ).toEqual(["operator.write"]);
   });
 });
-

@@ -99,4 +99,3 @@ export type VideoGenerationProvider = {
   isConfigured?: (ctx: VideoGenerationProviderConfiguredContext) => boolean;
   generateVideo: (req: VideoGenerationRequest) => Promise<VideoGenerationResult>;
 };
-

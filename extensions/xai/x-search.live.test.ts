@@ -50,4 +50,3 @@ describeLive("xai x_search live", () => {
     expect(citationCount).toBeGreaterThan(0);
   }, 45_000);
 });
-

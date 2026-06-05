@@ -22,4 +22,3 @@ export function enablePluginInConfig(cfg: LADAConfig, pluginId: string): PluginE
   next = ensurePluginAllowlisted(next, resolvedId);
   return { config: next, enabled: true };
 }
-

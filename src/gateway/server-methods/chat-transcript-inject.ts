@@ -114,4 +114,3 @@ export function appendInjectedAssistantMessageToTranscript(params: {
     return { ok: false, error: formatErrorMessage(err) };
   }
 }
-

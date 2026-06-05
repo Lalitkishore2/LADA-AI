@@ -358,4 +358,3 @@ describe("googlechat inbound access policy", () => {
     );
   });
 });
-

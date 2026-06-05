@@ -358,4 +358,3 @@ describe("createExecApprovalIosPushDelivery", () => {
     expect(sendApnsExecApprovalResolvedWakeMock).toHaveBeenCalledTimes(1);
   });
 });
-

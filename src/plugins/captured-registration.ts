@@ -170,4 +170,3 @@ export function capturePluginRegistration(params: {
   params.register(captured.api);
   return captured;
 }
-

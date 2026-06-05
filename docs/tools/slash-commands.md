@@ -320,4 +320,3 @@ Example:
 
 See [BTW Side Questions](/tools/btw) for the full behavior and client UX
 details.
-

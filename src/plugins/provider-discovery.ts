@@ -118,4 +118,3 @@ export function runProviderCatalog(params: {
     resolveProviderAuth: params.resolveProviderAuth,
   });
 }
-

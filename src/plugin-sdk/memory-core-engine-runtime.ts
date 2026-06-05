@@ -43,4 +43,3 @@ export type RepairShortTermPromotionArtifactsResult =
   import("@lada/memory-core/runtime-api.js").RepairShortTermPromotionArtifactsResult;
 export type ShortTermAuditSummary =
   import("@lada/memory-core/runtime-api.js").ShortTermAuditSummary;
-

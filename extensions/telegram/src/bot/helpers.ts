@@ -387,4 +387,3 @@ export function describeReplyTarget(msg: Message): TelegramReplyTarget | null {
     forwardedFrom,
   };
 }
-

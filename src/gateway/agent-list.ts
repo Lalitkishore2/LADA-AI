@@ -87,4 +87,3 @@ export function listGatewayAgentsBasic(cfg: LADAConfig): {
   });
   return { defaultId, mainKey, scope, agents };
 }
-

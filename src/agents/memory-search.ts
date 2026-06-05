@@ -455,4 +455,3 @@ export function resolveMemorySearchSyncConfig(
   }
   return resolveSyncConfig(defaults, overrides);
 }
-

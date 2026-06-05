@@ -43,4 +43,3 @@ export function createSandboxMediaStageConfig(home: string): LADAConfig {
     session: { store: join(home, "sessions.json") },
   } as LADAConfig;
 }
-

@@ -87,4 +87,3 @@ describe("doctor open-policy allowFrom repair", () => {
     ]);
   });
 });
-

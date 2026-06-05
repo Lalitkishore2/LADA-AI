@@ -23,4 +23,3 @@ describe("build-stamp script", () => {
     });
   });
 });
-

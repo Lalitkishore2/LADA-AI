@@ -86,4 +86,3 @@ describe("security audit gateway HTTP auth findings", () => {
     }
   });
 });
-

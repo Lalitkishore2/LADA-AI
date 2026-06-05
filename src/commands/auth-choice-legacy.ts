@@ -112,4 +112,3 @@ export function formatDeprecatedNonInteractiveAuthChoiceError(
     `Use "--auth-choice ${replacement.normalized}".`,
   ].join("\n");
 }
-

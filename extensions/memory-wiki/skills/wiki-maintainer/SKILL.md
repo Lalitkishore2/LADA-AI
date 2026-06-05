@@ -17,4 +17,3 @@ Use this skill when working inside a memory-wiki vault.
 - Treat raw sources, memory artifacts, and daily notes as evidence. Do not let wiki pages become the only source of truth for new claims.
 - Keep page identity stable. Favor updating existing entities and concepts over spawning duplicates with slightly different names.
 - When creating or refreshing indexes, preserve Obsidian-friendly wikilinks if the vault render mode is `obsidian`.
-

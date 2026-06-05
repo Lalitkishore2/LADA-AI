@@ -124,4 +124,3 @@ export const lineGatewayAdapter: NonNullable<ChannelPlugin<ResolvedLineAccount>[
     return { cleared, envToken: Boolean(envToken), loggedOut };
   },
 };
-

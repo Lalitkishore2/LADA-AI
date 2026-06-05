@@ -91,4 +91,3 @@ export function buildMinimaxApiModelDefinition(modelId: string): ModelDefinition
     maxTokens: DEFAULT_MINIMAX_MAX_TOKENS,
   });
 }
-

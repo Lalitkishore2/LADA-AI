@@ -35,4 +35,3 @@ lada setup --wizard --auth-choice minimax-global-api
 
 - MiniMax OAuth uses a user-code login flow.
 - OAuth currently targets the Token Plan path.
-

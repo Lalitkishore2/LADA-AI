@@ -112,4 +112,3 @@ rl.on("line", (line) => process.stdout.write(line + "\n"));
     expect(lines[2].params.mcpServers).toBeUndefined();
   });
 });
-

@@ -124,4 +124,3 @@ describe("runMessageAction core send routing", () => {
     );
   });
 });
-

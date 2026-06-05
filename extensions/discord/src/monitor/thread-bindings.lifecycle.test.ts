@@ -1637,4 +1637,3 @@ describe("thread binding lifecycle", () => {
     }
   });
 });
-

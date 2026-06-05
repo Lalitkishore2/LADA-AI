@@ -174,4 +174,3 @@ describe("browser.request profile selection", () => {
     expect(call?.[0]).toBe(true);
   });
 });
-

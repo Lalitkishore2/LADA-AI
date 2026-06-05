@@ -8,9 +8,8 @@ vi.mock("lada/plugin-sdk/fetch-runtime", () => ({
 }));
 
 vi.mock("lada/plugin-sdk/core", async () => {
-  const actual = await vi.importActual<typeof import("lada/plugin-sdk/core")>(
-    "lada/plugin-sdk/core",
-  );
+  const actual =
+    await vi.importActual<typeof import("lada/plugin-sdk/core")>("lada/plugin-sdk/core");
   return {
     ...actual,
     generateSecureUuid: () => "test-id",
@@ -75,4 +74,3 @@ describe("signalRpcRequest", () => {
     ).rejects.toThrow("Signal RPC returned invalid response envelope (status 200)");
   });
 });
-

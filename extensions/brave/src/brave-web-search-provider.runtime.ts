@@ -365,4 +365,3 @@ export async function executeBraveSearch(
   writeCachedSearchPayload(cacheKey, payload, cacheTtlMs);
   return payload;
 }
-

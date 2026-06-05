@@ -130,4 +130,3 @@ describe("createEmbeddedPiSessionEventHandler compaction reconciliation", () => 
     expect(await readCompactionCount(storePath, sessionKey)).toBe(2);
   });
 });
-

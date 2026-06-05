@@ -1,12 +1,23 @@
-'use client';
+"use client";
 
-import React, { useCallback, useEffect, useState } from 'react';
+import {
+  RefreshCw,
+  Shield,
+  TerminalSquare,
+  FolderOpen,
+  Download,
+  ArrowLeft,
+  KeyRound,
+  AlertTriangle,
+  CheckCircle2,
+} from "lucide-react";
+import React, { useCallback, useEffect, useState } from "react";
 import {
   checkSessionToken,
   clearStoredAuthToken,
   getStoredAuthToken,
   loginSession,
-} from '@/lib/lada-api';
+} from "@/lib/lada-api";
 import {
   RemoteApiError,
   type RemoteBreadcrumb,
@@ -18,36 +29,25 @@ import {
   fetchRemoteFiles,
   fetchRolloutStatus,
   fetchRemoteStatus,
-} from '@/lib/remote-api';
-import { cn } from '@/lib/utils';
-import {
-  RefreshCw,
-  Shield,
-  TerminalSquare,
-  FolderOpen,
-  Download,
-  ArrowLeft,
-  KeyRound,
-  AlertTriangle,
-  CheckCircle2,
-} from 'lucide-react';
+} from "@/lib/remote-api";
+import { cn } from "@/lib/utils";
 
 export default function RemotePage() {
   const [needsAuth, setNeedsAuth] = useState(false);
-  const [authPassword, setAuthPassword] = useState('');
-  const [authError, setAuthError] = useState('');
+  const [authPassword, setAuthPassword] = useState("");
+  const [authError, setAuthError] = useState("");
   const [authLoading, setAuthLoading] = useState(false);
 
   const [remoteStatus, setRemoteStatus] = useState<RemoteStatus | null>(null);
   const [rolloutStatus, setRolloutStatus] = useState<RolloutStatus | null>(null);
   const [remoteRefreshing, setRemoteRefreshing] = useState(false);
-  const [remoteCommand, setRemoteCommand] = useState('');
+  const [remoteCommand, setRemoteCommand] = useState("");
   const [remoteRunning, setRemoteRunning] = useState(false);
-  const [remoteOutput, setRemoteOutput] = useState('No remote command executed yet.');
-  const [remotePath, setRemotePath] = useState('');
+  const [remoteOutput, setRemoteOutput] = useState("No remote command executed yet.");
+  const [remotePath, setRemotePath] = useState("");
   const [remoteEntries, setRemoteEntries] = useState<RemoteEntry[]>([]);
   const [remoteBreadcrumbs, setRemoteBreadcrumbs] = useState<RemoteBreadcrumb[]>([]);
-  const [remoteParentPath, setRemoteParentPath] = useState('');
+  const [remoteParentPath, setRemoteParentPath] = useState("");
   const [remoteLoading, setRemoteLoading] = useState(false);
 
   const requireAuth = useCallback((message: string) => {
@@ -74,10 +74,10 @@ export default function RemotePage() {
         setRemotePath(result.path);
       } catch (error) {
         if (error instanceof RemoteApiError && error.status === 401) {
-          requireAuth('Session expired. Please sign in again.');
+          requireAuth("Session expired. Please sign in again.");
           return;
         }
-        const message = error instanceof Error ? error.message : 'Could not load remote files';
+        const message = error instanceof Error ? error.message : "Could not load remote files";
         setRemoteOutput(`Error: ${message}`);
         setRemoteEntries([]);
         setRemoteBreadcrumbs([]);
@@ -88,56 +88,59 @@ export default function RemotePage() {
     [requireAuth],
   );
 
-  const loadRemoteStatus = useCallback(async (deepCheck = false) => {
-    setRemoteRefreshing(true);
-    try {
-      const [nextStatus, nextRollout] = await Promise.all([
-        fetchRemoteStatus(),
-        fetchRolloutStatus(deepCheck),
-      ]);
+  const loadRemoteStatus = useCallback(
+    async (deepCheck = false) => {
+      setRemoteRefreshing(true);
+      try {
+        const [nextStatus, nextRollout] = await Promise.all([
+          fetchRemoteStatus(),
+          fetchRolloutStatus(deepCheck),
+        ]);
 
-      setRemoteStatus(nextStatus);
-      setRolloutStatus(nextRollout);
-      const initialPath = nextStatus.current_path || nextStatus.allowed_roots[0] || '';
-      setRemotePath(initialPath);
+        setRemoteStatus(nextStatus);
+        setRolloutStatus(nextRollout);
+        const initialPath = nextStatus.current_path || nextStatus.allowed_roots[0] || "";
+        setRemotePath(initialPath);
 
-      if (nextStatus.downloads_enabled && initialPath) {
-        await loadRemoteFiles(initialPath);
-      } else {
-        setRemoteEntries([]);
-        setRemoteBreadcrumbs([]);
+        if (nextStatus.downloads_enabled && initialPath) {
+          await loadRemoteFiles(initialPath);
+        } else {
+          setRemoteEntries([]);
+          setRemoteBreadcrumbs([]);
+        }
+      } catch (error) {
+        if (error instanceof RemoteApiError && error.status === 401) {
+          requireAuth("Session expired. Please sign in again.");
+          return;
+        }
+        const message = error instanceof Error ? error.message : "Could not load remote status";
+        setRemoteOutput(`Error: ${message}`);
+      } finally {
+        setRemoteRefreshing(false);
       }
-    } catch (error) {
-      if (error instanceof RemoteApiError && error.status === 401) {
-        requireAuth('Session expired. Please sign in again.');
-        return;
-      }
-      const message = error instanceof Error ? error.message : 'Could not load remote status';
-      setRemoteOutput(`Error: ${message}`);
-    } finally {
-      setRemoteRefreshing(false);
-    }
-  }, [loadRemoteFiles, requireAuth]);
+    },
+    [loadRemoteFiles, requireAuth],
+  );
 
   const runRemoteCommand = useCallback(async () => {
     const command = remoteCommand.trim();
     if (!command || remoteRunning) return;
 
     setRemoteRunning(true);
-    setRemoteOutput('Running command...');
+    setRemoteOutput("Running command...");
 
     try {
       const result = await executeRemoteCommand(command);
-      const requestId = result.request_id || remoteStatus?.request_id || '';
+      const requestId = result.request_id || remoteStatus?.request_id || "";
       setRemoteOutput(
-        `${result.response}\n\nEngine: ${result.engine}${requestId ? `\nRequest ID: ${requestId}` : ''}`,
+        `${result.response}\n\nEngine: ${result.engine}${requestId ? `\nRequest ID: ${requestId}` : ""}`,
       );
     } catch (error) {
       if (error instanceof RemoteApiError && error.status === 401) {
-        requireAuth('Session expired. Please sign in again.');
+        requireAuth("Session expired. Please sign in again.");
         return;
       }
-      const message = error instanceof Error ? error.message : 'Remote command failed';
+      const message = error instanceof Error ? error.message : "Remote command failed";
       setRemoteOutput(`Error: ${message}`);
     } finally {
       setRemoteRunning(false);
@@ -150,7 +153,7 @@ export default function RemotePage() {
         const result = await downloadRemoteBinary(path);
 
         const objectUrl = window.URL.createObjectURL(result.blob);
-        const anchor = document.createElement('a');
+        const anchor = document.createElement("a");
         anchor.href = objectUrl;
         anchor.download = result.filename;
         document.body.appendChild(anchor);
@@ -161,10 +164,10 @@ export default function RemotePage() {
         setRemoteOutput(`Downloaded: ${result.filename}`);
       } catch (error) {
         if (error instanceof RemoteApiError && error.status === 401) {
-          requireAuth('Session expired. Please sign in again.');
+          requireAuth("Session expired. Please sign in again.");
           return;
         }
-        const message = error instanceof Error ? error.message : 'Download failed';
+        const message = error instanceof Error ? error.message : "Download failed";
         setRemoteOutput(`Error: ${message}`);
       }
     },
@@ -186,14 +189,14 @@ export default function RemotePage() {
       const valid = await checkSessionToken(token);
       if (!valid) {
         if (!cancelled) {
-          requireAuth('Please sign in to use remote control.');
+          requireAuth("Please sign in to use remote control.");
         }
         return;
       }
 
       if (!cancelled) {
         setNeedsAuth(false);
-        setAuthError('');
+        setAuthError("");
       }
 
       await loadRemoteStatus();
@@ -210,14 +213,14 @@ export default function RemotePage() {
     if (!password || authLoading) return;
 
     setAuthLoading(true);
-    setAuthError('');
+    setAuthError("");
     try {
       await loginSession(password);
       setNeedsAuth(false);
-      setAuthPassword('');
+      setAuthPassword("");
       await loadRemoteStatus();
     } catch (error) {
-      const message = error instanceof Error ? error.message : 'Login failed';
+      const message = error instanceof Error ? error.message : "Login failed";
       setAuthError(message);
       setNeedsAuth(true);
     } finally {
@@ -242,7 +245,7 @@ export default function RemotePage() {
             value={authPassword}
             onChange={(event) => setAuthPassword(event.target.value)}
             onKeyDown={(event) => {
-              if (event.key === 'Enter') {
+              if (event.key === "Enter") {
                 void handleAuthLogin();
               }
             }}
@@ -258,12 +261,12 @@ export default function RemotePage() {
             }}
             disabled={authLoading || !authPassword.trim()}
             className={cn(
-              'mt-5 w-full rounded-lg px-4 py-2 text-sm font-medium text-white transition-all',
-              'bg-[linear-gradient(145deg,var(--accent),var(--accent-dark))] hover:brightness-105',
-              'disabled:cursor-not-allowed disabled:opacity-60',
+              "mt-5 w-full rounded-lg px-4 py-2 text-sm font-medium text-white transition-all",
+              "bg-[linear-gradient(145deg,var(--accent),var(--accent-dark))] hover:brightness-105",
+              "disabled:cursor-not-allowed disabled:opacity-60",
             )}
           >
-            {authLoading ? 'Signing in...' : 'Sign in'}
+            {authLoading ? "Signing in..." : "Sign in"}
           </button>
         </div>
       </div>
@@ -286,12 +289,12 @@ export default function RemotePage() {
             }}
             disabled={remoteRefreshing}
             className={cn(
-              'flex items-center gap-2 rounded-lg px-3 py-2 text-sm transition-all',
-              'text-[var(--text-dim)] hover:bg-[var(--surface-2)] hover:text-[var(--text)]',
-              'disabled:cursor-not-allowed disabled:opacity-50',
+              "flex items-center gap-2 rounded-lg px-3 py-2 text-sm transition-all",
+              "text-[var(--text-dim)] hover:bg-[var(--surface-2)] hover:text-[var(--text)]",
+              "disabled:cursor-not-allowed disabled:opacity-50",
             )}
           >
-            <RefreshCw className={cn('h-4 w-4', remoteRefreshing && 'animate-spin')} />
+            <RefreshCw className={cn("h-4 w-4", remoteRefreshing && "animate-spin")} />
             Refresh
           </button>
         </div>
@@ -300,18 +303,20 @@ export default function RemotePage() {
           <div className="mb-4 flex flex-wrap items-center gap-3 rounded-lg border border-[var(--border-color)] bg-[var(--surface-2)]/60 p-3">
             <span
               className={cn(
-                'h-2.5 w-2.5 rounded-full',
-                remoteStatus?.enabled ? 'bg-[var(--accent-hover)]' : 'bg-red-400',
+                "h-2.5 w-2.5 rounded-full",
+                remoteStatus?.enabled ? "bg-[var(--accent-hover)]" : "bg-red-400",
               )}
             />
             <span className="text-sm text-[var(--text-dim)]">
-              Remote control:{' '}
-              <span className="font-medium text-[var(--text)]">{remoteStatus?.enabled ? 'ON' : 'OFF'}</span>
+              Remote control:{" "}
+              <span className="font-medium text-[var(--text)]">
+                {remoteStatus?.enabled ? "ON" : "OFF"}
+              </span>
             </span>
             <span className="text-sm text-[var(--text-dim)]">
-              Files:{' '}
+              Files:{" "}
               <span className="font-medium text-[var(--text)]">
-                {remoteStatus?.downloads_enabled ? 'ON' : 'OFF'}
+                {remoteStatus?.downloads_enabled ? "ON" : "OFF"}
               </span>
             </span>
             <span className="text-xs text-[var(--text-faint)]">
@@ -327,7 +332,9 @@ export default function RemotePage() {
           <div className="mb-5 rounded-lg border border-[var(--border-color)] bg-[var(--surface-2)]/45 p-4">
             <div className="mb-3 flex items-center justify-between gap-3">
               <div>
-                <div className="text-xs uppercase tracking-[0.08em] text-[var(--text-faint)]">Rollout status</div>
+                <div className="text-xs uppercase tracking-[0.08em] text-[var(--text-faint)]">
+                  Rollout status
+                </div>
                 <div className="mt-1 flex items-center gap-2 text-sm text-[var(--text-dim)]">
                   {rolloutStatus?.readiness.ready ? (
                     <CheckCircle2 className="h-4 w-4 text-[var(--accent-hover)]" />
@@ -335,8 +342,12 @@ export default function RemotePage() {
                     <AlertTriangle className="h-4 w-4 text-amber-400" />
                   )}
                   Stage:
-                  <span className="font-semibold text-[var(--text)]">{rolloutStatus?.rollout_stage || 'unknown'}</span>
-                  <span className="text-[var(--text-faint)]">env: {rolloutStatus?.env_name || 'n/a'}</span>
+                  <span className="font-semibold text-[var(--text)]">
+                    {rolloutStatus?.rollout_stage || "unknown"}
+                  </span>
+                  <span className="text-[var(--text-faint)]">
+                    env: {rolloutStatus?.env_name || "n/a"}
+                  </span>
                 </div>
               </div>
 
@@ -346,9 +357,9 @@ export default function RemotePage() {
                 }}
                 disabled={remoteRefreshing}
                 className={cn(
-                  'rounded-lg border border-[var(--border-color)] px-3 py-1.5 text-xs transition-all',
-                  'text-[var(--text-dim)] hover:bg-[var(--surface-2)] hover:text-[var(--text)]',
-                  'disabled:cursor-not-allowed disabled:opacity-50',
+                  "rounded-lg border border-[var(--border-color)] px-3 py-1.5 text-xs transition-all",
+                  "text-[var(--text-dim)] hover:bg-[var(--surface-2)] hover:text-[var(--text)]",
+                  "disabled:cursor-not-allowed disabled:opacity-50",
                 )}
               >
                 Deep check
@@ -357,25 +368,29 @@ export default function RemotePage() {
 
             <div className="grid gap-2 text-xs text-[var(--text-dim)] md:grid-cols-2">
               <div>
-                Funnel status:{' '}
-                <span className="font-medium text-[var(--text)]">{rolloutStatus?.funnel.status || 'unknown'}</span>
-              </div>
-              <div>
-                Connected:{' '}
-                <span className="font-medium text-[var(--text)]">{rolloutStatus?.funnel.connected ? 'yes' : 'no'}</span>
-              </div>
-              <div>
-                Remote policy:{' '}
+                Funnel status:{" "}
                 <span className="font-medium text-[var(--text)]">
-                  {rolloutStatus?.remote.allowlist_enforced ? 'allowlist' : 'blocklist'}
+                  {rolloutStatus?.funnel.status || "unknown"}
                 </span>
               </div>
               <div>
-                Remote enabled:{' '}
+                Connected:{" "}
+                <span className="font-medium text-[var(--text)]">
+                  {rolloutStatus?.funnel.connected ? "yes" : "no"}
+                </span>
+              </div>
+              <div>
+                Remote policy:{" "}
+                <span className="font-medium text-[var(--text)]">
+                  {rolloutStatus?.remote.allowlist_enforced ? "allowlist" : "blocklist"}
+                </span>
+              </div>
+              <div>
+                Remote enabled:{" "}
                 <span className="font-medium text-[var(--text)]">
                   {rolloutStatus?.remote.control_enabled || rolloutStatus?.remote.downloads_enabled
-                    ? 'yes'
-                    : 'no'}
+                    ? "yes"
+                    : "no"}
                 </span>
               </div>
             </div>
@@ -386,13 +401,15 @@ export default function RemotePage() {
               </div>
             )}
 
-            {rolloutStatus && !rolloutStatus.readiness.ready && rolloutStatus.readiness.blockers.length > 0 && (
-              <ul className="mt-3 list-disc space-y-1 pl-5 text-xs text-amber-200/90">
-                {rolloutStatus.readiness.blockers.map((blocker, idx) => (
-                  <li key={`${blocker}-${idx}`}>{blocker}</li>
-                ))}
-              </ul>
-            )}
+            {rolloutStatus &&
+              !rolloutStatus.readiness.ready &&
+              rolloutStatus.readiness.blockers.length > 0 && (
+                <ul className="mt-3 list-disc space-y-1 pl-5 text-xs text-amber-200/90">
+                  {rolloutStatus.readiness.blockers.map((blocker, idx) => (
+                    <li key={`${blocker}-${idx}`}>{blocker}</li>
+                  ))}
+                </ul>
+              )}
           </div>
 
           <div className="mb-5">
@@ -414,12 +431,12 @@ export default function RemotePage() {
                 }}
                 disabled={!remoteStatus?.enabled || remoteRunning || !remoteCommand.trim()}
                 className={cn(
-                  'rounded-lg px-4 py-2 text-sm font-medium text-white transition-all',
-                  'bg-[linear-gradient(145deg,var(--accent),var(--accent-dark))] hover:brightness-105',
-                  'disabled:cursor-not-allowed disabled:opacity-60',
+                  "rounded-lg px-4 py-2 text-sm font-medium text-white transition-all",
+                  "bg-[linear-gradient(145deg,var(--accent),var(--accent-dark))] hover:brightness-105",
+                  "disabled:cursor-not-allowed disabled:opacity-60",
                 )}
               >
-                {remoteRunning ? 'Running...' : 'Run'}
+                {remoteRunning ? "Running..." : "Run"}
               </button>
             </div>
             <pre className="mt-2 max-h-40 overflow-auto rounded-lg border border-[var(--border-color)] bg-[var(--surface-2)]/55 p-3 text-xs whitespace-pre-wrap text-[var(--text-dim)]">
@@ -442,7 +459,7 @@ export default function RemotePage() {
                   void loadRemoteFiles(nextPath);
                 }}
                 className="min-w-[220px] rounded-lg border border-[var(--border-color)] bg-[var(--surface-2)] px-3 py-2 text-sm text-[var(--text)]"
-                disabled={!remoteStatus?.downloads_enabled || !(remoteStatus?.allowed_roots?.length)}
+                disabled={!remoteStatus?.downloads_enabled || !remoteStatus?.allowed_roots?.length}
               >
                 {(remoteStatus?.allowed_roots || []).map((root) => (
                   <option key={root} value={root}>
@@ -486,10 +503,10 @@ export default function RemotePage() {
                       void loadRemoteFiles(crumb.path);
                     }}
                     className={cn(
-                      'rounded-full border px-2 py-0.5',
+                      "rounded-full border px-2 py-0.5",
                       crumb.is_root
-                        ? 'border-[var(--accent)] text-[var(--accent-hover)]'
-                        : 'border-[var(--border-color)] text-[var(--text-dim)] hover:text-[var(--text)]',
+                        ? "border-[var(--accent)] text-[var(--accent-hover)]"
+                        : "border-[var(--border-color)] text-[var(--text-dim)] hover:text-[var(--text)]",
                     )}
                   >
                     {crumb.name}

@@ -183,4 +183,3 @@ describeUnix("inspectPortUsage", () => {
     }
   });
 });
-

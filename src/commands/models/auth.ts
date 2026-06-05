@@ -629,4 +629,3 @@ export async function modelsAuthLoginCommand(opts: LoginOptions, runtime: Runtim
   });
   maybeLogOpenAICodexNativeSearchTip(runtime, selectedProvider.id);
 }
-

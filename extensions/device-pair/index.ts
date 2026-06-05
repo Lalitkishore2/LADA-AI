@@ -268,8 +268,7 @@ function resolveAuthLabel(cfg: LADAPluginApi["config"]): ResolveAuthLabelResult 
   const token =
     pickFirstDefined([process.env.LADA_GATEWAY_TOKEN, cfg.gateway?.auth?.token]) ?? undefined;
   const password =
-    pickFirstDefined([process.env.LADA_GATEWAY_PASSWORD, cfg.gateway?.auth?.password]) ??
-    undefined;
+    pickFirstDefined([process.env.LADA_GATEWAY_PASSWORD, cfg.gateway?.auth?.password]) ?? undefined;
 
   if (mode === "token" || mode === "password") {
     return resolveRequiredAuthLabel(mode, { token, password });
@@ -678,9 +677,7 @@ export default definePluginEntry({
                 api,
                 ctx,
                 target,
-                caption: ["Scan this QR code with the LADA iOS app:", "", ...infoLines].join(
-                  "\n",
-                ),
+                caption: ["Scan this QR code with the LADA iOS app:", "", ...infoLines].join("\n"),
                 qrFilePath,
               });
               if (sent) {
@@ -804,4 +801,3 @@ export default definePluginEntry({
     });
   },
 });
-

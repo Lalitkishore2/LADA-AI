@@ -262,4 +262,3 @@ describe("memory wiki doctor", () => {
     expect(renderMemoryWikiDoctor(report)).toContain("exports public artifacts");
   });
 });
-

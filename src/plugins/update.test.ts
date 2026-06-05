@@ -751,4 +751,3 @@ describe("syncPluginsForUpdateChannel", () => {
     }
   });
 });
-

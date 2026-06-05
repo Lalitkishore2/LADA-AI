@@ -225,9 +225,7 @@ function createCommandsStatusRuntimeModuleMock() {
         modelAuth,
         includeTranscriptUsage: params.includeTranscriptUsage,
       });
-      return ["LADA", `🧠 Model: ${primary}`, params.taskLineOverride]
-        .filter(Boolean)
-        .join("\n");
+      return ["LADA", `🧠 Model: ${primary}`, params.taskLineOverride].filter(Boolean).join("\n");
     },
   };
 }
@@ -1483,4 +1481,3 @@ describe("session_status tool", () => {
     expect(saved.liveModelSwitchPending).toBe(true);
   });
 });
-

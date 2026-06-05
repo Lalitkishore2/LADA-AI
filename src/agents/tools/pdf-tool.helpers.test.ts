@@ -142,4 +142,3 @@ describe("pdf-tool.helpers", () => {
     ).toThrow("PDF model failed (google/gemini-2.5-pro): bad request");
   });
 });
-

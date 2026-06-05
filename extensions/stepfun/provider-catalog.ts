@@ -67,4 +67,3 @@ export function buildStepFunPlanProvider(
     models: cloneCatalog(STEPFUN_PLAN_MODEL_CATALOG),
   };
 }
-

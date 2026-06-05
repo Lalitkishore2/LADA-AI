@@ -141,4 +141,3 @@ describe("video-generation live-test helpers", () => {
     ).toBe(false);
   });
 });
-

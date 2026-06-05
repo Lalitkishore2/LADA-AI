@@ -8,4 +8,3 @@ export default definePluginEntry({
     api.registerCli(() => {}, { commands: ["ltm"] });
   },
 });
-

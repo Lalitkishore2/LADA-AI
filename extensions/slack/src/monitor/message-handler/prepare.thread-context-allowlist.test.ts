@@ -296,4 +296,3 @@ describe("prepareSlackMessage thread context allowlists", () => {
     expect(replies).toHaveBeenCalledTimes(2);
   });
 });
-

@@ -343,4 +343,3 @@ export async function repairMatrixDirectRooms(params: {
     directContentAfter: mappingWrite.directContentAfter,
   };
 }
-

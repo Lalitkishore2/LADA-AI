@@ -211,4 +211,3 @@ export async function registerMattermostMonitorSlashCommands(params: {
     params.runtime.error?.(`mattermost: failed to register slash commands: ${String(err)}`);
   }
 }
-

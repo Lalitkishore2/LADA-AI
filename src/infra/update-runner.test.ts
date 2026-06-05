@@ -533,9 +533,7 @@ describe("runGatewayUpdate", () => {
         pnpmEnvPaths.push(envPath);
         return { stdout: "", stderr: "", code: 0 };
       }
-      if (
-        key.startsWith(`git -C ${tempDir} worktree remove --force /tmp/lada-update-preflight-`)
-      ) {
+      if (key.startsWith(`git -C ${tempDir} worktree remove --force /tmp/lada-update-preflight-`)) {
         return { stdout: "", stderr: "", code: 0 };
       }
       if (key === `git -C ${tempDir} worktree prune`) {
@@ -615,9 +613,7 @@ describe("runGatewayUpdate", () => {
           return { stdout: "10.0.0", stderr: "", code: 0 };
         }
         if (
-          key.startsWith(
-            `git -C ${tempDir} worktree add --detach /tmp/lada-update-preflight-`,
-          ) &&
+          key.startsWith(`git -C ${tempDir} worktree add --detach /tmp/lada-update-preflight-`) &&
           key.endsWith(` /worktree ${upstreamSha}`)
         ) {
           return { stdout: `HEAD is now at ${upstreamSha}`, stderr: "", code: 0 };
@@ -650,9 +646,7 @@ describe("runGatewayUpdate", () => {
           return { stdout: "", stderr: "", code: 0 };
         }
         if (
-          key.startsWith(
-            `git -C ${tempDir} worktree remove --force /tmp/lada-update-preflight-`,
-          )
+          key.startsWith(`git -C ${tempDir} worktree remove --force /tmp/lada-update-preflight-`)
         ) {
           return { stdout: "", stderr: "", code: 0 };
         }
@@ -740,9 +734,7 @@ describe("runGatewayUpdate", () => {
     expect(result.reason).toBe("pnpm-npm-bootstrap-failed");
     expect(calls.some((call) => call === "npm run build")).toBe(false);
     expect(calls.some((call) => call === "npm run lint")).toBe(false);
-    expect(calls.some((call) => call.startsWith("git -C /tmp/lada-update-preflight-"))).toBe(
-      false,
-    );
+    expect(calls.some((call) => call.startsWith("git -C /tmp/lada-update-preflight-"))).toBe(false);
   });
 
   it("skips update when no git root", async () => {
@@ -870,9 +862,7 @@ describe("runGatewayUpdate", () => {
 
     expect(result.status).toBe("ok");
     expect(result.mode).toBe("npm");
-    expect(calls).toContain(
-      "npm i -g github:lada/lada#main --no-fund --no-audit --loglevel=error",
-    );
+    expect(calls).toContain("npm i -g github:lada/lada#main --no-fund --no-audit --loglevel=error");
   });
 
   it("falls back to global npm update when git is missing from PATH", async () => {
@@ -998,14 +988,7 @@ describe("runGatewayUpdate", () => {
       "mingw64",
       "bin",
     );
-    const portableGitUsr = path.join(
-      localAppData,
-      "LADA",
-      "deps",
-      "portable-git",
-      "usr",
-      "bin",
-    );
+    const portableGitUsr = path.join(localAppData, "LADA", "deps", "portable-git", "usr", "bin");
     await fs.mkdir(portableGitMingw, { recursive: true });
     await fs.mkdir(portableGitUsr, { recursive: true });
 
@@ -1165,4 +1148,3 @@ describe("runGatewayUpdate", () => {
     expect(result.reason).toBe("ui-assets-missing");
   });
 });
-

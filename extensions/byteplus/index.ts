@@ -82,4 +82,3 @@ export default definePluginEntry({
     api.registerVideoGenerationProvider(buildBytePlusVideoGenerationProvider());
   },
 });
-

@@ -322,9 +322,7 @@ describe("downloadMSTeamsGraphMedia hosted content $value fallback", () => {
       const headers = call.init?.headers;
       expect(headers).toBeInstanceOf(Headers);
       expect((headers as Headers).get("Authorization")).toBe("Bearer test-token");
-      expect((headers as Headers).get("User-Agent")).toMatch(
-        /^teams\.ts\[apps\]\/.+ LADA\/.+$/,
-      );
+      expect((headers as Headers).get("User-Agent")).toMatch(/^teams\.ts\[apps\]\/.+ LADA\/.+$/);
     }
   });
 
@@ -397,4 +395,3 @@ describe("downloadMSTeamsGraphMedia hosted content $value fallback", () => {
     expect(headers.get("User-Agent")).toMatch(/^teams\.ts\[apps\]\/.+ LADA\/.+$/);
   });
 });
-

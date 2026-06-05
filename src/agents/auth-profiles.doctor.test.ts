@@ -19,4 +19,3 @@ describe("formatAuthDoctorHint", () => {
     expect(hint).not.toContain("--provider qwen");
   });
 });
-

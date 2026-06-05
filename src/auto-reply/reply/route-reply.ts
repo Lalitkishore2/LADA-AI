@@ -236,4 +236,3 @@ export function isRoutableChannel(
   }
   return normalizeChatChannelId(channel) !== null || normalizeChannelId(channel) !== null;
 }
-

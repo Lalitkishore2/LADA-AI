@@ -802,4 +802,3 @@ export const uk: TranslationMap = {
     },
   },
 };
-

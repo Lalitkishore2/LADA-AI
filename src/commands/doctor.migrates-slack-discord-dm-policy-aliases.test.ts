@@ -41,4 +41,3 @@ describe("doctor command", () => {
     },
   );
 });
-

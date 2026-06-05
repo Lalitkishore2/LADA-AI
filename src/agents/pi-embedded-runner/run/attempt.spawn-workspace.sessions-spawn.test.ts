@@ -40,4 +40,3 @@ describe("runEmbeddedAttempt sessions_spawn workspace inheritance", () => {
     ).toBeUndefined();
   });
 });
-

@@ -119,4 +119,3 @@ describe("openai image generation provider", () => {
     expect(result.images).toHaveLength(1);
   });
 });
-

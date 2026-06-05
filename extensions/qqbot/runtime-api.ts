@@ -7,4 +7,3 @@ export type {
 } from "lada/plugin-sdk/core";
 export type { ResolvedQQBotAccount, QQBotAccountConfig } from "./src/types.js";
 export { getQQBotRuntime, setQQBotRuntime } from "./src/runtime.js";
-

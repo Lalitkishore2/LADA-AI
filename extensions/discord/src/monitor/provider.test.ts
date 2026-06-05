@@ -739,4 +739,3 @@ describe("monitorDiscordProvider", () => {
     expect(messages.some((msg) => msg.includes("discord startup ["))).toBe(false);
   });
 });
-

@@ -36,4 +36,3 @@ export function isCronJobActive(jobId: string) {
 export function resetCronActiveJobsForTests() {
   getCronActiveJobState().activeJobIds.clear();
 }
-

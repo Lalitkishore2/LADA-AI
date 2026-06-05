@@ -159,4 +159,3 @@ export async function noteOpenAIOAuthTlsPrerequisites(params: {
   }
   note(formatOpenAIOAuthTlsPreflightFix(result), "OAuth TLS prerequisites");
 }
-

@@ -51,4 +51,3 @@ export function setPluginXSearchConfigValue(
   const xSearch = (config.xSearch ??= {}) as Record<string, unknown>;
   xSearch[key] = value;
 }
-

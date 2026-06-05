@@ -44,4 +44,3 @@ export default defineSingleProviderPluginEntry({
     isCacheTtlEligible: (ctx) => ctx.modelId.startsWith("anthropic/"),
   },
 });
-

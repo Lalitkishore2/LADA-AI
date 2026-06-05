@@ -114,4 +114,3 @@ export function resolveQwenMediaUnderstandingBaseUrl(
 ): string {
   return resolveQwenStandardBaseUrl(cfg, "qwen");
 }
-

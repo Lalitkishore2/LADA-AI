@@ -472,4 +472,3 @@ export async function refreshChatAvatar(host: ChatHost) {
     host.chatAvatarUrl = null;
   }
 }
-

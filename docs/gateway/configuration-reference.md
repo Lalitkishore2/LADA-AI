@@ -1068,8 +1068,8 @@ Time format in system prompt. Default: `auto` (OS preference).
 
 | Alias               | Model                                  |
 | ------------------- | -------------------------------------- |
-| `opus`              | `anthropic/lada-opus-4-6`            |
-| `sonnet`            | `anthropic/lada-sonnet-4-6`          |
+| `opus`              | `anthropic/lada-opus-4-6`              |
+| `sonnet`            | `anthropic/lada-sonnet-4-6`            |
 | `gpt`               | `openai/gpt-5.4`                       |
 | `gpt-mini`          | `openai/gpt-5.4-mini`                  |
 | `gpt-nano`          | `openai/gpt-5.4-nano`                  |
@@ -1836,13 +1836,13 @@ Resolution (most specific wins): account → channel → global. `""` disables a
 
 **Template variables:**
 
-| Variable          | Description            | Example                     |
-| ----------------- | ---------------------- | --------------------------- |
+| Variable          | Description            | Example                   |
+| ----------------- | ---------------------- | ------------------------- |
 | `{model}`         | Short model name       | `lada-opus-4-6`           |
 | `{modelFull}`     | Full model identifier  | `anthropic/lada-opus-4-6` |
-| `{provider}`      | Provider name          | `anthropic`                 |
-| `{thinkingLevel}` | Current thinking level | `high`, `low`, `off`        |
-| `{identity.name}` | Agent identity name    | (same as `"auto"`)          |
+| `{provider}`      | Provider name          | `anthropic`               |
+| `{thinkingLevel}` | Current thinking level | `high`, `low`, `off`      |
+| `{identity.name}` | Agent identity name    | (same as `"auto"`)        |
 
 Variables are case-insensitive. `{think}` is an alias for `{thinkingLevel}`.
 
@@ -1977,7 +1977,7 @@ Local onboarding defaults new local configs to `tools.profile: "coding"` when un
 | `group:nodes`      | `nodes`                                                                                                                 |
 | `group:agents`     | `agents_list`                                                                                                           |
 | `group:media`      | `image`, `image_generate`, `video_generate`, `tts`                                                                      |
-| `group:lada`   | All built-in tools (excludes provider plugins)                                                                          |
+| `group:lada`       | All built-in tools (excludes provider plugins)                                                                          |
 
 ### `tools.allow` / `tools.deny`
 
@@ -3638,4 +3638,3 @@ Split config into multiple files:
 ---
 
 _Related: [Configuration](/gateway/configuration) · [Configuration Examples](/gateway/configuration-examples) · [Doctor](/gateway/doctor)_
-

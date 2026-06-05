@@ -44,4 +44,3 @@ export function getPreauthHandshakeTimeoutMsFromEnv(env: NodeJS.ProcessEnv = pro
   }
   return DEFAULT_PREAUTH_HANDSHAKE_TIMEOUT_MS;
 }
-

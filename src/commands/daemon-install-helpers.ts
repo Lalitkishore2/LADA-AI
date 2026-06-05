@@ -155,4 +155,3 @@ export function gatewayInstallErrorHint(platform = process.platform): string {
     ? "Tip: native Windows now falls back to a per-user Startup-folder login item when Scheduled Task creation is denied; if install still fails, rerun from an elevated PowerShell or skip service install."
     : `Tip: rerun \`${formatCliCommand("lada gateway install")}\` after fixing the error.`;
 }
-

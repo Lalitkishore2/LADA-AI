@@ -36,4 +36,3 @@ Notes
 - Models download to `~/.cache/whisper` on first run.
 - `--model` defaults to `turbo` on this install.
 - Use smaller models for speed, larger for accuracy.
-

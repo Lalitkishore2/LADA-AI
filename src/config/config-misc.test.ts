@@ -1068,4 +1068,3 @@ describe("config strict validation", () => {
     });
   });
 });
-

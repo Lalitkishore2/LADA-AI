@@ -148,13 +148,11 @@ describe("modelsAuthLoginCommand", () => {
     mocks.resolveAgentWorkspaceDir.mockReturnValue("/tmp/lada/workspace");
     mocks.resolveDefaultAgentWorkspaceDir.mockReturnValue("/tmp/lada/workspace");
     mocks.loadValidConfigOrThrow.mockImplementation(async () => currentConfig);
-    mocks.updateConfig.mockImplementation(
-      async (mutator: (cfg: LADAConfig) => LADAConfig) => {
-        lastUpdatedConfig = mutator(currentConfig);
-        currentConfig = lastUpdatedConfig;
-        return lastUpdatedConfig;
-      },
-    );
+    mocks.updateConfig.mockImplementation(async (mutator: (cfg: LADAConfig) => LADAConfig) => {
+      lastUpdatedConfig = mutator(currentConfig);
+      currentConfig = lastUpdatedConfig;
+      return lastUpdatedConfig;
+    });
     mocks.createClackPrompter.mockReturnValue({
       note: vi.fn(async () => {}),
       select: vi.fn(),
@@ -594,9 +592,7 @@ describe("modelsAuthLoginCommand", () => {
       },
       agentDir: "/tmp/lada/agents/main",
     });
-    expect(runtime.log).toHaveBeenCalledWith(
-      "Anthropic setup-token auth is supported in LADA.",
-    );
+    expect(runtime.log).toHaveBeenCalledWith("Anthropic setup-token auth is supported in LADA.");
     expect(runtime.log).toHaveBeenCalledWith(
       "LADA prefers LADA CLI reuse when it is available on the host.",
     );
@@ -692,4 +688,3 @@ describe("modelsAuthLoginCommand", () => {
     });
   });
 });
-

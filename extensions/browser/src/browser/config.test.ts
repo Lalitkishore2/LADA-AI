@@ -440,4 +440,3 @@ describe("browser config", () => {
     });
   });
 });
-

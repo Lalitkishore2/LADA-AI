@@ -173,4 +173,3 @@ describe("Mattermost model picker", () => {
     }
   });
 });
-

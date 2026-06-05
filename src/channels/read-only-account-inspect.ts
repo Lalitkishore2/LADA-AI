@@ -17,4 +17,3 @@ export async function inspectReadOnlyChannelAccount(params: {
     inspectAccount(params.cfg, params.accountId),
   )) as ReadOnlyInspectedAccount | null;
 }
-

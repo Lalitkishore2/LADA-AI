@@ -265,4 +265,3 @@ describe("createMatrixRoomMessageHandler media failures", () => {
     );
   });
 });
-

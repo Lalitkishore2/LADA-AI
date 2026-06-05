@@ -1403,4 +1403,3 @@ describe("chat view", () => {
     expect(labels).toContain("Coding (beta) / main");
   });
 });
-

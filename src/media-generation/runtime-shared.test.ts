@@ -159,4 +159,3 @@ describe("media-generation runtime shared normalization", () => {
     expect(normalizeDurationToClosestMax(6, 8)).toBe(6);
   });
 });
-

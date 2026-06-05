@@ -232,4 +232,3 @@ describe("Feishu bot menu handler", () => {
     expect(sentCard?.config?.enable_forward).toBeUndefined();
   });
 });
-

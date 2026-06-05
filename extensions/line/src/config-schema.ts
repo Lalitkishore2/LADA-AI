@@ -53,4 +53,3 @@ export const LineConfigSchema = LineCommonConfigSchema.extend({
 export const LineChannelConfigSchema = buildChannelConfigSchema(LineConfigSchema);
 
 export type LineConfigSchemaType = z.infer<typeof LineConfigSchema>;
-

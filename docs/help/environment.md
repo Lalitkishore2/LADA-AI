@@ -105,16 +105,16 @@ Both resolve from process env at activation time. SecretRef details are document
 
 ## Path-related env vars
 
-| Variable               | Purpose                                                                                                                                                                          |
-| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Variable           | Purpose                                                                                                                                                                  |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `LADA_HOME`        | Override the home directory used for all internal path resolution (`~/.lada/`, agent dirs, sessions, credentials). Useful when running LADA as a dedicated service user. |
-| `LADA_STATE_DIR`   | Override the state directory (default `~/.lada`).                                                                                                                            |
+| `LADA_STATE_DIR`   | Override the state directory (default `~/.lada`).                                                                                                                        |
 | `LADA_CONFIG_PATH` | Override the config file path (default `~/.lada/lada.json`).                                                                                                             |
 
 ## Logging
 
-| Variable             | Purpose                                                                                                                                                                                      |
-| -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Variable         | Purpose                                                                                                                                                                                      |
+| ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `LADA_LOG_LEVEL` | Override log level for both file and console (e.g. `debug`, `trace`). Takes precedence over `logging.level` and `logging.consoleLevel` in config. Invalid values are ignored with a warning. |
 
 ### `LADA_HOME`
@@ -163,4 +163,3 @@ Do not rely on writing only to `~/.lada/.env` for this variable; Node reads
 - [Gateway configuration](/gateway/configuration)
 - [FAQ: env vars and .env loading](/help/faq#env-vars-and-env-loading)
 - [Models overview](/concepts/models)
-

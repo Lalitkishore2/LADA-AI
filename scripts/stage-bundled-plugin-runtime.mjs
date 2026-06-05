@@ -35,7 +35,16 @@ function ensureSymlink(targetValue, targetPath, type) {
 }
 
 function symlinkPath(sourcePath, targetPath, type) {
-  ensureSymlink(relativeSymlinkTarget(sourcePath, targetPath), targetPath, type);
+  try {
+    ensureSymlink(relativeSymlinkTarget(sourcePath, targetPath), targetPath, type);
+  } catch (error) {
+    if (error?.code === "EPERM" || process.platform === "win32") {
+      removePathIfExists(targetPath);
+      fs.copyFileSync(sourcePath, targetPath);
+    } else {
+      throw error;
+    }
+  }
 }
 
 function shouldWrapRuntimeJsFile(sourcePath) {
@@ -150,4 +159,3 @@ export function stageBundledPluginRuntime(params = {}) {
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   stageBundledPluginRuntime();
 }
-

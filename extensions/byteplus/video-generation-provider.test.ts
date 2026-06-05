@@ -86,4 +86,3 @@ describe("byteplus video generation provider", () => {
     );
   });
 });
-

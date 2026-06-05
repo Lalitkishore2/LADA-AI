@@ -1036,4 +1036,3 @@ const entryFilePath = process.argv[1] ? path.resolve(process.argv[1]) : null;
 if (entryFilePath === fileURLToPath(import.meta.url)) {
   await main();
 }
-

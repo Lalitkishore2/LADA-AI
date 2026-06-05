@@ -84,4 +84,3 @@ describe("resolveWebhooksPluginConfig", () => {
     ).rejects.toThrow(/conflicts with routes\.first\.path/i);
   });
 });
-

@@ -804,4 +804,3 @@ export const ja_JP: TranslationMap = {
     },
   },
 };
-

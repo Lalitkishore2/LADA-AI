@@ -154,4 +154,3 @@ describe("loadGatewayTlsRuntime", () => {
     expect(result.error).toContain("gateway tls: failed to load cert");
   });
 });
-

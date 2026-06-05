@@ -811,4 +811,3 @@ describe("plugin status reports", () => {
     });
   });
 });
-

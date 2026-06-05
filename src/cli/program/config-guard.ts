@@ -116,9 +116,7 @@ export async function ensureConfigReady(params: {
     params.runtime.error(legacyIssues.map((issue) => `  ${error(issue)}`).join("\n"));
   }
   params.runtime.error("");
-  params.runtime.error(
-    `${muted("Run:")} ${commandText(formatCliCommand("lada doctor --fix"))}`,
-  );
+  params.runtime.error(`${muted("Run:")} ${commandText(formatCliCommand("lada doctor --fix"))}`);
   if (!allowInvalid) {
     params.runtime.exit(1);
   }
@@ -127,4 +125,3 @@ export async function ensureConfigReady(params: {
 export const __test__ = {
   resetConfigGuardStateForTests,
 };
-

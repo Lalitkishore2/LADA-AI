@@ -108,4 +108,3 @@ export function getDirectoryContractRegistry(): DirectoryContractEntry[] {
     }));
   return directoryContractRegistryCache;
 }
-

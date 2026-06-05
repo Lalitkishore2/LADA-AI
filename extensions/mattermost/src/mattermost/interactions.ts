@@ -688,4 +688,3 @@ export function createMattermostInteractionHandler(params: {
     }
   };
 }
-

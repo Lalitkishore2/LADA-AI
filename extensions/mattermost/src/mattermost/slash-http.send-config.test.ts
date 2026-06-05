@@ -262,4 +262,3 @@ describe("slash-http cfg threading", () => {
     expect(hasSpy).not.toHaveBeenCalled();
   });
 });
-

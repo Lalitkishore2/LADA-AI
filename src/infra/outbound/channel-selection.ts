@@ -128,9 +128,7 @@ async function isPluginConfigured(plugin: ChannelPlugin, cfg: LADAConfig): Promi
   return false;
 }
 
-export async function listConfiguredMessageChannels(
-  cfg: LADAConfig,
-): Promise<MessageChannelId[]> {
+export async function listConfiguredMessageChannels(cfg: LADAConfig): Promise<MessageChannelId[]> {
   const channels: MessageChannelId[] = [];
   for (const plugin of listChannelPlugins()) {
     if (!isKnownChannel(plugin.id)) {
@@ -211,4 +209,3 @@ export const __testing = {
     loggedChannelSelectionErrors.clear();
   },
 };
-

@@ -160,4 +160,3 @@ describe("security audit exec safe-bin findings", () => {
     ).toBe(false);
   });
 });
-

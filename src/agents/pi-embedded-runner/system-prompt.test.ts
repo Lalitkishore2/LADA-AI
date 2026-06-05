@@ -118,4 +118,3 @@ describe("buildEmbeddedSystemPrompt", () => {
     expect(prompt).not.toContain("## Memory Recall");
   });
 });
-

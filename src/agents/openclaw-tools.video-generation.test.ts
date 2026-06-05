@@ -89,4 +89,3 @@ describe("lada tools video generation registration", () => {
     expect(tools.map((tool) => tool.name)).not.toContain("video_generate");
   });
 });
-

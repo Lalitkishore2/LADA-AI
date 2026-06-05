@@ -481,4 +481,3 @@ export const handlePluginsCommand: CommandHandler = async (params, allowTextComm
     },
   };
 };
-

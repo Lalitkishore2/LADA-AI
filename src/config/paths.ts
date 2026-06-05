@@ -282,10 +282,7 @@ function parseGatewayPortEnvValue(raw: string | undefined): number | null {
   return Number.isFinite(parsed) && parsed > 0 ? parsed : null;
 }
 
-export function resolveGatewayPort(
-  cfg?: LADAConfig,
-  env: NodeJS.ProcessEnv = process.env,
-): number {
+export function resolveGatewayPort(cfg?: LADAConfig, env: NodeJS.ProcessEnv = process.env): number {
   const envRaw = env.LADA_GATEWAY_PORT?.trim();
   const envPort = parseGatewayPortEnvValue(envRaw);
   if (envPort !== null) {
@@ -299,4 +296,3 @@ export function resolveGatewayPort(
   }
   return DEFAULT_GATEWAY_PORT;
 }
-

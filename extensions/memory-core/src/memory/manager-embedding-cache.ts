@@ -1,8 +1,5 @@
 import type { DatabaseSync, SQLInputValue } from "node:sqlite";
-import {
-  parseEmbedding,
-  type MemoryChunk,
-} from "lada/plugin-sdk/memory-core-host-engine-storage";
+import { parseEmbedding, type MemoryChunk } from "lada/plugin-sdk/memory-core-host-engine-storage";
 
 type EmbeddingCacheDb = Pick<DatabaseSync, "prepare">;
 
@@ -115,4 +112,3 @@ export function collectMemoryCachedEmbeddings<T extends Pick<MemoryChunk, "hash"
 
   return { embeddings, missing };
 }
-

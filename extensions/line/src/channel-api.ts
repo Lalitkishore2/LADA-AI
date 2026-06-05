@@ -21,4 +21,3 @@ export {
 };
 
 export type { ChannelPlugin, LineConfig, LADAConfig, ResolvedLineAccount };
-

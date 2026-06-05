@@ -28,4 +28,3 @@ export function detectPluginAutoEnableCandidates(params: {
     registry,
   });
 }
-

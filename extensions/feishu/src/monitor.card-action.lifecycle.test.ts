@@ -221,4 +221,3 @@ describe("Feishu card-action lifecycle", () => {
     expectFeishuReplyDispatcherSentFinalReplyOnce({ createFeishuReplyDispatcherMock });
   });
 });
-

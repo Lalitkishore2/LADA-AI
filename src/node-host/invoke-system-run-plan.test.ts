@@ -802,9 +802,7 @@ describe("hardenApprovedExecutionPaths", () => {
     withFakeRuntimeBin({
       binName: "pnpm",
       run: () => {
-        const tmp = fs.mkdtempSync(
-          path.join(os.tmpdir(), "lada-pnpm-dlx-package-runtime-token-"),
-        );
+        const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "lada-pnpm-dlx-package-runtime-token-"));
         try {
           expectApprovalPlanWithoutMutableOperand(["pnpm", "dlx", "cowsay", "node"], tmp);
         } finally {
@@ -911,4 +909,3 @@ describe("hardenApprovedExecutionPaths", () => {
     }
   });
 });
-

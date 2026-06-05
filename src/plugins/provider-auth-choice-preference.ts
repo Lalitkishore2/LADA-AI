@@ -40,4 +40,3 @@ export async function resolvePreferredProviderForAuthChoice(params: {
   }
   return undefined;
 }
-

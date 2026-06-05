@@ -444,8 +444,8 @@ lada pairing list feishu
 
 ## Gateway management commands
 
-| Command                    | Description                   |
-| -------------------------- | ----------------------------- |
+| Command                | Description                   |
+| ---------------------- | ----------------------------- |
 | `lada gateway status`  | Show gateway status           |
 | `lada gateway install` | Install/start gateway service |
 | `lada gateway stop`    | Stop gateway service          |
@@ -791,4 +791,3 @@ Feishu currently exposes these runtime actions:
 - [Groups](/channels/groups) — group chat behavior and mention gating
 - [Channel Routing](/channels/channel-routing) — session routing for messages
 - [Security](/gateway/security) — access model and hardening
-

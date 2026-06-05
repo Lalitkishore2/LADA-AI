@@ -125,4 +125,3 @@ describe("web_fetch provider fallback normalization", () => {
     expect(details.finalUrl).toBe("https://example.com/fallback");
   });
 });
-

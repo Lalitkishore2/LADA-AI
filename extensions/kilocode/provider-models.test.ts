@@ -214,4 +214,3 @@ describe("discoverKilocodeModels (fetch path)", () => {
     });
   });
 });
-

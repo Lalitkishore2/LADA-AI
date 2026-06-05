@@ -560,4 +560,3 @@ export async function loadCompactHooksHarness(): Promise<{
     onSessionTranscriptUpdate: transcriptEvents.onSessionTranscriptUpdate,
   };
 }
-

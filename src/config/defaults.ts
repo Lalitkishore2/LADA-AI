@@ -378,4 +378,3 @@ export function applyCompactionDefaults(cfg: LADAConfig): LADAConfig {
 export function resetSessionDefaultsWarningForTests() {
   defaultWarnState = { warned: false };
 }
-

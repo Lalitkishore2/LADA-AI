@@ -511,4 +511,3 @@ describe("Discord model picker interactions", () => {
     expect(loadSpy).toHaveBeenCalledWith(context.cfg, "worker");
   });
 });
-

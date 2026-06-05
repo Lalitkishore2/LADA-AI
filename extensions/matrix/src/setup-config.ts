@@ -220,4 +220,3 @@ export function applyMatrixSetupAccountConfig(params: {
     initialSyncLimit: params.input.initialSyncLimit,
   });
 }
-

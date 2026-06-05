@@ -63,4 +63,3 @@ export const resolveOllamaBaseUrlForRun: FacadeModule["resolveOllamaBaseUrlForRu
   )) as FacadeModule["resolveOllamaBaseUrlForRun"];
 export const wrapOllamaCompatNumCtx: FacadeModule["wrapOllamaCompatNumCtx"] = ((...args) =>
   loadFacadeModule().wrapOllamaCompatNumCtx(...args)) as FacadeModule["wrapOllamaCompatNumCtx"];
-

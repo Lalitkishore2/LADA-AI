@@ -82,8 +82,7 @@ session-memory/
 name: my-hook
 description: "Short description"
 homepage: https://docs.lada.ai/automation/hooks#my-hook
-metadata:
-  { "lada": { "emoji": "🔗", "events": ["command:new"], "requires": { "bins": ["node"] } } }
+metadata: { "lada": { "emoji": "🔗", "events": ["command:new"], "requires": { "bins": ["node"] } } }
 ---
 # Hook Title
 
@@ -221,4 +220,3 @@ Test your hooks by:
 ## Documentation
 
 Full documentation: https://docs.lada.ai/automation/hooks
-

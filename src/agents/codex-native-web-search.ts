@@ -109,10 +109,7 @@ export function hasCodexNativeWebSearchTool(tools: unknown): boolean {
   );
 }
 
-export function hasAvailableCodexAuth(params: {
-  config?: LADAConfig;
-  agentDir?: string;
-}): boolean {
+export function hasAvailableCodexAuth(params: { config?: LADAConfig; agentDir?: string }): boolean {
   if (params.agentDir) {
     try {
       if (
@@ -282,9 +279,7 @@ export function isCodexNativeWebSearchRelevant(params: {
   });
 }
 
-export function describeCodexNativeWebSearch(
-  config: LADAConfig | undefined,
-): string | undefined {
+export function describeCodexNativeWebSearch(config: LADAConfig | undefined): string | undefined {
   if (config?.tools?.web?.search?.enabled === false) {
     return undefined;
   }
@@ -295,4 +290,3 @@ export function describeCodexNativeWebSearch(
   }
   return `Codex native search: ${nativeConfig.mode} for Codex-capable models`;
 }
-

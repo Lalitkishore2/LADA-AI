@@ -36,4 +36,3 @@ describe("resolveSnapshotPlan", () => {
     expect(plan.format).toBe("ai");
   });
 });
-

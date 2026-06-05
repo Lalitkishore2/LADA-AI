@@ -11,4 +11,3 @@ export const telegramSetupPlugin: ChannelPlugin<ResolvedTelegramAccount, Telegra
     setup: telegramSetupAdapter,
   }),
 };
-

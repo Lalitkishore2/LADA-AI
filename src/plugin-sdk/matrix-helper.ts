@@ -56,4 +56,3 @@ export const resolveMatrixLegacyFlatStoragePaths: FacadeModule["resolveMatrixLeg
     loadFacadeModule()["resolveMatrixLegacyFlatStoragePaths"](
       ...args,
     )) as FacadeModule["resolveMatrixLegacyFlatStoragePaths"];
-

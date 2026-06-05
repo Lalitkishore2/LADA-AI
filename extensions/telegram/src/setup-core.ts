@@ -123,4 +123,3 @@ export const telegramSetupAdapter: ChannelSetupAdapter = createEnvPatchedAccount
   buildPatch: (input) =>
     input.tokenFile ? { tokenFile: input.tokenFile } : input.token ? { botToken: input.token } : {},
 });
-

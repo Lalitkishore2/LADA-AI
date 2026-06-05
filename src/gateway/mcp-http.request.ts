@@ -94,9 +94,7 @@ export function resolveMcpRequestContext(
 ): McpRequestContext {
   return {
     sessionKey: resolveScopedSessionKey(cfg, getHeader(req, "x-session-key")),
-    messageProvider:
-      normalizeMessageChannel(getHeader(req, "x-lada-message-channel")) ?? undefined,
+    messageProvider: normalizeMessageChannel(getHeader(req, "x-lada-message-channel")) ?? undefined,
     accountId: normalizeOptionalString(getHeader(req, "x-lada-account-id")),
   };
 }
-

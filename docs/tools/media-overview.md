@@ -58,4 +58,3 @@ Video and music generation run as background tasks because provider processing t
 - [Music Generation](/tools/music-generation) -- creating music and audio tracks
 - [Text-to-Speech](/tools/tts) -- converting replies to spoken audio
 - [Media Understanding](/nodes/media-understanding) -- understanding inbound images, audio, and video
-

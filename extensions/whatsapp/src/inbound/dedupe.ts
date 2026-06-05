@@ -60,4 +60,3 @@ export function isRecentOutboundMessage(params: {
   }
   return recentOutboundMessages.peek(key);
 }
-

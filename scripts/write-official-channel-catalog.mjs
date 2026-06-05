@@ -93,4 +93,3 @@ export function writeOfficialChannelCatalog(params = {}) {
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   writeOfficialChannelCatalog();
 }
-

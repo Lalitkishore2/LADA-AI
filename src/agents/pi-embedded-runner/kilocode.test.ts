@@ -31,4 +31,3 @@ describe("kilocode cache-ttl eligibility", () => {
     }
   });
 });
-

@@ -446,4 +446,3 @@ describe("dispatchReplyFromConfig reply_dispatch hook", () => {
     });
   });
 });
-

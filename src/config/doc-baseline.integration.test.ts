@@ -145,4 +145,3 @@ describe("config doc baseline integration", () => {
     });
   });
 });
-

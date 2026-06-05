@@ -184,4 +184,3 @@ describe("maybeInstallDaemon", () => {
     expect(progressSetLabel).toHaveBeenLastCalledWith("Gateway service restart scheduled.");
   });
 });
-

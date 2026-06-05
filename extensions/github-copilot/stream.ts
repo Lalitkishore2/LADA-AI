@@ -39,4 +39,3 @@ export function wrapCopilotAnthropicStream(baseStreamFn: StreamFn | undefined): 
 export function wrapCopilotProviderStream(ctx: ProviderWrapStreamFnContext): StreamFn {
   return wrapCopilotAnthropicStream(ctx.streamFn);
 }
-

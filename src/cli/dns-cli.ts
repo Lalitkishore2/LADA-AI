@@ -154,9 +154,7 @@ export function registerDnsCli(program: Command) {
       );
       defaultRuntime.log("");
       defaultRuntime.log(
-        theme.heading(
-          "Recommended config ($LADA_CONFIG_PATH, default ~/.lada/lada.json):",
-        ),
+        theme.heading("Recommended config ($LADA_CONFIG_PATH, default ~/.lada/lada.json):"),
       );
       defaultRuntime.writeJson({
         gateway: { bind: "auto" },
@@ -258,4 +256,3 @@ export function registerDnsCli(program: Command) {
       }
     });
 }
-

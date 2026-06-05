@@ -186,4 +186,3 @@ export function resetDiscordComponentRuntimeMocks() {
   });
   buildPluginBindingResolvedTextMock.mockReset().mockReturnValue("Binding approved.");
 }
-

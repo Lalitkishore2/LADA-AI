@@ -55,4 +55,3 @@ export async function waitForCronRunCompletion(params: {
     `timed out waiting for cron run completion for ${params.jobId}: ${formatErrorMessage(lastEntries)}`,
   );
 }
-

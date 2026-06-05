@@ -26,4 +26,3 @@ export const ollamaMemoryEmbeddingProviderAdapter: MemoryEmbeddingProviderAdapte
     };
   },
 };
-

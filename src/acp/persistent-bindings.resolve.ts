@@ -38,4 +38,3 @@ export function resolveConfiguredAcpBindingSpecBySessionKey(params: {
   const resolved = resolveConfiguredBindingRecordBySessionKey(params);
   return resolved ? resolveConfiguredAcpBindingSpecFromRecord(resolved.record) : null;
 }
-

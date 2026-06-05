@@ -29,8 +29,7 @@ export function shouldHideCliBannerForCommandPath(
   env: NodeJS.ProcessEnv = process.env,
 ): boolean {
   return (
-    isTruthyEnvValue(env.LADA_HIDE_BANNER) ||
-    resolveCliCommandPathPolicy(commandPath).hideBanner
+    isTruthyEnvValue(env.LADA_HIDE_BANNER) || resolveCliCommandPathPolicy(commandPath).hideBanner
   );
 }
 
@@ -60,4 +59,3 @@ export function resolveCliStartupPolicy(params: {
     }),
   };
 }
-

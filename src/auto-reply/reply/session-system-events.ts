@@ -110,4 +110,3 @@ export async function drainFormattedSystemEvents(params: {
   // for regular user content.
   return systemLines.join("\n");
 }
-

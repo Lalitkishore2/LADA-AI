@@ -23,4 +23,3 @@ export const zaloApprovalAuth = createResolvedApproverActionAuthAdapter({
   },
   normalizeSenderId: (value) => normalizeZaloApproverId(value),
 });
-

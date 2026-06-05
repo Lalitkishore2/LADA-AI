@@ -111,4 +111,3 @@ export const createIMessageTestPlugin = (params?: {
     normalizeTarget: (raw) => normalizeIMessageTestHandle(raw),
   },
 });
-

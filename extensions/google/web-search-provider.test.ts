@@ -33,4 +33,3 @@ describe("google web search provider", () => {
     expect(__testing.resolveGeminiModel({ model: "  gemini-2.5-pro  " })).toBe("gemini-2.5-pro");
   });
 });
-

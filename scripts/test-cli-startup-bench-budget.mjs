@@ -50,8 +50,7 @@ const opts = parseFlagArgs(
     runs: 1,
     warmup: 0,
     timeoutMs: 30_000,
-    maxDurationRegressionPct:
-      readEnvNumber("LADA_STARTUP_BENCH_MAX_DURATION_REGRESSION_PCT") ?? 20,
+    maxDurationRegressionPct: readEnvNumber("LADA_STARTUP_BENCH_MAX_DURATION_REGRESSION_PCT") ?? 20,
     maxRssRegressionPct: readEnvNumber("LADA_STARTUP_BENCH_MAX_RSS_REGRESSION_PCT") ?? 20,
   },
   [
@@ -168,4 +167,3 @@ for (const [id, baselineCase] of baselineCases) {
 if (failed) {
   process.exit(1);
 }
-

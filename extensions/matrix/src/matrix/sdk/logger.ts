@@ -106,4 +106,3 @@ export const LogService = {
     activeLogger.error(module, ...messageOrObject);
   },
 };
-

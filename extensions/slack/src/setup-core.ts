@@ -112,15 +112,7 @@ function createSlackTokenCredential(params: {
     },
     applyUseEnv: ({ cfg, accountId }: { cfg: LADAConfig; accountId: string }) =>
       enableSlackAccount(cfg, accountId),
-    applySet: ({
-      cfg,
-      accountId,
-      value,
-    }: {
-      cfg: LADAConfig;
-      accountId: string;
-      value: unknown;
-    }) =>
+    applySet: ({ cfg, accountId, value }: { cfg: LADAConfig; accountId: string; value: unknown }) =>
       patchChannelConfigForAccount({
         cfg,
         channel,
@@ -284,4 +276,3 @@ export function createSlackSetupWizardProxy(
     fallbackResolvedGroupAllowlist: (entries) => entries,
   });
 }
-

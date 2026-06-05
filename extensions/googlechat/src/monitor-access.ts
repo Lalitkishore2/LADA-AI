@@ -406,4 +406,3 @@ export async function applyGoogleChatInboundAccessPolicy(params: {
     groupSystemPrompt: normalizeOptionalString(groupEntry?.systemPrompt),
   };
 }
-

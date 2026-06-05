@@ -385,4 +385,3 @@ flowchart TD
 - [Doctor](/gateway/doctor) — automated health checks and repairs
 - [Channel Troubleshooting](/channels/troubleshooting) — channel connectivity issues
 - [Automation Troubleshooting](/automation/cron-jobs#troubleshooting) — cron and heartbeat issues
-

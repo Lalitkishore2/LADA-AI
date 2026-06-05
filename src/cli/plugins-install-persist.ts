@@ -62,4 +62,3 @@ export async function persistHookPackInstall(params: {
   logHookPackRestartHint();
   return next;
 }
-

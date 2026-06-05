@@ -260,4 +260,3 @@ describe("Windows startup fallback", () => {
     });
   });
 });
-

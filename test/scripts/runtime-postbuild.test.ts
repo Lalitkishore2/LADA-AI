@@ -80,4 +80,3 @@ describe("runtime postbuild static assets", () => {
     await expect(fs.stat(path.join(distDir, "library.js"))).rejects.toThrow();
   });
 });
-

@@ -200,4 +200,3 @@
     "reason": "re-exports plugin-sdk via relative path; use lada/plugin-sdk/<subpath>"
   }
 ]
-

@@ -199,4 +199,3 @@ describe("collectMatchingSchemaPaths", () => {
     expect(paths.has("tools.media.audio.request.proxy.url")).toBe(true);
   });
 });
-

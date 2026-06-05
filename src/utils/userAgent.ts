@@ -6,6 +6,5 @@
  */
 
 export function getLADACodeUserAgent(): string {
-  return `lada-code/${MACRO.VERSION}`
+  return `lada-code/${MACRO.VERSION}`;
 }
-

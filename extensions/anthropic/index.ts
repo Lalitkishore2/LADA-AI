@@ -9,4 +9,3 @@ export default definePluginEntry({
     return registerAnthropicPlugin(api);
   },
 });
-

@@ -92,4 +92,3 @@ export function createWebChannelStatusController(statusSink?: (status: WebChanne
     },
   };
 }
-

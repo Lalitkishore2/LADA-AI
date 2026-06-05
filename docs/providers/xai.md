@@ -120,4 +120,3 @@ parameters, provider selection, and failover behavior.
 - `x_search` and `code_execution` are owned by the bundled xAI plugin rather than hardcoded into the core model runtime.
 - `code_execution` is remote xAI sandbox execution, not local [`exec`](/tools/exec).
 - For the broader provider overview, see [Model providers](/providers/index).
-

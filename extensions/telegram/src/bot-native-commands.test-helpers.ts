@@ -210,4 +210,3 @@ export function findNotAuthorizedCalls(sendMessage: AnyAsyncMock) {
     (call) => typeof call[1] === "string" && call[1].includes("not authorized"),
   );
 }
-

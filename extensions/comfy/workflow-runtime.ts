@@ -1,9 +1,6 @@
 import fs from "node:fs/promises";
 import type { LADAConfig } from "lada/plugin-sdk/config-runtime";
-import {
-  isProviderApiKeyConfigured,
-  type AuthProfileStore,
-} from "lada/plugin-sdk/provider-auth";
+import { isProviderApiKeyConfigured, type AuthProfileStore } from "lada/plugin-sdk/provider-auth";
 import { resolveApiKeyForProvider } from "lada/plugin-sdk/provider-auth-runtime";
 import {
   assertOkOrThrowHttpError,
@@ -773,4 +770,3 @@ export async function runComfyWorkflow(params: {
     outputNodeIds: Array.from(new Set(outputFiles.map((entry) => entry.nodeId))),
   };
 }
-

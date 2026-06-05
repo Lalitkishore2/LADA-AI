@@ -70,4 +70,3 @@ export function resolveGeminiCliSelectedAuthType(): string | undefined {
 export function isGeminiCliPersonalOAuth(): boolean {
   return resolveGeminiCliSelectedAuthType() === "oauth-personal";
 }
-

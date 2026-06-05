@@ -83,4 +83,3 @@ describe("provider public artifacts", () => {
     ).toBe(providerConfig);
   });
 });
-

@@ -96,4 +96,3 @@ Errors (stable codes):
 - Off: “Location sharing is disabled.”
 - While Using: “Only when LADA is open.”
 - Precise: “Use precise GPS location. Toggle off to share approximate location.”
-

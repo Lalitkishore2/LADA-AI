@@ -7,4 +7,3 @@ describe("telegram channel config api", () => {
     expect(TELEGRAM_COMMAND_NAME_PATTERN.toString()).toBe(sdkTelegramCommandNamePattern.toString());
   });
 });
-

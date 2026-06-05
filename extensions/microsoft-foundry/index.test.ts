@@ -721,4 +721,3 @@ describe("microsoft-foundry plugin", () => {
     expect(result.defaultModel).toBe("microsoft-foundry/deployment-gpt5");
   });
 });
-

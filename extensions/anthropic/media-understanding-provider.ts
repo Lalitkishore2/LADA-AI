@@ -13,4 +13,3 @@ export const anthropicMediaUnderstandingProvider: MediaUnderstandingProvider = {
   describeImage: describeImageWithModel,
   describeImages: describeImagesWithModel,
 };
-

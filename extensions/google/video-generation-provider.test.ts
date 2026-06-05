@@ -155,4 +155,3 @@ describe("google video generation provider", () => {
     );
   });
 });
-

@@ -138,4 +138,3 @@ lada honcho search <query> [-k N] [-d D] # Semantic search over memory
 - [Honcho LADA integration guide](https://docs.honcho.dev/v3/guides/integrations/lada)
 - [Memory](/concepts/memory) -- LADA memory overview
 - [Context Engines](/concepts/context-engine) -- how plugin context engines work
-

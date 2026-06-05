@@ -69,4 +69,3 @@ describe("resetCommand", () => {
     expect(runtime.log).not.toHaveBeenCalledWith(expect.stringContaining("lada backup create"));
   });
 });
-

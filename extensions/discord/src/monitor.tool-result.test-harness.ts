@@ -68,4 +68,3 @@ vi.spyOn(configRuntimeModule, "updateLastRoute").mockImplementation(
   (...args) => updateLastRouteMock(...args) as never,
 );
 vi.spyOn(configRuntimeModule, "resolveSessionKey").mockImplementation(vi.fn() as never);
-

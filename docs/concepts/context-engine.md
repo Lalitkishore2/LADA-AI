@@ -283,4 +283,3 @@ See also: [Compaction](/concepts/compaction), [Context](/concepts/context),
 - [Context](/concepts/context) — how context is built for agent turns
 - [Plugin Architecture](/plugins/architecture) — registering context engine plugins
 - [Compaction](/concepts/compaction) — summarizing long conversations
-

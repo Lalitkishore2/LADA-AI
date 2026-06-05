@@ -21,4 +21,3 @@ export async function resolveStickerVisionSupportRuntime(params: {
   }
   return modelSupportsVision(entry);
 }
-

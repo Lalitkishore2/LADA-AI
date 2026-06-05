@@ -505,4 +505,3 @@ describe("noteSecurityWarnings gateway exposure", () => {
     expect(message).not.toContain('Heartbeat agent "ops"');
   });
 });
-

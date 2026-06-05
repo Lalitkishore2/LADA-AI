@@ -165,4 +165,3 @@ describe("stageBundledPluginRuntimeDeps", () => {
     expect(installs[0]?.peerDependenciesMeta).toBeUndefined();
   });
 });
-

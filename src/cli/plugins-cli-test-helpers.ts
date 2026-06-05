@@ -71,10 +71,10 @@ vi.mock("../config/config.js", () => ({
       ...args,
     )) as (typeof import("../config/config.js"))["readConfigFileSnapshot"],
   writeConfigFile: ((config: LADAConfig) =>
-    invokeMock<
-      [LADAConfig],
-      ReturnType<(typeof import("../config/config.js"))["writeConfigFile"]>
-    >(writeConfigFile, config)) as (typeof import("../config/config.js"))["writeConfigFile"],
+    invokeMock<[LADAConfig], ReturnType<(typeof import("../config/config.js"))["writeConfigFile"]>>(
+      writeConfigFile,
+      config,
+    )) as (typeof import("../config/config.js"))["writeConfigFile"],
   replaceConfigFile: ((
     params: Parameters<(typeof import("../config/config.js"))["replaceConfigFile"]>[0],
   ) =>
@@ -376,8 +376,9 @@ export function resetPluginsCliTestState() {
   });
   writeConfigFile.mockResolvedValue(undefined);
   replaceConfigFile.mockImplementation(
-    (async (params: { nextConfig: LADAConfig }) =>
-      await writeConfigFile(params.nextConfig)) as (...args: unknown[]) => Promise<unknown>,
+    (async (params: { nextConfig: LADAConfig }) => await writeConfigFile(params.nextConfig)) as (
+      ...args: unknown[]
+    ) => Promise<unknown>,
   );
   resolveStateDir.mockReturnValue("/tmp/lada-state");
   resolveMarketplaceInstallShortcut.mockResolvedValue(null);
@@ -452,4 +453,3 @@ export function resetPluginsCliTestState() {
     ((cfg: LADAConfig) => cfg) as (...args: unknown[]) => unknown,
   );
 }
-

@@ -41,4 +41,3 @@ export function restorePlatformPathEnv(snapshot: PlatformPathEnvSnapshot): void 
     process.env[key] = value;
   }
 }
-

@@ -1,23 +1,18 @@
+import type { TextBlockParam } from "@anthropic-ai/sdk/resources/index.mjs";
+import figures from "figures";
+import * as React from "react";
 import { c as _c } from "react/compiler-runtime";
-import type { TextBlockParam } from '@anthropic-ai/sdk/resources/index.mjs';
-import figures from 'figures';
-import * as React from 'react';
-import { COMMAND_MESSAGE_TAG } from '../../constants/xml.js';
-import { Box, Text } from '../../ink.js';
-import { extractTag } from '../../utils/messages.js';
+import { COMMAND_MESSAGE_TAG } from "../../constants/xml.js";
+import { Box, Text } from "../../ink.js";
+import { extractTag } from "../../utils/messages.js";
 type Props = {
   addMargin: boolean;
   param: TextBlockParam;
 };
 export function UserCommandMessage(t0) {
   const $ = _c(19);
-  const {
-    addMargin,
-    param: t1
-  } = t0;
-  const {
-    text
-  } = t1;
+  const { addMargin, param: t1 } = t0;
+  const { text } = t1;
   let t2;
   if ($[0] !== text) {
     t2 = extractTag(text, COMMAND_MESSAGE_TAG);
@@ -51,7 +46,12 @@ export function UserCommandMessage(t0) {
     }
     let t6;
     if ($[5] !== commandMessage) {
-      t6 = <Text>{t5}<Text color="text">Skill({commandMessage})</Text></Text>;
+      t6 = (
+        <Text>
+          {t5}
+          <Text color="text">Skill({commandMessage})</Text>
+        </Text>
+      );
       $[5] = commandMessage;
       $[6] = t6;
     } else {
@@ -59,7 +59,16 @@ export function UserCommandMessage(t0) {
     }
     let t7;
     if ($[7] !== t4 || $[8] !== t6) {
-      t7 = <Box flexDirection="column" marginTop={t4} backgroundColor="userMessageBackground" paddingRight={1}>{t6}</Box>;
+      t7 = (
+        <Box
+          flexDirection="column"
+          marginTop={t4}
+          backgroundColor="userMessageBackground"
+          paddingRight={1}
+        >
+          {t6}
+        </Box>
+      );
       $[7] = t4;
       $[8] = t6;
       $[9] = t7;
@@ -88,7 +97,12 @@ export function UserCommandMessage(t0) {
   }
   let t7;
   if ($[14] !== content) {
-    t7 = <Text>{t6}<Text color="text">{content}</Text></Text>;
+    t7 = (
+      <Text>
+        {t6}
+        <Text color="text">{content}</Text>
+      </Text>
+    );
     $[14] = content;
     $[15] = t7;
   } else {
@@ -96,7 +110,16 @@ export function UserCommandMessage(t0) {
   }
   let t8;
   if ($[16] !== t5 || $[17] !== t7) {
-    t8 = <Box flexDirection="column" marginTop={t5} backgroundColor="userMessageBackground" paddingRight={1}>{t7}</Box>;
+    t8 = (
+      <Box
+        flexDirection="column"
+        marginTop={t5}
+        backgroundColor="userMessageBackground"
+        paddingRight={1}
+      >
+        {t7}
+      </Box>
+    );
     $[16] = t5;
     $[17] = t7;
     $[18] = t8;

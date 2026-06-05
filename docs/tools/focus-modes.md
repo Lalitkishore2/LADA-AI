@@ -8,7 +8,7 @@ title: "Focus Modes"
 
 # Focus Modes
 
-Focus Modes are a feature that allows LADA to tailor search sources, AI systemic behavior, constraints, and output formatting based strictly on the query context. 
+Focus Modes are a feature that allows LADA to tailor search sources, AI systemic behavior, constraints, and output formatting based strictly on the query context.
 
 The Focus Mode Manager automatically alters what domains LADA prefers to query (e.g. searching StackOverflow specifically for `code` mode) and adds distinct role-prompting additions to the underlying model interaction.
 
@@ -26,6 +26,7 @@ LADA comes with multiple built-in Focus Modes:
 ## How it works
 
 The `FocusModeManager` intercepts the query phase during AI inference:
+
 1. **Auto-Detection**: The system continuously analyzes the raw input prompt for semantic markers (e.g., words like `calculate`, `integral`, or `function`, `API`) to seamlessly swap modes.
 2. **Search Keyword Injection**: When a mode is triggered, background tools silently inject required keywords to maximize relevant hits. (e.g. Academic mode appends "research paper study" implicitly).
 3. **Format Injection**: Hardcodes style instructions directly into the overarching system prompt just-in-time, enforcing that models adhere to the selected strict formatting style.

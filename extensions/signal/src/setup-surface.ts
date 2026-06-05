@@ -88,4 +88,3 @@ export const signalSetupWizard: ChannelSetupWizard = {
 };
 
 export { normalizeSignalAccountInput, parseSignalAllowFromEntries, signalSetupAdapter };
-

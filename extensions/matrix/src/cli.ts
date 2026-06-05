@@ -1196,4 +1196,3 @@ export function registerMatrixCli(params: { program: Command }): void {
       });
     });
 }
-

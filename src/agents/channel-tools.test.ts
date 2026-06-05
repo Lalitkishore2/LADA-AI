@@ -139,4 +139,3 @@ describe("channel tools", () => {
     expect(listChannelSupportedActions({ cfg, channel: "telegram" })).toEqual(["react"]);
   });
 });
-

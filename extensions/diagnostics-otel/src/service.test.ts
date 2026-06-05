@@ -242,19 +242,13 @@ describe("diagnostics-otel service", () => {
     });
 
     expect(telemetryState.counters.get("lada.webhook.received")?.add).toHaveBeenCalled();
-    expect(
-      telemetryState.histograms.get("lada.webhook.duration_ms")?.record,
-    ).toHaveBeenCalled();
+    expect(telemetryState.histograms.get("lada.webhook.duration_ms")?.record).toHaveBeenCalled();
     expect(telemetryState.counters.get("lada.message.queued")?.add).toHaveBeenCalled();
     expect(telemetryState.counters.get("lada.message.processed")?.add).toHaveBeenCalled();
-    expect(
-      telemetryState.histograms.get("lada.message.duration_ms")?.record,
-    ).toHaveBeenCalled();
+    expect(telemetryState.histograms.get("lada.message.duration_ms")?.record).toHaveBeenCalled();
     expect(telemetryState.histograms.get("lada.queue.wait_ms")?.record).toHaveBeenCalled();
     expect(telemetryState.counters.get("lada.session.stuck")?.add).toHaveBeenCalled();
-    expect(
-      telemetryState.histograms.get("lada.session.stuck_age_ms")?.record,
-    ).toHaveBeenCalled();
+    expect(telemetryState.histograms.get("lada.session.stuck_age_ms")?.record).toHaveBeenCalled();
     expect(telemetryState.counters.get("lada.run.attempt")?.add).toHaveBeenCalled();
 
     const spanNames = telemetryState.tracer.startSpan.mock.calls.map((call) => call[0]);
@@ -365,4 +359,3 @@ describe("diagnostics-otel service", () => {
     await service.stop?.(ctx);
   });
 });
-

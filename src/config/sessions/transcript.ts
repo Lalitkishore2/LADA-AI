@@ -252,4 +252,3 @@ async function transcriptHasIdempotencyKey(
   }
   return undefined;
 }
-

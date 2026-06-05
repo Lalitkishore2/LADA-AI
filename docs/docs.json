@@ -911,6 +911,170 @@
     {
       "source": "/automation/gmail-pubsub",
       "destination": "/automation/cron-jobs"
+    },
+    {
+      "source": "/API_WEBSOCKET_REFERENCE",
+      "destination": "/reference/api-websocket-reference"
+    },
+    {
+      "source": "/api-websocket-reference",
+      "destination": "/reference/api-websocket-reference"
+    },
+    {
+      "source": "/BASELINE_TARGETS",
+      "destination": "/reference/baseline-targets"
+    },
+    {
+      "source": "/baseline-targets",
+      "destination": "/reference/baseline-targets"
+    },
+    {
+      "source": "/CONTRIBUTING",
+      "destination": "/reference/contributing"
+    },
+    {
+      "source": "/contributing",
+      "destination": "/reference/contributing"
+    },
+    {
+      "source": "/IMPLEMENTATION_GUIDE",
+      "destination": "/reference/implementation-guide"
+    },
+    {
+      "source": "/implementation-guide",
+      "destination": "/reference/implementation-guide"
+    },
+    {
+      "source": "/INTEGRATION_EXAMPLES",
+      "destination": "/reference/integration-examples"
+    },
+    {
+      "source": "/integration-examples",
+      "destination": "/reference/integration-examples"
+    },
+    {
+      "source": "/VALIDATION_PLAYBOOK",
+      "destination": "/reference/validation-playbook"
+    },
+    {
+      "source": "/validation-playbook",
+      "destination": "/reference/validation-playbook"
+    },
+    {
+      "source": "/WORKFLOW",
+      "destination": "/reference/workflow-reference"
+    },
+    {
+      "source": "/workflow-reference",
+      "destination": "/reference/workflow-reference"
+    },
+    {
+      "source": "/date-time",
+      "destination": "/reference/date-time"
+    },
+    {
+      "source": "/pi",
+      "destination": "/reference/pi"
+    },
+    {
+      "source": "/auth-credential-semantics",
+      "destination": "/gateway/auth-credential-semantics"
+    },
+    {
+      "source": "/network",
+      "destination": "/gateway/network"
+    },
+    {
+      "source": "/logging",
+      "destination": "/gateway/logging-overview"
+    },
+    {
+      "source": "/gateway/logging",
+      "destination": "/gateway/logging-internals"
+    },
+    {
+      "source": "/prose",
+      "destination": "/tools/prose"
+    },
+    {
+      "source": "/pi-dev",
+      "destination": "/start/pi-dev"
+    },
+    {
+      "source": "/vps",
+      "destination": "/install/vps"
+    },
+    {
+      "source": "/ci",
+      "destination": "/help/ci"
+    },
+    {
+      "source": "/RUNTIME_HARDENING_BACKLOG_2026-04-07",
+      "destination": "/security/runtime-hardening-backlog"
+    },
+    {
+      "source": "/runtime-hardening-backlog",
+      "destination": "/security/runtime-hardening-backlog"
+    },
+    {
+      "source": "/RUNTIME_FALLBACK_SEVERITY_RUNBOOK_2026-04-07",
+      "destination": "/diagnostics/runtime-fallback-severity-runbook"
+    },
+    {
+      "source": "/runtime-fallback-severity-runbook",
+      "destination": "/diagnostics/runtime-fallback-severity-runbook"
+    },
+    {
+      "source": "/STARTUP_DIAGNOSTICS_TRIAGE_RUNBOOK_2026-04-07",
+      "destination": "/diagnostics/startup-diagnostics-triage-runbook"
+    },
+    {
+      "source": "/startup-diagnostics-triage-runbook",
+      "destination": "/diagnostics/startup-diagnostics-triage-runbook"
+    },
+    {
+      "source": "/ARCHITECTURE",
+      "destination": "/archived/architecture-pyqt5"
+    },
+    {
+      "source": "/ARCHITECTURE_v12",
+      "destination": "/archived/architecture-v12"
+    },
+    {
+      "source": "/AUDIT_SUMMARY_2026_04",
+      "destination": "/archived/audit-summary-2026-04"
+    },
+    {
+      "source": "/LADA_OPENCLAW_TODO_HANDOFF_2026-04-07",
+      "destination": "/archived/lada-openclaw-todo-handoff-2026-04-07"
+    },
+    {
+      "source": "/OPENCLAW_ANALYSIS",
+      "destination": "/archived/openclaw-analysis"
+    },
+    {
+      "source": "/RUNTIME_STABILIZATION_CLOSEOUT_2026-04-07",
+      "destination": "/archived/runtime-stabilization-closeout-2026-04-07"
+    },
+    {
+      "source": "/SESSION_SUMMARY",
+      "destination": "/archived/session-summary"
+    },
+    {
+      "source": "/CLAUDE",
+      "destination": "/help/faq"
+    },
+    {
+      "source": "/docs.acp",
+      "destination": "/reference/acp-bridge"
+    },
+    {
+      "source": "/VISION",
+      "destination": "/reference/vision"
+    },
+    {
+      "source": "/opencode",
+      "destination": "/archived/opencode-debugging-session"
     }
   ],
   "navigation": {
@@ -936,11 +1100,7 @@
               },
               {
                 "group": "Guides",
-                "pages": [
-                  "start/lada",
-                  "start/wizard-cli-reference",
-                  "start/wizard-cli-automation"
-                ]
+                "pages": ["start/lada", "start/wizard-cli-reference", "start/wizard-cli-automation"]
               }
             ]
           },
@@ -973,7 +1133,7 @@
                   "install/gcp",
                   "install/hetzner",
                   "install/kubernetes",
-                  "vps",
+                  "install/vps",
                   "install/macos-vm",
                   "install/northflank",
                   "install/oracle",
@@ -1055,6 +1215,7 @@
                   "concepts/context",
                   "concepts/context-engine",
                   "concepts/agent-workspace",
+                  "concepts/browser-shell",
                   "concepts/soul",
                   "concepts/oauth",
                   "start/bootstrapping"
@@ -1145,7 +1306,7 @@
                   "tools/skills-config",
                   "tools/slash-commands",
                   "tools/clawhub",
-                  "prose"
+                  "tools/prose"
                 ]
               },
               {
@@ -1333,15 +1494,15 @@
                       "gateway/configuration-reference",
                       "gateway/configuration-examples",
                       "gateway/authentication",
-                      "auth-credential-semantics",
+                      "gateway/auth-credential-semantics",
                       "gateway/secrets",
                       "gateway/secrets-plan-contract",
                       "gateway/trusted-proxy-auth",
                       "gateway/health",
                       "gateway/heartbeat",
                       "gateway/doctor",
-                      "gateway/logging",
-                      "logging",
+                      "gateway/logging-internals",
+                      "gateway/logging-overview",
                       "gateway/gateway-lock",
                       "gateway/background-process",
                       "gateway/multiple-gateways",
@@ -1372,7 +1533,7 @@
                   {
                     "group": "Networking and discovery",
                     "pages": [
-                      "network",
+                      "gateway/network",
                       "gateway/network-model",
                       "gateway/pairing",
                       "gateway/discovery",
@@ -1390,7 +1551,8 @@
                 "pages": [
                   "security/formal-verification",
                   "security/THREAT-MODEL-ATLAS",
-                  "security/CONTRIBUTING-THREAT-MODEL"
+                  "security/CONTRIBUTING-THREAT-MODEL",
+                  "security/runtime-hardening-backlog"
                 ]
               },
               {
@@ -1509,7 +1671,23 @@
               },
               {
                 "group": "RPC and API",
-                "pages": ["reference/rpc", "reference/device-models"]
+                "pages": [
+                  "reference/rpc",
+                  "reference/device-models",
+                  "reference/api-websocket-reference",
+                  "reference/acp-bridge"
+                ]
+              },
+              {
+                "group": "Developer guides",
+                "pages": [
+                  "reference/contributing",
+                  "reference/workflow-reference",
+                  "reference/implementation-guide",
+                  "reference/validation-playbook",
+                  "reference/baseline-targets",
+                  "reference/integration-examples"
+                ]
               },
               {
                 "group": "Templates",
@@ -1528,7 +1706,7 @@
               {
                 "group": "Technical reference",
                 "pages": [
-                  "pi",
+                  "reference/pi",
                   "reference/wizard",
                   "reference/token-use",
                   "reference/secretref-credential-surface",
@@ -1536,7 +1714,7 @@
                   "reference/api-usage-costs",
                   "reference/transcript-hygiene",
                   "reference/memory-config",
-                  "date-time"
+                  "reference/date-time"
                 ]
               },
               {
@@ -1551,7 +1729,7 @@
               },
               {
                 "group": "Project",
-                "pages": ["reference/credits"]
+                "pages": ["reference/credits", "reference/vision"]
               },
               {
                 "group": "Release policy",
@@ -1578,7 +1756,9 @@
                   "help/testing",
                   "help/scripts",
                   "debug/node-issue",
-                  "diagnostics/flags"
+                  "diagnostics/flags",
+                  "diagnostics/runtime-fallback-severity-runbook",
+                  "diagnostics/startup-diagnostics-triage-runbook"
                 ]
               },
               {
@@ -1587,11 +1767,11 @@
               },
               {
                 "group": "Developer setup",
-                "pages": ["start/setup", "pi-dev"]
+                "pages": ["start/setup", "start/pi-dev"]
               },
               {
                 "group": "Contributing",
-                "pages": ["ci"]
+                "pages": ["help/ci"]
               },
               {
                 "group": "Docs meta",
@@ -1604,4 +1784,3 @@
     ]
   }
 }
-

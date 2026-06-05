@@ -71,4 +71,3 @@ export async function resolveSlackChannelType(params: {
 export function __resetSlackChannelTypeCacheForTest(): void {
   SLACK_CHANNEL_TYPE_CACHE.clear();
 }
-

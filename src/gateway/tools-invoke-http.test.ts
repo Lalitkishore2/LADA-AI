@@ -871,4 +871,3 @@ describe("POST /tools/invoke", () => {
     expect(nodesAdminRes.status).toBe(404);
   });
 });
-

@@ -112,4 +112,3 @@ describe("info command handlers", () => {
     }
   });
 });
-

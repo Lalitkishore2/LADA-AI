@@ -10,4 +10,3 @@ export function buildXaiProvider(
     models: buildXaiCatalogModels(),
   };
 }
-

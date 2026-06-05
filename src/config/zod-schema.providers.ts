@@ -158,4 +158,3 @@ export const ChannelsSchema: z.ZodType<ChannelsConfig | undefined> = z
   })
   .transform((value, ctx) => normalizeBundledChannelConfigs(value as ChannelsConfig, ctx))
   .optional() as z.ZodType<ChannelsConfig | undefined>;
-

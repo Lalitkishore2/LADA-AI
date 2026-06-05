@@ -117,4 +117,3 @@ describe("listManifestInstalledChannelIds", () => {
     expect(resolved.entries.map((entry) => entry.id)).toEqual(["telegram"]);
   });
 });
-

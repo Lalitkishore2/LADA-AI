@@ -1032,4 +1032,3 @@ async function copyFileWithinRootLegacy(
     }
   }
 }
-

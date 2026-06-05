@@ -123,9 +123,8 @@ vi.mock("./sdk-runtime.js", () => ({
 }));
 
 vi.mock("lada/plugin-sdk/routing", async () => {
-  const actual = await vi.importActual<typeof import("lada/plugin-sdk/routing")>(
-    "lada/plugin-sdk/routing",
-  );
+  const actual =
+    await vi.importActual<typeof import("lada/plugin-sdk/routing")>("lada/plugin-sdk/routing");
   return {
     ...actual,
     resolveAgentRoute: resolveAgentRouteMock,
@@ -692,4 +691,3 @@ describe("DiscordVoiceManager", () => {
     expect(autoJoinSpy).toHaveBeenCalledTimes(1);
   });
 });
-

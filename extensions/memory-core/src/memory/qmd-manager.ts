@@ -281,11 +281,7 @@ export class QmdMemoryManager implements MemorySearchManager {
   private readonly sessionWarm = new Set<string>();
   private collectionPatternFlag: QmdCollectionPatternFlag | null = "--glob";
 
-  private constructor(params: {
-    cfg: LADAConfig;
-    agentId: string;
-    resolved: ResolvedQmdConfig;
-  }) {
+  private constructor(params: { cfg: LADAConfig; agentId: string; resolved: ResolvedQmdConfig }) {
     this.cfg = params.cfg;
     this.agentId = params.agentId;
     this.qmd = params.resolved;
@@ -2705,4 +2701,3 @@ export class QmdMemoryManager implements MemorySearchManager {
     return [command, normalizedQuery, "--json", "-n", String(limit)];
   }
 }
-

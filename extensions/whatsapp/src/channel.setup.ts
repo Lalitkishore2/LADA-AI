@@ -21,4 +21,3 @@ export const whatsappSetupPlugin: ChannelPlugin<ResolvedWhatsAppAccount> = {
     isConfigured: async (account) => await webAuthExists(account.authDir),
   }),
 };
-

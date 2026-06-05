@@ -810,4 +810,3 @@ export const de: TranslationMap = {
     },
   },
 };
-

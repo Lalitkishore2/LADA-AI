@@ -189,4 +189,3 @@ describe("monitorSignalProvider autostart", () => {
     ).resolves.toBeUndefined();
   });
 });
-

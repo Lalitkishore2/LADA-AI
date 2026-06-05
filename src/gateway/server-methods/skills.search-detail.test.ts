@@ -201,4 +201,3 @@ describe("skills.detail handler", () => {
     expect(fetchClawHubSkillDetailMock).not.toHaveBeenCalled();
   });
 });
-

@@ -244,10 +244,7 @@ async function runRuntimeWebTools(params: { config: LADAConfig; env?: NodeJS.Pro
   return { metadata, resolvedConfig, context };
 }
 
-function createProviderSecretRefConfig(
-  provider: ProviderUnderTest,
-  envRefId: string,
-): LADAConfig {
+function createProviderSecretRefConfig(provider: ProviderUnderTest, envRefId: string): LADAConfig {
   return asConfig({
     tools: {
       web: {
@@ -1260,4 +1257,3 @@ describe("runtime web tools resolution", () => {
     expect(resolvePluginWebFetchProvidersMock).not.toHaveBeenCalled();
   });
 });
-

@@ -91,4 +91,3 @@ function collectToolNamesFromFile(sourcePath: string, names: Set<string>) {
     }
   }
 }
-

@@ -800,4 +800,3 @@ export const pt_BR: TranslationMap = {
     },
   },
 };
-

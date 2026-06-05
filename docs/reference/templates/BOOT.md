@@ -10,4 +10,3 @@ read_when:
 Add short, explicit instructions for what LADA should do on startup (enable `hooks.internal.enabled`).
 If the task sends a message, use the message tool and then reply with the exact
 silent token `NO_REPLY` / `no_reply`.
-

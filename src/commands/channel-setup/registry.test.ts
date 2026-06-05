@@ -56,4 +56,3 @@ describe("resolveChannelSetupWizardAdapterForPlugin", () => {
     expect(resolveChannelSetupWizardAdapterForPlugin(plugin)).toBe(setupWizard);
   });
 });
-

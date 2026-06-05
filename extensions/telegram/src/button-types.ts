@@ -82,4 +82,3 @@ export function resolveTelegramInlineButtons(params: {
     params.buttons ?? buildTelegramInteractiveButtons(normalizeInteractiveReply(params.interactive))
   );
 }
-

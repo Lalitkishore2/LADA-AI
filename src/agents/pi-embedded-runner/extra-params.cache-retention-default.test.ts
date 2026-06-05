@@ -240,12 +240,7 @@ describe("cacheRetention default behavior", () => {
 
   it("defaults to 'short' for anthropic-vertex without explicit config", () => {
     expect(
-      resolveCacheRetention(
-        undefined,
-        "anthropic-vertex",
-        "anthropic-messages",
-        "lada-sonnet-4-6",
-      ),
+      resolveCacheRetention(undefined, "anthropic-vertex", "anthropic-messages", "lada-sonnet-4-6"),
     ).toBe("short");
   });
 
@@ -279,4 +274,3 @@ describe("anthropic-family cache semantics", () => {
     expect(isOpenRouterAnthropicModelRef("OpenRouter", "Anthropic/LADA-Sonnet-4")).toBe(true);
   });
 });
-

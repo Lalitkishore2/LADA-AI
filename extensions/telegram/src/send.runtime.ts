@@ -8,4 +8,3 @@ export {
   normalizePollInput,
 } from "lada/plugin-sdk/media-runtime";
 export { loadWebMedia } from "lada/plugin-sdk/web-media";
-

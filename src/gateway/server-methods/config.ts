@@ -696,4 +696,3 @@ export const configHandlers: GatewayRequestHandlers = {
     }
   },
 };
-

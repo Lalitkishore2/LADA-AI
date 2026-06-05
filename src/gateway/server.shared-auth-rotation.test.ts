@@ -227,4 +227,3 @@ describe("gateway shared auth rotation with unchanged SecretRefs", () => {
     }
   });
 });
-

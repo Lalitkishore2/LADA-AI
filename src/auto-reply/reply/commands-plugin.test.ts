@@ -11,10 +11,7 @@ vi.mock("../../plugins/commands.js", () => ({
   executePluginCommand: executePluginCommandMock,
 }));
 
-function buildPluginParams(
-  commandBodyNormalized: string,
-  cfg: LADAConfig,
-): HandleCommandsParams {
+function buildPluginParams(commandBodyNormalized: string, cfg: LADAConfig): HandleCommandsParams {
   return {
     cfg,
     ctx: {
@@ -73,4 +70,3 @@ describe("handlePluginCommand", () => {
     );
   });
 });
-

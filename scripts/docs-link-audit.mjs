@@ -81,6 +81,9 @@ const markdownFiles = allFiles.filter((abs) => {
     return false;
   }
   const rel = normalizeSlashes(path.relative(DOCS_DIR, abs));
+  if (rel.startsWith("archived/")) {
+    return false;
+  }
   return !isGeneratedTranslatedDoc(rel);
 });
 const routes = new Set();
@@ -441,4 +444,3 @@ function isCliEntry() {
 if (isCliEntry()) {
   process.exit(runDocsLinkAuditCli());
 }
-

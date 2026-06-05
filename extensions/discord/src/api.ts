@@ -1,9 +1,5 @@
 import { resolveFetch } from "lada/plugin-sdk/fetch-runtime";
-import {
-  resolveRetryConfig,
-  retryAsync,
-  type RetryConfig,
-} from "lada/plugin-sdk/retry-runtime";
+import { resolveRetryConfig, retryAsync, type RetryConfig } from "lada/plugin-sdk/retry-runtime";
 
 const DISCORD_API_BASE = "https://discord.com/api/v10";
 const DISCORD_API_RETRY_DEFAULTS = {
@@ -138,4 +134,3 @@ export async function fetchDiscord<T>(
     },
   );
 }
-

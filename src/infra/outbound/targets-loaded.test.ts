@@ -46,4 +46,3 @@ describe("tryResolveLoadedOutboundTarget", () => {
     ).toEqual({ ok: true, to: "123456789" });
   });
 });
-

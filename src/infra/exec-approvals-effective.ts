@@ -260,4 +260,3 @@ export function resolveExecPolicyScopeSnapshot(params: {
     allowedDecisions: resolveExecApprovalAllowedDecisions({ ask: effectiveAsk }),
   };
 }
-

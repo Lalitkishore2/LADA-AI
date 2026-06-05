@@ -41,4 +41,3 @@ describe("scripts/run-vitest", () => {
     expect(shouldSuppressVitestStderrLine("real failure output\n")).toBe(false);
   });
 });
-

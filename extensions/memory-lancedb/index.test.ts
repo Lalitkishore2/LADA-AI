@@ -445,4 +445,3 @@ describe("lancedb runtime loader", () => {
     expect(installRuntime).toHaveBeenCalledTimes(2);
   });
 });
-

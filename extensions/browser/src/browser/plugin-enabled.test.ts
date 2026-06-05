@@ -21,4 +21,3 @@ describe("isDefaultBrowserPluginEnabled", () => {
     ).toBe(false);
   });
 });
-

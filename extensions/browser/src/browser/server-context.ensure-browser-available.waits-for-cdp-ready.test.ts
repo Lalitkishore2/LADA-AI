@@ -135,4 +135,3 @@ describe("browser server-context ensureBrowserAvailable", () => {
     expect(stopLADAChrome).not.toHaveBeenCalled();
   });
 });
-

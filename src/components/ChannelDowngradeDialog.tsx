@@ -1,9 +1,9 @@
+import React from "react";
 import { c as _c } from "react/compiler-runtime";
-import React from 'react';
-import { Text } from '../ink.js';
-import { Select } from './CustomSelect/index.js';
-import { Dialog } from './design-system/Dialog.js';
-export type ChannelDowngradeChoice = 'downgrade' | 'stay' | 'cancel';
+import { Text } from "../ink.js";
+import { Select } from "./CustomSelect/index.js";
+import { Dialog } from "./design-system/Dialog.js";
+export type ChannelDowngradeChoice = "downgrade" | "stay" | "cancel";
 type Props = {
   currentVersion: string;
   onChoice: (choice: ChannelDowngradeChoice) => void;
@@ -15,10 +15,7 @@ type Props = {
  */
 export function ChannelDowngradeDialog(t0) {
   const $ = _c(17);
-  const {
-    currentVersion,
-    onChoice
-  } = t0;
+  const { currentVersion, onChoice } = t0;
   let t1;
   if ($[0] !== onChoice) {
     t1 = function handleSelect(value) {
@@ -43,7 +40,12 @@ export function ChannelDowngradeDialog(t0) {
   const handleCancel = t2;
   let t3;
   if ($[4] !== currentVersion) {
-    t3 = <Text>The stable channel may have an older version than what you're currently running ({currentVersion}).</Text>;
+    t3 = (
+      <Text>
+        The stable channel may have an older version than what you're currently running (
+        {currentVersion}).
+      </Text>
+    );
     $[4] = currentVersion;
     $[5] = t3;
   } else {
@@ -60,7 +62,7 @@ export function ChannelDowngradeDialog(t0) {
   if ($[7] === Symbol.for("react.memo_cache_sentinel")) {
     t5 = {
       label: "Allow possible downgrade to stable version",
-      value: "downgrade" as ChannelDowngradeChoice
+      value: "downgrade" as ChannelDowngradeChoice,
     };
     $[7] = t5;
   } else {
@@ -69,10 +71,13 @@ export function ChannelDowngradeDialog(t0) {
   const t6 = `Stay on current version (${currentVersion}) until stable catches up`;
   let t7;
   if ($[8] !== t6) {
-    t7 = [t5, {
-      label: t6,
-      value: "stay" as ChannelDowngradeChoice
-    }];
+    t7 = [
+      t5,
+      {
+        label: t6,
+        value: "stay" as ChannelDowngradeChoice,
+      },
+    ];
     $[8] = t6;
     $[9] = t7;
   } else {
@@ -89,7 +94,19 @@ export function ChannelDowngradeDialog(t0) {
   }
   let t9;
   if ($[13] !== handleCancel || $[14] !== t3 || $[15] !== t8) {
-    t9 = <Dialog title="Switch to Stable Channel" onCancel={handleCancel} color="permission" hideBorder={true} hideInputGuide={true}>{t3}{t4}{t8}</Dialog>;
+    t9 = (
+      <Dialog
+        title="Switch to Stable Channel"
+        onCancel={handleCancel}
+        color="permission"
+        hideBorder={true}
+        hideInputGuide={true}
+      >
+        {t3}
+        {t4}
+        {t8}
+      </Dialog>
+    );
     $[13] = handleCancel;
     $[14] = t3;
     $[15] = t8;

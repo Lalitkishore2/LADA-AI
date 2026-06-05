@@ -119,4 +119,3 @@ describe("scripts/test-report-utils runVitestJsonReport", () => {
     );
   });
 });
-

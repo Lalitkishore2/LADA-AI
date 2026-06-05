@@ -12,4 +12,3 @@ export type CoreConfig = {
 };
 
 export type CoreAgentDeps = LADAPluginApi["runtime"]["agent"];
-

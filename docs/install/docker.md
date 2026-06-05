@@ -124,8 +124,8 @@ and setup-time config writes through `lada-gateway` with
 
 The setup script accepts these optional environment variables:
 
-| Variable                       | Purpose                                                          |
-| ------------------------------ | ---------------------------------------------------------------- |
+| Variable                   | Purpose                                                          |
+| -------------------------- | ---------------------------------------------------------------- |
 | `LADA_IMAGE`               | Use a remote image instead of building locally                   |
 | `LADA_DOCKER_APT_PACKAGES` | Install extra apt packages during build (space-separated)        |
 | `LADA_EXTENSIONS`          | Pre-install extension deps at build time (space-separated names) |
@@ -404,4 +404,3 @@ scripts/sandbox-setup.sh
 - [ClawDock](/install/clawdock) — Docker Compose community setup
 - [Updating](/install/updating) — keeping LADA up to date
 - [Configuration](/gateway/configuration) — gateway configuration after install
-

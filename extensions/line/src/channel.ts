@@ -198,4 +198,3 @@ export const linePlugin: ChannelPlugin<ResolvedLineAccount> = createChatChannelP
   security: lineSecurityAdapter,
   outbound: lineOutboundAdapter,
 });
-

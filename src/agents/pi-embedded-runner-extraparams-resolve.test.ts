@@ -215,4 +215,3 @@ describe("resolveExtraParams", () => {
     expect(result).toBeUndefined();
   });
 });
-

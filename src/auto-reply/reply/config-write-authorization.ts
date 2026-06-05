@@ -31,4 +31,3 @@ export function resolveConfigWriteDeniedText(params: {
     fallbackChannelId: params.channelId,
   });
 }
-

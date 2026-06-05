@@ -143,4 +143,3 @@ describe("manager cache", () => {
     expect(cache.cache.size).toBe(0);
   });
 });
-

@@ -334,4 +334,3 @@ export function resolveGatewayDriftCheckCredentialsFromConfig(params: {
     localTokenPrecedence: "config-first",
   });
 }
-

@@ -36,4 +36,3 @@ export function applyQaSetup(params: {
   }
   return nextCfg as LADAConfig;
 }
-

@@ -78,4 +78,3 @@ describe("security audit config include permissions", () => {
     );
   });
 });
-

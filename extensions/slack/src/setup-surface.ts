@@ -167,4 +167,3 @@ export const slackSetupWizard: ChannelSetupWizard = createSlackSetupWizardBase({
       prompter,
     }),
 });
-

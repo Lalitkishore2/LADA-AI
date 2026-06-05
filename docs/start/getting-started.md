@@ -146,4 +146,3 @@ lada dashboard
 
 Full reference: [Environment variables](/help/environment).
 </Accordion>
-

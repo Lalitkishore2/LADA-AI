@@ -222,4 +222,3 @@ describe("gateway OpenAI-compatible HTTP shared-secret auth", () => {
     }
   });
 });
-

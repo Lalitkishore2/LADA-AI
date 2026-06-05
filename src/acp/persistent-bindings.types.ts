@@ -170,4 +170,3 @@ export function toResolvedConfiguredAcpBinding(
     record,
   };
 }
-

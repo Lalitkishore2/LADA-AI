@@ -12,4 +12,3 @@ export const zaiMediaUnderstandingProvider: MediaUnderstandingProvider = {
   describeImage: describeImageWithModel,
   describeImages: describeImagesWithModel,
 };
-

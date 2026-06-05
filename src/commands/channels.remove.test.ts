@@ -121,4 +121,3 @@ describe("channelsRemoveCommand", () => {
     expect(runtime.exit).not.toHaveBeenCalled();
   });
 });
-

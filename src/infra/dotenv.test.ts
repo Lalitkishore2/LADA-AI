@@ -130,10 +130,7 @@ describe("loadDotEnv", () => {
         process.env.HOME = base;
         process.env.FOO = "from-shell";
         await writeEnvFile(path.join(stateDir, ".env"), "FOO=from-global\n");
-        await writeEnvFile(
-          path.join(base, ".config", "lada", "gateway.env"),
-          "FOO=from-gateway\n",
-        );
+        await writeEnvFile(path.join(base, ".config", "lada", "gateway.env"), "FOO=from-gateway\n");
 
         vi.spyOn(process, "cwd").mockReturnValue(cwdDir);
         const warn = vi.spyOn(console, "warn").mockImplementation(() => undefined);
@@ -483,10 +480,7 @@ describe("loadCliDotEnv", () => {
         const defaultStateDir = path.join(base, ".lada");
         process.env.LADA_STATE_DIR = defaultStateDir;
         await writeEnvFile(path.join(defaultStateDir, ".env"), "FOO=from-global\n");
-        await writeEnvFile(
-          path.join(base, ".config", "lada", "gateway.env"),
-          "BAR=from-gateway\n",
-        );
+        await writeEnvFile(path.join(base, ".config", "lada", "gateway.env"), "BAR=from-gateway\n");
 
         vi.spyOn(process, "cwd").mockReturnValue(cwdDir);
         delete process.env.FOO;
@@ -506,10 +500,7 @@ describe("loadCliDotEnv", () => {
         const customStateDir = path.join(base, "custom-state");
         process.env.HOME = base;
         process.env.LADA_STATE_DIR = customStateDir;
-        await writeEnvFile(
-          path.join(base, ".config", "lada", "gateway.env"),
-          "FOO=from-gateway\n",
-        );
+        await writeEnvFile(path.join(base, ".config", "lada", "gateway.env"), "FOO=from-gateway\n");
 
         vi.spyOn(process, "cwd").mockReturnValue(cwdDir);
         delete process.env.FOO;
@@ -613,4 +604,3 @@ describe("loadCliDotEnv", () => {
     });
   });
 });
-

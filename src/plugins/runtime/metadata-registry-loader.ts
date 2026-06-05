@@ -24,4 +24,3 @@ export function loadPluginMetadataRegistrySnapshot(options?: {
     }),
   );
 }
-

@@ -48,4 +48,3 @@ describe("createLiveTargetMatcher", () => {
     expect(matcher.matchesModel("openrouter", "openai/gpt-5.4")).toBe(true);
   });
 });
-

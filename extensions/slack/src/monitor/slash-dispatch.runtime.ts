@@ -12,8 +12,7 @@ import { resolveAgentRoute as resolveAgentRouteImpl } from "lada/plugin-sdk/rout
 import { deliverSlackSlashReplies as deliverSlackSlashRepliesImpl } from "./replies.js";
 
 type ResolveChunkMode = typeof import("lada/plugin-sdk/reply-runtime").resolveChunkMode;
-type FinalizeInboundContext =
-  typeof import("lada/plugin-sdk/reply-runtime").finalizeInboundContext;
+type FinalizeInboundContext = typeof import("lada/plugin-sdk/reply-runtime").finalizeInboundContext;
 type DispatchReplyWithDispatcher =
   typeof import("lada/plugin-sdk/reply-runtime").dispatchReplyWithDispatcher;
 type ResolveConversationLabel =
@@ -72,4 +71,3 @@ export function deliverSlackSlashReplies(
 ): ReturnType<DeliverSlackSlashReplies> {
   return deliverSlackSlashRepliesImpl(...args);
 }
-

@@ -5,4 +5,3 @@ export {
   WEBHOOK_ANOMALY_COUNTER_DEFAULTS,
   WEBHOOK_RATE_LIMIT_DEFAULTS,
 } from "lada/plugin-sdk/webhook-ingress";
-

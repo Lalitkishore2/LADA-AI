@@ -66,4 +66,3 @@ export function resolveFastModeState(params: {
 
   return { enabled: false, source: "default" };
 }
-

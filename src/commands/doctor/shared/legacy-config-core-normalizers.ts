@@ -21,10 +21,7 @@ function buildLegacyTalkProviderCompat(
   return Object.keys(compat).length > 0 ? compat : undefined;
 }
 
-export function normalizeLegacyBrowserConfig(
-  cfg: LADAConfig,
-  changes: string[],
-): LADAConfig {
+export function normalizeLegacyBrowserConfig(cfg: LADAConfig, changes: string[]): LADAConfig {
   const rawBrowser = cfg.browser;
   if (!isRecord(rawBrowser)) {
     return cfg;
@@ -181,10 +178,7 @@ type ModelProviderEntry = Partial<
 >;
 type ModelsConfigPatch = Partial<NonNullable<LADAConfig["models"]>>;
 
-export function normalizeLegacyNanoBananaSkill(
-  cfg: LADAConfig,
-  changes: string[],
-): LADAConfig {
+export function normalizeLegacyNanoBananaSkill(cfg: LADAConfig, changes: string[]): LADAConfig {
   const NANO_BANANA_SKILL_KEY = "nano-banana-pro";
   const NANO_BANANA_MODEL = "google/gemini-3-pro-image-preview";
   const rawSkills = cfg.skills;
@@ -601,4 +595,3 @@ export function normalizeLegacyMistralModelMaxTokens(
     },
   };
 }
-

@@ -68,10 +68,7 @@ export function registerStatusHealthSessionsCommands(program: Command) {
           ["lada status --all", "Full diagnosis (read-only)."],
           ["lada status --json", "Machine-readable output."],
           ["lada status --usage", "Show model provider usage/quota snapshots."],
-          [
-            "lada status --deep",
-            "Run channel probes (WA + Telegram + Discord + Slack + Signal).",
-          ],
+          ["lada status --deep", "Run channel probes (WA + Telegram + Discord + Slack + Signal)."],
           ["lada status --deep --timeout 5000", "Tighten probe timeout."],
         ])}`,
     )
@@ -191,10 +188,7 @@ export function registerStatusHealthSessionsCommands(program: Command) {
           ["lada sessions cleanup --enforce", "Apply maintenance now."],
           ["lada sessions cleanup --agent work --dry-run", "Preview one agent store."],
           ["lada sessions cleanup --all-agents --dry-run", "Preview all agent stores."],
-          [
-            "lada sessions cleanup --enforce --store ./tmp/sessions.json",
-            "Use a specific store.",
-          ],
+          ["lada sessions cleanup --enforce --store ./tmp/sessions.json", "Use a specific store."],
         ])}`,
     )
     .action(async (opts, command) => {
@@ -437,4 +431,3 @@ export function registerStatusHealthSessionsCommands(program: Command) {
       });
     });
 }
-

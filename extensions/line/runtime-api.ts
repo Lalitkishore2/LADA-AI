@@ -8,10 +8,7 @@ export type {
   LADAPluginApi,
   PluginRuntime,
 } from "lada/plugin-sdk/core";
-export type {
-  ChannelGatewayContext,
-  ChannelStatusIssue,
-} from "lada/plugin-sdk/channel-contract";
+export type { ChannelGatewayContext, ChannelStatusIssue } from "lada/plugin-sdk/channel-contract";
 export { clearAccountEntryFields } from "lada/plugin-sdk/core";
 export { buildChannelConfigSchema } from "lada/plugin-sdk/channel-config-schema";
 export type { ReplyPayload } from "lada/plugin-sdk/reply-runtime";
@@ -126,4 +123,3 @@ export type {
   RichMenuResponse,
   RichMenuSize,
 } from "./src/rich-menu.js";
-

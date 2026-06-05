@@ -492,8 +492,7 @@ vi.mock("./auth-store.runtime.js", () => ({
 
 vi.mock("./session.runtime.js", () => {
   const created = createMockBaileys();
-  (globalThis as Record<PropertyKey, unknown>)[Symbol.for("lada:lastSocket")] =
-    created.lastSocket;
+  (globalThis as Record<PropertyKey, unknown>)[Symbol.for("lada:lastSocket")] = created.lastSocket;
   return {
     ...created.mod,
   };
@@ -577,4 +576,3 @@ export function getLastSocket(): MockBaileysSocket {
   }
   throw new Error("Invalid Baileys socket getter");
 }
-

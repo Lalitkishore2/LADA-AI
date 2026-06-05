@@ -293,9 +293,7 @@ describe("commands registry", () => {
   });
 
   it("keeps telegram-style command mentions for other bots", () => {
-    expect(normalizeCommandBody("/help@otherbot", { botUsername: "lada" })).toBe(
-      "/help@otherbot",
-    );
+    expect(normalizeCommandBody("/help@otherbot", { botUsername: "lada" })).toBe("/help@otherbot");
   });
 
   it("keeps unregistered dock underscore aliases unchanged", () => {
@@ -442,4 +440,3 @@ describe("commands registry args", () => {
     expect(menu).toBeNull();
   });
 });
-

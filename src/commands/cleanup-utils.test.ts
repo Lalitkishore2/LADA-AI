@@ -28,10 +28,7 @@ describe("buildCleanupPlan", () => {
     expect(plan.configInsideState).toBe(true);
     expect(plan.oauthInsideState).toBe(false);
     expect(new Set(plan.workspaceDirs)).toEqual(
-      new Set([
-        path.join(tmpRoot, "lada-workspace-1"),
-        path.join(tmpRoot, "lada-workspace-2"),
-      ]),
+      new Set([path.join(tmpRoot, "lada-workspace-1"), path.join(tmpRoot, "lada-workspace-2")]),
     );
   });
 });
@@ -101,4 +98,3 @@ describe("cleanup path removals", () => {
     expect(logs).toContain("[dry-run] remove /tmp/lada-workspace-2");
   });
 });
-

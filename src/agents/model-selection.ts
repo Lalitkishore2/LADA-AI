@@ -755,8 +755,7 @@ export function resolveThinkingDefault(params: {
     explicitModelConfigured &&
     typeof catalogCandidate?.name === "string" &&
     /4\.6\b/.test(catalogCandidate.name) &&
-    (normalizedModel.startsWith("lada-opus-4-6") ||
-      normalizedModel.startsWith("lada-sonnet-4-6"))
+    (normalizedModel.startsWith("lada-opus-4-6") || normalizedModel.startsWith("lada-sonnet-4-6"))
   ) {
     return "adaptive";
   }
@@ -828,4 +827,3 @@ export function normalizeModelSelection(value: unknown): string | undefined {
   }
   return undefined;
 }
-

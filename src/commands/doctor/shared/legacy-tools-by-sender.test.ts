@@ -81,4 +81,3 @@ describe("doctor legacy toolsBySender helpers", () => {
     ]);
   });
 });
-

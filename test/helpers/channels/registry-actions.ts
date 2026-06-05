@@ -211,4 +211,3 @@ export function getActionContractRegistry(): ActionsContractEntry[] {
   ];
   return actionContractRegistryCache;
 }
-

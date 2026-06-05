@@ -23,4 +23,3 @@ export const matrixApprovalAuth = createResolvedApproverActionAuthAdapter({
     getMatrixApprovalAuthApprovers({ cfg: cfg as CoreConfig, accountId }),
   normalizeSenderId: (value) => normalizeMatrixApproverId(value),
 });
-

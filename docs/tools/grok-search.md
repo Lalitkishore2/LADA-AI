@@ -100,4 +100,3 @@ Provider-specific filters are not currently supported.
 - [Web Search overview](/tools/web) -- all providers and auto-detection
 - [x_search in Web Search](/tools/web#x_search) -- first-class X search via xAI
 - [Gemini Search](/tools/gemini-search) -- AI-synthesized answers via Google grounding
-

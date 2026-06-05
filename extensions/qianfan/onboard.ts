@@ -59,4 +59,3 @@ export function applyQianfanProviderConfig(cfg: LADAConfig): LADAConfig {
 export function applyQianfanConfig(cfg: LADAConfig): LADAConfig {
   return qianfanPresetAppliers.applyConfig(cfg);
 }
-

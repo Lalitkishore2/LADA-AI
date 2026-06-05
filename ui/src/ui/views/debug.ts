@@ -142,4 +142,3 @@ ${formatEventPayload(evt.payload)}</pre
     </section>
   `;
 }
-

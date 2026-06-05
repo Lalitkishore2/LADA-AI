@@ -1,17 +1,17 @@
+import * as React from "react";
 import { c as _c } from "react/compiler-runtime";
-import * as React from 'react';
-import { useTerminalSize } from '../../../hooks/useTerminalSize.js';
-import { useTheme } from '../../../ink.js';
-import { filterToolProgressMessages, type Tool, type Tools } from '../../../Tool.js';
-import type { ProgressMessage } from '../../../types/message.js';
-import type { buildMessageLookups } from '../../../utils/messages.js';
-import { FallbackToolUseRejectedMessage } from '../../FallbackToolUseRejectedMessage.js';
+import { useTerminalSize } from "../../../hooks/useTerminalSize.js";
+import { useTheme } from "../../../ink.js";
+import { filterToolProgressMessages, type Tool, type Tools } from "../../../Tool.js";
+import type { ProgressMessage } from "../../../types/message.js";
+import type { buildMessageLookups } from "../../../utils/messages.js";
+import { FallbackToolUseRejectedMessage } from "../../FallbackToolUseRejectedMessage.js";
 type Props = {
   input: {
     [key: string]: unknown;
   };
   progressMessagesForMessage: ProgressMessage[];
-  style?: 'condensed';
+  style?: "condensed";
   tool?: Tool;
   tools: Tools;
   lookups: ReturnType<typeof buildMessageLookups>;
@@ -20,18 +20,8 @@ type Props = {
 };
 export function UserToolRejectMessage(t0) {
   const $ = _c(13);
-  const {
-    input,
-    progressMessagesForMessage,
-    style,
-    tool,
-    tools,
-    verbose,
-    isTranscriptMode
-  } = t0;
-  const {
-    columns
-  } = useTerminalSize();
+  const { input, progressMessagesForMessage, style, tool, tools, verbose, isTranscriptMode } = t0;
+  const { columns } = useTerminalSize();
   const [theme] = useTheme();
   if (!tool || !tool.renderToolUseRejectedMessage) {
     let t1;
@@ -46,7 +36,17 @@ export function UserToolRejectMessage(t0) {
   const t1 = tool.inputSchema;
   let t2;
   let t3;
-  if ($[1] !== columns || $[2] !== input || $[3] !== isTranscriptMode || $[4] !== progressMessagesForMessage || $[5] !== style || $[6] !== theme || $[7] !== tool || $[8] !== tools || $[9] !== verbose) {
+  if (
+    $[1] !== columns ||
+    $[2] !== input ||
+    $[3] !== isTranscriptMode ||
+    $[4] !== progressMessagesForMessage ||
+    $[5] !== style ||
+    $[6] !== theme ||
+    $[7] !== tool ||
+    $[8] !== tools ||
+    $[9] !== verbose
+  ) {
     t3 = Symbol.for("react.early_return_sentinel");
     bb0: {
       const parsedInput = t1.safeParse(input);
@@ -69,7 +69,7 @@ export function UserToolRejectMessage(t0) {
         progressMessagesForMessage: filterToolProgressMessages(progressMessagesForMessage),
         style,
         theme,
-        isTranscriptMode
+        isTranscriptMode,
       }) ?? <FallbackToolUseRejectedMessage />;
     }
     $[1] = columns;

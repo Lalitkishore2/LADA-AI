@@ -133,4 +133,3 @@ describe("doctor exec safe bin helpers", () => {
     rmSync(tempDir, { recursive: true, force: true });
   });
 });
-

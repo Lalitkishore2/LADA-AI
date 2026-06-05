@@ -460,4 +460,3 @@ export function loadGatewayPlugins(params: {
   const gatewayMethods = Array.from(new Set([...params.baseMethods, ...pluginMethods]));
   return { pluginRegistry, gatewayMethods };
 }
-

@@ -168,4 +168,3 @@ export function buildZaiModelDefinition(params: {
     maxTokens: params.maxTokens ?? catalog?.maxTokens ?? 131100,
   };
 }
-

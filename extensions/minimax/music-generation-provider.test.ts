@@ -181,4 +181,3 @@ describe("minimax music generation provider", () => {
     );
   });
 });
-

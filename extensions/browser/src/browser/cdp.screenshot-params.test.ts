@@ -200,4 +200,3 @@ describe("shouldUsePlaywrightForScreenshot routing", () => {
     ).toBe(true);
   });
 });
-

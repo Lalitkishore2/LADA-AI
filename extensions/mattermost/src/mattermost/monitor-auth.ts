@@ -316,4 +316,3 @@ export function authorizeMattermostCommandInvocation(params: {
     roomLabel,
   };
 }
-

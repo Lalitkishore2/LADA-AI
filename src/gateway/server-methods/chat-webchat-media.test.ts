@@ -100,4 +100,3 @@ describe("buildWebchatAudioContentBlocksFromReplyPayloads", () => {
     readSpy.mockRestore();
   });
 });
-

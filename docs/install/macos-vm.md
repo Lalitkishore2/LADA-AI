@@ -260,11 +260,11 @@ For true always-on, consider a dedicated Mac mini or a small VPS. See [VPS hosti
 
 ## Troubleshooting
 
-| Problem                  | Solution                                                                           |
-| ------------------------ | ---------------------------------------------------------------------------------- |
-| Can't SSH into VM        | Check "Remote Login" is enabled in VM's System Settings                            |
+| Problem                  | Solution                                                                       |
+| ------------------------ | ------------------------------------------------------------------------------ |
+| Can't SSH into VM        | Check "Remote Login" is enabled in VM's System Settings                        |
 | VM IP not showing        | Wait for VM to fully boot, run `lume get lada` again                           |
-| Lume command not found   | Add `~/.local/bin` to your PATH                                                    |
+| Lume command not found   | Add `~/.local/bin` to your PATH                                                |
 | WhatsApp QR not scanning | Ensure you're logged into the VM (not host) when running `lada channels login` |
 
 ---
@@ -279,4 +279,3 @@ For true always-on, consider a dedicated Mac mini or a small VPS. See [VPS hosti
 - [Lume CLI Reference](https://cua.ai/docs/lume/reference/cli-reference)
 - [Unattended VM Setup](https://cua.ai/docs/lume/guide/fundamentals/unattended-setup) (advanced)
 - [Docker Sandboxing](/install/docker) (alternative isolation approach)
-

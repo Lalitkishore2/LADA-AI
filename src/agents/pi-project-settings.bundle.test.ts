@@ -161,4 +161,3 @@ describe("loadEnabledBundlePiSettingsSnapshot", () => {
     expect(snapshot).toEqual({});
   });
 });
-

@@ -56,4 +56,3 @@ export const slackDoctor: ChannelDoctorAdapter = {
   normalizeCompatibilityConfig: normalizeSlackCompatibilityConfig,
   collectMutableAllowlistWarnings: collectSlackMutableAllowlistWarnings,
 };
-

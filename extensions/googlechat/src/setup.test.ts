@@ -545,4 +545,3 @@ describe("resolveGoogleChatAccount", () => {
     expect(resolved.credentialsFile).toBe("/tmp/alerts-sa.json");
   });
 });
-

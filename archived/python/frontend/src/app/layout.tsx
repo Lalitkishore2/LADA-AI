@@ -1,7 +1,7 @@
+import { Settings, MessageSquare, Layers, TerminalSquare } from "lucide-react";
 import type { Metadata } from "next";
 import { JetBrains_Mono, Manrope, Space_Grotesk } from "next/font/google";
 import Link from "next/link";
-import { Settings, MessageSquare, Layers, TerminalSquare } from "lucide-react";
 import "./globals.css";
 
 const manrope = Manrope({
@@ -24,11 +24,7 @@ export const metadata: Metadata = {
   description: "AI-powered desktop assistant with multi-provider support",
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
       lang="en"
@@ -81,11 +77,10 @@ export default function RootLayout({
 
         {/* Mobile header */}
         <div className="md:hidden fixed top-0 left-0 right-0 h-14 border-b border-[var(--border)] bg-[linear-gradient(180deg,rgba(18,25,35,.9)_0%,rgba(16,22,31,.84)_100%)] backdrop-blur flex items-center justify-between px-4 z-50">
-          <Link
-            href="/"
-            className="flex items-center gap-2 text-lg"
-          >
-            <span className="w-8 h-8 rounded-lg bg-[linear-gradient(140deg,var(--accent)_0%,var(--accent-dark)_100%)] flex items-center justify-center text-white text-sm shadow-[0_6px_16px_rgba(16,163,127,.25)]">L</span>
+          <Link href="/" className="flex items-center gap-2 text-lg">
+            <span className="w-8 h-8 rounded-lg bg-[linear-gradient(140deg,var(--accent)_0%,var(--accent-dark)_100%)] flex items-center justify-center text-white text-sm shadow-[0_6px_16px_rgba(16,163,127,.25)]">
+              L
+            </span>
             <span className="text-[var(--text)] font-semibold tracking-[0.01em]">LADA</span>
           </Link>
           <div className="flex items-center gap-2">

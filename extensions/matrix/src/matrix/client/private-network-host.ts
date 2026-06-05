@@ -54,4 +54,3 @@ export function isPrivateOrLoopbackHost(host: string): boolean {
   }
   return false;
 }
-

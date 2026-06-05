@@ -20,4 +20,3 @@ describe("gateway protocol push schema", () => {
     ).toBe(true);
   });
 });
-

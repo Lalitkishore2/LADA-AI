@@ -269,4 +269,3 @@ vi.mock("../../config/config.js", async () => {
     resolveGatewayPort: () => 18789,
   };
 });
-

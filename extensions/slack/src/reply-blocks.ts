@@ -18,4 +18,3 @@ export function resolveSlackReplyBlocks(payload: ReplyPayload): SlackBlock[] | u
   }
   return blocks.length > 0 ? blocks : undefined;
 }
-

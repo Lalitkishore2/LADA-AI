@@ -414,4 +414,3 @@ export function buildExecApprovalUnavailableReplyPayload(
     text: lines.join("\n\n"),
   };
 }
-

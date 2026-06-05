@@ -1,13 +1,10 @@
+import * as React from "react";
 import { c as _c } from "react/compiler-runtime";
-import * as React from 'react';
-import BashToolResultMessage from '../../tools/BashTool/BashToolResultMessage.js';
-import { extractTag } from '../../utils/messages.js';
+import BashToolResultMessage from "../../tools/BashTool/BashToolResultMessage.js";
+import { extractTag } from "../../utils/messages.js";
 export function UserBashOutputMessage(t0) {
   const $ = _c(10);
-  const {
-    content,
-    verbose
-  } = t0;
+  const { content, verbose } = t0;
   let t1;
   if ($[0] !== content) {
     const rawStdout = extractTag(content, "bash-stdout") ?? "";
@@ -31,7 +28,7 @@ export function UserBashOutputMessage(t0) {
   if ($[4] !== stderr || $[5] !== stdout) {
     t3 = {
       stdout,
-      stderr
+      stderr,
     };
     $[4] = stderr;
     $[5] = stdout;

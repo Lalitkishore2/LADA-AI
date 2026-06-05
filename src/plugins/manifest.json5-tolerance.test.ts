@@ -122,4 +122,3 @@ describe("loadPluginManifest JSON5 tolerance", () => {
     }
   });
 });
-

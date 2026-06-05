@@ -15,4 +15,3 @@ describe("security audit synced folder findings", () => {
     ).toBe(true);
   });
 });
-

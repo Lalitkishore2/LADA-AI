@@ -12,4 +12,3 @@ export function resolveShellEnvExpectedKeys(env: NodeJS.ProcessEnv): string[] {
     ]),
   ];
 }
-

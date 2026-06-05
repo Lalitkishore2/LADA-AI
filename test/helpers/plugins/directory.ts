@@ -31,4 +31,3 @@ export function expectDirectorySurface(directory: unknown): DirectorySurface {
     listGroups,
   };
 }
-

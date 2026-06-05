@@ -1,4 +1,4 @@
-import { authFetch } from '@/lib/lada-api';
+import { authFetch } from "@/lib/lada-api";
 
 export interface RemoteStatus {
   enabled: boolean;
@@ -80,7 +80,7 @@ export class RemoteApiError extends Error {
 
   constructor(message: string, status: number) {
     super(message);
-    this.name = 'RemoteApiError';
+    this.name = "RemoteApiError";
     this.status = status;
   }
 }
@@ -93,15 +93,19 @@ async function parseJsonSafe(response: Response): Promise<Record<string, unknown
   }
 }
 
-function toError(payload: Record<string, unknown>, fallback: string, status: number): RemoteApiError {
+function toError(
+  payload: Record<string, unknown>,
+  fallback: string,
+  status: number,
+): RemoteApiError {
   return new RemoteApiError(String(payload.detail || payload.error || fallback), status);
 }
 
 export async function fetchRemoteStatus(): Promise<RemoteStatus> {
-  const response = await authFetch('/remote/status');
+  const response = await authFetch("/remote/status");
   const payload = await parseJsonSafe(response);
   if (!response.ok) {
-    throw toError(payload, 'Could not load remote status', response.status);
+    throw toError(payload, "Could not load remote status", response.status);
   }
 
   return {
@@ -115,17 +119,17 @@ export async function fetchRemoteStatus(): Promise<RemoteStatus> {
     command_rpm: Number(payload.command_rpm || 0),
     files_rpm: Number(payload.files_rpm || 0),
     download_rpm: Number(payload.download_rpm || 0),
-    current_path: String(payload.current_path || ''),
-    request_id: String(payload.request_id || ''),
+    current_path: String(payload.current_path || ""),
+    request_id: String(payload.request_id || ""),
   };
 }
 
 export async function fetchRolloutStatus(deepCheck = false): Promise<RolloutStatus> {
-  const query = new URLSearchParams({ deep_check: deepCheck ? 'true' : 'false' });
+  const query = new URLSearchParams({ deep_check: deepCheck ? "true" : "false" });
   const response = await authFetch(`/rollout/status?${query.toString()}`);
   const payload = await parseJsonSafe(response);
   if (!response.ok) {
-    throw toError(payload, 'Could not load rollout status', response.status);
+    throw toError(payload, "Could not load rollout status", response.status);
   }
 
   const remotePayload = (payload.remote || {}) as Record<string, unknown>;
@@ -133,9 +137,9 @@ export async function fetchRolloutStatus(deepCheck = false): Promise<RolloutStat
   const readinessPayload = (payload.readiness || {}) as Record<string, unknown>;
 
   return {
-    request_id: String(payload.request_id || ''),
-    env_name: String(payload.env_name || ''),
-    rollout_stage: String(payload.rollout_stage || ''),
+    request_id: String(payload.request_id || ""),
+    env_name: String(payload.env_name || ""),
+    rollout_stage: String(payload.rollout_stage || ""),
     remote: {
       control_enabled: Boolean(remotePayload.control_enabled),
       downloads_enabled: Boolean(remotePayload.downloads_enabled),
@@ -146,10 +150,10 @@ export async function fetchRolloutStatus(deepCheck = false): Promise<RolloutStat
       enabled: Boolean(funnelPayload.enabled),
       binary_found: Boolean(funnelPayload.binary_found),
       deep_checked: Boolean(funnelPayload.deep_checked),
-      status: String(funnelPayload.status || 'unknown'),
+      status: String(funnelPayload.status || "unknown"),
       connected: Boolean(funnelPayload.connected),
-      dns_name: String(funnelPayload.dns_name || ''),
-      public_url: String(funnelPayload.public_url || ''),
+      dns_name: String(funnelPayload.dns_name || ""),
+      public_url: String(funnelPayload.public_url || ""),
     },
     readiness: {
       ready: Boolean(readinessPayload.ready),
@@ -160,7 +164,11 @@ export async function fetchRolloutStatus(deepCheck = false): Promise<RolloutStat
   };
 }
 
-export async function fetchRemoteFiles(path: string, page = 1, pageSize = 100): Promise<RemoteFilesResult> {
+export async function fetchRemoteFiles(
+  path: string,
+  page = 1,
+  pageSize = 100,
+): Promise<RemoteFilesResult> {
   const query = new URLSearchParams({
     path,
     page: String(page),
@@ -170,7 +178,7 @@ export async function fetchRemoteFiles(path: string, page = 1, pageSize = 100): 
   const response = await authFetch(`/remote/files?${query.toString()}`);
   const payload = await parseJsonSafe(response);
   if (!response.ok) {
-    throw toError(payload, 'Could not load remote files', response.status);
+    throw toError(payload, "Could not load remote files", response.status);
   }
 
   const entries = Array.isArray(payload.entries) ? (payload.entries as RemoteEntry[]) : [];
@@ -180,27 +188,27 @@ export async function fetchRemoteFiles(path: string, page = 1, pageSize = 100): 
 
   return {
     path: String(payload.path || path),
-    parent: String(payload.parent || ''),
+    parent: String(payload.parent || ""),
     entries,
     breadcrumbs,
   };
 }
 
 export async function executeRemoteCommand(command: string): Promise<RemoteCommandResult> {
-  const response = await authFetch('/remote/command', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+  const response = await authFetch("/remote/command", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ command }),
   });
   const payload = await parseJsonSafe(response);
   if (!response.ok) {
-    throw toError(payload, 'Remote command failed', response.status);
+    throw toError(payload, "Remote command failed", response.status);
   }
 
   return {
-    response: String(payload.response || 'Command executed.'),
-    engine: String(payload.engine || 'unknown'),
-    request_id: String(payload.request_id || ''),
+    response: String(payload.response || "Command executed."),
+    engine: String(payload.engine || "unknown"),
+    request_id: String(payload.request_id || ""),
   };
 }
 
@@ -208,12 +216,12 @@ export async function downloadRemoteBinary(path: string): Promise<RemoteDownload
   const response = await authFetch(`/remote/download?path=${encodeURIComponent(path)}`);
   if (!response.ok) {
     const payload = await parseJsonSafe(response);
-    throw toError(payload, 'Download failed', response.status);
+    throw toError(payload, "Download failed", response.status);
   }
 
-  const contentDisposition = response.headers.get('content-disposition') || '';
+  const contentDisposition = response.headers.get("content-disposition") || "";
   const match = contentDisposition.match(/filename="?([^";]+)"?/i);
-  const filename = match ? match[1] : path.split(/[\\/]/).pop() || 'download.bin';
+  const filename = match ? match[1] : path.split(/[\\/]/).pop() || "download.bin";
 
   return {
     filename,

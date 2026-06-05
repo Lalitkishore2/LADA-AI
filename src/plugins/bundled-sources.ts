@@ -101,4 +101,3 @@ export function resolveBundledPluginInstallCommandHint(params: {
   }
   return `lada plugins install ${bundledSource.localPath}`;
 }
-

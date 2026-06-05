@@ -10,4 +10,3 @@ export {
 } from "./provider-models.js";
 
 export type { KilocodeModelCatalogEntry } from "lada/plugin-sdk/provider-model-shared";
-

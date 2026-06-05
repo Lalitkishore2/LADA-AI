@@ -542,9 +542,7 @@ describe("scripts/docker/setup.sh", () => {
 
   it("keeps docker-compose gateway token env defaults aligned across services", async () => {
     const compose = await readFile(join(repoRoot, "docker-compose.yml"), "utf8");
-    expect(compose.match(/LADA_GATEWAY_TOKEN: \$\{LADA_GATEWAY_TOKEN:-\}/g)).toHaveLength(
-      2,
-    );
+    expect(compose.match(/LADA_GATEWAY_TOKEN: \$\{LADA_GATEWAY_TOKEN:-\}/g)).toHaveLength(2);
   });
 
   it("keeps docker-compose timezone env defaults aligned across services", async () => {
@@ -552,4 +550,3 @@ describe("scripts/docker/setup.sh", () => {
     expect(compose.match(/TZ: \$\{LADA_TZ:-UTC\}/g)).toHaveLength(2);
   });
 });
-

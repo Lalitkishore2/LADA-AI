@@ -322,4 +322,3 @@ export default definePluginEntry({
     api.registerWebSearchProvider(createMiniMaxWebSearchProvider());
   },
 });
-

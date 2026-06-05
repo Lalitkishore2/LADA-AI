@@ -361,4 +361,3 @@ describe("google-shared convertMessages", () => {
     expect(asRecord(toolResponse.functionResponse).id).toBeUndefined();
   });
 });
-

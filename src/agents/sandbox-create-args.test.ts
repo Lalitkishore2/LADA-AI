@@ -115,12 +115,7 @@ describe("buildSandboxCreateArgs", () => {
       ]),
     );
     expect(args).toEqual(
-      expect.arrayContaining([
-        "--env",
-        "LANG=C.UTF-8",
-        "--env",
-        `LADA_CLI=${LADA_CLI_ENV_VALUE}`,
-      ]),
+      expect.arrayContaining(["--env", "LANG=C.UTF-8", "--env", `LADA_CLI=${LADA_CLI_ENV_VALUE}`]),
     );
 
     const ulimitValues: string[] = [];
@@ -155,12 +150,7 @@ describe("buildSandboxCreateArgs", () => {
     });
 
     expect(args).toEqual(
-      expect.arrayContaining([
-        "--env",
-        "NODE_ENV=test",
-        "--env",
-        `LADA_CLI=${LADA_CLI_ENV_VALUE}`,
-      ]),
+      expect.arrayContaining(["--env", "NODE_ENV=test", "--env", `LADA_CLI=${LADA_CLI_ENV_VALUE}`]),
     );
   });
 
@@ -327,4 +317,3 @@ describe("buildSandboxCreateArgs", () => {
     expect(args).toEqual(expect.arrayContaining(["--network", "container:peer"]));
   });
 });
-

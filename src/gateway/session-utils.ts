@@ -715,10 +715,7 @@ function resolveDefaultStoreAgentId(cfg: LADAConfig): string {
   return normalizeAgentId(resolveDefaultAgentId(cfg));
 }
 
-export function resolveSessionStoreKey(params: {
-  cfg: LADAConfig;
-  sessionKey: string;
-}): string {
+export function resolveSessionStoreKey(params: { cfg: LADAConfig; sessionKey: string }): string {
   const raw = (params.sessionKey ?? "").trim();
   if (!raw) {
     return raw;
@@ -1501,4 +1498,3 @@ export function listSessionsFromStore(params: {
     sessions,
   };
 }
-

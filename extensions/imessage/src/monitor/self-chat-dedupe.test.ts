@@ -655,4 +655,3 @@ describe("echo cache — mixed GUID and text-only scopes", () => {
     expect(echoCache.has(scope, { text: "same text", messageId: "200" })).toBe(false);
   });
 });
-

@@ -280,4 +280,3 @@ describe("discord group policy", () => {
     ).toEqual({ allow: ["message.account-channel"] });
   });
 });
-

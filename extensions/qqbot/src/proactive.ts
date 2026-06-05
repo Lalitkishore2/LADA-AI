@@ -328,4 +328,3 @@ export function getKnownUsersStats(accountId?: string): {
     channel: 0, // Channel users are not tracked in known-users storage.
   };
 }
-

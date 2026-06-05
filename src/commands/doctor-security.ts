@@ -353,4 +353,3 @@ export async function noteSecurityWarnings(cfg: LADAConfig) {
   lines.push(auditHint);
   note(lines.join("\n"), "Security");
 }
-

@@ -22,4 +22,3 @@ describe("security audit attack surface summary", () => {
     expect(summary?.detail).toContain("trust model: personal assistant");
   });
 });
-

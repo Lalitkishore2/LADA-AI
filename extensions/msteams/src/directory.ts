@@ -58,4 +58,3 @@ export const msteamsDirectoryAdapter: NonNullable<ChannelPlugin["directory"]> =
       listGroupsLive: (runtime) => runtime.listMSTeamsDirectoryGroupsLive,
     }),
   });
-

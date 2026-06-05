@@ -49,4 +49,3 @@ describe("isBundledChannelEnabledByChannelConfig", () => {
     expect(isBundledChannelEnabledByChannelConfig(cfg, "not-a-channel")).toBe(false);
   });
 });
-

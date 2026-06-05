@@ -120,4 +120,3 @@ describe("mixed inline directives", () => {
     expect(persisted.model).toBe("lada-opus-4-6");
   });
 });
-

@@ -135,4 +135,3 @@ describe("resolveRequiredConfiguredSecretRefInputString", () => {
     ).rejects.toThrow(/MISSING_GATEWAY_TOKEN/i);
   });
 });
-

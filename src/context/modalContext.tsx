@@ -1,6 +1,6 @@
+import { createContext, type RefObject, useContext } from "react";
 import { c as _c } from "react/compiler-runtime";
-import { createContext, type RefObject, useContext } from 'react';
-import type { ScrollBoxHandle } from '../ink/components/ScrollBox.js';
+import type { ScrollBoxHandle } from "../ink/components/ScrollBox.js";
 
 /**
  * Set by FullscreenLayout when rendering content in its `modal` slot —
@@ -40,10 +40,12 @@ export function useModalOrTerminalSize(fallback) {
   const ctx = useContext(ModalContext);
   let t0;
   if ($[0] !== ctx || $[1] !== fallback) {
-    t0 = ctx ? {
-      rows: ctx.rows,
-      columns: ctx.columns
-    } : fallback;
+    t0 = ctx
+      ? {
+          rows: ctx.rows,
+          columns: ctx.columns,
+        }
+      : fallback;
     $[0] = ctx;
     $[1] = fallback;
     $[2] = t0;

@@ -1,8 +1,5 @@
 import { Type } from "@sinclair/typebox";
-import {
-  createUnionActionGate,
-  listTokenSourcedAccounts,
-} from "lada/plugin-sdk/channel-actions";
+import { createUnionActionGate, listTokenSourcedAccounts } from "lada/plugin-sdk/channel-actions";
 import type {
   ChannelMessageActionAdapter,
   ChannelMessageActionName,
@@ -200,4 +197,3 @@ export const discordMessageActions: ChannelMessageActionAdapter = {
     });
   },
 };
-

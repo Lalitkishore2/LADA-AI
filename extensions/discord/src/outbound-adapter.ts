@@ -4,10 +4,7 @@ import {
   createAttachedChannelResultAdapter,
 } from "lada/plugin-sdk/channel-send-result";
 import type { LADAConfig } from "lada/plugin-sdk/config-runtime";
-import {
-  resolveOutboundSendDep,
-  type OutboundIdentity,
-} from "lada/plugin-sdk/outbound-runtime";
+import { resolveOutboundSendDep, type OutboundIdentity } from "lada/plugin-sdk/outbound-runtime";
 import {
   resolvePayloadMediaUrls,
   sendPayloadMediaSequenceOrFallback,
@@ -253,4 +250,3 @@ export const discordOutbound: ChannelOutboundAdapter = {
       }),
   }),
 };
-

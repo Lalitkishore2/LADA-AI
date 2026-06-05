@@ -78,4 +78,3 @@ can affect bundled plugins and third-party plugins.
   and the most direct provider/plugin tests for the behavior you are
   centralizing.
 - Breaking removals or renames are major-version work, not drive-by cleanup.
-

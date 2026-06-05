@@ -127,4 +127,3 @@ describe("generateVoiceResponse", () => {
     expect(result.text).toBe("Absolutely. Tell me what you want to do next.");
   });
 });
-

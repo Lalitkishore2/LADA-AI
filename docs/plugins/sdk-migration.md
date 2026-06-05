@@ -368,4 +368,3 @@ This is a temporary escape hatch, not a permanent solution.
 - [Provider Plugins](/plugins/sdk-provider-plugins) — building provider plugins
 - [Plugin Internals](/plugins/architecture) — architecture deep dive
 - [Plugin Manifest](/plugins/manifest) — manifest schema reference
-

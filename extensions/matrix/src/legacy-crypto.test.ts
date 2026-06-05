@@ -192,4 +192,3 @@ describe("matrix legacy encrypted-state migration", () => {
     });
   });
 });
-

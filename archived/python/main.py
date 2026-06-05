@@ -245,20 +245,7 @@ class LADA:
         # Cleanup
         self._shutdown()
     
-    def run_gui_mode(self):
-        """
-        Run LADA with Desktop GUI
-        """
-        try:
-            # Try to import and run the desktop app
-            from lada_desktop_app import main as run_gui
-            run_gui()
-        except ImportError as e:
-            print(f"\n❌ GUI mode requires lada_desktop_app.py")
-            print(f"   Error: {e}")
-            print(f"\n💡 Falling back to text mode...\n")
-            self.run_text_mode()
-    
+
     def _show_status(self):
         """Show status of all components"""
         
@@ -507,6 +494,7 @@ Modes:
     webui   - Web UI mode (browser-based chat)
     daemon  - Headless gateway daemon mode (API + WS, no browser)
     bridge  - Local remote-control bridge client (Render -> laptop, on-demand)
+    copilot - Start visual screen agent copilot overlay (hotkey win+shift+l)
     verify  - Verify all module connections and configuration
     status  - Show system status and exit
     doctor  - Run system diagnostics
@@ -587,10 +575,14 @@ def main():
 
         if arg == 'gui':
             # GUI mode should start fast without initializing the full CLI stack.
-            # (We still keep dotenv loading at module import time.)
+            import subprocess
+            print("\n🚀 Starting LADA Browser UI...")
             try:
-                from lada_desktop_app import main as run_gui
-                run_gui()
+                subprocess.run(
+                    ["cmd", "/c", "pnpm", "--filter", "@lada/browser-shell", "tauri", "dev"],
+                    cwd=str(Path(__file__).parent),
+                    check=True
+                )
                 return
             except Exception as e:
                 logger.error(f"GUI launch error: {e}")
@@ -633,6 +625,18 @@ def main():
                 print("\n💡 Set LADA_REMOTE_BRIDGE_SERVER_URL and LADA_REMOTE_BRIDGE_PASSWORD in .env")
                 return
 
+        if arg == 'copilot' or arg == 'screen-agent':
+            try:
+                from screen_agent import main as run_copilot
+                # Remove the mode arg before handing off to screen_agent's argparse
+                sys.argv.pop(1)
+                run_copilot()
+                return
+            except Exception as e:
+                logger.error(f"Copilot launch error: {e}")
+                print(f"\n❌ Copilot launch error: {e}")
+                return
+
         if arg == 'verify':
             try:
                 from modules.connection_verifier import verify_all
@@ -641,7 +645,7 @@ def main():
                 print(f"\n❌ Verifier error: {e}")
             return
 
-        if arg in ['voice', 'text', 'gui', 'daemon', 'bridge']:
+        if arg in ['voice', 'text', 'daemon', 'bridge', 'copilot', 'screen-agent']:
             mode = arg
         else:
             print(f"❌ Unknown mode: {arg}")
@@ -650,12 +654,6 @@ def main():
     
     # Create and run LADA
     try:
-        if mode == 'gui':
-            # Start GUI directly (fast path).
-            from lada_desktop_app import main as run_gui
-            run_gui()
-            return
-
         lada = LADA()
 
         if mode == 'voice':

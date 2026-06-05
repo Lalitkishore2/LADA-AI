@@ -59,4 +59,3 @@ export async function listFeishuDirectoryGroups(params: {
   });
   return toFeishuDirectoryGroups(entries.map((entry) => entry.id));
 }
-

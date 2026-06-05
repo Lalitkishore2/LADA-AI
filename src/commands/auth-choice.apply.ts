@@ -73,4 +73,3 @@ export async function applyAuthChoice(
 
   return { config: normalizedParams.config };
 }
-

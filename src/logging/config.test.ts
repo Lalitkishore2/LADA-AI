@@ -29,4 +29,3 @@ describe("readLoggingConfig", () => {
     expect(loadConfigMock).not.toHaveBeenCalled();
   });
 });
-

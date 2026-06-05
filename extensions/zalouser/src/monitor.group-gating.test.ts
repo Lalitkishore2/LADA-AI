@@ -721,4 +721,3 @@ describe("zalouser monitor group mention gating", () => {
     expect(secondDispatch?.ctx?.InboundHistory).toEqual([]);
   });
 });
-

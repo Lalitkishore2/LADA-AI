@@ -850,4 +850,3 @@ describe("abort detection", () => {
     expect(subagentRegistryMocks.markSubagentRunTerminated).not.toHaveBeenCalled();
   });
 });
-

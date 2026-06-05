@@ -105,4 +105,3 @@ export async function withTempDownloadPath<T>(
     await target.cleanup();
   }
 }
-

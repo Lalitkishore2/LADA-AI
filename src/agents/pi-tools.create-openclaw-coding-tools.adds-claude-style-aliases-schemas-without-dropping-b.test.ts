@@ -144,4 +144,3 @@ describe("createLADACodingTools", () => {
     expect(offenders).toEqual([]);
   });
 });
-

@@ -23,4 +23,3 @@ export const feishuApprovalAuth = createResolvedApproverActionAuthAdapter({
   },
   normalizeSenderId: (value) => normalizeFeishuApproverId(value),
 });
-

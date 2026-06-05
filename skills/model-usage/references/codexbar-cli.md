@@ -31,4 +31,3 @@ The payload is an array (one per provider).
   - Codex: ~/.codex/sessions/\*_/_.jsonl
   - LADA: ~/.config/lada/projects/**/\*.jsonl or ~/.lada/projects/**/\*.jsonl
 - If web usage is required (non-local), use codexbar usage (not cost).
-

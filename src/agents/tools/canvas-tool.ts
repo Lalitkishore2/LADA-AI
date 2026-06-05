@@ -213,4 +213,3 @@ export function createCanvasTool(options?: { config?: LADAConfig }): AnyAgentToo
     },
   };
 }
-

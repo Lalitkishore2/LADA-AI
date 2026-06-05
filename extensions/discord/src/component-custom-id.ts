@@ -70,4 +70,3 @@ export function parseDiscordModalCustomIdForCarbon(id: string): ComponentParserR
   }
   return { key: "*", data: parsed.data };
 }
-

@@ -101,4 +101,3 @@ The bundled fallback catalog includes current Chutes refs such as:
 - OAuth help and redirect-app requirements: [Chutes OAuth docs](https://chutes.ai/docs/sign-in-with-chutes/overview)
 - API-key and OAuth discovery both use the same `chutes` provider id.
 - Chutes models are registered as `chutes/<model-id>`.
-

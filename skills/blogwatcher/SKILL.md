@@ -67,4 +67,3 @@ Found 4 new article(s) total!
 Notes
 
 - Use `blogwatcher <command> --help` to discover flags and options.
-

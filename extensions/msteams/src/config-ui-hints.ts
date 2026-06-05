@@ -10,4 +10,3 @@ export const msTeamsChannelConfigUiHints = {
     help: "Allow Microsoft Teams to write config in response to channel events/commands (default: true).",
   },
 } satisfies Record<string, ChannelConfigUiHint>;
-

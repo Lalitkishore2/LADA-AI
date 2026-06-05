@@ -12,4 +12,3 @@ export function buildSyntheticProvider(): ModelProviderConfig {
     models: SYNTHETIC_MODEL_CATALOG.map(buildSyntheticModelDefinition),
   };
 }
-

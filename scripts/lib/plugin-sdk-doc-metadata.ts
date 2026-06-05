@@ -103,4 +103,3 @@ export const pluginSdkDocEntrypoints = Object.keys(
 export function resolvePluginSdkDocImportSpecifier(entrypoint: PluginSdkDocEntrypoint): string {
   return entrypoint === "index" ? "lada/plugin-sdk" : `lada/plugin-sdk/${entrypoint}`;
 }
-

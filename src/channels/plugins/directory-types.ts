@@ -6,4 +6,3 @@ export type DirectoryConfigParams = {
   query?: string | null;
   limit?: number | null;
 };
-

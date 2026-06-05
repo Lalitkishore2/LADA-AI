@@ -433,4 +433,3 @@ For general channel workflow reference, see [Channels](/channels) and the [Plugi
 - [Groups](/channels/groups) — group chat behavior and mention gating
 - [Channel Routing](/channels/channel-routing) — session routing for messages
 - [Security](/gateway/security) — access model and hardening
-

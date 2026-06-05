@@ -118,4 +118,3 @@ const googlechatSetup = createOptionalChannelSetupSurface({
 
 export const googlechatSetupAdapter = googlechatSetup.setupAdapter;
 export const googlechatSetupWizard = googlechatSetup.setupWizard;
-

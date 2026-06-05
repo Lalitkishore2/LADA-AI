@@ -79,4 +79,3 @@ export const resolveSlackExecApprovalTarget = slackExecApprovalProfile.resolveTa
 export const shouldHandleSlackExecApprovalRequest = slackExecApprovalProfile.shouldHandleRequest;
 export const shouldSuppressLocalSlackExecApprovalPrompt =
   slackExecApprovalProfile.shouldSuppressLocalPrompt;
-

@@ -168,4 +168,3 @@ describe("withReplyDispatcher", () => {
     expect(typing.markDispatchIdle).toHaveBeenCalled();
   });
 });
-

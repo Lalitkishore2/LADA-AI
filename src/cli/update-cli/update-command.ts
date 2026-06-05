@@ -75,11 +75,7 @@ import { suppressDeprecations } from "./suppress-deprecations.js";
 
 const CLI_NAME = resolveCliName();
 const SERVICE_REFRESH_TIMEOUT_MS = 60_000;
-const SERVICE_REFRESH_PATH_ENV_KEYS = [
-  "LADA_HOME",
-  "LADA_STATE_DIR",
-  "LADA_CONFIG_PATH",
-] as const;
+const SERVICE_REFRESH_PATH_ENV_KEYS = ["LADA_HOME", "LADA_STATE_DIR", "LADA_CONFIG_PATH"] as const;
 
 const UPDATE_QUIPS = [
   "Leveled up! New skills unlocked. You're welcome.",
@@ -1142,4 +1138,3 @@ export async function updateCommand(opts: UpdateCommandOptions): Promise<void> {
     defaultRuntime.log(theme.muted(pickUpdateQuip()));
   }
 }
-

@@ -605,4 +605,3 @@ describe("pairing setup code", () => {
     });
   });
 });
-

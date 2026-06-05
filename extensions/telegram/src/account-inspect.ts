@@ -5,10 +5,7 @@ import type { TelegramAccountConfig } from "lada/plugin-sdk/config-runtime";
 import { tryReadSecretFileSync } from "lada/plugin-sdk/core";
 import { resolveDefaultSecretProviderAlias } from "lada/plugin-sdk/provider-auth";
 import { DEFAULT_ACCOUNT_ID, normalizeAccountId } from "lada/plugin-sdk/routing";
-import {
-  hasConfiguredSecretInput,
-  normalizeSecretInputString,
-} from "lada/plugin-sdk/secret-input";
+import { hasConfiguredSecretInput, normalizeSecretInputString } from "lada/plugin-sdk/secret-input";
 import { normalizeOptionalString } from "lada/plugin-sdk/text-runtime";
 import {
   mergeTelegramAccountConfig,
@@ -231,4 +228,3 @@ export function inspectTelegramAccount(params: {
     resolveDefaultAccountId: () => resolveDefaultTelegramAccountId(params.cfg),
   });
 }
-

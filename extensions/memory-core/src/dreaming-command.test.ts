@@ -1,7 +1,4 @@
-import type {
-  LADAPluginCommandDefinition,
-  PluginCommandContext,
-} from "lada/plugin-sdk/core";
+import type { LADAPluginCommandDefinition, PluginCommandContext } from "lada/plugin-sdk/core";
 import type { LADAConfig, LADAPluginApi } from "lada/plugin-sdk/memory-core";
 import { describe, expect, it, vi } from "vitest";
 import { registerDreamingCommand } from "./dreaming-command.js";
@@ -152,4 +149,3 @@ describe("memory-core /dreaming command", () => {
     expect(runtime.config.writeConfigFile).not.toHaveBeenCalled();
   });
 });
-

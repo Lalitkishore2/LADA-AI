@@ -1094,4 +1094,3 @@ Live directory lookup uses the logged-in Matrix account:
 - [Groups](/channels/groups) — group chat behavior and mention gating
 - [Channel Routing](/channels/channel-routing) — session routing for messages
 - [Security](/gateway/security) — access model and hardening
-

@@ -25,4 +25,3 @@ export function buildEmbeddedMessageActionDiscoveryInput(params: {
     requesterSenderId: params.senderId ?? undefined,
   };
 }
-

@@ -17,4 +17,3 @@ export async function withChannelSecurityStateDir(fn: (tmp: string) => Promise<v
     await fs.rm(fixtureRoot, { recursive: true, force: true }).catch(() => undefined);
   }
 }
-

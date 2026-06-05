@@ -25,4 +25,3 @@ export async function resolveGatewayAuthTokenForService(
     unavailableReason: `gateway.auth.token SecretRef is configured but unresolved (${resolved.unresolvedRefReason ?? "unknown reason"}).`,
   };
 }
-

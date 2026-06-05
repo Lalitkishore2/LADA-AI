@@ -200,4 +200,3 @@ export async function collectDiscordSecurityAuditFindings(params: {
 
   return findings;
 }
-

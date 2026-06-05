@@ -169,4 +169,3 @@ describe("config shared auth disconnects", () => {
     expect(scheduleGatewaySigusr1RestartMock).toHaveBeenCalledTimes(1);
   });
 });
-

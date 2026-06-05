@@ -115,4 +115,3 @@ export function applyCliProfileEnv(params: {
     env.LADA_GATEWAY_PORT = "19001";
   }
 }
-

@@ -22,4 +22,3 @@ describe("image-generation-core runtime", () => {
     expect(listRuntimeImageGenerationProviders).toBe(sdkListRuntimeImageGenerationProviders);
   });
 });
-

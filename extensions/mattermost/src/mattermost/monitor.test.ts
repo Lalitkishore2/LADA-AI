@@ -303,4 +303,3 @@ describe("resolveMattermostReactionChannelId", () => {
     expect(resolveMattermostReactionChannelId({})).toBeUndefined();
   });
 });
-

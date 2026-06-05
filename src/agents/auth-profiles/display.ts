@@ -16,4 +16,3 @@ export function resolveAuthProfileDisplayLabel(params: {
   }
   return params.profileId;
 }
-

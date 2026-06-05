@@ -538,4 +538,3 @@ export function createProviderRuntimeTestMock(options: ProviderRuntimeTestMockOp
     }) => normalizeTransport(params),
   };
 }
-

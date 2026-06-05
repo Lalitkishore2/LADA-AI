@@ -323,13 +323,7 @@ export async function runQaDockerUp(
     sleepImpl,
     composeFile,
   });
-  await waitForDockerServiceHealth(
-    "lada-qa-gateway",
-    composeFile,
-    repoRoot,
-    runCommand,
-    sleepImpl,
-  );
+  await waitForDockerServiceHealth("lada-qa-gateway", composeFile, repoRoot, runCommand, sleepImpl);
   let gatewayUrl = hostGatewayUrl;
   if (!(await isHealthy(`${hostGatewayUrl}healthz`, fetchImpl))) {
     const containerGatewayUrl = await resolveComposeServiceUrl(
@@ -352,4 +346,3 @@ export async function runQaDockerUp(
     stopCommand: `docker compose -f ${composeFile} down`,
   };
 }
-

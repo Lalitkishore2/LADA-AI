@@ -22,4 +22,3 @@ describe("buildAgentSystemPrompt memory guidance", () => {
     expect(promptWithoutMemory).not.toContain("## Memory Recall");
   });
 });
-

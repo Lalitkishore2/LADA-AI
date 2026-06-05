@@ -9,4 +9,3 @@ export {
   type JidToE164Options,
   type WebChannel,
 } from "./targets-runtime.js";
-

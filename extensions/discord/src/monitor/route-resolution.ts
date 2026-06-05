@@ -98,4 +98,3 @@ export function resolveDiscordEffectiveRoute(params: {
     ...(params.matchedBy ? { matchedBy: params.matchedBy } : {}),
   };
 }
-

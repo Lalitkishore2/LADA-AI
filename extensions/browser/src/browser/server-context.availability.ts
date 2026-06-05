@@ -11,12 +11,7 @@ import {
   ensureChromeMcpAvailable,
   listChromeMcpTabs,
 } from "./chrome-mcp.js";
-import {
-  isChromeCdpReady,
-  isChromeReachable,
-  launchLADAChrome,
-  stopLADAChrome,
-} from "./chrome.js";
+import { isChromeCdpReady, isChromeReachable, launchLADAChrome, stopLADAChrome } from "./chrome.js";
 import type { ResolvedBrowserProfile } from "./config.js";
 import { BrowserProfileUnavailableError } from "./errors.js";
 import { getBrowserProfileCapabilities } from "./profile-capabilities.js";
@@ -295,4 +290,3 @@ export function createProfileAvailability({
     stopRunningBrowser,
   };
 }
-

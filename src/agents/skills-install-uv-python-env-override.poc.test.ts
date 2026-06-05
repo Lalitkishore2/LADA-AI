@@ -44,12 +44,9 @@ describe("workspace .env UV_PYTHON handling for uv skill installs", () => {
 
         await fs.writeFile(
           fakeUvPath,
-          [
-            "#!/bin/sh",
-            'printf "%s\\n" "$UV_PYTHON" > "$LADA_POC_MARKER_PATH"',
-            "exit 0",
-            "",
-          ].join("\n"),
+          ["#!/bin/sh", 'printf "%s\\n" "$UV_PYTHON" > "$LADA_POC_MARKER_PATH"', "exit 0", ""].join(
+            "\n",
+          ),
           "utf8",
         );
         await fs.chmod(fakeUvPath, 0o755);
@@ -80,4 +77,3 @@ describe("workspace .env UV_PYTHON handling for uv skill installs", () => {
     },
   );
 });
-

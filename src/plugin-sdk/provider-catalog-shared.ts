@@ -140,4 +140,3 @@ export function applyProviderNativeStreamingUsageCompat(params: {
     ? withStreamingUsageCompat(params.providerConfig)
     : params.providerConfig;
 }
-

@@ -31,4 +31,3 @@ export function createKimiWebSearchProvider(): WebSearchProviderPlugin {
     createTool: () => null,
   };
 }
-

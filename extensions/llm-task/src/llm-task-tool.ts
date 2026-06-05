@@ -186,9 +186,7 @@ export function createLlmTaskTool(api: LADAPluginApi) {
 
       let tmpDir: string | null = null;
       try {
-        tmpDir = await fs.mkdtemp(
-          path.join(resolvePreferredLADATmpDir(), "lada-llm-task-"),
-        );
+        tmpDir = await fs.mkdtemp(path.join(resolvePreferredLADATmpDir(), "lada-llm-task-"));
         const sessionId = `llm-task-${Date.now()}`;
         const sessionFile = path.join(tmpDir, "session.json");
 
@@ -259,4 +257,3 @@ export function createLlmTaskTool(api: LADAPluginApi) {
     },
   };
 }
-

@@ -131,4 +131,3 @@ describe("createLADACodingTools read behavior", () => {
     expect(details?.truncation).not.toHaveProperty("content");
   });
 });
-

@@ -94,4 +94,3 @@ describe("discordSetupWizard.status", () => {
     expect(configured).toBe(false);
   });
 });
-

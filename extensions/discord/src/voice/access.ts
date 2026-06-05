@@ -117,4 +117,3 @@ export async function authorizeDiscordVoiceIngress(params: {
     ? { ok: true }
     : { ok: false, message: "You are not authorized to use this command." };
 }
-

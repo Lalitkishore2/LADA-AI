@@ -1,4 +1,3 @@
-import { c as _c } from "react/compiler-runtime";
 /**
  * HooksConfigMenu is a read-only browser for configured hooks.
  *
@@ -11,53 +10,64 @@ import { c as _c } from "react/compiler-runtime";
  * command-type hooks and duplicating the settings.json editing surface
  * in-menu for all four types would be a maintenance burden.
  */
-import * as React from 'react';
-import { useCallback, useMemo, useState } from 'react';
-import type { HookEvent } from 'src/entrypoints/agentSdkTypes.js';
-import { useAppState, useAppStateStore } from 'src/state/AppState.js';
-import type { CommandResultDisplay } from '../../commands.js';
-import { useSettingsChange } from '../../hooks/useSettingsChange.js';
-import { Box, Text } from '../../ink.js';
-import { useKeybinding } from '../../keybindings/useKeybinding.js';
-import { getHookEventMetadata, getHooksForMatcher, getMatcherMetadata, getSortedMatchersForEvent, groupHooksByEventAndMatcher } from '../../utils/hooks/hooksConfigManager.js';
-import type { IndividualHookConfig } from '../../utils/hooks/hooksSettings.js';
-import { getSettings_DEPRECATED, getSettingsForSource } from '../../utils/settings/settings.js';
-import { plural } from '../../utils/stringUtils.js';
-import { Dialog } from '../design-system/Dialog.js';
-import { SelectEventMode } from './SelectEventMode.js';
-import { SelectHookMode } from './SelectHookMode.js';
-import { SelectMatcherMode } from './SelectMatcherMode.js';
-import { ViewHookMode } from './ViewHookMode.js';
+import * as React from "react";
+import { useCallback, useMemo, useState } from "react";
+import { c as _c } from "react/compiler-runtime";
+import type { HookEvent } from "src/entrypoints/agentSdkTypes.js";
+import { useAppState, useAppStateStore } from "src/state/AppState.js";
+import type { CommandResultDisplay } from "../../commands.js";
+import { useSettingsChange } from "../../hooks/useSettingsChange.js";
+import { Box, Text } from "../../ink.js";
+import { useKeybinding } from "../../keybindings/useKeybinding.js";
+import {
+  getHookEventMetadata,
+  getHooksForMatcher,
+  getMatcherMetadata,
+  getSortedMatchersForEvent,
+  groupHooksByEventAndMatcher,
+} from "../../utils/hooks/hooksConfigManager.js";
+import type { IndividualHookConfig } from "../../utils/hooks/hooksSettings.js";
+import { getSettings_DEPRECATED, getSettingsForSource } from "../../utils/settings/settings.js";
+import { plural } from "../../utils/stringUtils.js";
+import { Dialog } from "../design-system/Dialog.js";
+import { SelectEventMode } from "./SelectEventMode.js";
+import { SelectHookMode } from "./SelectHookMode.js";
+import { SelectMatcherMode } from "./SelectMatcherMode.js";
+import { ViewHookMode } from "./ViewHookMode.js";
 type Props = {
   toolNames: string[];
-  onExit: (result?: string, options?: {
-    display?: CommandResultDisplay;
-  }) => void;
+  onExit: (
+    result?: string,
+    options?: {
+      display?: CommandResultDisplay;
+    },
+  ) => void;
 };
-type ModeState = {
-  mode: 'select-event';
-} | {
-  mode: 'select-matcher';
-  event: HookEvent;
-} | {
-  mode: 'select-hook';
-  event: HookEvent;
-  matcher: string;
-} | {
-  mode: 'view-hook';
-  event: HookEvent;
-  hook: IndividualHookConfig;
-};
+type ModeState =
+  | {
+      mode: "select-event";
+    }
+  | {
+      mode: "select-matcher";
+      event: HookEvent;
+    }
+  | {
+      mode: "select-hook";
+      event: HookEvent;
+      matcher: string;
+    }
+  | {
+      mode: "view-hook";
+      event: HookEvent;
+      hook: IndividualHookConfig;
+    };
 export function HooksConfigMenu(t0) {
   const $ = _c(100);
-  const {
-    toolNames,
-    onExit
-  } = t0;
+  const { toolNames, onExit } = t0;
   let t1;
   if ($[0] === Symbol.for("react.memo_cache_sentinel")) {
     t1 = {
-      mode: "select-event"
+      mode: "select-event",
     };
     $[0] = t1;
   } else {
@@ -68,12 +78,16 @@ export function HooksConfigMenu(t0) {
   const [restrictedByPolicy, setRestrictedByPolicy] = useState(_temp2);
   let t2;
   if ($[1] === Symbol.for("react.memo_cache_sentinel")) {
-    t2 = source => {
+    t2 = (source) => {
       if (source === "policySettings") {
         const settings_0 = getSettings_DEPRECATED();
         const hooksDisabled_0 = settings_0?.disableAllHooks === true;
-        setDisabledByPolicy(hooksDisabled_0 && getSettingsForSource("policySettings")?.disableAllHooks === true);
-        setRestrictedByPolicy(getSettingsForSource("policySettings")?.allowManagedHooksOnly === true);
+        setDisabledByPolicy(
+          hooksDisabled_0 && getSettingsForSource("policySettings")?.disableAllHooks === true,
+        );
+        setRestrictedByPolicy(
+          getSettingsForSource("policySettings")?.allowManagedHooksOnly === true,
+        );
       }
     };
     $[1] = t2;
@@ -131,7 +145,7 @@ export function HooksConfigMenu(t0) {
   if ($[15] !== onExit) {
     t7 = () => {
       onExit("Hooks dialog dismissed", {
-        display: "system"
+        display: "system",
       });
     };
     $[15] = onExit;
@@ -145,7 +159,7 @@ export function HooksConfigMenu(t0) {
   if ($[17] !== t8) {
     t9 = {
       context: "Confirmation",
-      isActive: t8
+      isActive: t8,
     };
     $[17] = t8;
     $[18] = t9;
@@ -157,7 +171,7 @@ export function HooksConfigMenu(t0) {
   if ($[19] === Symbol.for("react.memo_cache_sentinel")) {
     t10 = () => {
       setModeState({
-        mode: "select-event"
+        mode: "select-event",
       });
     };
     $[19] = t10;
@@ -169,7 +183,7 @@ export function HooksConfigMenu(t0) {
   if ($[20] !== t11) {
     t12 = {
       context: "Confirmation",
-      isActive: t11
+      isActive: t11,
     };
     $[20] = t11;
     $[21] = t12;
@@ -184,11 +198,11 @@ export function HooksConfigMenu(t0) {
         if (getMatcherMetadata(modeState.event, combinedToolNames) !== undefined) {
           setModeState({
             mode: "select-matcher",
-            event: modeState.event
+            event: modeState.event,
           });
         } else {
           setModeState({
-            mode: "select-event"
+            mode: "select-event",
           });
         }
       }
@@ -204,7 +218,7 @@ export function HooksConfigMenu(t0) {
   if ($[25] !== t14) {
     t15 = {
       context: "Confirmation",
-      isActive: t14
+      isActive: t14,
     };
     $[25] = t14;
     $[26] = t15;
@@ -216,14 +230,11 @@ export function HooksConfigMenu(t0) {
   if ($[27] !== modeState) {
     t16 = () => {
       if (modeState.mode === "view-hook") {
-        const {
-          event,
-          hook
-        } = modeState;
+        const { event, hook } = modeState;
         setModeState({
           mode: "select-hook",
           event,
-          matcher: hook.matcher || ""
+          matcher: hook.matcher || "",
         });
       }
     };
@@ -237,7 +248,7 @@ export function HooksConfigMenu(t0) {
   if ($[29] !== t17) {
     t18 = {
       context: "Confirmation",
-      isActive: t17
+      isActive: t17,
     };
     $[29] = t17;
     $[30] = t18;
@@ -267,17 +278,14 @@ export function HooksConfigMenu(t0) {
     }
     t20 = {
       hooksByEvent: byEvent,
-      totalHooksCount: total
+      totalHooksCount: total,
     };
     $[33] = hooksByEventAndMatcher;
     $[34] = t20;
   } else {
     t20 = $[34];
   }
-  const {
-    hooksByEvent,
-    totalHooksCount
-  } = t20;
+  const { hooksByEvent, totalHooksCount } = t20;
   if (hooksDisabled_1) {
     let t21;
     if ($[35] === Symbol.for("react.memo_cache_sentinel")) {
@@ -313,7 +321,12 @@ export function HooksConfigMenu(t0) {
     }
     let t26;
     if ($[42] !== t22 || $[43] !== t23 || $[44] !== t24 || $[45] !== t25) {
-      t26 = <Text>All hooks are currently {t21}{t22}. You have{" "}{t23} configured{" "}{t24} that{" "}{t25} not running.</Text>;
+      t26 = (
+        <Text>
+          All hooks are currently {t21}
+          {t22}. You have {t23} configured {t24} that {t25} not running.
+        </Text>
+      );
       $[42] = t22;
       $[43] = t23;
       $[44] = t24;
@@ -327,7 +340,11 @@ export function HooksConfigMenu(t0) {
     let t29;
     let t30;
     if ($[47] === Symbol.for("react.memo_cache_sentinel")) {
-      t27 = <Box marginTop={1}><Text dimColor={true}>When hooks are disabled:</Text></Box>;
+      t27 = (
+        <Box marginTop={1}>
+          <Text dimColor={true}>When hooks are disabled:</Text>
+        </Box>
+      );
       t28 = <Text dimColor={true}>· No hook commands will execute</Text>;
       t29 = <Text dimColor={true}>· StatusLine will not be displayed</Text>;
       t30 = <Text dimColor={true}>· Tool operations will proceed without hook validation</Text>;
@@ -343,7 +360,15 @@ export function HooksConfigMenu(t0) {
     }
     let t31;
     if ($[51] !== t26) {
-      t31 = <Box flexDirection="column">{t26}{t27}{t28}{t29}{t30}</Box>;
+      t31 = (
+        <Box flexDirection="column">
+          {t26}
+          {t27}
+          {t28}
+          {t29}
+          {t30}
+        </Box>
+      );
       $[51] = t26;
       $[52] = t31;
     } else {
@@ -351,7 +376,11 @@ export function HooksConfigMenu(t0) {
     }
     let t32;
     if ($[53] !== disabledByPolicy) {
-      t32 = !disabledByPolicy && <Text dimColor={true}>To re-enable hooks, remove "disableAllHooks" from settings.json or ask LADA.</Text>;
+      t32 = !disabledByPolicy && (
+        <Text dimColor={true}>
+          To re-enable hooks, remove "disableAllHooks" from settings.json or ask LADA.
+        </Text>
+      );
       $[53] = disabledByPolicy;
       $[54] = t32;
     } else {
@@ -359,7 +388,12 @@ export function HooksConfigMenu(t0) {
     }
     let t33;
     if ($[55] !== t31 || $[56] !== t32) {
-      t33 = <Box flexDirection="column" gap={1}>{t31}{t32}</Box>;
+      t33 = (
+        <Box flexDirection="column" gap={1}>
+          {t31}
+          {t32}
+        </Box>
+      );
       $[55] = t31;
       $[56] = t32;
       $[57] = t33;
@@ -368,7 +402,11 @@ export function HooksConfigMenu(t0) {
     }
     let t34;
     if ($[58] !== handleExit || $[59] !== t33) {
-      t34 = <Dialog title="Hook Configuration - Disabled" onCancel={handleExit} inputGuide={_temp6}>{t33}</Dialog>;
+      t34 = (
+        <Dialog title="Hook Configuration - Disabled" onCancel={handleExit} inputGuide={_temp6}>
+          {t33}
+        </Dialog>
+      );
       $[58] = handleExit;
       $[59] = t33;
       $[60] = t34;
@@ -378,181 +416,221 @@ export function HooksConfigMenu(t0) {
     return t34;
   }
   switch (modeState.mode) {
-    case "select-event":
-      {
-        let t21;
-        if ($[61] !== combinedToolNames) {
-          t21 = event_2 => {
-            if (getMatcherMetadata(event_2, combinedToolNames) !== undefined) {
-              setModeState({
-                mode: "select-matcher",
-                event: event_2
-              });
-            } else {
-              setModeState({
-                mode: "select-hook",
-                event: event_2,
-                matcher: ""
-              });
-            }
-          };
-          $[61] = combinedToolNames;
-          $[62] = t21;
-        } else {
-          t21 = $[62];
-        }
-        let t22;
-        if ($[63] !== handleExit || $[64] !== hookEventMetadata || $[65] !== hooksByEvent || $[66] !== restrictedByPolicy || $[67] !== t21 || $[68] !== totalHooksCount) {
-          t22 = <SelectEventMode hookEventMetadata={hookEventMetadata} hooksByEvent={hooksByEvent} totalHooksCount={totalHooksCount} restrictedByPolicy={restrictedByPolicy} onSelectEvent={t21} onCancel={handleExit} />;
-          $[63] = handleExit;
-          $[64] = hookEventMetadata;
-          $[65] = hooksByEvent;
-          $[66] = restrictedByPolicy;
-          $[67] = t21;
-          $[68] = totalHooksCount;
-          $[69] = t22;
-        } else {
-          t22 = $[69];
-        }
-        return t22;
-      }
-    case "select-matcher":
-      {
-        const t21 = hookEventMetadata[modeState.event];
-        let t22;
-        if ($[70] !== modeState.event) {
-          t22 = matcher => {
+    case "select-event": {
+      let t21;
+      if ($[61] !== combinedToolNames) {
+        t21 = (event_2) => {
+          if (getMatcherMetadata(event_2, combinedToolNames) !== undefined) {
+            setModeState({
+              mode: "select-matcher",
+              event: event_2,
+            });
+          } else {
             setModeState({
               mode: "select-hook",
+              event: event_2,
+              matcher: "",
+            });
+          }
+        };
+        $[61] = combinedToolNames;
+        $[62] = t21;
+      } else {
+        t21 = $[62];
+      }
+      let t22;
+      if (
+        $[63] !== handleExit ||
+        $[64] !== hookEventMetadata ||
+        $[65] !== hooksByEvent ||
+        $[66] !== restrictedByPolicy ||
+        $[67] !== t21 ||
+        $[68] !== totalHooksCount
+      ) {
+        t22 = (
+          <SelectEventMode
+            hookEventMetadata={hookEventMetadata}
+            hooksByEvent={hooksByEvent}
+            totalHooksCount={totalHooksCount}
+            restrictedByPolicy={restrictedByPolicy}
+            onSelectEvent={t21}
+            onCancel={handleExit}
+          />
+        );
+        $[63] = handleExit;
+        $[64] = hookEventMetadata;
+        $[65] = hooksByEvent;
+        $[66] = restrictedByPolicy;
+        $[67] = t21;
+        $[68] = totalHooksCount;
+        $[69] = t22;
+      } else {
+        t22 = $[69];
+      }
+      return t22;
+    }
+    case "select-matcher": {
+      const t21 = hookEventMetadata[modeState.event];
+      let t22;
+      if ($[70] !== modeState.event) {
+        t22 = (matcher) => {
+          setModeState({
+            mode: "select-hook",
+            event: modeState.event,
+            matcher,
+          });
+        };
+        $[70] = modeState.event;
+        $[71] = t22;
+      } else {
+        t22 = $[71];
+      }
+      let t23;
+      if ($[72] === Symbol.for("react.memo_cache_sentinel")) {
+        t23 = () => {
+          setModeState({
+            mode: "select-event",
+          });
+        };
+        $[72] = t23;
+      } else {
+        t23 = $[72];
+      }
+      let t24;
+      if (
+        $[73] !== hooksByEventAndMatcher ||
+        $[74] !== modeState.event ||
+        $[75] !== sortedMatchersForSelectedEvent ||
+        $[76] !== t21.description ||
+        $[77] !== t22
+      ) {
+        t24 = (
+          <SelectMatcherMode
+            selectedEvent={modeState.event}
+            matchersForSelectedEvent={sortedMatchersForSelectedEvent}
+            hooksByEventAndMatcher={hooksByEventAndMatcher}
+            eventDescription={t21.description}
+            onSelect={t22}
+            onCancel={t23}
+          />
+        );
+        $[73] = hooksByEventAndMatcher;
+        $[74] = modeState.event;
+        $[75] = sortedMatchersForSelectedEvent;
+        $[76] = t21.description;
+        $[77] = t22;
+        $[78] = t24;
+      } else {
+        t24 = $[78];
+      }
+      return t24;
+    }
+    case "select-hook": {
+      const t21 = hookEventMetadata[modeState.event];
+      let t22;
+      if ($[79] !== modeState.event) {
+        t22 = (hook_1) => {
+          setModeState({
+            mode: "view-hook",
+            event: modeState.event,
+            hook: hook_1,
+          });
+        };
+        $[79] = modeState.event;
+        $[80] = t22;
+      } else {
+        t22 = $[80];
+      }
+      let t23;
+      if ($[81] !== combinedToolNames || $[82] !== modeState.event) {
+        t23 = () => {
+          if (getMatcherMetadata(modeState.event, combinedToolNames) !== undefined) {
+            setModeState({
+              mode: "select-matcher",
               event: modeState.event,
-              matcher
             });
-          };
-          $[70] = modeState.event;
-          $[71] = t22;
-        } else {
-          t22 = $[71];
-        }
-        let t23;
-        if ($[72] === Symbol.for("react.memo_cache_sentinel")) {
-          t23 = () => {
+          } else {
             setModeState({
-              mode: "select-event"
+              mode: "select-event",
             });
-          };
-          $[72] = t23;
-        } else {
-          t23 = $[72];
-        }
-        let t24;
-        if ($[73] !== hooksByEventAndMatcher || $[74] !== modeState.event || $[75] !== sortedMatchersForSelectedEvent || $[76] !== t21.description || $[77] !== t22) {
-          t24 = <SelectMatcherMode selectedEvent={modeState.event} matchersForSelectedEvent={sortedMatchersForSelectedEvent} hooksByEventAndMatcher={hooksByEventAndMatcher} eventDescription={t21.description} onSelect={t22} onCancel={t23} />;
-          $[73] = hooksByEventAndMatcher;
-          $[74] = modeState.event;
-          $[75] = sortedMatchersForSelectedEvent;
-          $[76] = t21.description;
-          $[77] = t22;
-          $[78] = t24;
-        } else {
-          t24 = $[78];
-        }
-        return t24;
+          }
+        };
+        $[81] = combinedToolNames;
+        $[82] = modeState.event;
+        $[83] = t23;
+      } else {
+        t23 = $[83];
       }
-    case "select-hook":
-      {
-        const t21 = hookEventMetadata[modeState.event];
-        let t22;
-        if ($[79] !== modeState.event) {
-          t22 = hook_1 => {
-            setModeState({
-              mode: "view-hook",
-              event: modeState.event,
-              hook: hook_1
-            });
-          };
-          $[79] = modeState.event;
-          $[80] = t22;
-        } else {
-          t22 = $[80];
-        }
-        let t23;
-        if ($[81] !== combinedToolNames || $[82] !== modeState.event) {
-          t23 = () => {
-            if (getMatcherMetadata(modeState.event, combinedToolNames) !== undefined) {
-              setModeState({
-                mode: "select-matcher",
-                event: modeState.event
-              });
-            } else {
-              setModeState({
-                mode: "select-event"
-              });
-            }
-          };
-          $[81] = combinedToolNames;
-          $[82] = modeState.event;
-          $[83] = t23;
-        } else {
-          t23 = $[83];
-        }
-        let t24;
-        if ($[84] !== hooksForSelectedMatcher || $[85] !== modeState.event || $[86] !== modeState.matcher || $[87] !== t21 || $[88] !== t22 || $[89] !== t23) {
-          t24 = <SelectHookMode selectedEvent={modeState.event} selectedMatcher={modeState.matcher} hooksForSelectedMatcher={hooksForSelectedMatcher} hookEventMetadata={t21} onSelect={t22} onCancel={t23} />;
-          $[84] = hooksForSelectedMatcher;
-          $[85] = modeState.event;
-          $[86] = modeState.matcher;
-          $[87] = t21;
-          $[88] = t22;
-          $[89] = t23;
-          $[90] = t24;
-        } else {
-          t24 = $[90];
-        }
-        return t24;
+      let t24;
+      if (
+        $[84] !== hooksForSelectedMatcher ||
+        $[85] !== modeState.event ||
+        $[86] !== modeState.matcher ||
+        $[87] !== t21 ||
+        $[88] !== t22 ||
+        $[89] !== t23
+      ) {
+        t24 = (
+          <SelectHookMode
+            selectedEvent={modeState.event}
+            selectedMatcher={modeState.matcher}
+            hooksForSelectedMatcher={hooksForSelectedMatcher}
+            hookEventMetadata={t21}
+            onSelect={t22}
+            onCancel={t23}
+          />
+        );
+        $[84] = hooksForSelectedMatcher;
+        $[85] = modeState.event;
+        $[86] = modeState.matcher;
+        $[87] = t21;
+        $[88] = t22;
+        $[89] = t23;
+        $[90] = t24;
+      } else {
+        t24 = $[90];
       }
-    case "view-hook":
-      {
-        const t21 = modeState.hook;
-        let t22;
-        if ($[91] !== combinedToolNames || $[92] !== modeState.event) {
-          t22 = getMatcherMetadata(modeState.event, combinedToolNames);
-          $[91] = combinedToolNames;
-          $[92] = modeState.event;
-          $[93] = t22;
-        } else {
-          t22 = $[93];
-        }
-        const t23 = t22 !== undefined;
-        let t24;
-        if ($[94] !== modeState) {
-          t24 = () => {
-            const {
-              event: event_1,
-              hook: hook_0
-            } = modeState;
-            setModeState({
-              mode: "select-hook",
-              event: event_1,
-              matcher: hook_0.matcher || ""
-            });
-          };
-          $[94] = modeState;
-          $[95] = t24;
-        } else {
-          t24 = $[95];
-        }
-        let t25;
-        if ($[96] !== modeState.hook || $[97] !== t23 || $[98] !== t24) {
-          t25 = <ViewHookMode selectedHook={t21} eventSupportsMatcher={t23} onCancel={t24} />;
-          $[96] = modeState.hook;
-          $[97] = t23;
-          $[98] = t24;
-          $[99] = t25;
-        } else {
-          t25 = $[99];
-        }
-        return t25;
+      return t24;
+    }
+    case "view-hook": {
+      const t21 = modeState.hook;
+      let t22;
+      if ($[91] !== combinedToolNames || $[92] !== modeState.event) {
+        t22 = getMatcherMetadata(modeState.event, combinedToolNames);
+        $[91] = combinedToolNames;
+        $[92] = modeState.event;
+        $[93] = t22;
+      } else {
+        t22 = $[93];
       }
+      const t23 = t22 !== undefined;
+      let t24;
+      if ($[94] !== modeState) {
+        t24 = () => {
+          const { event: event_1, hook: hook_0 } = modeState;
+          setModeState({
+            mode: "select-hook",
+            event: event_1,
+            matcher: hook_0.matcher || "",
+          });
+        };
+        $[94] = modeState;
+        $[95] = t24;
+      } else {
+        t24 = $[95];
+      }
+      let t25;
+      if ($[96] !== modeState.hook || $[97] !== t23 || $[98] !== t24) {
+        t25 = <ViewHookMode selectedHook={t21} eventSupportsMatcher={t23} onCancel={t24} />;
+        $[96] = modeState.hook;
+        $[97] = t23;
+        $[98] = t24;
+        $[99] = t25;
+      } else {
+        t25 = $[99];
+      }
+      return t25;
+    }
   }
 }
 function _temp6() {

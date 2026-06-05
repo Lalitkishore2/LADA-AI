@@ -75,11 +75,7 @@ export type ChannelSetupAdapter = {
     agentId: string;
     accountId?: string;
   }) => string | undefined;
-  applyAccountName?: (params: {
-    cfg: LADAConfig;
-    accountId: string;
-    name?: string;
-  }) => LADAConfig;
+  applyAccountName?: (params: { cfg: LADAConfig; accountId: string; name?: string }) => LADAConfig;
   applyAccountConfig: (params: {
     cfg: LADAConfig;
     accountId: string;
@@ -135,10 +131,7 @@ export type ChannelConfigAdapter<ResolvedAccount> = {
   }) => string[];
   hasConfiguredState?: (params: { cfg: LADAConfig; env?: NodeJS.ProcessEnv }) => boolean;
   hasPersistedAuthState?: (params: { cfg: LADAConfig; env?: NodeJS.ProcessEnv }) => boolean;
-  resolveDefaultTo?: (params: {
-    cfg: LADAConfig;
-    accountId?: string | null;
-  }) => string | undefined;
+  resolveDefaultTo?: (params: { cfg: LADAConfig; accountId?: string | null }) => string | undefined;
 };
 
 export type ChannelSecretsAdapter = {
@@ -614,9 +607,7 @@ export type ChannelDoctorAdapter = {
     cfg: LADAConfig;
     doctorFixCommand: string;
   }) => string[] | Promise<string[]>;
-  collectMutableAllowlistWarnings?: (params: {
-    cfg: LADAConfig;
-  }) => string[] | Promise<string[]>;
+  collectMutableAllowlistWarnings?: (params: { cfg: LADAConfig }) => string[] | Promise<string[]>;
   repairConfig?: (params: {
     cfg: LADAConfig;
     doctorFixCommand: string;
@@ -979,4 +970,3 @@ export type ChannelSecurityAdapter<ResolvedAccount = unknown> = {
         }>
   >;
 };
-

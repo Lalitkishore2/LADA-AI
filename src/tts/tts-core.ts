@@ -86,10 +86,7 @@ type SummaryModelSelection = {
   source: "summaryModel" | "default";
 };
 
-function resolveSummaryModelRef(
-  cfg: LADAConfig,
-  config: ResolvedTtsConfig,
-): SummaryModelSelection {
+function resolveSummaryModelRef(cfg: LADAConfig, config: ResolvedTtsConfig): SummaryModelSelection {
   const defaultRef = resolveDefaultModelForAgent({ cfg });
   const override = normalizeOptionalString(config.summaryModel);
   if (!override) {
@@ -208,4 +205,3 @@ export function scheduleCleanup(
   }, delayMs);
   timer.unref();
 }
-

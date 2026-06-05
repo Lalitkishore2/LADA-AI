@@ -251,4 +251,3 @@ export const apiKeyAuthMethod: ProviderAuthMethod = {
     });
   },
 };
-

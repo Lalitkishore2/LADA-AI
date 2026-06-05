@@ -246,4 +246,3 @@ describe("channel action capability matrix", () => {
     expect(getCapabilities(zaloPlugin, cfg)).toEqual([]);
   });
 });
-

@@ -96,4 +96,3 @@ export function buildToolModelConfigFromCandidates(params: {
     ...(deduped.length > 1 ? { fallbacks: deduped.slice(1) } : {}),
   };
 }
-

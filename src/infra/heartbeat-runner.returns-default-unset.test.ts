@@ -1423,4 +1423,3 @@ describe("runHeartbeatOnce", () => {
     }
   });
 });
-

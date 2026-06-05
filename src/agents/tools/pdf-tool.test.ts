@@ -296,4 +296,3 @@ describe("createPdfTool", () => {
     expect(props.maxBytesMb).toBeDefined();
   });
 });
-

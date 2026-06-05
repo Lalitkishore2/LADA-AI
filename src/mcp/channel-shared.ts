@@ -207,4 +207,3 @@ export function normalizeApprovalId(value: unknown): string | undefined {
   const id = toText(value);
   return id ? id.trim() : undefined;
 }
-

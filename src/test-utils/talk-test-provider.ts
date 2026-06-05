@@ -25,4 +25,3 @@ export function buildTalkTestProviderConfig(apiKey: unknown): LADAConfig {
 export function readTalkTestProviderApiKey(config: LADAConfig): unknown {
   return config.talk?.providers?.[TALK_TEST_PROVIDER_ID]?.apiKey;
 }
-

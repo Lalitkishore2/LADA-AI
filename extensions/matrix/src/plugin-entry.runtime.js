@@ -157,4 +157,3 @@ export const ensureMatrixCryptoRuntime = mod.ensureMatrixCryptoRuntime;
 export const handleVerifyRecoveryKey = mod.handleVerifyRecoveryKey;
 export const handleVerificationBootstrap = mod.handleVerificationBootstrap;
 export const handleVerificationStatus = mod.handleVerificationStatus;
-

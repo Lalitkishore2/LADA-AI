@@ -101,4 +101,3 @@ export function shouldRunFullMemoryReindex(params: {
     (meta.ftsTokenizer ?? "unicode61") !== params.ftsTokenizer
   );
 }
-

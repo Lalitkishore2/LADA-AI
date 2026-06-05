@@ -161,4 +161,3 @@ export const qqbotSetupWizard: ChannelSetupWizard = {
   ],
   disable: (cfg) => setSetupChannelEnabled(cfg, channel, false),
 };
-

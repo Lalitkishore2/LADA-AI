@@ -399,4 +399,3 @@ export function renderMattermostModelsPickerView(params: {
     buttons: rows,
   };
 }
-

@@ -30,4 +30,3 @@ export const QaChannelConfigSchema = QaChannelAccountConfigSchema.extend({
 }).strict();
 
 export const qaChannelPluginConfigSchema = buildChannelConfigSchema(QaChannelConfigSchema);
-

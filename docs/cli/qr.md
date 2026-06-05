@@ -50,4 +50,3 @@ lada qr --url wss://gateway.example/ws
 - After scanning, approve device pairing with:
   - `lada devices list`
   - `lada devices approve <requestId>`
-

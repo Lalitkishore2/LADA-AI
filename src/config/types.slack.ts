@@ -216,4 +216,3 @@ declare module "./types.channels.js" {
     slack?: SlackConfig;
   }
 }
-

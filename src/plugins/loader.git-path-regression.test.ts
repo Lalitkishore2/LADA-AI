@@ -99,4 +99,3 @@ export const copiedRuntimeMarker = {
     expect(result.dep).toBe("shimmed");
   });
 });
-

@@ -238,4 +238,3 @@ vi.mock("./bot-message-dispatch.agent.runtime.js", () => ({
     model: "gpt-test",
   })),
 }));
-

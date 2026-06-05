@@ -33,4 +33,3 @@ export function createTavilyWebSearchProvider(): WebSearchProviderPlugin {
     createTool: () => null,
   };
 }
-

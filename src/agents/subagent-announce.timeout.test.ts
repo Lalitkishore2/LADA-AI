@@ -545,4 +545,3 @@ describe("subagent announce timeout config", () => {
     );
   });
 });
-

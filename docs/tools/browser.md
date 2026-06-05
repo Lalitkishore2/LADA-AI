@@ -888,4 +888,3 @@ This keeps the agent deterministic and avoids brittle selectors.
 - [Tools Overview](/tools) — all available agent tools
 - [Sandboxing](/gateway/sandboxing) — browser control in sandboxed environments
 - [Security](/gateway/security) — browser control risks and hardening
-

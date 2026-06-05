@@ -32,4 +32,3 @@ memory = "2048mb"
 [mounts]
 source = "lada_data"
 destination = "/data"
-

@@ -199,4 +199,3 @@ export function resetMatrixThreadBindingsForTests(): void {
   MANAGERS_BY_ACCOUNT_ID.clear();
   BINDINGS_BY_ACCOUNT_CONVERSATION.clear();
 }
-

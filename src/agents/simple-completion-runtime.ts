@@ -249,4 +249,3 @@ export async function completeWithPreparedSimpleCompletionModel(params: {
     apiKey: params.auth.apiKey,
   });
 }
-

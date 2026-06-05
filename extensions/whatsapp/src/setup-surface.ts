@@ -49,4 +49,3 @@ export const whatsappSetupWizard: ChannelSetupWizard = {
     options?.onAccountId?.(channel, accountId);
   },
 };
-

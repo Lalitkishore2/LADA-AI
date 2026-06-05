@@ -317,4 +317,3 @@ describe("POST /sessions/:sessionKey/kill", () => {
     expect(killControlledSubagentRunMock).not.toHaveBeenCalled();
   });
 });
-

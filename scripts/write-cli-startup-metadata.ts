@@ -306,4 +306,3 @@ if (process.argv[1] && path.resolve(process.argv[1]) === scriptPath) {
   await writeCliStartupMetadata();
   process.exit(0);
 }
-

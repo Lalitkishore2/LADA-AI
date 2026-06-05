@@ -289,4 +289,3 @@ export function registerDiscordMonitorListeners(params: {
     params.runtime.log?.("discord: GuildPresences intent enabled — presence listener registered");
   }
 }
-

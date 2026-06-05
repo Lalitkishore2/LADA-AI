@@ -124,4 +124,3 @@ describe("git-hooks/pre-commit (integration)", () => {
     expect(output).toContain("FAST_COMMIT enabled: skipping pnpm check in pre-commit hook.");
   });
 });
-

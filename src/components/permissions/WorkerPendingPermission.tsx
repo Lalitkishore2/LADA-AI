@@ -1,9 +1,9 @@
+import * as React from "react";
 import { c as _c } from "react/compiler-runtime";
-import * as React from 'react';
-import { Box, Text } from '../../ink.js';
-import { getAgentName, getTeammateColor, getTeamName } from '../../utils/teammate.js';
-import { Spinner } from '../Spinner.js';
-import { WorkerBadge } from './WorkerBadge.js';
+import { Box, Text } from "../../ink.js";
+import { getAgentName, getTeammateColor, getTeamName } from "../../utils/teammate.js";
+import { Spinner } from "../Spinner.js";
+import { WorkerBadge } from "./WorkerBadge.js";
 type Props = {
   toolName: string;
   description: string;
@@ -15,10 +15,7 @@ type Props = {
  */
 export function WorkerPendingPermission(t0) {
   const $ = _c(15);
-  const {
-    toolName,
-    description
-  } = t0;
+  const { toolName, description } = t0;
   let t1;
   if ($[0] === Symbol.for("react.memo_cache_sentinel")) {
     t1 = getTeamName();
@@ -46,8 +43,20 @@ export function WorkerPendingPermission(t0) {
   let t4;
   let t5;
   if ($[3] === Symbol.for("react.memo_cache_sentinel")) {
-    t4 = <Box marginBottom={1}><Spinner /><Text color="warning" bold={true}>{" "}Waiting for team lead approval</Text></Box>;
-    t5 = agentName && agentColor && <Box marginBottom={1}><WorkerBadge name={agentName} color={agentColor} /></Box>;
+    t4 = (
+      <Box marginBottom={1}>
+        <Spinner />
+        <Text color="warning" bold={true}>
+          {" "}
+          Waiting for team lead approval
+        </Text>
+      </Box>
+    );
+    t5 = agentName && agentColor && (
+      <Box marginBottom={1}>
+        <WorkerBadge name={agentName} color={agentColor} />
+      </Box>
+    );
     $[3] = t4;
     $[4] = t5;
   } else {
@@ -63,7 +72,12 @@ export function WorkerPendingPermission(t0) {
   }
   let t7;
   if ($[6] !== toolName) {
-    t7 = <Box>{t6}<Text>{toolName}</Text></Box>;
+    t7 = (
+      <Box>
+        {t6}
+        <Text>{toolName}</Text>
+      </Box>
+    );
     $[6] = toolName;
     $[7] = t7;
   } else {
@@ -78,7 +92,12 @@ export function WorkerPendingPermission(t0) {
   }
   let t9;
   if ($[9] !== description) {
-    t9 = <Box>{t8}<Text>{description}</Text></Box>;
+    t9 = (
+      <Box>
+        {t8}
+        <Text>{description}</Text>
+      </Box>
+    );
     $[9] = description;
     $[10] = t9;
   } else {
@@ -86,14 +105,30 @@ export function WorkerPendingPermission(t0) {
   }
   let t10;
   if ($[11] === Symbol.for("react.memo_cache_sentinel")) {
-    t10 = teamName && <Box marginTop={1}><Text dimColor={true}>Permission request sent to team {"\""}{teamName}{"\""} leader</Text></Box>;
+    t10 = teamName && (
+      <Box marginTop={1}>
+        <Text dimColor={true}>
+          Permission request sent to team {'"'}
+          {teamName}
+          {'"'} leader
+        </Text>
+      </Box>
+    );
     $[11] = t10;
   } else {
     t10 = $[11];
   }
   let t11;
   if ($[12] !== t7 || $[13] !== t9) {
-    t11 = <Box flexDirection="column" borderStyle="round" borderColor="warning" paddingX={1}>{t4}{t5}{t7}{t9}{t10}</Box>;
+    t11 = (
+      <Box flexDirection="column" borderStyle="round" borderColor="warning" paddingX={1}>
+        {t4}
+        {t5}
+        {t7}
+        {t9}
+        {t10}
+      </Box>
+    );
     $[12] = t7;
     $[13] = t9;
     $[14] = t11;

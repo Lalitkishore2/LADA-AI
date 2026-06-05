@@ -224,4 +224,3 @@ export async function persistInlineDirectives(params: {
       agentCfg?.contextTokens ?? lookupCachedContextTokens(model) ?? DEFAULT_CONTEXT_TOKENS,
   };
 }
-

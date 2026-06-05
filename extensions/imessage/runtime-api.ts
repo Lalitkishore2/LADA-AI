@@ -36,4 +36,3 @@ export type IMessageAccountConfig = Omit<
   NonNullable<NonNullable<RuntimeApiLADAConfig["channels"]>["imessage"]>,
   "accounts" | "defaultAccount"
 >;
-

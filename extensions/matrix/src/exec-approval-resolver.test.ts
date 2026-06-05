@@ -47,4 +47,3 @@ describe("resolveMatrixExecApproval", () => {
     expect(isApprovalNotFoundError(err)).toBe(true);
   });
 });
-

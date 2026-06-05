@@ -116,4 +116,3 @@ export function collectCommandSecretAssignmentsFromSnapshot(params: {
     diagnostics: analyzed.diagnostics,
   };
 }
-

@@ -144,4 +144,3 @@ describe("task status formatting", () => {
     ).toBe("");
   });
 });
-

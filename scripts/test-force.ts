@@ -26,8 +26,7 @@ function killGatewayListeners(port: number): PortProcess[] {
 
 function runTests() {
   const isolatedLock =
-    process.env.LADA_GATEWAY_LOCK ??
-    path.join(os.tmpdir(), `lada-gateway.lock.test.${Date.now()}`);
+    process.env.LADA_GATEWAY_LOCK ?? path.join(os.tmpdir(), `lada-gateway.lock.test.${Date.now()}`);
   const result = spawnSync("pnpm", ["exec", "vitest", "run", "--config", "vitest.config.ts"], {
     stdio: "inherit",
     env: {
@@ -56,4 +55,3 @@ function main() {
 }
 
 main();
-

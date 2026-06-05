@@ -1,9 +1,6 @@
 import path from "node:path";
 import type { LADAConfig } from "../config/types.js";
-import {
-  POSIX_LADA_TMP_DIR,
-  resolvePreferredLADATmpDir,
-} from "../infra/tmp-lada-dir.js";
+import { POSIX_LADA_TMP_DIR, resolvePreferredLADATmpDir } from "../infra/tmp-lada-dir.js";
 
 const LOG_PREFIX = "lada";
 const LOG_SUFFIX = ".log";
@@ -39,4 +36,3 @@ export function resolveDefaultRollingLogFile(date = new Date()): string {
 export function resolveConfiguredLogFilePath(config?: LADAConfig | null): string {
   return config?.logging?.file ?? resolveDefaultRollingLogFile();
 }
-

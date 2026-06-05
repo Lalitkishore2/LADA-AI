@@ -90,4 +90,3 @@ export function createMatrixPairingText(sendMessageMatrix: SendMessageMatrix) {
     },
   };
 }
-

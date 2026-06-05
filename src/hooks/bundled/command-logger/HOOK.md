@@ -120,4 +120,3 @@ Filter by action:
 ```bash
 grep '"action":"new"' ~/.lada/logs/commands.log | jq .
 ```
-

@@ -163,4 +163,3 @@ keep this note
     ).resolves.toContain("[Alpha](entities/alpha.md)");
   });
 });
-

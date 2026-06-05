@@ -138,4 +138,3 @@ export function collectRuntimeConfigAssignments(params: {
     accountInactiveReason: "Discord account is disabled or voice is disabled for this account.",
   });
 }
-

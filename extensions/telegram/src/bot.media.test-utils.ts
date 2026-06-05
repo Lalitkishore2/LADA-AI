@@ -164,4 +164,3 @@ vi.mock("./sticker-cache.js", () => ({
   getCacheStats: vi.fn(() => ({ count: 0 })),
   searchStickers: vi.fn(() => []),
 }));
-

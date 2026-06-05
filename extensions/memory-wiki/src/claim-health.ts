@@ -239,4 +239,3 @@ export function buildPageContradictionClusters(
     }))
     .toSorted((left, right) => left.label.localeCompare(right.label));
 }
-

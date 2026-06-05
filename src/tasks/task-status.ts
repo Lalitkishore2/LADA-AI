@@ -181,4 +181,3 @@ export function buildTaskStatusSnapshot(
     recentFailureCount: recentTerminal.filter(isFailureTask).length,
   };
 }
-

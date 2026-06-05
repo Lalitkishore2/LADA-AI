@@ -66,4 +66,3 @@ export const QQBotConfigSchema = QQBotAccountSchema.extend({
   defaultAccount: z.string().optional(),
 });
 export const qqbotChannelConfigSchema = buildChannelConfigSchema(QQBotConfigSchema);
-

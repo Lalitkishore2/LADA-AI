@@ -187,4 +187,3 @@ describe("cli integration: qr + dashboard token SecretRef", () => {
     envSnapshot.restore();
   });
 });
-

@@ -117,8 +117,7 @@ describe("resolveLADAPackageRoot", () => {
 
   beforeEach(async () => {
     vi.resetModules();
-    ({ resolveLADAPackageRoot, resolveLADAPackageRootSync } =
-      await import("./lada-root.js"));
+    ({ resolveLADAPackageRoot, resolveLADAPackageRootSync } = await import("./lada-root.js"));
   });
 
   it.each([
@@ -205,10 +204,7 @@ describe("resolveLADAPackageRoot", () => {
       setup: () => {
         const project = fx("symlink-node-modules-fallback");
         const argv1 = path.join(project, "node_modules", ".bin", "lada");
-        state.realpaths.set(
-          abs(argv1),
-          abs(path.join(project, "versions", "current", "lada.mjs")),
-        );
+        state.realpaths.set(abs(argv1), abs(path.join(project, "versions", "current", "lada.mjs")));
         const pkgRoot = path.join(project, "node_modules", "lada");
         setPackageRoot(pkgRoot);
         return { opts: { argv1 }, expected: pkgRoot };
@@ -231,4 +227,3 @@ describe("resolveLADAPackageRoot", () => {
     );
   });
 });
-

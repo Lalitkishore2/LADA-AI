@@ -127,4 +127,3 @@ curl "wttr.in/London?format=v2"
 - Rate limited; don't spam requests
 - Works for most global cities
 - Supports airport codes: `curl wttr.in/ORD`
-

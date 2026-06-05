@@ -35,4 +35,3 @@ export function buildTestConfigSnapshot(params: {
     legacyIssues: params.legacyIssues,
   };
 }
-

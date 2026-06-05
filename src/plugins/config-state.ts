@@ -136,9 +136,7 @@ function toPluginActivationState(decision: PluginActivationDecision): PluginActi
   };
 }
 
-export const normalizePluginsConfig = (
-  config?: LADAConfig["plugins"],
-): NormalizedPluginsConfig => {
+export const normalizePluginsConfig = (config?: LADAConfig["plugins"]): NormalizedPluginsConfig => {
   return normalizePluginsConfigWithResolver(config, normalizePluginId);
 };
 
@@ -439,4 +437,3 @@ export function resolveMemorySlotDecision(params: {
 }): { enabled: boolean; reason?: string; selected?: boolean } {
   return resolveMemorySlotDecisionShared(params);
 }
-

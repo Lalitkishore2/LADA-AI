@@ -155,4 +155,3 @@ export type RichMenuAreaRequest = import("@lada/line/runtime-api.js").RichMenuAr
 export type RichMenuRequest = import("@lada/line/runtime-api.js").RichMenuRequest;
 export type RichMenuResponse = import("@lada/line/runtime-api.js").RichMenuResponse;
 export type RichMenuSize = import("@lada/line/runtime-api.js").RichMenuSize;
-

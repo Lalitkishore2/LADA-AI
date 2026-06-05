@@ -45,4 +45,3 @@ export function prependSystemPromptAdditionAfterCacheBoundary(params: {
 
   return `${split.stablePrefix}${SYSTEM_PROMPT_CACHE_BOUNDARY}${systemPromptAddition}\n\n${dynamicSuffix}`;
 }
-

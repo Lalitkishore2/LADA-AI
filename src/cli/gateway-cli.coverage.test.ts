@@ -321,4 +321,3 @@ describe("gateway-cli coverage", () => {
     });
   });
 });
-

@@ -46,4 +46,3 @@ describe("lada-tools update_plan gating", () => {
     expect(anthropicTools.map((tool) => tool.name)).not.toContain("update_plan");
   });
 });
-

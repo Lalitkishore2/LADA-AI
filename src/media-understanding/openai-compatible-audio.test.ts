@@ -49,4 +49,3 @@ describe("transcribeOpenAiCompatibleAudio", () => {
     expect(headers.get("user-agent")).toBeNull();
   });
 });
-

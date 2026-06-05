@@ -166,4 +166,3 @@ describe("status-json-payload", () => {
     ).not.toHaveProperty("securityAudit");
   });
 });
-

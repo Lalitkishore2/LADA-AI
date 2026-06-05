@@ -205,4 +205,3 @@ export function getSessionCompactionCheckpoint(params: {
     (checkpoint) => checkpoint.checkpointId === checkpointId,
   );
 }
-

@@ -117,4 +117,3 @@ describe("buildTelegramMessageContext DM topic threadId in deliveryContext (#889
     expectRecordedRoute({ to: "telegram:-1001234567890:topic:1", threadId: "1" });
   });
 });
-

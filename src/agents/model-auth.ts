@@ -185,9 +185,7 @@ function resolveProviderSyntheticRuntimeAuth(params: {
   cfg: LADAConfig | undefined;
   provider: string;
 }): SyntheticProviderAuthResolution {
-  const resolveFromConfig = (
-    config: LADAConfig | undefined,
-  ): ResolvedProviderAuth | undefined => {
+  const resolveFromConfig = (config: LADAConfig | undefined): ResolvedProviderAuth | undefined => {
     const providerConfig = resolveProviderConfig(config, params.provider);
     return resolveProviderSyntheticAuthWithPlugin({
       provider: params.provider,
@@ -729,4 +727,3 @@ export function applyAuthHeaderOverride<T extends Model<Api>>(
     headers,
   };
 }
-

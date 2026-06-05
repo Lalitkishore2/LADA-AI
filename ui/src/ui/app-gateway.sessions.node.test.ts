@@ -148,4 +148,3 @@ describe("addExecApproval", () => {
     expect(queue.map((entry) => entry.id)).toEqual(["approval-new", "approval-old"]);
   });
 });
-

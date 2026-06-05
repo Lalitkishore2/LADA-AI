@@ -81,4 +81,3 @@ function createLazyFacadeValue<K extends keyof FacadeModule>(key: K): FacadeModu
     return (value as (...innerArgs: unknown[]) => unknown)(...args);
   }) as FacadeModule[K];
 }
-

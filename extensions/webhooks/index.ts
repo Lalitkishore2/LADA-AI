@@ -5,8 +5,7 @@ import { createTaskFlowWebhookRequestHandler, type TaskFlowWebhookTarget } from 
 export default definePluginEntry({
   id: "webhooks",
   name: "Webhooks",
-  description:
-    "Authenticated inbound webhooks that bind external automation to LADA TaskFlows.",
+  description: "Authenticated inbound webhooks that bind external automation to LADA TaskFlows.",
   async register(api: LADAPluginApi) {
     const routes = await resolveWebhooksPluginConfig({
       pluginConfig: api.pluginConfig,
@@ -49,4 +48,3 @@ export default definePluginEntry({
     }
   },
 });
-

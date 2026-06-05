@@ -71,4 +71,3 @@ export function listEnabledBlueBubblesAccounts(cfg: LADAConfig): ResolvedBlueBub
     .map((accountId) => resolveBlueBubblesAccount({ cfg, accountId }))
     .filter((account) => account.enabled);
 }
-

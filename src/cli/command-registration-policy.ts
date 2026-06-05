@@ -29,4 +29,3 @@ export function shouldRegisterPrimarySubcommandOnly(
 ): boolean {
   return !shouldEagerRegisterSubcommands(env) && shouldRegisterPrimaryCommandOnly(argv);
 }
-

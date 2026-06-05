@@ -293,4 +293,3 @@ describe("nodes screen helpers", () => {
     expect(p).toBe(path.join("/tmp", "lada-screen-record-id1.mp4"));
   });
 });
-

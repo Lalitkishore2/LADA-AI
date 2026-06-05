@@ -360,4 +360,3 @@ export function createSynologyChatPlugin(): SynologyChatPlugin {
 }
 
 export const synologyChatPlugin = createSynologyChatPlugin();
-

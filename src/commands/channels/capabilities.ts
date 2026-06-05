@@ -10,11 +10,7 @@ import type {
   ChannelCapabilitiesDisplayLine,
   ChannelPlugin,
 } from "../../channels/plugins/types.js";
-import {
-  readConfigFileSnapshot,
-  replaceConfigFile,
-  type LADAConfig,
-} from "../../config/config.js";
+import { readConfigFileSnapshot, replaceConfigFile, type LADAConfig } from "../../config/config.js";
 import { danger } from "../../globals.js";
 import { formatErrorMessage } from "../../infra/errors.js";
 import { defaultRuntime, type RuntimeEnv, writeRuntimeJson } from "../../runtime.js";
@@ -319,4 +315,3 @@ export async function channelsCapabilitiesCommand(
 
   runtime.log(lines.join("\n").trimEnd());
 }
-

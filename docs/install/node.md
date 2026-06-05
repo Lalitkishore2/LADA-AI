@@ -142,4 +142,3 @@ Add the `export PATH=...` line to your `~/.bashrc` or `~/.zshrc` to make it perm
 - [Install Overview](/install) — all installation methods
 - [Updating](/install/updating) — keeping LADA up to date
 - [Getting Started](/start/getting-started) — first steps after install
-

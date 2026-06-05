@@ -100,4 +100,3 @@ export function resolveLegacyPiAgentAccessToken(
     return undefined;
   }
 }
-

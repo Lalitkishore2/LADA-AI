@@ -78,4 +78,3 @@ describe("image-generation provider registry allowlist fallback", () => {
     });
   });
 });
-

@@ -4,4 +4,3 @@ export type { ChannelPlugin } from "lada/plugin-sdk/channel-core";
 export { PAIRING_APPROVED_MESSAGE } from "lada/plugin-sdk/channel-status";
 export { buildBaseChannelStatusSummary } from "lada/plugin-sdk/status-helpers";
 export { chunkTextForOutbound } from "lada/plugin-sdk/text-chunking";
-

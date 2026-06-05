@@ -807,11 +807,7 @@ describe("callGateway url override auth requirements", () => {
   let envSnapshot: ReturnType<typeof captureEnv>;
 
   beforeEach(() => {
-    envSnapshot = captureEnv([
-      "LADA_GATEWAY_TOKEN",
-      "LADA_GATEWAY_PASSWORD",
-      "LADA_GATEWAY_URL",
-    ]);
+    envSnapshot = captureEnv(["LADA_GATEWAY_TOKEN", "LADA_GATEWAY_PASSWORD", "LADA_GATEWAY_URL"]);
     resetGatewayCallMocks();
     delete process.env.LADA_GATEWAY_TOKEN;
     delete process.env.LADA_GATEWAY_PASSWORD;
@@ -1311,4 +1307,3 @@ describe("callGateway password resolution", () => {
     expect(lastClientOptions?.[testCase.authKey]).toBe(testCase.explicitValue);
   });
 });
-

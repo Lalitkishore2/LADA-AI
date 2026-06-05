@@ -79,4 +79,3 @@ describe("cron backup timing for edit", () => {
     await store.cleanup();
   });
 });
-

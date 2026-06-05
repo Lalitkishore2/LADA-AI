@@ -26,4 +26,3 @@ export function listRouteBindings(cfg: LADAConfig): AgentRouteBinding[] {
 export function listAcpBindings(cfg: LADAConfig): AgentAcpBinding[] {
   return listConfiguredBindings(cfg).filter(isAcpBinding);
 }
-

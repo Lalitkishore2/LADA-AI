@@ -15,4 +15,3 @@ export function resolveGoogleChatGroupRequireMention(params: GoogleChatGroupCont
     accountId: params.accountId,
   });
 }
-

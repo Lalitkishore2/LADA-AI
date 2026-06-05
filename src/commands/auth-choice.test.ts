@@ -2032,4 +2032,3 @@ describe("resolvePreferredProviderForAuthChoice", () => {
     }
   });
 });
-

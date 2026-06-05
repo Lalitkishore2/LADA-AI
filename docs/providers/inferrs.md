@@ -171,4 +171,3 @@ native OpenAI endpoint.
 - [Local models](/gateway/local-models)
 - [Gateway troubleshooting](/gateway/troubleshooting#local-openai-compatible-backend-passes-direct-probes-but-agent-runs-fail)
 - [Model providers](/concepts/model-providers)
-

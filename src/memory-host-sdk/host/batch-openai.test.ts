@@ -105,4 +105,3 @@ describe("runOpenAiEmbeddingBatches", () => {
     expect(result.get("1")).toEqual([2, 0, 0]);
   });
 });
-

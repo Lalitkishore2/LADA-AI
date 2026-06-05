@@ -181,4 +181,3 @@ describe("signalMessageActions", () => {
     ).rejects.toThrow(/targetAuthor/);
   });
 });
-

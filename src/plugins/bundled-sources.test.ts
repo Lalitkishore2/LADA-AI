@@ -242,4 +242,3 @@ describe("bundled plugin sources", () => {
     ).toBe("feishu");
   });
 });
-

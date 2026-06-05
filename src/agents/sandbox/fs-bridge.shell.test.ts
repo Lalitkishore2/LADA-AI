@@ -176,4 +176,3 @@ describe("sandbox fs bridge shell compatibility", () => {
     expect(scripts.some((script) => script.includes("os.replace("))).toBe(false);
   });
 });
-

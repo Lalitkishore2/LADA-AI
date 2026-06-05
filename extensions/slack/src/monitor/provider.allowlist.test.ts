@@ -24,4 +24,3 @@ describe("slack allowlist log formatting", () => {
     ).toBe("U090HHQ029J→steipete (id:U090HHQ029J)");
   });
 });
-

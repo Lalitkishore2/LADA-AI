@@ -199,4 +199,3 @@ Comfy workflow section is configured.
 - [Music Generation](/tools/music-generation)
 - [Provider Directory](/providers/index)
 - [Configuration Reference](/gateway/configuration-reference#agent-defaults)
-

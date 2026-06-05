@@ -102,4 +102,3 @@ export function buildGatewayConnectionDetailsWithResolvers(
     message,
   };
 }
-

@@ -3,4 +3,3 @@ export {
   deriveDefaultBrowserCdpPortRange,
   deriveDefaultBrowserControlPort,
 } from "lada/plugin-sdk/browser-config-support";
-

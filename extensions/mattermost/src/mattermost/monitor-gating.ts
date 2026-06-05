@@ -97,4 +97,3 @@ export function evaluateMattermostMentionGate(
     dropReason: null,
   };
 }
-

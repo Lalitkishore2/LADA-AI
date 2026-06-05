@@ -156,4 +156,3 @@ export function resolveSearchEnabled(params: {
   }
   return true;
 }
-

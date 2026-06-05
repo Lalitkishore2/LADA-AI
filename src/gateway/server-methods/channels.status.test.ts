@@ -133,4 +133,3 @@ describe("channelsHandlers channels.status", () => {
     );
   });
 });
-

@@ -168,4 +168,3 @@ describe("secrets runtime snapshot zalo token activity", () => {
     );
   });
 });
-

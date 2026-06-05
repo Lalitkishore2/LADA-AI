@@ -89,4 +89,3 @@ describe("check-no-conflict-markers", () => {
     ]);
   });
 });
-

@@ -133,4 +133,3 @@ function buildCandidates(opts: { cwd?: string; argv1?: string; moduleUrl?: strin
 
   return candidates;
 }
-

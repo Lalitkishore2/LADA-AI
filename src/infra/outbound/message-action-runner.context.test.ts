@@ -538,4 +538,3 @@ describe("runMessageAction context isolation", () => {
     await expect(run(controller.signal)).rejects.toMatchObject({ name: "AbortError" });
   });
 });
-

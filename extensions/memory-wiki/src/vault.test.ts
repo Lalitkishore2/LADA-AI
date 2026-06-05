@@ -51,4 +51,3 @@ describe("initializeMemoryWikiVault", () => {
     expect(second.createdFiles).toHaveLength(0);
   });
 });
-

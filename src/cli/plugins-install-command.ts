@@ -593,4 +593,3 @@ export async function runPluginInstallCommand(params: {
     install: installRecord,
   });
 }
-

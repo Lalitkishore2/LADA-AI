@@ -36,4 +36,3 @@ export function resolveMergedWhatsAppAccountConfig(params: {
     blockStreaming: resolveChannelStreamingBlockEnabled(merged) ?? merged.blockStreaming,
   };
 }
-

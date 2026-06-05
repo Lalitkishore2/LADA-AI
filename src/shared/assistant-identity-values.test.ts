@@ -22,4 +22,3 @@ describe("shared/assistant-identity-values", () => {
     expect(coerceIdentityValue("  LADA  ", -1)).toBe("OpenCla");
   });
 });
-

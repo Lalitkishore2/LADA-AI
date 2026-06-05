@@ -73,4 +73,3 @@ export function createQaRunnerRuntime(): PluginRuntime {
     },
   } as unknown as PluginRuntime;
 }
-

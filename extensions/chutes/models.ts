@@ -603,4 +603,3 @@ export async function discoverChutesModels(accessToken?: string): Promise<ModelD
     return staticCatalog();
   }
 }
-

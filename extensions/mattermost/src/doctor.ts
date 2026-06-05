@@ -46,4 +46,3 @@ export const mattermostDoctor: ChannelDoctorAdapter = {
   normalizeCompatibilityConfig: normalizeMattermostCompatibilityConfig,
   collectMutableAllowlistWarnings: collectMattermostMutableAllowlistWarnings,
 };
-

@@ -1873,4 +1873,3 @@ describe("task-registry", () => {
     });
   });
 });
-

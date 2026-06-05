@@ -150,4 +150,3 @@ describe("generic current-conversation bindings", () => {
     ).toBeNull();
   });
 });
-

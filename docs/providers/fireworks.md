@@ -67,4 +67,3 @@ Example:
 ```
 
 If Fireworks publishes a newer model such as a fresh Qwen or Gemma release, you can switch to it directly by using its Fireworks model id without waiting for a bundled catalog update.
-

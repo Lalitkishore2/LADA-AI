@@ -105,4 +105,3 @@ describe("config.openFile", () => {
     expect(logGateway.warn).toHaveBeenCalledWith(expect.stringContaining("spawn xdg-open ENOENT"));
   });
 });
-

@@ -692,4 +692,3 @@ async function handleFilePayload(ctx: ReplyContext, payload: MediaPayload): Prom
     log?.error(`[qqbot:${account.accountId}] File send failed: ${errMsg}`);
   }
 }
-

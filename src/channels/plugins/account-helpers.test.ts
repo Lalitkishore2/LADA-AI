@@ -483,4 +483,3 @@ describe("resolveMergedAccountConfig", () => {
     });
   });
 });
-

@@ -210,4 +210,3 @@ export async function resolveSharedMemoryStatusSnapshot(params: {
   await manager.close?.().catch(() => {});
   return { agentId, ...status };
 }
-

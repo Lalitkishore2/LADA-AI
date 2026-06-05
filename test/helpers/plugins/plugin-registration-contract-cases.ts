@@ -134,4 +134,3 @@ export const pluginRegistrationContractCases = {
     requireDescribeImages: true,
   },
 } satisfies Record<string, PluginRegistrationContractParams>;
-

@@ -78,4 +78,3 @@ lada models set github-copilot/gpt-4o
   and Gemini models keep the OpenAI Responses transport.
 - The login stores a GitHub token in the auth profile store and exchanges it for a
   Copilot API token when LADA runs.
-

@@ -467,4 +467,3 @@ export async function fetchMinimaxUsage(
     plan,
   };
 }
-

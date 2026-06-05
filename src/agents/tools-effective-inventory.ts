@@ -229,4 +229,3 @@ export function resolveEffectiveToolInventory(
 
   return { agentId, profile, groups };
 }
-

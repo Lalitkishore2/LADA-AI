@@ -49,4 +49,3 @@ describe("formatCliBannerLine", () => {
     expect(line).toBe("🦞 LADA 2026.3.7 (abc1234) — All your chats, one LADA.");
   });
 });
-

@@ -30,4 +30,3 @@ describe("qa runner model catalog", () => {
     ).toEqual(["openai/gpt-5.4", "anthropic/lada-sonnet-4-5"]);
   });
 });
-

@@ -161,4 +161,3 @@ export function resolveBundledPluginsDir(env: NodeJS.ProcessEnv = process.env): 
 
   return undefined;
 }
-

@@ -14,4 +14,3 @@ export const collectSynologyChatSecurityAuditFindings: FacadeModule["collectSyno
     loadFacadeModule().collectSynologyChatSecurityAuditFindings(
       ...args,
     )) as FacadeModule["collectSynologyChatSecurityAuditFindings"];
-

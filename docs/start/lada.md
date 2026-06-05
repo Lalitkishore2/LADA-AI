@@ -223,4 +223,3 @@ Logs live under `/tmp/lada/` (default: `lada-YYYY-MM-DD.log`).
 - Windows status: [Windows (WSL2)](/platforms/windows)
 - Linux status: [Linux app](/platforms/linux)
 - Security: [Security](/gateway/security)
-

@@ -218,4 +218,3 @@ describe("media store redirects", () => {
     await expectRedirectSaveFailure("Redirect loop or missing Location header");
   });
 });
-

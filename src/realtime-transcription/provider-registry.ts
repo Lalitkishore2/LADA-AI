@@ -56,4 +56,3 @@ export function canonicalizeRealtimeTranscriptionProviderId(
   }
   return getRealtimeTranscriptionProvider(normalized, cfg)?.id ?? normalized;
 }
-

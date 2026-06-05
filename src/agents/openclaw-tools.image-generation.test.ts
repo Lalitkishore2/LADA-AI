@@ -90,4 +90,3 @@ describe("lada tools image generation registration", () => {
     expect(tools.map((tool) => tool.name)).not.toContain("image_generate");
   });
 });
-

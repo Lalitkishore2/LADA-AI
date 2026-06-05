@@ -332,4 +332,3 @@ describe("check-extension-package-tsc-boundary", () => {
     expect(Date.now() - startedAt).toBeLessThan(2_000);
   });
 });
-

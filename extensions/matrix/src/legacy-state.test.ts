@@ -84,4 +84,3 @@ describe("matrix legacy state migration", () => {
     });
   });
 });
-

@@ -50,4 +50,3 @@ export function shouldAutoApproveDoctorFix(
   }
   return true;
 }
-

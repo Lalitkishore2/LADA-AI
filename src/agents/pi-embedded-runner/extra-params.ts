@@ -514,4 +514,3 @@ export function applyExtraParamsToAgent(
 
   return { effectiveExtraParams };
 }
-

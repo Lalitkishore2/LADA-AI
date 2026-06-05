@@ -90,9 +90,9 @@ describe("shortenHomeInString", () => {
     vi.stubEnv("LADA_HOME", "/srv/lada-home");
     vi.stubEnv("HOME", "/home/other");
 
-    expect(
-      shortenHomeInString(`config: ${path.resolve("/srv/lada-home")}/.lada/lada.json`),
-    ).toBe("config: $LADA_HOME/.lada/lada.json");
+    expect(shortenHomeInString(`config: ${path.resolve("/srv/lada-home")}/.lada/lada.json`)).toBe(
+      "config: $LADA_HOME/.lada/lada.json",
+    );
 
     vi.unstubAllEnvs();
   });
@@ -141,4 +141,3 @@ describe("resolveUserPath", () => {
     expect(resolveUserPath(null as unknown as string)).toBe("");
   });
 });
-

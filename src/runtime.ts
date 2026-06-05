@@ -114,4 +114,3 @@ export function writeRuntimeJson(
   }
   runtime.log(JSON.stringify(value, null, space > 0 ? space : undefined));
 }
-

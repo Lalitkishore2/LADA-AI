@@ -99,4 +99,3 @@ export function makeBluebubblesAndImessageChannels() {
     imessage: { cliPath: "/usr/local/bin/imsg" },
   };
 }
-

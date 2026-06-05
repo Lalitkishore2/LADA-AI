@@ -1,7 +1,4 @@
-import {
-  applyAgentDefaultModelPrimary,
-  type LADAConfig,
-} from "lada/plugin-sdk/provider-onboard";
+import { applyAgentDefaultModelPrimary, type LADAConfig } from "lada/plugin-sdk/provider-onboard";
 
 export const OPENROUTER_DEFAULT_MODEL_REF = "openrouter/auto";
 
@@ -30,4 +27,3 @@ export function applyOpenrouterConfig(cfg: LADAConfig): LADAConfig {
     OPENROUTER_DEFAULT_MODEL_REF,
   );
 }
-

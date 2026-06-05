@@ -199,10 +199,7 @@ export function applyOnboardAuthAgentModelsAndProviders(
   };
 }
 
-export function applyAgentDefaultModelPrimary(
-  cfg: LADAConfig,
-  primary: string,
-): LADAConfig {
+export function applyAgentDefaultModelPrimary(cfg: LADAConfig, primary: string): LADAConfig {
   const existingFallbacks = extractAgentDefaultModelFallbacks(cfg.agents?.defaults?.model);
   return {
     ...cfg,
@@ -485,4 +482,3 @@ export function ensureModelAllowlistEntry(params: {
     },
   };
 }
-

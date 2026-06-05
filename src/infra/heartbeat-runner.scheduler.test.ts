@@ -284,4 +284,3 @@ describe("startHeartbeatRunner", () => {
     runner.stop();
   });
 });
-

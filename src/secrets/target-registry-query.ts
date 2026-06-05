@@ -291,9 +291,7 @@ export function resolveConfigSecretTargetByPath(pathSegments: string[]): Resolve
   return null;
 }
 
-export function discoverConfigSecretTargets(
-  config: LADAConfig,
-): DiscoveredConfigSecretTarget[] {
+export function discoverConfigSecretTargets(config: LADAConfig): DiscoveredConfigSecretTarget[] {
   return discoverConfigSecretTargetsByIds(config);
 }
 
@@ -350,4 +348,3 @@ export type {
   SecretTargetRegistryEntry,
   SecretTargetShape,
 } from "./target-registry-types.js";
-

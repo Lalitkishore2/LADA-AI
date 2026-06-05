@@ -80,10 +80,7 @@ function createBackendSandboxConfig(params?: { binds?: string[]; target?: string
       ...(params?.binds ? { binds: params.binds } : {}),
     },
     ssh: {
-      ...createSandboxSshConfig(
-        "/remote/lada",
-        params?.target ? { target: params.target } : {},
-      ),
+      ...createSandboxSshConfig("/remote/lada", params?.target ? { target: params.target } : {}),
     },
     browser: createSandboxBrowserConfig({
       image: "img",
@@ -341,4 +338,3 @@ describe("ssh sandbox backend", () => {
     });
   });
 });
-

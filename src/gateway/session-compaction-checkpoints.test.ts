@@ -82,4 +82,3 @@ describe("session-compaction-checkpoints", () => {
     expect(fsSync.existsSync(sessionFile!)).toBe(true);
   });
 });
-

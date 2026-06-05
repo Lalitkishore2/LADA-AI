@@ -60,4 +60,3 @@ When using the native Perplexity API (`pplx-` key), searches support:
 If the Gateway runs as a daemon (launchd/systemd), make sure
 `PERPLEXITY_API_KEY` is available to that process (for example, in
 `~/.lada/.env` or via `env.shellEnv`).
-

@@ -613,4 +613,3 @@ See [Multi-Agent Sandbox & Tools](/tools/multi-agent-sandbox-tools) for detailed
 - [ACP Agents](/tools/acp-agents) — running external coding harnesses
 - [Presence](/concepts/presence) — agent presence and availability
 - [Session](/concepts/session) — session isolation and routing
-

@@ -372,4 +372,3 @@ export function setupWebhookTargetsForTest(params: {
   };
   return { core, unregister };
 }
-

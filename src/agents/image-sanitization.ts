@@ -15,4 +15,3 @@ export function resolveImageSanitizationLimits(cfg?: LADAConfig): ImageSanitizat
   }
   return { maxDimensionPx: Math.max(1, Math.floor(configured)) };
 }
-

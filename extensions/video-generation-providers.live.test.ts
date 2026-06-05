@@ -375,4 +375,3 @@ describeLive("video generation provider live", () => {
     15 * 60_000,
   );
 });
-

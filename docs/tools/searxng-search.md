@@ -130,4 +130,3 @@ key wins first).
 - [Web Search overview](/tools/web) -- all providers and auto-detection
 - [DuckDuckGo Search](/tools/duckduckgo-search) -- another key-free fallback
 - [Brave Search](/tools/brave-search) -- structured results with free tier
-

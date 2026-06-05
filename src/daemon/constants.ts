@@ -110,4 +110,3 @@ export function formatNodeServiceDescription(params?: { version?: string }): str
   }
   return `LADA Node Host (v${version})`;
 }
-

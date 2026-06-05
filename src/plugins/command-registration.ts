@@ -198,4 +198,3 @@ export function registerPluginCommand(
 
 export { clearPluginCommands, clearPluginCommandsForPlugin, getPluginCommandSpecs };
 export type { RegisteredPluginCommand };
-

@@ -27,4 +27,3 @@ describe("google default model", () => {
     expect(applied.next).toEqual(cfg);
   });
 });
-

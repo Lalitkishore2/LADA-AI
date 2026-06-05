@@ -89,4 +89,3 @@ To use fal as the default video provider:
 - [Image Generation](/tools/image-generation)
 - [Video Generation](/tools/video-generation)
 - [Configuration Reference](/gateway/configuration-reference#agent-defaults)
-

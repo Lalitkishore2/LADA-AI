@@ -212,4 +212,3 @@ describe("createTelegramBot command menu", () => {
     expect(registered.some((command) => reserved.has(command.command))).toBe(false);
   });
 });
-

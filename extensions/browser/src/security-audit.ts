@@ -118,4 +118,3 @@ export function collectBrowserSecurityAuditFindings(ctx: LADAPluginSecurityAudit
 
   return findings;
 }
-

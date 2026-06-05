@@ -92,4 +92,3 @@ export type ImageGenerationProvider = {
   isConfigured?: (ctx: ImageGenerationProviderConfiguredContext) => boolean;
   generateImage: (req: ImageGenerationRequest) => Promise<ImageGenerationResult>;
 };
-

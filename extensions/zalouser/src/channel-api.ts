@@ -7,11 +7,7 @@ export type {
 } from "lada/plugin-sdk/channel-contract";
 export { buildChannelConfigSchema } from "lada/plugin-sdk/channel-config-schema";
 export type { ChannelPlugin } from "lada/plugin-sdk/core";
-export {
-  DEFAULT_ACCOUNT_ID,
-  normalizeAccountId,
-  type LADAConfig,
-} from "lada/plugin-sdk/core";
+export { DEFAULT_ACCOUNT_ID, normalizeAccountId, type LADAConfig } from "lada/plugin-sdk/core";
 export {
   isDangerousNameMatchingEnabled,
   type GroupToolPolicyConfig,
@@ -21,4 +17,3 @@ export {
   isNumericTargetId,
   sendPayloadWithChunkedTextAndMedia,
 } from "lada/plugin-sdk/reply-payload";
-

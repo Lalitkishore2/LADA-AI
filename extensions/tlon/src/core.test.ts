@@ -245,4 +245,3 @@ describe("tlon core", () => {
     expect(status.statusLines).toEqual(["Tlon (work): configured"]);
   });
 });
-

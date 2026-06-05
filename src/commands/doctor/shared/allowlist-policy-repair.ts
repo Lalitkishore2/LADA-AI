@@ -147,4 +147,3 @@ export async function maybeRepairAllowlistPolicyAllowFrom(cfg: LADAConfig): Prom
   }
   return { config: next, changes };
 }
-

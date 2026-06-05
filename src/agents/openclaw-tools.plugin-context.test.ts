@@ -268,4 +268,3 @@ describe("lada plugin tool context", () => {
     expect(executeMock).toHaveBeenCalledWith("call-1", { threadId: "explicit" });
   });
 });
-

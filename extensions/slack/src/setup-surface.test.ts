@@ -157,4 +157,3 @@ describe("slackSetupWizard.status", () => {
     expect(configured).toBe(false);
   });
 });
-

@@ -33,4 +33,3 @@ describe("createOptionalChannelSetupSurface", () => {
     ).rejects.toThrow("@lada/example");
   });
 });
-

@@ -209,8 +209,7 @@ async function restoreIndexedDatabases(snapshot: IdbDatabaseSnapshot[]): Promise
 }
 
 function resolveDefaultIdbSnapshotPath(): string {
-  const stateDir =
-    process.env.LADA_STATE_DIR || path.join(process.env.HOME || "/tmp", ".lada");
+  const stateDir = process.env.LADA_STATE_DIR || path.join(process.env.HOME || "/tmp", ".lada");
   return path.join(stateDir, "matrix", "crypto-idb-snapshot.json");
 }
 
@@ -281,4 +280,3 @@ export async function persistIdbToDisk(params?: {
     LogService.warn("IdbPersistence", "Failed to persist IndexedDB snapshot:", err);
   }
 }
-

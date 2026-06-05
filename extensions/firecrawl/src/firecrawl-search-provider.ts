@@ -59,4 +59,3 @@ export function createFirecrawlWebSearchProvider(): WebSearchProviderPlugin {
     }),
   };
 }
-

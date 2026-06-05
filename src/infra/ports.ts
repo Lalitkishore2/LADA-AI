@@ -93,4 +93,3 @@ export {
   isDualStackLoopbackGatewayListeners,
 } from "./ports-format.js";
 export { inspectPortUsage } from "./ports-inspect.js";
-

@@ -456,4 +456,3 @@ export function isSessionPatchEvent(event: InternalHookEvent): event is SessionP
     context.sessionEntry !== null
   );
 }
-

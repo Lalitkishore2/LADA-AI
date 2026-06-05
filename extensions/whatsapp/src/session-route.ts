@@ -24,4 +24,3 @@ export function resolveWhatsAppOutboundSessionRoute(params: ChannelOutboundSessi
     to: normalized,
   });
 }
-

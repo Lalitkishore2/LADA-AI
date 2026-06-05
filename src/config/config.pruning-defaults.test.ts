@@ -8,11 +8,7 @@ import { withTempHome } from "./test-helpers.js";
 async function writeConfigForTest(home: string, config: unknown): Promise<void> {
   const configDir = path.join(home, ".lada");
   await fs.mkdir(configDir, { recursive: true });
-  await fs.writeFile(
-    path.join(configDir, "lada.json"),
-    JSON.stringify(config, null, 2),
-    "utf-8",
-  );
+  await fs.writeFile(path.join(configDir, "lada.json"), JSON.stringify(config, null, 2), "utf-8");
 }
 
 async function loadConfigForHome(config: unknown) {
@@ -80,9 +76,9 @@ describe("config pruning defaults", () => {
     });
 
     expectAnthropicPruningDefaults(cfg);
-    expect(
-      cfg.agents?.defaults?.models?.["anthropic/lada-opus-4-6"]?.params?.cacheRetention,
-    ).toBe("short");
+    expect(cfg.agents?.defaults?.models?.["anthropic/lada-opus-4-6"]?.params?.cacheRetention).toBe(
+      "short",
+    );
   });
 
   it("adds cacheRetention defaults for dated Anthropic primary model refs", async () => {
@@ -153,4 +149,3 @@ describe("config pruning defaults", () => {
     expect(cfg.agents?.defaults?.contextPruning?.mode).toBe("off");
   });
 });
-

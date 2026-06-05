@@ -376,4 +376,3 @@ describe("runServiceRestart token drift", () => {
     expect(service.restart).not.toHaveBeenCalled();
   });
 });
-

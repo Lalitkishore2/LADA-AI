@@ -101,4 +101,3 @@ export default defineSingleProviderPluginEntry({
     api.registerMediaUnderstandingProvider(mistralMediaUnderstandingProvider);
   },
 });
-

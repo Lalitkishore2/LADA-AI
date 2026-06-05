@@ -30,4 +30,3 @@ export const qqbotSetupPlugin: ChannelPlugin<ResolvedQQBotAccount> = {
     ...qqbotSetupAdapterShared,
   },
 };
-

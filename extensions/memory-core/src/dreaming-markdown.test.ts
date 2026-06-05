@@ -111,4 +111,3 @@ describe("dreaming markdown storage", () => {
     await expect(fs.access(path.join(workspaceDir, "DREAMS.md"))).rejects.toThrow();
   });
 });
-

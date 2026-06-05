@@ -235,4 +235,3 @@ describe("isFeishuGroupAllowed", () => {
     ).toBe(false);
   });
 });
-

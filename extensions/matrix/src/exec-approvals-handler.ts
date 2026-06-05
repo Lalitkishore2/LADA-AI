@@ -406,4 +406,3 @@ export class MatrixExecApprovalHandler {
     this.trackedReactionTargets.clear();
   }
 }
-

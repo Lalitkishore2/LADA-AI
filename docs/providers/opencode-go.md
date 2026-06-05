@@ -43,4 +43,3 @@ LADA handles per-model routing automatically when the model ref uses `opencode-g
 
 - Use [OpenCode](/providers/opencode) for the shared onboarding and catalog overview.
 - Runtime refs stay explicit: `opencode/...` for Zen, `opencode-go/...` for Go.
-

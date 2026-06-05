@@ -106,4 +106,3 @@ export function resolveLiveImageAuthStore(params: {
     profiles: {},
   };
 }
-

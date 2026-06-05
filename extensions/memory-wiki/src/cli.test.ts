@@ -154,4 +154,3 @@ cli note
     expect(process.exitCode).toBe(1);
   });
 });
-

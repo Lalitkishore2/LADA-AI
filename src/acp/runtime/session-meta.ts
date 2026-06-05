@@ -50,10 +50,10 @@ function resolveStoreSessionKey(store: Record<string, SessionEntry>, sessionKey:
   return lower;
 }
 
-export function resolveSessionStorePathForAcp(params: {
-  sessionKey: string;
-  cfg?: LADAConfig;
-}): { cfg: LADAConfig; storePath: string } {
+export function resolveSessionStorePathForAcp(params: { sessionKey: string; cfg?: LADAConfig }): {
+  cfg: LADAConfig;
+  storePath: string;
+} {
   const cfg = params.cfg ?? loadConfig();
   const parsed = parseAgentSessionKey(params.sessionKey);
   const storePath = resolveStorePath(cfg.session?.store, {
@@ -177,4 +177,3 @@ export async function upsertAcpSessionMeta(params: {
     },
   );
 }
-

@@ -365,4 +365,3 @@ export function resolveHeartbeatRecipients(
 ): ReturnType<WebChannelHeavyRuntimeModule["resolveHeartbeatRecipients"]> {
   return loadCurrentHeavyModuleSync().resolveHeartbeatRecipients(...args);
 }
-

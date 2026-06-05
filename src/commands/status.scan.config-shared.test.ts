@@ -87,4 +87,3 @@ describe("status.scan.config-shared", () => {
     });
   });
 });
-

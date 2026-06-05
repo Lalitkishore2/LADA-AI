@@ -74,4 +74,3 @@ describe("recordPluginInstall", () => {
     expectRecordedInstall("demo", next);
   });
 });
-

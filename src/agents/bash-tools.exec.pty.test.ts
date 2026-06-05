@@ -39,4 +39,3 @@ test("exec sets LADA_SHELL in pty mode", async () => {
   const text = result.content?.find((item) => item.type === "text")?.text ?? "";
   expect(text).toContain("exec");
 });
-

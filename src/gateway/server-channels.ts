@@ -610,4 +610,3 @@ export function createChannelManager(opts: ChannelManagerOptions): ChannelManage
     isHealthMonitorEnabled,
   };
 }
-

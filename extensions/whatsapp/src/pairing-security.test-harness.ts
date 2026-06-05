@@ -61,4 +61,3 @@ vi.mock("lada/plugin-sdk/security-runtime", async () => {
     },
   };
 });
-

@@ -180,9 +180,7 @@ async function main() {
   // Both profile and cache exist - nothing to do
   if (status.profileInstalled && status.cacheExists && !options.force) {
     console.log(theme.muted("Shell completion is fully configured. To test the prompt:"));
-    console.log(
-      theme.muted("  1. Remove the '# LADA Completion' block from your shell profile"),
-    );
+    console.log(theme.muted("  1. Remove the '# LADA Completion' block from your shell profile"));
     console.log(theme.muted("  2. Re-run this script"));
     console.log(theme.muted("  Or use --force to prompt anyway"));
     console.log("");
@@ -221,4 +219,3 @@ main().catch((err) => {
   console.error(theme.error(`Error: ${String(err)}`));
   process.exit(1);
 });
-

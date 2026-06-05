@@ -45,4 +45,3 @@ export function registerBedrockMantlePlugin(api: LADAPluginApi): void {
     },
   });
 }
-

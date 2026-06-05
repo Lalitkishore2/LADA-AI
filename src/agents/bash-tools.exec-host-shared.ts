@@ -493,4 +493,3 @@ export function buildExecApprovalPendingToolResult(params: {
           } satisfies ExecToolDetails),
   };
 }
-

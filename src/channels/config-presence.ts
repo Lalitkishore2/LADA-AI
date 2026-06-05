@@ -121,4 +121,3 @@ export function hasPotentialConfiguredChannels(
   }
   return hasEnvConfiguredChannel(cfg ?? {}, env, options);
 }
-

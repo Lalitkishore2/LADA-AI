@@ -70,4 +70,3 @@ describe("logging/logger browser-safe import", () => {
     expect(resolvePreferredLADATmpDir).not.toHaveBeenCalled();
   });
 });
-

@@ -54,4 +54,3 @@ describe("config discord presence", () => {
     expect(DiscordConfigSchema.safeParse(config.discord).success).toBe(false);
   });
 });
-

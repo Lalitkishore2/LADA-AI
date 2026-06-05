@@ -357,4 +357,3 @@ describe("resolveGatewayConnectionAuth", () => {
     ).toThrow("gateway.auth.password");
   });
 });
-

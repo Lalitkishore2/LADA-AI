@@ -66,4 +66,3 @@ export async function applyMatrixProfileUpdate(params: {
     configPath: resolveMatrixConfigPath(updated, accountId),
   };
 }
-

@@ -329,4 +329,3 @@ describe("gateway talk.config", () => {
     });
   });
 });
-

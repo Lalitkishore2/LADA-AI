@@ -383,4 +383,3 @@ export function installUnhandledRejectionHandler(): void {
     exitWithTerminalRestore("unhandled rejection");
   });
 }
-

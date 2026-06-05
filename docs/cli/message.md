@@ -298,4 +298,3 @@ Send a Telegram image as a document to avoid compression:
 lada message send --channel telegram --target @mychat \
   --media ./diagram.png --force-document
 ```
-

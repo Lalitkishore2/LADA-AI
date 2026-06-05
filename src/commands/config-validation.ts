@@ -51,4 +51,3 @@ export async function requireValidConfigSnapshot(
 ): Promise<LADAConfig | null> {
   return (await requireValidConfigFileSnapshot(runtime, opts))?.config ?? null;
 }
-

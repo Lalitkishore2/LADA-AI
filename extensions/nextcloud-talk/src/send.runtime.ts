@@ -5,4 +5,3 @@ export { fetchWithSsrFGuard } from "../runtime-api.js";
 export { resolveNextcloudTalkAccount } from "./accounts.js";
 export { getNextcloudTalkRuntime } from "./runtime.js";
 export { generateNextcloudTalkSignature } from "./signature.js";
-

@@ -217,9 +217,7 @@ describe("music-generation runtime", () => {
     ];
     mocks.listMusicGenerationProviders.mockReturnValue(providers);
 
-    expect(listRuntimeMusicGenerationProviders({ config: {} as LADAConfig })).toEqual(
-      providers,
-    );
+    expect(listRuntimeMusicGenerationProviders({ config: {} as LADAConfig })).toEqual(providers);
     expect(mocks.listMusicGenerationProviders).toHaveBeenCalledWith({} as LADAConfig);
   });
 
@@ -410,4 +408,3 @@ describe("music-generation runtime", () => {
     });
   });
 });
-

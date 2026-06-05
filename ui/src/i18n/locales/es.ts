@@ -807,4 +807,3 @@ export const es: TranslationMap = {
     },
   },
 };
-

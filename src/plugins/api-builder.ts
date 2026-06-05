@@ -75,8 +75,7 @@ const noopRegisterProvider: LADAPluginApi["registerProvider"] = () => {};
 const noopRegisterSpeechProvider: LADAPluginApi["registerSpeechProvider"] = () => {};
 const noopRegisterRealtimeTranscriptionProvider: LADAPluginApi["registerRealtimeTranscriptionProvider"] =
   () => {};
-const noopRegisterRealtimeVoiceProvider: LADAPluginApi["registerRealtimeVoiceProvider"] =
-  () => {};
+const noopRegisterRealtimeVoiceProvider: LADAPluginApi["registerRealtimeVoiceProvider"] = () => {};
 const noopRegisterMediaUnderstandingProvider: LADAPluginApi["registerMediaUnderstandingProvider"] =
   () => {};
 const noopRegisterImageGenerationProvider: LADAPluginApi["registerImageGenerationProvider"] =
@@ -88,8 +87,7 @@ const noopRegisterMusicGenerationProvider: LADAPluginApi["registerMusicGeneratio
 const noopRegisterWebFetchProvider: LADAPluginApi["registerWebFetchProvider"] = () => {};
 const noopRegisterWebSearchProvider: LADAPluginApi["registerWebSearchProvider"] = () => {};
 const noopRegisterInteractiveHandler: LADAPluginApi["registerInteractiveHandler"] = () => {};
-const noopOnConversationBindingResolved: LADAPluginApi["onConversationBindingResolved"] =
-  () => {};
+const noopOnConversationBindingResolved: LADAPluginApi["onConversationBindingResolved"] = () => {};
 const noopRegisterCommand: LADAPluginApi["registerCommand"] = () => {};
 const noopRegisterContextEngine: LADAPluginApi["registerContextEngine"] = () => {};
 const noopRegisterMemoryCapability: LADAPluginApi["registerMemoryCapability"] = () => {};
@@ -169,4 +167,3 @@ export function buildPluginApi(params: BuildPluginApiParams): LADAPluginApi {
     on: handlers.on ?? noopOn,
   };
 }
-

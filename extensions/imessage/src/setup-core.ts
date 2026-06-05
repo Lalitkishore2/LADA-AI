@@ -219,4 +219,3 @@ export function createIMessageSetupWizardProxy(loadWizard: () => Promise<Channel
     disable: (cfg: LADAConfig) => setSetupChannelEnabled(cfg, channel, false),
   });
 }
-

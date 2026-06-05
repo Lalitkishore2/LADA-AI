@@ -42,9 +42,7 @@ describe("command-registration-policy", () => {
     expect(shouldEagerRegisterSubcommands({ LADA_DISABLE_LAZY_SUBCOMMANDS: "1" })).toBe(true);
     expect(shouldEagerRegisterSubcommands({ LADA_DISABLE_LAZY_SUBCOMMANDS: "0" })).toBe(false);
     expect(shouldRegisterPrimarySubcommandOnly(["node", "lada", "acp"], {})).toBe(true);
-    expect(shouldRegisterPrimarySubcommandOnly(["node", "lada", "acp", "--help"], {})).toBe(
-      false,
-    );
+    expect(shouldRegisterPrimarySubcommandOnly(["node", "lada", "acp", "--help"], {})).toBe(false);
     expect(
       shouldRegisterPrimarySubcommandOnly(["node", "lada", "acp"], {
         LADA_DISABLE_LAZY_SUBCOMMANDS: "1",
@@ -52,4 +50,3 @@ describe("command-registration-policy", () => {
     ).toBe(false);
   });
 });
-

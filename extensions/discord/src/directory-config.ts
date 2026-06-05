@@ -51,4 +51,3 @@ export const listDiscordDirectoryGroupsFromConfig = createResolvedDirectoryEntri
     return /^\d+$/.test(cleaned) ? `channel:${cleaned}` : null;
   },
 });
-

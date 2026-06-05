@@ -416,4 +416,3 @@ export async function downloadMSTeamsGraphMedia(params: {
     messageUrl,
   };
 }
-

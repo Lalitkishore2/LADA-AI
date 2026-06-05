@@ -211,9 +211,7 @@ export async function configureGatewayForSetup(
         message: "Gateway token (blank to generate)",
         placeholder: "Needed for multi-machine or non-loopback access",
         initialValue:
-          quickstartTokenString ??
-          normalizeGatewayTokenInput(process.env.LADA_GATEWAY_TOKEN) ??
-          "",
+          quickstartTokenString ?? normalizeGatewayTokenInput(process.env.LADA_GATEWAY_TOKEN) ?? "",
       });
       gatewayToken = normalizeGatewayTokenInput(tokenInput) || randomToken();
       gatewayTokenInput = gatewayToken;
@@ -354,4 +352,3 @@ export async function configureGatewayForSetup(
     },
   };
 }
-

@@ -102,4 +102,3 @@ export function getActiveWebListener(accountId?: string | null): ActiveWebListen
   const id = resolveWebAccountId(accountId);
   return state.listeners.get(id) ?? null;
 }
-

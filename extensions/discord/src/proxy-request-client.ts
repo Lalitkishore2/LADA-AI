@@ -486,4 +486,3 @@ export function createDiscordRequestClient(
   }
   return new ProxyRequestClientCompat(token, options) as unknown as RequestClient;
 }
-

@@ -183,4 +183,3 @@ export function providerSupportsNativePdfDocument(params: {
  * and would cause unhelpful API errors from Whisper/transcription providers.
  */
 export const MIN_AUDIO_FILE_BYTES = 1024;
-

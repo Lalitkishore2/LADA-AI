@@ -186,4 +186,3 @@ export function runBundledPluginPostinstall(params = {}) {
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   runBundledPluginPostinstall();
 }
-

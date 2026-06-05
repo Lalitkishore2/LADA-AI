@@ -5,4 +5,3 @@ export { normalizeTtsAutoMode } from "./tts-auto-mode.js";
 export function resolveConfiguredTtsMode(cfg: LADAConfig): TtsMode {
   return cfg.messages?.tts?.mode ?? "final";
 }
-

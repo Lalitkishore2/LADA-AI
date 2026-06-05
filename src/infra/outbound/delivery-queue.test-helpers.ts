@@ -71,4 +71,3 @@ export function createRecoveryLog(): RecoveryLogger & {
 export function asDeliverFn(deliver: ReturnType<typeof vi.fn>): DeliverFn {
   return deliver as DeliverFn;
 }
-

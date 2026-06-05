@@ -113,4 +113,3 @@ describe("talk.speak handler", () => {
     );
   });
 });
-

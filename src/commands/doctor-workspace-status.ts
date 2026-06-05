@@ -127,4 +127,3 @@ export function noteWorkspaceStatus(cfg: LADAConfig) {
 
   return { workspaceDir };
 }
-

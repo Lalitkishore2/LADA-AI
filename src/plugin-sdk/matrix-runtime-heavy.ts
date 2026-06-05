@@ -67,10 +67,7 @@ type MatrixRuntimeHeavyModule = {
     cfg: LADAConfig;
     env?: NodeJS.ProcessEnv;
   }) => MatrixLegacyStateDetection;
-  hasActionableMatrixMigration: (params: {
-    cfg: LADAConfig;
-    env?: NodeJS.ProcessEnv;
-  }) => boolean;
+  hasActionableMatrixMigration: (params: { cfg: LADAConfig; env?: NodeJS.ProcessEnv }) => boolean;
   hasPendingMatrixMigration: (params: { cfg: LADAConfig; env?: NodeJS.ProcessEnv }) => boolean;
   maybeCreateMatrixMigrationSnapshot: (params: {
     trigger: string;
@@ -125,4 +122,3 @@ export const maybeCreateMatrixMigrationSnapshot: MatrixRuntimeHeavyModule["maybe
     loadFacadeModule().maybeCreateMatrixMigrationSnapshot(
       ...args,
     )) as MatrixRuntimeHeavyModule["maybeCreateMatrixMigrationSnapshot"];
-

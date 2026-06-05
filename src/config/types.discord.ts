@@ -364,4 +364,3 @@ declare module "./types.channels.js" {
     discord?: DiscordConfig;
   }
 }
-

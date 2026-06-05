@@ -506,4 +506,3 @@ export class LADAChannelBridge {
     return Boolean(conversation);
   }
 }
-

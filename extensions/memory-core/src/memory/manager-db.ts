@@ -13,4 +13,3 @@ export function openMemoryDatabaseAtPath(dbPath: string, allowExtension: boolean
   db.exec("PRAGMA busy_timeout = 5000");
   return db;
 }
-

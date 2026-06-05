@@ -80,4 +80,3 @@ export function resolveOutboundTargetWithPlugin(params: {
     error: missingTargetError(plugin.meta.label ?? params.target.channel, hint),
   };
 }
-

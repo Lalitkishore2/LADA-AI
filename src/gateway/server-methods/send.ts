@@ -530,4 +530,3 @@ export const sendHandlers: GatewayRequestHandlers = {
     }
   },
 };
-

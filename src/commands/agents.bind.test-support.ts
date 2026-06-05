@@ -53,4 +53,3 @@ export function resetAgentsBindTestHarness(): void {
   runtime.error.mockClear();
   runtime.exit.mockClear();
 }
-

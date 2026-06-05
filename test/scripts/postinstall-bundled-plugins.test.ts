@@ -375,4 +375,3 @@ describe("bundled plugin postinstall", () => {
     );
   });
 });
-

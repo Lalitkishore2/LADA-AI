@@ -3,8 +3,7 @@ import {
   transcribeFirstAudio as transcribeFirstAudioImpl,
 } from "lada/plugin-sdk/media-runtime";
 
-type DescribeImageWithModel =
-  typeof import("lada/plugin-sdk/media-runtime").describeImageWithModel;
+type DescribeImageWithModel = typeof import("lada/plugin-sdk/media-runtime").describeImageWithModel;
 type TranscribeFirstAudio = typeof import("lada/plugin-sdk/media-runtime").transcribeFirstAudio;
 
 export async function describeImageWithModel(
@@ -18,4 +17,3 @@ export async function transcribeFirstAudio(
 ): ReturnType<TranscribeFirstAudio> {
   return await transcribeFirstAudioImpl(...args);
 }
-

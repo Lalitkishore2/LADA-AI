@@ -67,4 +67,3 @@ export function collectDurableServiceEnvVars(params: {
     ...collectConfigServiceEnvVars(params.config),
   };
 }
-

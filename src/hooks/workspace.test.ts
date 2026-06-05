@@ -212,4 +212,3 @@ describe("hooks workspace", () => {
     expect(entries[0]?.hook.source).toBe("lada-managed");
   });
 });
-

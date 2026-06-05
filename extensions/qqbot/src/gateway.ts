@@ -1530,4 +1530,3 @@ export async function startGateway(ctx: GatewayContext): Promise<void> {
     abortSignal.addEventListener("abort", () => resolve());
   });
 }
-

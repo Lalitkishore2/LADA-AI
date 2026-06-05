@@ -325,4 +325,3 @@ export function clearMemoryPluginState(): void {
 }
 
 export const _resetMemoryPluginState = clearMemoryPluginState;
-

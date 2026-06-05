@@ -7,4 +7,3 @@ export {
   type BrowserProfileConfig,
   type LADAConfig,
 } from "lada/plugin-sdk/browser-config-runtime";
-

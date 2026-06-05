@@ -149,4 +149,3 @@ describe("applyModelOverrideToSessionEntry", () => {
     expect(withFlagEntry.liveModelSwitchPending).toBe(true);
   });
 });
-

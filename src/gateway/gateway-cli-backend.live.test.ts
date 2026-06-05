@@ -99,9 +99,7 @@ describeLive("gateway live (cli backend)", () => {
 
       const cliCommand = process.env.LADA_LIVE_CLI_BACKEND_COMMAND ?? providerDefaults?.command;
       if (!cliCommand) {
-        throw new Error(
-          `LADA_LIVE_CLI_BACKEND_COMMAND is required for provider "${providerId}".`,
-        );
+        throw new Error(`LADA_LIVE_CLI_BACKEND_COMMAND is required for provider "${providerId}".`);
       }
 
       const baseCliArgs =
@@ -129,8 +127,7 @@ describeLive("gateway live (cli backend)", () => {
       const cliImageArg =
         process.env.LADA_LIVE_CLI_BACKEND_IMAGE_ARG?.trim() || providerDefaults?.imageArg;
       const cliImageMode =
-        parseImageMode(process.env.LADA_LIVE_CLI_BACKEND_IMAGE_MODE) ??
-        providerDefaults?.imageMode;
+        parseImageMode(process.env.LADA_LIVE_CLI_BACKEND_IMAGE_MODE) ?? providerDefaults?.imageMode;
       if (cliImageMode && !cliImageArg) {
         throw new Error(
           "LADA_LIVE_CLI_BACKEND_IMAGE_MODE requires LADA_LIVE_CLI_BACKEND_IMAGE_ARG.",
@@ -148,11 +145,7 @@ describeLive("gateway live (cli backend)", () => {
           : null;
       const disableMcpConfig = process.env.LADA_LIVE_CLI_BACKEND_DISABLE_MCP_CONFIG !== "0";
       let cliArgs = baseCliArgs;
-      if (
-        bundleMcp &&
-        disableMcpConfig &&
-        backendResolved?.bundleMcpMode === "lada-config-file"
-      ) {
+      if (bundleMcp && disableMcpConfig && backendResolved?.bundleMcpMode === "lada-config-file") {
         const mcpConfigPath = path.join(tempDir, "lada-mcp.json");
         await fs.writeFile(mcpConfigPath, `${JSON.stringify({ mcpServers: {} }, null, 2)}\n`);
         cliArgs = withLADAMcpConfigOverrides(baseCliArgs, mcpConfigPath);
@@ -376,4 +369,3 @@ describeLive("gateway live (cli backend)", () => {
     CLI_BACKEND_LIVE_TIMEOUT_MS,
   );
 });
-

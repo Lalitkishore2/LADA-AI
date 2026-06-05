@@ -227,8 +227,7 @@ function auditGatewayToken(
   }
   issues.push({
     code: SERVICE_AUDIT_CODES.gatewayTokenMismatch,
-    message:
-      "Gateway service LADA_GATEWAY_TOKEN does not match gateway.auth.token in lada.json",
+    message: "Gateway service LADA_GATEWAY_TOKEN does not match gateway.auth.token in lada.json",
     detail: "service token is stale",
     level: "recommended",
   });
@@ -422,4 +421,3 @@ export async function auditGatewayServiceConfig(params: {
 
   return { ok: issues.length === 0, issues };
 }
-

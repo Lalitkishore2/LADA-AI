@@ -106,4 +106,3 @@ describe("Matrix IndexedDB persistence lock ordering", () => {
     }
   });
 });
-

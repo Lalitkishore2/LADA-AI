@@ -614,4 +614,3 @@ describe("resolveAgentSkillsFilter", () => {
     expect(resolveAgentSkillsFilter(cfg, "writer")).toEqual([]);
   });
 });
-

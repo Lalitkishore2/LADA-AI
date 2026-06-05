@@ -82,4 +82,3 @@ export function describeWhatsAppMessageActions(params: {
   }
   return { actions: Array.from(actions) };
 }
-

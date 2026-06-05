@@ -31,4 +31,3 @@ export const signalApprovalAuth = createResolvedApproverActionAuthAdapter({
   },
   normalizeSenderId: (value) => normalizeSignalApproverId(value),
 });
-

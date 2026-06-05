@@ -35,4 +35,3 @@ describe("extractPayloadText", () => {
     ).toBe("CLI backend OK ABC123.");
   });
 });
-

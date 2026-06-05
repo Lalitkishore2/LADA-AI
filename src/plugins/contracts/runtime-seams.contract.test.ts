@@ -178,4 +178,3 @@ describe("shared runtime seam contracts", () => {
     await result.release();
   });
 });
-

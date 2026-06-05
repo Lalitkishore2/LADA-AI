@@ -287,4 +287,3 @@ describe("installPluginFromClawHub", () => {
     await expectClawHubInstallError({ setup, spec, expected });
   });
 });
-

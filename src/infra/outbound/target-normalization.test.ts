@@ -289,4 +289,3 @@ describe("buildTargetResolverSignature", () => {
     expect(first).not.toBe(second);
   });
 });
-

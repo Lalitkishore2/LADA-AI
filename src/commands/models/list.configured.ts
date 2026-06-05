@@ -90,4 +90,3 @@ export function resolveConfiguredEntries(cfg: LADAConfig) {
 
   return { entries };
 }
-

@@ -648,4 +648,3 @@ describe("node.invoke APNs wake path", () => {
     expect(actions).toHaveLength(1);
   });
 });
-

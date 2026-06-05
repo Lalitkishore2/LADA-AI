@@ -632,4 +632,3 @@ describe("matrix client storage paths", () => {
     expect(restartedPaths.rootDir).toBe(oldStoragePaths.rootDir);
   });
 });
-

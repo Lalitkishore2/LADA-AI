@@ -477,4 +477,3 @@ describe("waitForDescendantSubagentSummary", () => {
     expect(result).toBeUndefined();
   });
 });
-

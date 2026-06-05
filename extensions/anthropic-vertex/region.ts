@@ -138,4 +138,3 @@ export function resolveAnthropicVertexConfigApiKey(
 ): string | undefined {
   return hasAnthropicVertexAvailableAuth(env) ? GCP_VERTEX_CREDENTIALS_MARKER : undefined;
 }
-

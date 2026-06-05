@@ -73,4 +73,3 @@ export function normalizeCompatibilityConfig({ cfg }: { cfg: LADAConfig }): {
 } {
   return migrateMemoryWikiLegacyConfig(cfg) ?? { config: cfg, changes: [] };
 }
-

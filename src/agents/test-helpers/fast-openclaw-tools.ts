@@ -44,4 +44,3 @@ vi.mock("../lada-tools.js", () => ({
     setDepsForTest: () => {},
   },
 }));
-

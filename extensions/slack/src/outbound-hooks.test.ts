@@ -215,4 +215,3 @@ describe("slack outbound hook wiring", () => {
     expect(sendMessageSlackMock).toHaveBeenCalled();
   });
 });
-

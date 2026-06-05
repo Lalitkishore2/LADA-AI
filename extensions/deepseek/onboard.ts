@@ -29,4 +29,3 @@ export function applyDeepSeekConfig(cfg: LADAConfig): LADAConfig {
     DEEPSEEK_DEFAULT_MODEL_REF,
   );
 }
-

@@ -1,33 +1,33 @@
+import figures from "figures";
+import React, { useCallback, useMemo, useState } from "react";
 import { c as _c } from "react/compiler-runtime";
-import figures from 'figures';
-import React, { useCallback, useMemo, useState } from 'react';
-import { mcpInfoFromString } from 'src/services/mcp/mcpStringUtils.js';
-import { isMcpTool } from 'src/services/mcp/utils.js';
-import type { Tool, Tools } from 'src/Tool.js';
-import { filterToolsForAgent } from 'src/tools/AgentTool/agentToolUtils.js';
-import { AGENT_TOOL_NAME } from 'src/tools/AgentTool/constants.js';
-import { BashTool } from 'src/tools/BashTool/BashTool.js';
-import { ExitPlanModeV2Tool } from 'src/tools/ExitPlanModeTool/ExitPlanModeV2Tool.js';
-import { FileEditTool } from 'src/tools/FileEditTool/FileEditTool.js';
-import { FileReadTool } from 'src/tools/FileReadTool/FileReadTool.js';
-import { FileWriteTool } from 'src/tools/FileWriteTool/FileWriteTool.js';
-import { GlobTool } from 'src/tools/GlobTool/GlobTool.js';
-import { GrepTool } from 'src/tools/GrepTool/GrepTool.js';
-import { ListMcpResourcesTool } from 'src/tools/ListMcpResourcesTool/ListMcpResourcesTool.js';
-import { NotebookEditTool } from 'src/tools/NotebookEditTool/NotebookEditTool.js';
-import { ReadMcpResourceTool } from 'src/tools/ReadMcpResourceTool/ReadMcpResourceTool.js';
-import { TaskOutputTool } from 'src/tools/TaskOutputTool/TaskOutputTool.js';
-import { TaskStopTool } from 'src/tools/TaskStopTool/TaskStopTool.js';
-import { TodoWriteTool } from 'src/tools/TodoWriteTool/TodoWriteTool.js';
-import { TungstenTool } from 'src/tools/TungstenTool/TungstenTool.js';
-import { WebFetchTool } from 'src/tools/WebFetchTool/WebFetchTool.js';
-import { WebSearchTool } from 'src/tools/WebSearchTool/WebSearchTool.js';
-import type { KeyboardEvent } from '../../ink/events/keyboard-event.js';
-import { Box, Text } from '../../ink.js';
-import { useKeybinding } from '../../keybindings/useKeybinding.js';
-import { count } from '../../utils/array.js';
-import { plural } from '../../utils/stringUtils.js';
-import { Divider } from '../design-system/Divider.js';
+import { mcpInfoFromString } from "src/services/mcp/mcpStringUtils.js";
+import { isMcpTool } from "src/services/mcp/utils.js";
+import type { Tool, Tools } from "src/Tool.js";
+import { filterToolsForAgent } from "src/tools/AgentTool/agentToolUtils.js";
+import { AGENT_TOOL_NAME } from "src/tools/AgentTool/constants.js";
+import { BashTool } from "src/tools/BashTool/BashTool.js";
+import { ExitPlanModeV2Tool } from "src/tools/ExitPlanModeTool/ExitPlanModeV2Tool.js";
+import { FileEditTool } from "src/tools/FileEditTool/FileEditTool.js";
+import { FileReadTool } from "src/tools/FileReadTool/FileReadTool.js";
+import { FileWriteTool } from "src/tools/FileWriteTool/FileWriteTool.js";
+import { GlobTool } from "src/tools/GlobTool/GlobTool.js";
+import { GrepTool } from "src/tools/GrepTool/GrepTool.js";
+import { ListMcpResourcesTool } from "src/tools/ListMcpResourcesTool/ListMcpResourcesTool.js";
+import { NotebookEditTool } from "src/tools/NotebookEditTool/NotebookEditTool.js";
+import { ReadMcpResourceTool } from "src/tools/ReadMcpResourceTool/ReadMcpResourceTool.js";
+import { TaskOutputTool } from "src/tools/TaskOutputTool/TaskOutputTool.js";
+import { TaskStopTool } from "src/tools/TaskStopTool/TaskStopTool.js";
+import { TodoWriteTool } from "src/tools/TodoWriteTool/TodoWriteTool.js";
+import { TungstenTool } from "src/tools/TungstenTool/TungstenTool.js";
+import { WebFetchTool } from "src/tools/WebFetchTool/WebFetchTool.js";
+import { WebSearchTool } from "src/tools/WebSearchTool/WebSearchTool.js";
+import { Box, Text } from "../../ink.js";
+import type { KeyboardEvent } from "../../ink/events/keyboard-event.js";
+import { useKeybinding } from "../../keybindings/useKeybinding.js";
+import { count } from "../../utils/array.js";
+import { plural } from "../../utils/stringUtils.js";
+import { Divider } from "../design-system/Divider.js";
 type Props = {
   tools: Tools;
   initialTools: string[] | undefined;
@@ -49,27 +49,43 @@ type ToolBuckets = {
 function getToolBuckets(): ToolBuckets {
   return {
     READ_ONLY: {
-      name: 'Read-only tools',
-      toolNames: new Set([GlobTool.name, GrepTool.name, ExitPlanModeV2Tool.name, FileReadTool.name, WebFetchTool.name, TodoWriteTool.name, WebSearchTool.name, TaskStopTool.name, TaskOutputTool.name, ListMcpResourcesTool.name, ReadMcpResourceTool.name])
+      name: "Read-only tools",
+      toolNames: new Set([
+        GlobTool.name,
+        GrepTool.name,
+        ExitPlanModeV2Tool.name,
+        FileReadTool.name,
+        WebFetchTool.name,
+        TodoWriteTool.name,
+        WebSearchTool.name,
+        TaskStopTool.name,
+        TaskOutputTool.name,
+        ListMcpResourcesTool.name,
+        ReadMcpResourceTool.name,
+      ]),
     },
     EDIT: {
-      name: 'Edit tools',
-      toolNames: new Set([FileEditTool.name, FileWriteTool.name, NotebookEditTool.name])
+      name: "Edit tools",
+      toolNames: new Set([FileEditTool.name, FileWriteTool.name, NotebookEditTool.name]),
     },
     EXECUTION: {
-      name: 'Execution tools',
-      toolNames: new Set([BashTool.name, "external" === 'ant' ? TungstenTool.name : undefined].filter(n => n !== undefined))
+      name: "Execution tools",
+      toolNames: new Set(
+        [BashTool.name, "external" === "ant" ? TungstenTool.name : undefined].filter(
+          (n) => n !== undefined,
+        ),
+      ),
     },
     MCP: {
-      name: 'MCP tools',
+      name: "MCP tools",
       toolNames: new Set(),
       // Dynamic - no static list
-      isMcp: true
+      isMcp: true,
     },
     OTHER: {
-      name: 'Other tools',
-      toolNames: new Set() // Dynamic - catch-all for uncategorized tools
-    }
+      name: "Other tools",
+      toolNames: new Set(), // Dynamic - catch-all for uncategorized tools
+    },
   };
 }
 
@@ -79,7 +95,7 @@ function getMcpServerBuckets(tools: Tools): Array<{
   tools: Tools;
 }> {
   const serverMap = new Map<string, Tool[]>();
-  tools.forEach(tool => {
+  tools.forEach((tool) => {
     if (isMcpTool(tool)) {
       const mcpInfo = mcpInfoFromString(tool.name);
       if (mcpInfo?.serverName) {
@@ -89,25 +105,22 @@ function getMcpServerBuckets(tools: Tools): Array<{
       }
     }
   });
-  return Array.from(serverMap.entries()).map(([serverName, tools]) => ({
-    serverName,
-    tools
-  })).sort((a, b) => a.serverName.localeCompare(b.serverName));
+  return Array.from(serverMap.entries())
+    .map(([serverName, tools]) => ({
+      serverName,
+      tools,
+    }))
+    .sort((a, b) => a.serverName.localeCompare(b.serverName));
 }
 export function ToolSelector(t0) {
   const $ = _c(69);
-  const {
-    tools,
-    initialTools,
-    onComplete,
-    onCancel
-  } = t0;
+  const { tools, initialTools, onComplete, onCancel } = t0;
   let t1;
   if ($[0] !== tools) {
     t1 = filterToolsForAgent({
       tools,
       isBuiltIn: false,
-      isAsync: false
+      isAsync: false,
     });
     $[0] = tools;
     $[1] = t1;
@@ -141,7 +154,7 @@ export function ToolSelector(t0) {
   if ($[7] !== selectedTools || $[8] !== toolNames) {
     let t5;
     if ($[10] !== toolNames) {
-      t5 = name => toolNames.has(name);
+      t5 = (name) => toolNames.has(name);
       $[10] = toolNames;
       $[11] = t5;
     } else {
@@ -164,14 +177,19 @@ export function ToolSelector(t0) {
     t5 = $[13];
   }
   const selectedSet = t5;
-  const isAllSelected = validSelectedTools.length === customAgentTools.length && customAgentTools.length > 0;
+  const isAllSelected =
+    validSelectedTools.length === customAgentTools.length && customAgentTools.length > 0;
   let t6;
   if ($[14] === Symbol.for("react.memo_cache_sentinel")) {
-    t6 = toolName => {
+    t6 = (toolName) => {
       if (!toolName) {
         return;
       }
-      setSelectedTools(current => current.includes(toolName) ? current.filter(t_1 => t_1 !== toolName) : [...current, toolName]);
+      setSelectedTools((current) =>
+        current.includes(toolName)
+          ? current.filter((t_1) => t_1 !== toolName)
+          : [...current, toolName],
+      );
     };
     $[14] = t6;
   } else {
@@ -181,12 +199,12 @@ export function ToolSelector(t0) {
   let t7;
   if ($[15] === Symbol.for("react.memo_cache_sentinel")) {
     t7 = (toolNames_0, select) => {
-      setSelectedTools(current_0 => {
+      setSelectedTools((current_0) => {
         if (select) {
-          const toolsToAdd = toolNames_0.filter(t_2 => !current_0.includes(t_2));
+          const toolsToAdd = toolNames_0.filter((t_2) => !current_0.includes(t_2));
           return [...current_0, ...toolsToAdd];
         } else {
-          return current_0.filter(t_3 => !toolNames_0.includes(t_3));
+          return current_0.filter((t_3) => !toolNames_0.includes(t_3));
         }
       });
     };
@@ -199,7 +217,9 @@ export function ToolSelector(t0) {
   if ($[16] !== customAgentTools || $[17] !== onComplete || $[18] !== validSelectedTools) {
     t8 = () => {
       const allToolNames = customAgentTools.map(_temp3);
-      const areAllToolsSelected = validSelectedTools.length === allToolNames.length && allToolNames.every(name_0 => validSelectedTools.includes(name_0));
+      const areAllToolsSelected =
+        validSelectedTools.length === allToolNames.length &&
+        allToolNames.every((name_0) => validSelectedTools.includes(name_0));
       const finalTools = areAllToolsSelected ? undefined : validSelectedTools;
       onComplete(finalTools);
     };
@@ -219,9 +239,9 @@ export function ToolSelector(t0) {
       edit: [] as Tool[],
       execution: [] as Tool[],
       mcp: [] as Tool[],
-      other: [] as Tool[]
+      other: [] as Tool[],
     };
-    customAgentTools.forEach(tool => {
+    customAgentTools.forEach((tool) => {
       if (isMcpTool(tool)) {
         buckets.mcp.push(tool);
       } else {
@@ -250,8 +270,8 @@ export function ToolSelector(t0) {
   const toolsByBucket = buckets;
   let t9;
   if ($[22] !== selectedSet) {
-    t9 = bucketTools => {
-      const selected = count(bucketTools, t_5 => selectedSet.has(t_5.name));
+    t9 = (bucketTools) => {
+      const selected = count(bucketTools, (t_5) => selectedSet.has(t_5.name));
       const needsSelection = selected < bucketTools.length;
       return () => {
         const toolNames_1 = bucketTools.map(_temp4);
@@ -265,13 +285,26 @@ export function ToolSelector(t0) {
   }
   const createBucketToggleAction = t9;
   let navigableItems;
-  if ($[24] !== createBucketToggleAction || $[25] !== customAgentTools || $[26] !== focusIndex || $[27] !== handleConfirm || $[28] !== isAllSelected || $[29] !== selectedSet || $[30] !== showIndividualTools || $[31] !== toolsByBucket.edit || $[32] !== toolsByBucket.execution || $[33] !== toolsByBucket.mcp || $[34] !== toolsByBucket.other || $[35] !== toolsByBucket.readOnly) {
+  if (
+    $[24] !== createBucketToggleAction ||
+    $[25] !== customAgentTools ||
+    $[26] !== focusIndex ||
+    $[27] !== handleConfirm ||
+    $[28] !== isAllSelected ||
+    $[29] !== selectedSet ||
+    $[30] !== showIndividualTools ||
+    $[31] !== toolsByBucket.edit ||
+    $[32] !== toolsByBucket.execution ||
+    $[33] !== toolsByBucket.mcp ||
+    $[34] !== toolsByBucket.other ||
+    $[35] !== toolsByBucket.readOnly
+  ) {
     navigableItems = [];
     navigableItems.push({
       id: "continue",
       label: "Continue",
       action: handleConfirm,
-      isContinue: true
+      isContinue: true,
     });
     let t10;
     if ($[37] !== customAgentTools || $[38] !== isAllSelected) {
@@ -288,45 +321,47 @@ export function ToolSelector(t0) {
     navigableItems.push({
       id: "bucket-all",
       label: `${isAllSelected ? figures.checkboxOn : figures.checkboxOff} All tools`,
-      action: t10
+      action: t10,
     });
     const toolBuckets_0 = getToolBuckets();
-    const bucketConfigs = [{
-      id: "bucket-readonly",
-      name: toolBuckets_0.READ_ONLY.name,
-      tools: toolsByBucket.readOnly
-    }, {
-      id: "bucket-edit",
-      name: toolBuckets_0.EDIT.name,
-      tools: toolsByBucket.edit
-    }, {
-      id: "bucket-execution",
-      name: toolBuckets_0.EXECUTION.name,
-      tools: toolsByBucket.execution
-    }, {
-      id: "bucket-mcp",
-      name: toolBuckets_0.MCP.name,
-      tools: toolsByBucket.mcp
-    }, {
-      id: "bucket-other",
-      name: toolBuckets_0.OTHER.name,
-      tools: toolsByBucket.other
-    }];
-    bucketConfigs.forEach(t11 => {
-      const {
-        id,
-        name: name_1,
-        tools: bucketTools_0
-      } = t11;
+    const bucketConfigs = [
+      {
+        id: "bucket-readonly",
+        name: toolBuckets_0.READ_ONLY.name,
+        tools: toolsByBucket.readOnly,
+      },
+      {
+        id: "bucket-edit",
+        name: toolBuckets_0.EDIT.name,
+        tools: toolsByBucket.edit,
+      },
+      {
+        id: "bucket-execution",
+        name: toolBuckets_0.EXECUTION.name,
+        tools: toolsByBucket.execution,
+      },
+      {
+        id: "bucket-mcp",
+        name: toolBuckets_0.MCP.name,
+        tools: toolsByBucket.mcp,
+      },
+      {
+        id: "bucket-other",
+        name: toolBuckets_0.OTHER.name,
+        tools: toolsByBucket.other,
+      },
+    ];
+    bucketConfigs.forEach((t11) => {
+      const { id, name: name_1, tools: bucketTools_0 } = t11;
       if (bucketTools_0.length === 0) {
         return;
       }
-      const selected_0 = count(bucketTools_0, t_8 => selectedSet.has(t_8.name));
+      const selected_0 = count(bucketTools_0, (t_8) => selectedSet.has(t_8.name));
       const isFullySelected = selected_0 === bucketTools_0.length;
       navigableItems.push({
         id,
         label: `${isFullySelected ? figures.checkboxOn : figures.checkboxOff} ${name_1}`,
-        action: createBucketToggleAction(bucketTools_0)
+        action: createBucketToggleAction(bucketTools_0),
       });
     });
     const toggleButtonIndex = navigableItems.length;
@@ -349,7 +384,7 @@ export function ToolSelector(t0) {
       id: "toggle-individual",
       label: showIndividualTools ? "Hide advanced options" : "Show advanced options",
       action: t12,
-      isToggle: true
+      isToggle: true,
     });
     const mcpServerBuckets = getMcpServerBuckets(customAgentTools);
     if (showIndividualTools) {
@@ -358,14 +393,11 @@ export function ToolSelector(t0) {
           id: "mcp-servers-header",
           label: "MCP Servers:",
           action: _temp6,
-          isHeader: true
+          isHeader: true,
         });
-        mcpServerBuckets.forEach(t13 => {
-          const {
-            serverName,
-            tools: serverTools
-          } = t13;
-          const selected_1 = count(serverTools, t_9 => selectedSet.has(t_9.name));
+        mcpServerBuckets.forEach((t13) => {
+          const { serverName, tools: serverTools } = t13;
+          const selected_1 = count(serverTools, (t_9) => selectedSet.has(t_9.name));
           const isFullySelected_0 = selected_1 === serverTools.length;
           navigableItems.push({
             id: `mcp-server-${serverName}`,
@@ -373,17 +405,17 @@ export function ToolSelector(t0) {
             action: () => {
               const toolNames_2 = serverTools.map(_temp7);
               handleToggleTools(toolNames_2, !isFullySelected_0);
-            }
+            },
           });
         });
         navigableItems.push({
           id: "tools-header",
           label: "Individual Tools:",
           action: _temp8,
-          isHeader: true
+          isHeader: true,
         });
       }
-      customAgentTools.forEach(tool_0 => {
+      customAgentTools.forEach((tool_0) => {
         let displayName = tool_0.name;
         if (tool_0.name.startsWith("mcp__")) {
           const mcpInfo = mcpInfoFromString(tool_0.name);
@@ -392,7 +424,7 @@ export function ToolSelector(t0) {
         navigableItems.push({
           id: `tool-${tool_0.name}`,
           label: `${selectedSet.has(tool_0.name) ? figures.checkboxOn : figures.checkboxOff} ${displayName}`,
-          action: () => handleToggleTool(tool_0.name)
+          action: () => handleToggleTool(tool_0.name),
         });
       });
     }
@@ -432,7 +464,7 @@ export function ToolSelector(t0) {
   let t11;
   if ($[48] === Symbol.for("react.memo_cache_sentinel")) {
     t11 = {
-      context: "Confirmation"
+      context: "Confirmation",
     };
     $[48] = t11;
   } else {
@@ -441,7 +473,7 @@ export function ToolSelector(t0) {
   useKeybinding("confirm:no", handleCancel, t11);
   let t12;
   if ($[49] !== focusIndex || $[50] !== navigableItems) {
-    t12 = e => {
+    t12 = (e) => {
       if (e.key === "return") {
         e.preventDefault();
         const item = navigableItems[focusIndex];
@@ -480,7 +512,11 @@ export function ToolSelector(t0) {
   const t15 = focusIndex === 0 ? `${figures.pointer} ` : "  ";
   let t16;
   if ($[52] !== t13 || $[53] !== t14 || $[54] !== t15) {
-    t16 = <Text color={t13} bold={t14}>{t15}[ Continue ]</Text>;
+    t16 = (
+      <Text color={t13} bold={t14}>
+        {t15}[ Continue ]
+      </Text>
+    );
     $[52] = t13;
     $[53] = t14;
     $[54] = t15;
@@ -509,7 +545,20 @@ export function ToolSelector(t0) {
       const isCurrentlyFocused = index + 1 === focusIndex;
       const isToggleButton = item_0.isToggle;
       const isHeader = item_0.isHeader;
-      return <React.Fragment key={item_0.id}>{isToggleButton && <Divider width={40} />}{isHeader && index > 0 && <Box marginTop={1} />}<Text color={isHeader ? undefined : isCurrentlyFocused ? "suggestion" : undefined} dimColor={isHeader} bold={isToggleButton && isCurrentlyFocused}>{isHeader ? "" : isCurrentlyFocused ? `${figures.pointer} ` : "  "}{isToggleButton ? `[ ${item_0.label} ]` : item_0.label}</Text></React.Fragment>;
+      return (
+        <React.Fragment key={item_0.id}>
+          {isToggleButton && <Divider width={40} />}
+          {isHeader && index > 0 && <Box marginTop={1} />}
+          <Text
+            color={isHeader ? undefined : isCurrentlyFocused ? "suggestion" : undefined}
+            dimColor={isHeader}
+            bold={isToggleButton && isCurrentlyFocused}
+          >
+            {isHeader ? "" : isCurrentlyFocused ? `${figures.pointer} ` : "  "}
+            {isToggleButton ? `[ ${item_0.label} ]` : item_0.label}
+          </Text>
+        </React.Fragment>
+      );
     });
     $[59] = focusIndex;
     $[60] = t18;
@@ -517,10 +566,16 @@ export function ToolSelector(t0) {
   } else {
     t19 = $[61];
   }
-  const t20 = isAllSelected ? "All tools selected" : `${selectedSet.size} of ${customAgentTools.length} tools selected`;
+  const t20 = isAllSelected
+    ? "All tools selected"
+    : `${selectedSet.size} of ${customAgentTools.length} tools selected`;
   let t21;
   if ($[62] !== t20) {
-    t21 = <Box marginTop={1} flexDirection="column"><Text dimColor={true}>{t20}</Text></Box>;
+    t21 = (
+      <Box marginTop={1} flexDirection="column">
+        <Text dimColor={true}>{t20}</Text>
+      </Box>
+    );
     $[62] = t20;
     $[63] = t21;
   } else {
@@ -528,7 +583,20 @@ export function ToolSelector(t0) {
   }
   let t22;
   if ($[64] !== handleKeyDown || $[65] !== t16 || $[66] !== t19 || $[67] !== t21) {
-    t22 = <Box flexDirection="column" marginTop={1} tabIndex={0} autoFocus={true} onKeyDown={handleKeyDown}>{t16}{t17}{t19}{t21}</Box>;
+    t22 = (
+      <Box
+        flexDirection="column"
+        marginTop={1}
+        tabIndex={0}
+        autoFocus={true}
+        onKeyDown={handleKeyDown}
+      >
+        {t16}
+        {t17}
+        {t19}
+        {t21}
+      </Box>
+    );
     $[64] = handleKeyDown;
     $[65] = t16;
     $[66] = t19;

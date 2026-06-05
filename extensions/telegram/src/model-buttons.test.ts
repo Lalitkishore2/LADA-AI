@@ -27,10 +27,7 @@ describe("parseModelCallbackData", () => {
         "mdl_sel/us.anthropic.lada-3-5-sonnet-20240620-v1:0",
         { type: "select", model: "us.anthropic.lada-3-5-sonnet-20240620-v1:0" },
       ],
-      [
-        "mdl_sel/anthropic/lada-3-7-sonnet",
-        { type: "select", model: "anthropic/lada-3-7-sonnet" },
-      ],
+      ["mdl_sel/anthropic/lada-3-7-sonnet", { type: "select", model: "anthropic/lada-3-7-sonnet" }],
       ["  mdl_prov  ", { type: "providers" }],
     ] as const;
     for (const [input, expected] of cases) {
@@ -491,4 +488,3 @@ describe("large model lists (OpenRouter-scale)", () => {
     expect(modelButtons[1]?.[0]?.text).toBe("another-short");
   });
 });
-

@@ -261,4 +261,3 @@ async function runPinnedWriteFallback(params: {
   const stat = await fs.stat(targetPath);
   return { dev: stat.dev, ino: stat.ino };
 }
-

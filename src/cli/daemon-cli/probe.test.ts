@@ -130,4 +130,3 @@ describe("probeGatewayStatus", () => {
     expect(probeGatewayMock).not.toHaveBeenCalled();
   });
 });
-

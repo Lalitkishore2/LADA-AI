@@ -422,4 +422,3 @@ function buildActivityHandler(): MSTeamsActivityHandler {
 
   return handler;
 }
-

@@ -373,4 +373,3 @@ describe("applyAuthChoiceLoadedPluginProvider", () => {
     expect(note).toHaveBeenCalledWith("Ollama plugin is disabled (plugins disabled).", "Ollama");
   });
 });
-

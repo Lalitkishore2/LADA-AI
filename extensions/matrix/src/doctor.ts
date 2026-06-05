@@ -266,4 +266,3 @@ export const matrixDoctor: ChannelDoctorAdapter = {
     await runMatrixDoctorSequence({ cfg, env, shouldRepair }),
   cleanStaleConfig: async ({ cfg }) => await cleanStaleMatrixPluginConfig(cfg),
 };
-

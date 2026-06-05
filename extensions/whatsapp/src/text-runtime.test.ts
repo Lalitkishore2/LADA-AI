@@ -160,4 +160,3 @@ describe("resolveJidToE164", () => {
     expect(lidLookup.getPNForLID).toHaveBeenCalledWith("777@lid");
   });
 });
-

@@ -100,9 +100,7 @@ export async function runProviderPluginAuthMethod(params: {
   const defaultAgentId = resolveDefaultAgentId(params.config);
   const agentDir =
     params.agentDir ??
-    (agentId === defaultAgentId
-      ? resolveLADAAgentDir()
-      : resolveAgentDir(params.config, agentId));
+    (agentId === defaultAgentId ? resolveLADAAgentDir() : resolveAgentDir(params.config, agentId));
   const workspaceDir =
     params.workspaceDir ??
     resolveAgentWorkspaceDir(params.config, agentId) ??
@@ -315,4 +313,3 @@ export async function applyAuthChoicePluginProvider(
 
   return { config: nextConfig };
 }
-

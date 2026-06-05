@@ -223,4 +223,3 @@ describe("resolveMessagingTarget (directory fallback)", () => {
     expect(formatTargetDisplay({ channel: "telegram", target: "telegram:12345" })).toBe("12345");
   });
 });
-

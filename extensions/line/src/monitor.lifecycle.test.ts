@@ -265,4 +265,3 @@ describe("monitorLineProvider lifecycle", () => {
     monitor.stop();
   });
 });
-

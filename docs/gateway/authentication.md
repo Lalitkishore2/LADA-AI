@@ -184,4 +184,3 @@ lada models status
 Run `lada models status` to confirm which profile is expiring. If an
 Anthropic token profile is missing or expired, refresh that setup via
 setup-token or migrate to an Anthropic API key.
-

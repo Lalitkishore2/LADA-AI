@@ -71,10 +71,7 @@ export type ChannelSetupWizardEnvShortcut = {
   prompt: string;
   preferredEnvVar?: string;
   isAvailable: (params: { cfg: LADAConfig; accountId: string }) => boolean;
-  apply: (params: {
-    cfg: LADAConfig;
-    accountId: string;
-  }) => LADAConfig | Promise<LADAConfig>;
+  apply: (params: { cfg: LADAConfig; accountId: string }) => LADAConfig | Promise<LADAConfig>;
 };
 
 export type ChannelSetupWizardCredential = {
@@ -88,10 +85,7 @@ export type ChannelSetupWizardCredential = {
   keepPrompt: string;
   inputPrompt: string;
   allowEnv?: (params: { cfg: LADAConfig; accountId: string }) => boolean;
-  inspect: (params: {
-    cfg: LADAConfig;
-    accountId: string;
-  }) => ChannelSetupWizardCredentialState;
+  inspect: (params: { cfg: LADAConfig; accountId: string }) => ChannelSetupWizardCredentialState;
   shouldPrompt?: (params: {
     cfg: LADAConfig;
     accountId: string;
@@ -874,4 +868,3 @@ export function buildChannelSetupWizardAdapterFromSetupWizard(params: {
     onAccountRecorded: wizard.onAccountRecorded,
   };
 }
-

@@ -190,4 +190,3 @@ describe("brave web search provider", () => {
     expect(requestUrl.searchParams.get("country")).toBe("ALL");
   });
 });
-

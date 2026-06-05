@@ -268,4 +268,3 @@ describe("sticker-cache", () => {
     });
   });
 });
-

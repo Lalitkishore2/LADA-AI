@@ -20,4 +20,3 @@ export function canSkipGatewayConfigLoad(params: {
 export function isGatewayConfigBypassCommandPath(commandPath: readonly string[]): boolean {
   return commandPath[0] === "cron";
 }
-

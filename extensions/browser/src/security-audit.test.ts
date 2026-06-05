@@ -84,4 +84,3 @@ describe("browser security audit collector", () => {
     );
   });
 });
-

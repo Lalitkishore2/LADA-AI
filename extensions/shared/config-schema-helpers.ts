@@ -15,4 +15,3 @@ export function requireChannelOpenAllowFrom(params: {
     message: `channels.${params.channel}.dmPolicy="open" requires channels.${params.channel}.allowFrom to include "*"`,
   });
 }
-

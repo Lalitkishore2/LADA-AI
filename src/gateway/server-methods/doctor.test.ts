@@ -702,4 +702,3 @@ describe("doctor.memory.dreamDiary", () => {
     }
   });
 });
-

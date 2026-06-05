@@ -341,4 +341,3 @@ describe("kindsEqual", () => {
     expect(kindsEqual("memory", ["memory", "context-engine"])).toBe(false);
   });
 });
-

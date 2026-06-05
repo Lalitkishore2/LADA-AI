@@ -277,4 +277,3 @@ export const feishuOutbound: ChannelOutboundAdapter = {
     },
   }),
 };
-

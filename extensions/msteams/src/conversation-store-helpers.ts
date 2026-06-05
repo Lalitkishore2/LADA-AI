@@ -78,4 +78,3 @@ export function findPreferredDmConversationByUserId(
 
   return matches[0] ?? null;
 }
-

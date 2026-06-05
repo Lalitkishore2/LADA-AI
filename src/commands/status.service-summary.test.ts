@@ -90,4 +90,3 @@ describe("readServiceStatusSummary", () => {
     expect(summary.runtime).toMatchObject({ status: "running" });
   });
 });
-

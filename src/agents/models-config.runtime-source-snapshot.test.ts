@@ -47,8 +47,7 @@ let readGeneratedModelsJson: typeof import("./models-config.test-utils.js").read
 beforeAll(async () => {
   ({ clearConfigCache, clearRuntimeConfigSnapshot, loadConfig, setRuntimeConfigSnapshot } =
     await import("../config/config.js"));
-  ({ ensureLADAModelsJson, resetModelsJsonReadyCacheForTest } =
-    await import("./models-config.js"));
+  ({ ensureLADAModelsJson, resetModelsJsonReadyCacheForTest } = await import("./models-config.js"));
   ({ readGeneratedModelsJson } = await import("./models-config.test-utils.js"));
 });
 
@@ -372,4 +371,3 @@ describe("models-config runtime source snapshot", () => {
     });
   });
 });
-

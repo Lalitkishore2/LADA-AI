@@ -480,4 +480,3 @@ describe("installDownloadSpec extraction safety (tar.bz2)", () => {
     expect(await fileExists(path.join(outsideDir, "pwn.txt"))).toBe(false);
   });
 });
-

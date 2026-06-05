@@ -10,4 +10,3 @@ export {
   type LADAPluginToolContext,
   type LADAPluginToolFactory,
 } from "lada/plugin-sdk/plugin-entry";
-

@@ -225,4 +225,3 @@ export function normalizeVoiceCallLegacyConfigInput(value: unknown): Record<stri
 export function parseVoiceCallPluginConfig(value: unknown): VoiceCallConfig {
   return VoiceCallConfigSchema.parse(normalizeVoiceCallLegacyConfigInput(value));
 }
-

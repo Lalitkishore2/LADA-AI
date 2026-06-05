@@ -79,4 +79,3 @@ export function createToolFactoryHarness(cfg: LADAPluginApi["config"]) {
     resolveTool,
   };
 }
-

@@ -674,4 +674,3 @@ export function handleMessageEnd(
 
   finalizeMessageEnd();
 }
-

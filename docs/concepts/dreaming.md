@@ -210,4 +210,3 @@ When enabled, the Gateway **Dreams** tab shows:
 - [Memory Search](/concepts/memory-search)
 - [memory CLI](/cli/memory)
 - [Memory configuration reference](/reference/memory-config)
-

@@ -74,4 +74,3 @@ export function resolveIngressWorkspaceOverrideForSpawnedRun(
   const normalized = normalizeSpawnedRunMetadata(metadata);
   return normalized.spawnedBy ? normalized.workspaceDir : undefined;
 }
-

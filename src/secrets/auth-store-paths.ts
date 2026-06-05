@@ -38,4 +38,3 @@ export function listAuthProfileStorePaths(config: LADAConfig, stateDir: string):
 export function collectAuthStorePaths(config: LADAConfig, stateDir: string): string[] {
   return listAuthProfileStorePaths(config, stateDir);
 }
-

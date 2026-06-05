@@ -57,4 +57,3 @@ If you still pass `--token`, remember it lands in shell history and `ps` output;
 - OpenAI-compatible `/v1` endpoint; use an API key from [build.nvidia.com](https://build.nvidia.com/).
 - Provider auto-enables when `NVIDIA_API_KEY` is set.
 - The bundled catalog is static; costs default to `0` in source.
-

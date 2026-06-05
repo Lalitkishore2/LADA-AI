@@ -98,4 +98,3 @@ export default class LADANonIsolatedRunner extends TestRunner {
     resetEvaluatedModules(this.workerState.evaluatedModules as EvaluatedModules, true);
   }
 }
-

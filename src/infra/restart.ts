@@ -315,10 +315,7 @@ export function triggerLADARestart(): RestartAttempt {
 
   const tried: string[] = [];
   if (process.platform === "linux") {
-    const unit = normalizeSystemdUnit(
-      process.env.LADA_SYSTEMD_UNIT,
-      process.env.LADA_PROFILE,
-    );
+    const unit = normalizeSystemdUnit(process.env.LADA_SYSTEMD_UNIT, process.env.LADA_PROFILE);
     const userArgs = ["--user", "restart", unit];
     tried.push(`systemctl ${userArgs.join(" ")}`);
     const userRestart = spawnSync("systemctl", userArgs, {
@@ -357,8 +354,7 @@ export function triggerLADARestart(): RestartAttempt {
   }
 
   const label =
-    process.env.LADA_LAUNCHD_LABEL ||
-    resolveGatewayLaunchAgentLabel(process.env.LADA_PROFILE);
+    process.env.LADA_LAUNCHD_LABEL || resolveGatewayLaunchAgentLabel(process.env.LADA_PROFILE);
   const uid = typeof process.getuid === "function" ? process.getuid() : undefined;
   const domain = uid !== undefined ? `gui/${uid}` : "gui/501";
   const target = `${domain}/${label}`;
@@ -525,4 +521,3 @@ export const __testing = {
     clearPendingScheduledRestart();
   },
 };
-

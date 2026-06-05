@@ -64,8 +64,8 @@ lada tasks flow show <lookup>
 lada tasks flow cancel <lookup>
 ```
 
-| Command                           | Description                                   |
-| --------------------------------- | --------------------------------------------- |
+| Command                       | Description                                   |
+| ----------------------------- | --------------------------------------------- |
 | `lada tasks flow list`        | Shows tracked flows with status and sync mode |
 | `lada tasks flow show <id>`   | Inspect one flow by flow id or lookup key     |
 | `lada tasks flow cancel <id>` | Cancel a running flow and its active tasks    |
@@ -80,4 +80,3 @@ Flows coordinate tasks, not replace them. A single flow may drive multiple backg
 - [CLI: tasks](/cli/index#tasks) — CLI command reference for `lada tasks flow`
 - [Automation Overview](/automation) — all automation mechanisms at a glance
 - [Cron Jobs](/automation/cron-jobs) — scheduled jobs that may feed into flows
-

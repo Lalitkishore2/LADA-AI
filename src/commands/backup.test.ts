@@ -500,4 +500,3 @@ describe("backup commands", () => {
     }
   });
 });
-

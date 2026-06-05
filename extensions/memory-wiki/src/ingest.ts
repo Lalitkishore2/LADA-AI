@@ -110,4 +110,3 @@ export async function ingestMemoryWikiSource(params: {
     indexUpdatedFiles: compile.updatedFiles,
   };
 }
-

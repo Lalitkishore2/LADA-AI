@@ -29,4 +29,3 @@ export async function listWhatsAppDirectoryGroupsFromConfig(params: DirectoryCon
     resolveGroups: (account) => account.groups,
   });
 }
-

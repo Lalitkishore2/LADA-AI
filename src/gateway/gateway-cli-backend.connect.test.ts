@@ -96,4 +96,3 @@ describe("gateway cli backend connect", () => {
     GATEWAY_CONNECT_TIMEOUT_MS,
   );
 });
-

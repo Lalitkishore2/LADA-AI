@@ -60,4 +60,3 @@ assembly, and contract enforcement.
 - If the change can alter bundled plugin startup cost, re-profile the affected
   plugin entrypoint with:
   `LADA_LOCAL_CHECK=0 node scripts/profile-extension-memory.mjs --extension <id> --skip-combined --concurrency 1`
-

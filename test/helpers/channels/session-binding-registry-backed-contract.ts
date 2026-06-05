@@ -187,4 +187,3 @@ export function describeSessionBindingRegistryBackedContract(id: string) {
     });
   });
 }
-

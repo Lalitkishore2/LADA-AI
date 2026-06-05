@@ -97,4 +97,3 @@ Provider-specific filters are not currently supported.
 
 - [Web Search overview](/tools/web) -- all providers and auto-detection
 - [MiniMax](/providers/minimax) -- model, image, speech, and auth setup
-

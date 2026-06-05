@@ -400,4 +400,3 @@ describe("exec approval session target", () => {
     expect(target).toEqual({ to: "channel:legacy" });
   });
 });
-

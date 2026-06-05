@@ -62,4 +62,3 @@ export function detectReflectedContent(text: string): ReflectionDetection {
     matchedLabels,
   };
 }
-

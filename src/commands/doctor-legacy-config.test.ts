@@ -136,4 +136,3 @@ describe("normalizeCompatibilityConfigValues browser compatibility aliases", () 
     ]);
   });
 });
-

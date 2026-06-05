@@ -4,10 +4,7 @@ import {
   type ProviderRequestTransportOverrides,
 } from "lada/plugin-sdk/provider-http";
 import type { ModelProviderConfig } from "lada/plugin-sdk/provider-model-shared";
-import {
-  applyAgentDefaultModelPrimary,
-  type LADAConfig,
-} from "lada/plugin-sdk/provider-onboard";
+import { applyAgentDefaultModelPrimary, type LADAConfig } from "lada/plugin-sdk/provider-onboard";
 import { normalizeAntigravityModelId, normalizeGoogleModelId } from "./model-id.js";
 import { parseGoogleOauthApiKey } from "./oauth-token-shared.js";
 export { normalizeAntigravityModelId, normalizeGoogleModelId };
@@ -206,4 +203,3 @@ export function applyGoogleGeminiModelDefault(cfg: LADAConfig): {
     changed: true,
   };
 }
-

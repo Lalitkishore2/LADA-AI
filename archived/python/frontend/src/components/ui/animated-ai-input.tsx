@@ -1,9 +1,18 @@
 "use client";
 
-import { ArrowUp, Bot, Check, ChevronDown, Paperclip, Mic, MicOff, Square, Sparkles } from "lucide-react";
+import { motion, AnimatePresence } from "framer-motion";
+import {
+  ArrowUp,
+  Bot,
+  Check,
+  ChevronDown,
+  Paperclip,
+  Mic,
+  MicOff,
+  Square,
+  Sparkles,
+} from "lucide-react";
 import { useState, useRef, useCallback, useEffect } from "react";
-import { Textarea } from "@/components/ui/textarea";
-import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import {
   DropdownMenu,
@@ -13,7 +22,8 @@ import {
   DropdownMenuSeparator,
   DropdownMenuLabel,
 } from "@/components/ui/dropdown-menu";
-import { motion, AnimatePresence } from "framer-motion";
+import { Textarea } from "@/components/ui/textarea";
+import { cn } from "@/lib/utils";
 
 interface UseAutoResizeTextareaProps {
   minHeight: number;
@@ -36,11 +46,11 @@ function useAutoResizeTextarea({ minHeight, maxHeight }: UseAutoResizeTextareaPr
       textarea.style.height = `${minHeight}px`;
       const newHeight = Math.max(
         minHeight,
-        Math.min(textarea.scrollHeight, maxHeight ?? Number.POSITIVE_INFINITY)
+        Math.min(textarea.scrollHeight, maxHeight ?? Number.POSITIVE_INFINITY),
       );
       textarea.style.height = `${newHeight}px`;
     },
-    [minHeight, maxHeight]
+    [minHeight, maxHeight],
   );
 
   useEffect(() => {
@@ -97,7 +107,12 @@ const OLLAMA_ICON = (
 
 const GROQ_ICON = (
   <svg viewBox="0 0 24 24" className="w-4 h-4" fill="currentColor">
-    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" fill="none" strokeWidth="2" />
+    <path
+      d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"
+      stroke="currentColor"
+      fill="none"
+      strokeWidth="2"
+    />
   </svg>
 );
 
@@ -199,12 +214,15 @@ export function AnimatedAIInput({
   };
 
   // Group models by provider
-  const modelsByProvider = models.reduce((acc, model) => {
-    const provider = model.provider || "Other";
-    if (!acc[provider]) acc[provider] = [];
-    acc[provider].push(model);
-    return acc;
-  }, {} as Record<string, ModelInfo[]>);
+  const modelsByProvider = models.reduce(
+    (acc, model) => {
+      const provider = model.provider || "Other";
+      if (!acc[provider]) acc[provider] = [];
+      acc[provider].push(model);
+      return acc;
+    },
+    {} as Record<string, ModelInfo[]>,
+  );
 
   const handleKeyDown = (e: React.KeyboardEvent<HTMLTextAreaElement>) => {
     if (e.key === "Enter" && !e.shiftKey && value.trim() && !disabled && !isStreaming) {
@@ -238,7 +256,7 @@ export function AnimatedAIInput({
                 "w-full rounded-2xl rounded-b-none px-4 py-4 bg-transparent border-none",
                 "text-[var(--text)] placeholder:text-[var(--text-faint)] resize-none",
                 "focus-visible:ring-0 focus-visible:ring-offset-0",
-                "min-h-[56px] text-base"
+                "min-h-[56px] text-base",
               )}
               ref={textareaRef}
               onKeyDown={handleKeyDown}
@@ -260,7 +278,7 @@ export function AnimatedAIInput({
                   className={cn(
                     "flex items-center gap-1.5 h-8 px-2 text-xs rounded-lg",
                     "text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-3)]/75",
-                    "focus-visible:ring-1 focus-visible:ring-offset-0 focus-visible:ring-[var(--accent)]"
+                    "focus-visible:ring-1 focus-visible:ring-offset-0 focus-visible:ring-[var(--accent)]",
                   )}
                 >
                   <AnimatePresence mode="wait">
@@ -282,7 +300,7 @@ export function AnimatedAIInput({
               <DropdownMenuContent
                 className={cn(
                   "min-w-[220px] max-h-[400px] overflow-y-auto",
-                  "border-[var(--border-color)] bg-[var(--surface)]/95 backdrop-blur-xl"
+                  "border-[var(--border-color)] bg-[var(--surface)]/95 backdrop-blur-xl",
                 )}
               >
                 {/* Auto option */}
@@ -294,7 +312,9 @@ export function AnimatedAIInput({
                     <Sparkles className="w-4 h-4 text-[var(--accent-hover)]" />
                     <span>Auto (Best Available)</span>
                   </div>
-                  {selectedModel === "auto" && <Check className="w-4 h-4 text-[var(--accent-hover)]" />}
+                  {selectedModel === "auto" && (
+                    <Check className="w-4 h-4 text-[var(--accent-hover)]" />
+                  )}
                 </DropdownMenuItem>
                 <DropdownMenuSeparator className="bg-[var(--border-color)]" />
 
@@ -319,7 +339,9 @@ export function AnimatedAIInput({
                             </span>
                           )}
                         </div>
-                        {selectedModel === model.id && <Check className="w-4 h-4 text-[var(--accent-hover)]" />}
+                        {selectedModel === model.id && (
+                          <Check className="w-4 h-4 text-[var(--accent-hover)]" />
+                        )}
                       </DropdownMenuItem>
                     ))}
                   </div>
@@ -333,7 +355,7 @@ export function AnimatedAIInput({
             <label
               className={cn(
                 "rounded-lg p-2 cursor-pointer transition-colors",
-                "text-[var(--text-faint)] hover:text-[var(--text)] hover:bg-[var(--surface-3)]/75"
+                "text-[var(--text-faint)] hover:text-[var(--text)] hover:bg-[var(--surface-3)]/75",
               )}
             >
               <input type="file" className="hidden" disabled={disabled} />
@@ -348,7 +370,7 @@ export function AnimatedAIInput({
                 "rounded-lg p-2 transition-colors",
                 isRecording
                   ? "text-red-400 bg-red-500/20 hover:bg-red-500/30"
-                  : "text-[var(--text-faint)] hover:text-[var(--text)] hover:bg-[var(--surface-3)]/75"
+                  : "text-[var(--text-faint)] hover:text-[var(--text)] hover:bg-[var(--surface-3)]/75",
               )}
               disabled={disabled}
             >
@@ -364,7 +386,7 @@ export function AnimatedAIInput({
                 onClick={onStop}
                 className={cn(
                   "rounded-lg p-2 transition-all",
-                  "bg-red-500/20 text-red-400 hover:bg-red-500/30"
+                  "bg-red-500/20 text-red-400 hover:bg-red-500/30",
                 )}
               >
                 <Square className="w-4 h-4" />
@@ -378,7 +400,7 @@ export function AnimatedAIInput({
                   "rounded-lg p-2 transition-all",
                   value.trim() && !disabled
                     ? "bg-[linear-gradient(145deg,var(--accent),var(--accent-dark))] text-white hover:brightness-110"
-                    : "bg-[var(--surface-3)] text-[var(--text-faint)] cursor-not-allowed"
+                    : "bg-[var(--surface-3)] text-[var(--text-faint)] cursor-not-allowed",
                 )}
               >
                 <ArrowUp className="w-4 h-4" />
@@ -391,8 +413,15 @@ export function AnimatedAIInput({
       {/* Keyboard hint */}
       <div className="flex justify-center mt-2">
         <span className="text-xs text-[var(--text-faint)]">
-          Press <kbd className="px-1.5 py-0.5 bg-[var(--surface-3)] rounded text-[var(--text-dim)]">Enter</kbd> to send,{" "}
-          <kbd className="px-1.5 py-0.5 bg-[var(--surface-3)] rounded text-[var(--text-dim)]">Shift+Enter</kbd> for new line
+          Press{" "}
+          <kbd className="px-1.5 py-0.5 bg-[var(--surface-3)] rounded text-[var(--text-dim)]">
+            Enter
+          </kbd>{" "}
+          to send,{" "}
+          <kbd className="px-1.5 py-0.5 bg-[var(--surface-3)] rounded text-[var(--text-dim)]">
+            Shift+Enter
+          </kbd>{" "}
+          for new line
         </span>
       </div>
     </div>

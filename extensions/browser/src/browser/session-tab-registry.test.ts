@@ -112,4 +112,3 @@ describe("session tab registry", () => {
     expect(__countTrackedSessionBrowserTabsForTests()).toBe(0);
   });
 });
-

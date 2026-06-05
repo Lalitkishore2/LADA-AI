@@ -62,4 +62,3 @@ describe("gateway handshake timeouts", () => {
     }
   });
 });
-

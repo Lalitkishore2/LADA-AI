@@ -170,4 +170,3 @@ export async function materializeGatewayAuthSecretRefs(
       hasConfiguredGatewayAuthSecretInput(cfgWithToken, "gateway.auth.token"),
   });
 }
-

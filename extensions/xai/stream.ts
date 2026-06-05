@@ -1,10 +1,10 @@
-import type { StreamFn } from "@mariozechner/pi-agent-core";
-import { streamSimple } from "@mariozechner/pi-ai";
 import type { ProviderWrapStreamFnContext } from "@lada/plugin-sdk/plugin-entry";
 import {
   composeProviderStreamWrappers,
   createToolStreamWrapper,
 } from "@lada/plugin-sdk/provider-stream-shared";
+import type { StreamFn } from "@mariozechner/pi-agent-core";
+import { streamSimple } from "@mariozechner/pi-ai";
 
 const XAI_FAST_MODEL_IDS = new Map<string, string>([
   ["grok-3", "grok-3-fast"],
@@ -313,4 +313,3 @@ export function wrapXaiProviderStream(ctx: ProviderWrapStreamFnContext): StreamF
     return createToolStreamWrapper(wrappedStreamFn, toolStreamEnabled);
   });
 }
-

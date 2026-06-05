@@ -7,4 +7,3 @@ export {
 export type { ChannelSetupDmPolicy, ChannelSetupWizard } from "lada/plugin-sdk/setup";
 export { listLineAccountIds, normalizeAccountId, resolveLineAccount } from "./accounts.js";
 export type { LineConfig } from "./types.js";
-

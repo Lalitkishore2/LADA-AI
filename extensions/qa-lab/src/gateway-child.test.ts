@@ -18,4 +18,3 @@ describe("qa gateway child runtime env", () => {
     expect(env.LADA_ALLOW_SLOW_REPLY_TESTS).toBe("1");
   });
 });
-

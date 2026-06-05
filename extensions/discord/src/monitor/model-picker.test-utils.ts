@@ -24,4 +24,3 @@ export function createModelsProviderData(
     modelNames: new Map<string, string>(),
   };
 }
-

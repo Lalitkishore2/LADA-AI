@@ -3,9 +3,9 @@ import { __test__ } from "./logger.js";
 
 describe("shouldSkipMutatingLoggingConfigRead", () => {
   it("matches config schema and validate invocations", () => {
-    expect(
-      __test__.shouldSkipMutatingLoggingConfigRead(["node", "lada", "config", "schema"]),
-    ).toBe(true);
+    expect(__test__.shouldSkipMutatingLoggingConfigRead(["node", "lada", "config", "schema"])).toBe(
+      true,
+    );
     expect(
       __test__.shouldSkipMutatingLoggingConfigRead(["node", "lada", "config", "validate"]),
     ).toBe(true);
@@ -30,9 +30,6 @@ describe("shouldSkipMutatingLoggingConfigRead", () => {
     expect(
       __test__.shouldSkipMutatingLoggingConfigRead(["node", "lada", "config", "get", "foo"]),
     ).toBe(false);
-    expect(__test__.shouldSkipMutatingLoggingConfigRead(["node", "lada", "status"])).toBe(
-      false,
-    );
+    expect(__test__.shouldSkipMutatingLoggingConfigRead(["node", "lada", "status"])).toBe(false);
   });
 });
-

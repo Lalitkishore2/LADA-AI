@@ -161,4 +161,3 @@ describe("auth profile store cache", () => {
     }
   });
 });
-

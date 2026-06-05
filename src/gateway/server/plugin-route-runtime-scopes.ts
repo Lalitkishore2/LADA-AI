@@ -18,4 +18,3 @@ export function resolvePluginRouteRuntimeOperatorScopes(
   }
   return resolveTrustedHttpOperatorScopes(req, requestAuth);
 }
-

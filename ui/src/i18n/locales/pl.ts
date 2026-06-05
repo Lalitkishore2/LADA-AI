@@ -806,4 +806,3 @@ export const pl: TranslationMap = {
     },
   },
 };
-

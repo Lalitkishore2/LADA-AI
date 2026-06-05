@@ -425,4 +425,3 @@ describe("stageBundledPluginRuntime", () => {
     symlinkSpy.mockRestore();
   });
 });
-

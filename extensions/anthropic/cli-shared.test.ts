@@ -154,4 +154,3 @@ describe("normalizeLADABackendConfig", () => {
     expect(backend.config.clearEnv).toContain("OTEL_SDK_DISABLED");
   });
 });
-

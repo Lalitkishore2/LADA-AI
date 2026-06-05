@@ -313,4 +313,3 @@ describe("push.test handler", () => {
     expect(clearApnsRegistrationIfCurrent).not.toHaveBeenCalled();
   });
 });
-

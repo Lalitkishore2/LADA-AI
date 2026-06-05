@@ -1,10 +1,7 @@
 import { afterEach, describe, expect, it } from "vitest";
 import { startBrowserBridgeServer, stopBrowserBridgeServer } from "./bridge-server.js";
 import type { ResolvedBrowserConfig } from "./config.js";
-import {
-  DEFAULT_LADA_BROWSER_COLOR,
-  DEFAULT_LADA_BROWSER_PROFILE_NAME,
-} from "./constants.js";
+import { DEFAULT_LADA_BROWSER_COLOR, DEFAULT_LADA_BROWSER_PROFILE_NAME } from "./constants.js";
 
 function buildResolvedConfig(): ResolvedBrowserConfig {
   return {
@@ -109,4 +106,3 @@ describe("startBrowserBridgeServer auth", () => {
     expect(body).not.toContain("?password=");
   });
 });
-

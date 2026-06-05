@@ -355,4 +355,3 @@ describe("git commit resolution", () => {
     expect(resolveCommitHash({ cwd: repoRoot, env: {} })).toBe("ccccccc");
   });
 });
-

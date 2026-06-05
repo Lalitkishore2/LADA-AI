@@ -81,4 +81,3 @@ describe("discord exec approvals", () => {
     expect(isDiscordExecApprovalApprover({ cfg, senderId: "456" })).toBe(true);
   });
 });
-

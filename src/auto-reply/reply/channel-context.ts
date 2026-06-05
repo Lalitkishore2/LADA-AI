@@ -51,4 +51,3 @@ export function resolveChannelAccountId(params: ChannelAccountParams): string {
   const configuredDefault = normalizeOptionalString(plugin?.config.defaultAccountId?.(params.cfg));
   return configuredDefault || "default";
 }
-

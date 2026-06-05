@@ -173,4 +173,3 @@ describe("msteams setup surface", () => {
     });
   });
 });
-

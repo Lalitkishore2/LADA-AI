@@ -496,4 +496,3 @@ describe("bedrock mantle discovery", () => {
     expect(result.models?.map((m) => m.id)).toEqual(["custom-model"]);
   });
 });
-

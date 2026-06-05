@@ -86,4 +86,3 @@ export async function withMockedGlobalFetch<T>(
     globalThis.fetch = prevFetch;
   }
 }
-

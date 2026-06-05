@@ -295,4 +295,3 @@ export function collectSmallModelRiskFindings(params: {
 
   return findings;
 }
-

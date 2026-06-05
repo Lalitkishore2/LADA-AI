@@ -69,4 +69,3 @@ export function runExtraParamsCase<
 
   return captured;
 }
-

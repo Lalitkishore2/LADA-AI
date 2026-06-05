@@ -72,4 +72,3 @@ describe("state migration fs helpers", () => {
     });
   });
 });
-

@@ -947,4 +947,3 @@ describe("control command parsing", () => {
     expect(hasControlCommand(metaWrapped)).toBe(true);
   });
 });
-

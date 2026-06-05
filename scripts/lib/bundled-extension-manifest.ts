@@ -42,4 +42,3 @@ export function collectBundledExtensionManifestErrors(extensions: BundledExtensi
 
   return errors;
 }
-

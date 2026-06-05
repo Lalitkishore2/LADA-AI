@@ -36,4 +36,3 @@ export function requireRegisteredProvider(providers: ProviderPlugin[], providerI
   }
   return provider;
 }
-

@@ -154,4 +154,3 @@ export function resolveSystemEventDeliveryContext(
 export function resetSystemEventsForTest() {
   queues.clear();
 }
-

@@ -250,4 +250,3 @@ describe("onboard non-interactive workspace provider choice guard", () => {
     });
   });
 });
-

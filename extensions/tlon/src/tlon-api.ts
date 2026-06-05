@@ -302,4 +302,3 @@ export async function uploadFile(params: UploadFileParams): Promise<UploadResult
 
   return { url: publicUrl };
 }
-

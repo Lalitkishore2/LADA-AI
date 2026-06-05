@@ -33,4 +33,3 @@ describe("scripts/ui windows spawn behavior", () => {
     expect(() => assertSafeWindowsShellArgs(["contains&metacharacters"], "linux")).not.toThrow();
   });
 });
-

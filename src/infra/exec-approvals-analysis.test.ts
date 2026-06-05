@@ -920,4 +920,3 @@ describe("Windows rebuildShellCommandFromSource", () => {
     expect(result.ok).toBe(false);
   });
 });
-

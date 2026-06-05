@@ -1,7 +1,4 @@
-import {
-  applyAgentDefaultModelPrimary,
-  type LADAConfig,
-} from "lada/plugin-sdk/provider-onboard";
+import { applyAgentDefaultModelPrimary, type LADAConfig } from "lada/plugin-sdk/provider-onboard";
 
 export const VERCEL_AI_GATEWAY_DEFAULT_MODEL_REF = "vercel-ai-gateway/anthropic/lada-opus-4.6";
 
@@ -30,4 +27,3 @@ export function applyVercelAiGatewayConfig(cfg: LADAConfig): LADAConfig {
     VERCEL_AI_GATEWAY_DEFAULT_MODEL_REF,
   );
 }
-

@@ -105,4 +105,3 @@ describe("heartbeat transcript append-only (#39609)", () => {
     });
   });
 });
-

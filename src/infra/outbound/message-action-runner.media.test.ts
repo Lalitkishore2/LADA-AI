@@ -820,4 +820,3 @@ describe("runMessageAction media behavior", () => {
     });
   });
 });
-

@@ -56,4 +56,3 @@ export function getCommandJsonMode(
 export function isCommandJsonOutputMode(command: Command, argv: string[] = process.argv): boolean {
   return getCommandJsonMode(command, argv) === "output";
 }
-

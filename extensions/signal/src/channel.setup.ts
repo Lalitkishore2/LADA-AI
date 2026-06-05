@@ -9,4 +9,3 @@ export const signalSetupPlugin: ChannelPlugin<ResolvedSignalAccount> = {
     setup: signalSetupAdapter,
   }),
 };
-

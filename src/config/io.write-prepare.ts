@@ -320,4 +320,3 @@ export function resolveWriteEnvSnapshotForPath(params: {
   }
   return undefined;
 }
-

@@ -23,4 +23,3 @@ describe("stripModelSpecialTokens", () => {
     expect(stripModelSpecialTokens(text)).toBe(text);
   });
 });
-

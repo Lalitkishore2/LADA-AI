@@ -83,4 +83,3 @@ describe("runtime config snapshot writes", () => {
     expect(projected).toBe(independentConfig);
   });
 });
-

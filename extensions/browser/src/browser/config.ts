@@ -353,4 +353,3 @@ export function resolveProfile(
 export function shouldStartLocalBrowserServer(_resolved: unknown) {
   return true;
 }
-

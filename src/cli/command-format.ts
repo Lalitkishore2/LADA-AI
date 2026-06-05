@@ -43,4 +43,3 @@ export function formatCliCommand(
   }
   return normalizedCommand.replace(CLI_PREFIX_RE, (match) => `${match} ${additions.join(" ")}`);
 }
-

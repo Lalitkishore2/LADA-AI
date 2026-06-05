@@ -148,4 +148,3 @@ describe("startGatewayService", () => {
     expect(result.state.installed).toBe(false);
   });
 });
-

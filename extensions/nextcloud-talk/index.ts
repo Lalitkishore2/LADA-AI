@@ -18,4 +18,3 @@ export default defineBundledChannelEntry({
     exportName: "setNextcloudTalkRuntime",
   },
 });
-

@@ -89,4 +89,3 @@ export function applyConfigOverrides(cfg: LADAConfig): LADAConfig {
   }
   return mergeOverrides(cfg, overrides) as LADAConfig;
 }
-

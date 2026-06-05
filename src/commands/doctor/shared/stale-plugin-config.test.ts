@@ -181,4 +181,3 @@ describe("doctor stale plugin config helpers", () => {
     expect(result.config.plugins?.entries).toEqual({});
   });
 });
-

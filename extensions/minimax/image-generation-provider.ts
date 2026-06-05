@@ -190,4 +190,3 @@ export function buildMinimaxImageGenerationProvider(): ImageGenerationProvider {
 export function buildMinimaxPortalImageGenerationProvider(): ImageGenerationProvider {
   return buildMinimaxImageProvider("minimax-portal");
 }
-

@@ -551,4 +551,3 @@ export async function validateReplayTurns(params: {
     : params.messages;
   return policy.validateAnthropicTurns ? validateAnthropicTurns(validatedGemini) : validatedGemini;
 }
-

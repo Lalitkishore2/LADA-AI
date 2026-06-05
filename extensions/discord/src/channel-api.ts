@@ -27,4 +27,3 @@ export function getChatChannelMeta(id: string) {
   }
   return DISCORD_CHANNEL_META;
 }
-

@@ -488,4 +488,3 @@ describe("lada channel mcp server", () => {
     });
   });
 });
-

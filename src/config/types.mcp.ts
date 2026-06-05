@@ -24,4 +24,3 @@ export type McpConfig = {
   /** Named MCP server definitions managed by LADA. */
   servers?: Record<string, McpServerConfig>;
 };
-

@@ -130,10 +130,7 @@ async function runRepair(cfg: LADAConfig) {
   await maybeRepairGatewayServiceConfig(cfg, "local", makeDoctorIo(), makeDoctorPrompts());
 }
 
-async function runNonInteractiveRepair(params: {
-  cfg?: LADAConfig;
-  updateInProgress?: boolean;
-}) {
+async function runNonInteractiveRepair(params: { cfg?: LADAConfig; updateInProgress?: boolean }) {
   Object.defineProperty(process.stdin, "isTTY", {
     value: false,
     configurable: true,
@@ -656,4 +653,3 @@ describe("maybeScanExtraGatewayServices", () => {
     );
   });
 });
-

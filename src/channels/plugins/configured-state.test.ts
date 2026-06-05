@@ -42,4 +42,3 @@ describe("bundled channel configured-state metadata", () => {
     ).toBe(true);
   });
 });
-

@@ -31,13 +31,7 @@ vi.mock("./channel-actions.runtime.js", async () => {
       }
       return true;
     },
-    resolveWhatsAppReactionLevel: ({
-      cfg,
-      accountId,
-    }: {
-      cfg: LADAConfig;
-      accountId?: string;
-    }) => {
+    resolveWhatsAppReactionLevel: ({ cfg, accountId }: { cfg: LADAConfig; accountId?: string }) => {
       const accountLevel =
         accountId == null
           ? undefined
@@ -214,4 +208,3 @@ describe("whatsapp channel action helpers", () => {
     expect(describeWhatsAppMessageActions({ cfg })?.actions).toEqual(["poll"]);
   });
 });
-

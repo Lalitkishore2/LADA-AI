@@ -195,4 +195,3 @@ Sandbox settings live in `~/.lada/lada.json` under `agents.defaults.sandbox` (pe
 - [Sandbox Documentation](/gateway/sandboxing)
 - [Agent Configuration](/concepts/agent-workspace)
 - [Doctor Command](/gateway/doctor) - Check sandbox setup
-

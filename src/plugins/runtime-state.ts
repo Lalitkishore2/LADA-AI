@@ -36,4 +36,3 @@ export function getActivePluginRegistryWorkspaceDirFromState(): string | undefin
   const state = getPluginRegistryState();
   return state?.workspaceDir ?? undefined;
 }
-

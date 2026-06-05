@@ -20,4 +20,3 @@ export function collectChannelConfigAssignments(params: {
     collectRuntimeConfigAssignments?.(params);
   }
 }
-

@@ -72,14 +72,14 @@ is detected but not yet wired.
 
 ### Supported now
 
-| Feature       | How it maps                                                                                 | Applies to     |
-| ------------- | ------------------------------------------------------------------------------------------- | -------------- |
-| Skill content | Bundle skill roots load as normal LADA skills                                           | All formats    |
+| Feature       | How it maps                                                                                 | Applies to   |
+| ------------- | ------------------------------------------------------------------------------------------- | ------------ |
+| Skill content | Bundle skill roots load as normal LADA skills                                               | All formats  |
 | Commands      | `commands/` and `.cursor/commands/` treated as skill roots                                  | LADA, Cursor |
-| Hook packs    | LADA-style `HOOK.md` + `handler.ts` layouts                                             | Codex          |
-| MCP tools     | Bundle MCP config merged into embedded Pi settings; supported stdio and HTTP servers loaded | All formats    |
-| LSP servers   | LADA `.lsp.json` and manifest-declared `lspServers` merged into embedded Pi LSP defaults  | LADA         |
-| Settings      | LADA `settings.json` imported as embedded Pi defaults                                     | LADA         |
+| Hook packs    | LADA-style `HOOK.md` + `handler.ts` layouts                                                 | Codex        |
+| MCP tools     | Bundle MCP config merged into embedded Pi settings; supported stdio and HTTP servers loaded | All formats  |
+| LSP servers   | LADA `.lsp.json` and manifest-declared `lspServers` merged into embedded Pi LSP defaults    | LADA         |
+| Settings      | LADA `settings.json` imported as embedded Pi defaults                                       | LADA         |
 
 #### Skill content
 
@@ -290,4 +290,3 @@ bundles as trusted content for the features they do expose.
 - [Install and Configure Plugins](/tools/plugin)
 - [Building Plugins](/plugins/building-plugins) — create a native plugin
 - [Plugin Manifest](/plugins/manifest) — native manifest schema
-

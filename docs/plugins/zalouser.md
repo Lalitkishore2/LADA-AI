@@ -76,4 +76,3 @@ Tool name: `zalouser`
 Actions: `send`, `image`, `link`, `friends`, `groups`, `me`, `status`
 
 Channel message actions also support `react` for message reactions.
-

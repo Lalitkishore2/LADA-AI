@@ -1,19 +1,19 @@
+import React, { createContext, useContext, useState, useSyncExternalStore } from "react";
 import { c as _c } from "react/compiler-runtime";
-import React, { createContext, useContext, useState, useSyncExternalStore } from 'react';
-import { createStore, type Store } from '../state/store.js';
+import { createStore, type Store } from "../state/store.js";
 export type VoiceState = {
-  voiceState: 'idle' | 'recording' | 'processing';
+  voiceState: "idle" | "recording" | "processing";
   voiceError: string | null;
   voiceInterimTranscript: string;
   voiceAudioLevels: number[];
   voiceWarmingUp: boolean;
 };
 const DEFAULT_STATE: VoiceState = {
-  voiceState: 'idle',
+  voiceState: "idle",
   voiceError: null,
-  voiceInterimTranscript: '',
+  voiceInterimTranscript: "",
   voiceAudioLevels: [],
-  voiceWarmingUp: false
+  voiceWarmingUp: false,
 };
 type VoiceStore = Store<VoiceState>;
 const VoiceContext = createContext<VoiceStore | null>(null);
@@ -22,9 +22,7 @@ type Props = {
 };
 export function VoiceProvider(t0) {
   const $ = _c(3);
-  const {
-    children
-  } = t0;
+  const { children } = t0;
   const [store] = useState(_temp);
   let t1;
   if ($[0] !== children || $[1] !== store) {

@@ -44,4 +44,3 @@ export const imessageSetupWizard: ChannelSetupWizard = {
 };
 
 export { imessageSetupAdapter, parseIMessageAllowFromEntries };
-

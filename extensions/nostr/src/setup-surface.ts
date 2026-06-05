@@ -1,9 +1,6 @@
 import type { ChannelSetupAdapter } from "lada/plugin-sdk/channel-setup";
 import { DEFAULT_ACCOUNT_ID } from "lada/plugin-sdk/routing";
-import {
-  hasConfiguredSecretInput,
-  normalizeSecretInputString,
-} from "lada/plugin-sdk/secret-input";
+import { hasConfiguredSecretInput, normalizeSecretInputString } from "lada/plugin-sdk/secret-input";
 import type { ChannelSetupDmPolicy, ChannelSetupWizard, DmPolicy } from "lada/plugin-sdk/setup";
 import {
   createStandardChannelSetupStatus,
@@ -263,4 +260,3 @@ export const nostrSetupWizard: ChannelSetupWizard = {
       patch: { enabled: false },
     }),
 };
-

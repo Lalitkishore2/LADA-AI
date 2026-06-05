@@ -189,4 +189,3 @@ export function buildTalkConfigResponse(value: unknown): TalkConfigResponse | un
 
   return Object.keys(payload).length > 0 ? payload : undefined;
 }
-

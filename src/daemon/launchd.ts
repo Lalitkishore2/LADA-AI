@@ -647,4 +647,3 @@ export async function restartLaunchAgent({
   writeLaunchAgentActionLine(stdout, "Restarted LaunchAgent", serviceTarget);
   return { outcome: "completed" };
 }
-

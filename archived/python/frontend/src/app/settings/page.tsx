@@ -1,26 +1,5 @@
-'use client';
+"use client";
 
-import React, { useState, useEffect, useCallback } from 'react';
-import Link from 'next/link';
-import { WSClient, generateId } from '@/lib/ws-client';
-import {
-  authFetch,
-  checkSessionToken,
-  clearStoredAuthToken,
-  getStoredAuthToken,
-  loginSession,
-} from '@/lib/lada-api';
-import {
-  RemoteApiError,
-  type RemoteBreadcrumb,
-  type RemoteEntry,
-  type RemoteStatus,
-  downloadRemoteBinary,
-  executeRemoteCommand,
-  fetchRemoteFiles,
-  fetchRemoteStatus,
-} from '@/lib/remote-api';
-import { cn } from '@/lib/utils';
 import {
   RefreshCw,
   Wifi,
@@ -36,8 +15,29 @@ import {
   TerminalSquare,
   FolderOpen,
   Download,
-} from 'lucide-react';
-import type { ServerMessage } from '@/types/ws-protocol';
+} from "lucide-react";
+import Link from "next/link";
+import React, { useState, useEffect, useCallback } from "react";
+import {
+  authFetch,
+  checkSessionToken,
+  clearStoredAuthToken,
+  getStoredAuthToken,
+  loginSession,
+} from "@/lib/lada-api";
+import {
+  RemoteApiError,
+  type RemoteBreadcrumb,
+  type RemoteEntry,
+  type RemoteStatus,
+  downloadRemoteBinary,
+  executeRemoteCommand,
+  fetchRemoteFiles,
+  fetchRemoteStatus,
+} from "@/lib/remote-api";
+import { cn } from "@/lib/utils";
+import { WSClient, generateId } from "@/lib/ws-client";
+import type { ServerMessage } from "@/types/ws-protocol";
 
 // ---------------------------------------------------------------------------
 // Types
@@ -71,7 +71,7 @@ interface SystemStatus {
 // ---------------------------------------------------------------------------
 
 function formatUptime(seconds?: number): string {
-  if (!seconds) return '-';
+  if (!seconds) return "-";
   const hrs = Math.floor(seconds / 3600);
   const mins = Math.floor((seconds % 3600) / 60);
   const secs = Math.floor(seconds % 60);
@@ -84,13 +84,13 @@ function formatUptime(seconds?: number): string {
 // Section Card Component
 // ---------------------------------------------------------------------------
 
-function SectionCard({ 
-  title, 
-  icon: Icon, 
+function SectionCard({
+  title,
+  icon: Icon,
   children,
-  action
-}: { 
-  title: string; 
+  action,
+}: {
+  title: string;
   icon: React.ComponentType<{ className?: string }>;
   children: React.ReactNode;
   action?: React.ReactNode;
@@ -106,9 +106,7 @@ function SectionCard({
         </div>
         {action}
       </div>
-      <div className="p-5">
-        {children}
-      </div>
+      <div className="p-5">{children}</div>
     </div>
   );
 }
@@ -117,13 +115,13 @@ function SectionCard({
 // Stat Box Component
 // ---------------------------------------------------------------------------
 
-function StatBox({ 
-  label, 
-  value, 
-  subtext 
-}: { 
-  label: string; 
-  value: string | number; 
+function StatBox({
+  label,
+  value,
+  subtext,
+}: {
+  label: string;
+  value: string | number;
   subtext?: string;
 }) {
   return (
@@ -145,23 +143,23 @@ export default function SettingsPage() {
   const [providers, setProviders] = useState<Provider[]>([]);
   const [status, setStatus] = useState<SystemStatus | null>(null);
   const [clearing, setClearing] = useState(false);
-  const [clearMessage, setClearMessage] = useState('');
+  const [clearMessage, setClearMessage] = useState("");
   const [refreshing, setRefreshing] = useState(false);
   const [needsAuth, setNeedsAuth] = useState(false);
-  const [authPassword, setAuthPassword] = useState('');
-  const [authError, setAuthError] = useState('');
+  const [authPassword, setAuthPassword] = useState("");
+  const [authError, setAuthError] = useState("");
   const [authLoading, setAuthLoading] = useState(false);
   const [authVersion, setAuthVersion] = useState(0);
 
   const [remoteStatus, setRemoteStatus] = useState<RemoteStatus | null>(null);
   const [remoteRefreshing, setRemoteRefreshing] = useState(false);
-  const [remoteCommand, setRemoteCommand] = useState('');
+  const [remoteCommand, setRemoteCommand] = useState("");
   const [remoteRunning, setRemoteRunning] = useState(false);
-  const [remoteOutput, setRemoteOutput] = useState('No remote command executed yet.');
-  const [remotePath, setRemotePath] = useState('');
+  const [remoteOutput, setRemoteOutput] = useState("No remote command executed yet.");
+  const [remotePath, setRemotePath] = useState("");
   const [remoteEntries, setRemoteEntries] = useState<RemoteEntry[]>([]);
   const [remoteBreadcrumbs, setRemoteBreadcrumbs] = useState<RemoteBreadcrumb[]>([]);
-  const [remoteParentPath, setRemoteParentPath] = useState('');
+  const [remoteParentPath, setRemoteParentPath] = useState("");
   const [remoteLoading, setRemoteLoading] = useState(false);
 
   const wsRef = React.useRef<WSClient | null>(null);
@@ -185,10 +183,10 @@ export default function SettingsPage() {
       if (error instanceof RemoteApiError && error.status === 401) {
         clearStoredAuthToken();
         setNeedsAuth(true);
-        setAuthError('Session expired. Please log in again.');
+        setAuthError("Session expired. Please log in again.");
         return;
       }
-      const message = error instanceof Error ? error.message : 'Could not load remote files';
+      const message = error instanceof Error ? error.message : "Could not load remote files";
       setRemoteOutput(`Error: ${message}`);
       setRemoteEntries([]);
       setRemoteBreadcrumbs([]);
@@ -203,7 +201,7 @@ export default function SettingsPage() {
       const nextStatus = await fetchRemoteStatus();
 
       setRemoteStatus(nextStatus);
-      const initialPath = nextStatus.current_path || nextStatus.allowed_roots[0] || '';
+      const initialPath = nextStatus.current_path || nextStatus.allowed_roots[0] || "";
       setRemotePath(initialPath);
 
       if (nextStatus.downloads_enabled && initialPath) {
@@ -216,10 +214,10 @@ export default function SettingsPage() {
       if (error instanceof RemoteApiError && error.status === 401) {
         clearStoredAuthToken();
         setNeedsAuth(true);
-        setAuthError('Session expired. Please log in again.');
+        setAuthError("Session expired. Please log in again.");
         return;
       }
-      const message = error instanceof Error ? error.message : 'Could not load remote status';
+      const message = error instanceof Error ? error.message : "Could not load remote status";
       setRemoteOutput(`Error: ${message}`);
     } finally {
       setRemoteRefreshing(false);
@@ -231,7 +229,7 @@ export default function SettingsPage() {
     if (!command || remoteRunning) return;
 
     setRemoteRunning(true);
-    setRemoteOutput('Running command...');
+    setRemoteOutput("Running command...");
     try {
       const result = await executeRemoteCommand(command);
       setRemoteOutput(`${result.response}\n\nEngine: ${result.engine}`);
@@ -239,10 +237,10 @@ export default function SettingsPage() {
       if (error instanceof RemoteApiError && error.status === 401) {
         clearStoredAuthToken();
         setNeedsAuth(true);
-        setAuthError('Session expired. Please log in again.');
+        setAuthError("Session expired. Please log in again.");
         return;
       }
-      const message = error instanceof Error ? error.message : 'Remote command failed';
+      const message = error instanceof Error ? error.message : "Remote command failed";
       setRemoteOutput(`Error: ${message}`);
     } finally {
       setRemoteRunning(false);
@@ -254,7 +252,7 @@ export default function SettingsPage() {
       const result = await downloadRemoteBinary(path);
 
       const objectUrl = window.URL.createObjectURL(result.blob);
-      const anchor = document.createElement('a');
+      const anchor = document.createElement("a");
       anchor.href = objectUrl;
       anchor.download = result.filename;
       document.body.appendChild(anchor);
@@ -267,10 +265,10 @@ export default function SettingsPage() {
       if (error instanceof RemoteApiError && error.status === 401) {
         clearStoredAuthToken();
         setNeedsAuth(true);
-        setAuthError('Session expired. Please log in again.');
+        setAuthError("Session expired. Please log in again.");
         return;
       }
-      const message = error instanceof Error ? error.message : 'Download failed';
+      const message = error instanceof Error ? error.message : "Download failed";
       setRemoteOutput(`Error: ${message}`);
     }
   }, []);
@@ -286,11 +284,11 @@ export default function SettingsPage() {
       setConnected(true);
       setSessionId(client.sessionId ?? undefined);
       setNeedsAuth(false);
-      setAuthError('');
+      setAuthError("");
       client.send({
-        type: 'system',
+        type: "system",
         id: generateId(),
-        data: { action: 'status' },
+        data: { action: "status" },
       });
     });
 
@@ -300,40 +298,38 @@ export default function SettingsPage() {
         clearStoredAuthToken();
         if (!isCancelled) {
           setNeedsAuth(true);
-          setAuthError('Session expired. Please log in again.');
+          setAuthError("Session expired. Please log in again.");
         }
       }
     });
 
     client.onMessage((msg: ServerMessage) => {
       switch (msg.type) {
-        case 'system.connected':
+        case "system.connected":
           setSessionId(msg.data.session_id);
           break;
 
-        case 'system.status': {
+        case "system.status": {
           setRefreshing(false);
           const raw = msg.data as unknown as SystemStatus;
           setStatus(raw);
 
           // Parse providers
-          if (raw.providers && typeof raw.providers === 'object') {
-            const list: Provider[] = Object.entries(raw.providers).map(
-              ([key, val]) => ({
-                name: (val.name as string) ?? key,
-                status: (val.status as string) ?? 'unknown',
-                available: Boolean(val.available ?? val.configured ?? false),
-              }),
-            );
+          if (raw.providers && typeof raw.providers === "object") {
+            const list: Provider[] = Object.entries(raw.providers).map(([key, val]) => ({
+              name: (val.name as string) ?? key,
+              status: (val.status as string) ?? "unknown",
+              available: Boolean(val.available ?? val.configured ?? false),
+            }));
             setProviders(list);
           }
           break;
         }
 
-        case 'system.ack':
+        case "system.ack":
           setClearing(false);
-          setClearMessage('History cleared successfully.');
-          setTimeout(() => setClearMessage(''), 3000);
+          setClearMessage("History cleared successfully.");
+          setTimeout(() => setClearMessage(""), 3000);
           break;
 
         default:
@@ -352,7 +348,7 @@ export default function SettingsPage() {
       if (!valid) {
         if (!isCancelled) {
           setNeedsAuth(true);
-          setAuthError('Please log in to view settings.');
+          setAuthError("Please log in to view settings.");
         }
         return;
       }
@@ -380,9 +376,9 @@ export default function SettingsPage() {
     if (wsRef.current?.connected) {
       setRefreshing(true);
       wsRef.current.send({
-        type: 'system',
+        type: "system",
         id: generateId(),
-        data: { action: 'status' },
+        data: { action: "status" },
       });
     }
   }, []);
@@ -392,14 +388,14 @@ export default function SettingsPage() {
     if (!password || authLoading) return;
 
     setAuthLoading(true);
-    setAuthError('');
+    setAuthError("");
     try {
       await loginSession(password);
       setNeedsAuth(false);
-      setAuthPassword('');
+      setAuthPassword("");
       setAuthVersion((prev) => prev + 1);
     } catch (error) {
-      const message = error instanceof Error ? error.message : 'Login failed';
+      const message = error instanceof Error ? error.message : "Login failed";
       setAuthError(message);
       setNeedsAuth(true);
     } finally {
@@ -410,16 +406,16 @@ export default function SettingsPage() {
   const handleClearHistory = useCallback(() => {
     if (!wsRef.current?.connected) return;
     setClearing(true);
-    setClearMessage('');
+    setClearMessage("");
     wsRef.current.send({
-      type: 'system',
+      type: "system",
       id: generateId(),
-      data: { action: 'clear_history' },
+      data: { action: "clear_history" },
     });
   }, []);
 
   // Stats
-  const availableCount = providers.filter(p => p.available).length;
+  const availableCount = providers.filter((p) => p.available).length;
   const totalCount = providers.length;
 
   // ---- Render -------------------------------------------------------------
@@ -438,7 +434,7 @@ export default function SettingsPage() {
             value={authPassword}
             onChange={(event) => setAuthPassword(event.target.value)}
             onKeyDown={(event) => {
-              if (event.key === 'Enter') {
+              if (event.key === "Enter") {
                 void handleAuthLogin();
               }
             }}
@@ -446,9 +442,7 @@ export default function SettingsPage() {
             placeholder="LADA_WEB_PASSWORD"
           />
 
-          {authError && (
-            <p className="mt-3 text-sm text-red-300">{authError}</p>
-          )}
+          {authError && <p className="mt-3 text-sm text-red-300">{authError}</p>}
 
           <button
             onClick={() => {
@@ -456,12 +450,12 @@ export default function SettingsPage() {
             }}
             disabled={authLoading || !authPassword.trim()}
             className={cn(
-              'mt-5 w-full rounded-lg px-4 py-2 text-sm font-medium text-white transition-all',
-              'bg-[linear-gradient(145deg,var(--accent),var(--accent-dark))] hover:brightness-105',
-              'disabled:cursor-not-allowed disabled:opacity-60',
+              "mt-5 w-full rounded-lg px-4 py-2 text-sm font-medium text-white transition-all",
+              "bg-[linear-gradient(145deg,var(--accent),var(--accent-dark))] hover:brightness-105",
+              "disabled:cursor-not-allowed disabled:opacity-60",
             )}
           >
-            {authLoading ? 'Signing in...' : 'Sign in'}
+            {authLoading ? "Signing in..." : "Sign in"}
           </button>
         </div>
       </div>
@@ -479,12 +473,14 @@ export default function SettingsPage() {
               System status, providers, and session management
             </p>
           </div>
-          <div className={cn(
-            "flex items-center gap-2 px-3 py-1.5 rounded-full text-sm",
-            connected 
-              ? "bg-[var(--accent-soft)] text-[var(--accent-hover)] border border-[var(--accent)]/30"
-              : "bg-red-500/10 text-red-400 border border-red-500/20"
-          )}>
+          <div
+            className={cn(
+              "flex items-center gap-2 px-3 py-1.5 rounded-full text-sm",
+              connected
+                ? "bg-[var(--accent-soft)] text-[var(--accent-hover)] border border-[var(--accent)]/30"
+                : "bg-red-500/10 text-red-400 border border-red-500/20",
+            )}
+          >
             {connected ? (
               <>
                 <Wifi className="w-4 h-4" />
@@ -511,7 +507,7 @@ export default function SettingsPage() {
                 className={cn(
                   "flex items-center gap-2 px-3 py-1.5 rounded-lg text-sm transition-all",
                   "text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-2)]",
-                  "disabled:opacity-50 disabled:cursor-not-allowed"
+                  "disabled:opacity-50 disabled:cursor-not-allowed",
                 )}
               >
                 <RefreshCw className={cn("w-4 h-4", refreshing && "animate-spin")} />
@@ -545,16 +541,16 @@ export default function SettingsPage() {
                       "flex items-center justify-between p-3 rounded-lg border transition-colors",
                       p.available
                         ? "bg-[var(--surface-2)]/65 border-[var(--border-color)] hover:border-[var(--accent)]/45"
-                        : "bg-red-500/5 border-red-500/20"
+                        : "bg-red-500/5 border-red-500/20",
                     )}
                   >
                     <div className="flex items-center gap-2">
                       <span
                         className={cn(
                           "w-2 h-2 rounded-full",
-                          p.available 
+                          p.available
                             ? "bg-[var(--accent-hover)] shadow-[0_0_8px_rgba(25,187,147,0.45)]"
-                            : "bg-red-400 shadow-[0_0_8px_rgba(248,113,113,0.4)]"
+                            : "bg-red-400 shadow-[0_0_8px_rgba(248,113,113,0.4)]",
                         )}
                       />
                       <span className="text-sm font-medium text-[var(--text)]">{p.name}</span>
@@ -564,7 +560,7 @@ export default function SettingsPage() {
               </div>
             ) : (
               <p className="text-sm text-[var(--text-faint)]">
-                {connected ? 'No provider data. Click Refresh.' : 'Connect to see providers.'}
+                {connected ? "No provider data. Click Refresh." : "Connect to see providers."}
               </p>
             )}
           </SectionCard>
@@ -576,9 +572,11 @@ export default function SettingsPage() {
                 <StatBox
                   label="Requests"
                   value={status.rate_limiter.requests_made ?? 0}
-                  subtext={status.rate_limiter.requests_limit 
-                    ? `of ${status.rate_limiter.requests_limit}` 
-                    : undefined}
+                  subtext={
+                    status.rate_limiter.requests_limit
+                      ? `of ${status.rate_limiter.requests_limit}`
+                      : undefined
+                  }
                 />
                 <StatBox
                   label="Tokens Used"
@@ -588,10 +586,7 @@ export default function SettingsPage() {
                   label="Token Limit"
                   value={(status.rate_limiter.tokens_limit ?? 0).toLocaleString()}
                 />
-                <StatBox
-                  label="Resets At"
-                  value={status.rate_limiter.reset_at ?? '-'}
-                />
+                <StatBox label="Resets At" value={status.rate_limiter.reset_at ?? "-"} />
               </div>
             ) : (
               <p className="text-sm text-[var(--text-faint)]">No rate limit data available.</p>
@@ -603,16 +598,10 @@ export default function SettingsPage() {
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               <StatBox
                 label="Session ID"
-                value={sessionId ? sessionId.slice(0, 8) + '...' : 'Not connected'}
+                value={sessionId ? sessionId.slice(0, 8) + "..." : "Not connected"}
               />
-              <StatBox
-                label="Uptime"
-                value={formatUptime(status?.uptime)}
-              />
-              <StatBox
-                label="Active Connections"
-                value={status?.ws_connections ?? '-'}
-              />
+              <StatBox label="Uptime" value={formatUptime(status?.uptime)} />
+              <StatBox label="Active Connections" value={status?.ws_connections ?? "-"} />
             </div>
           </SectionCard>
 
@@ -634,11 +623,11 @@ export default function SettingsPage() {
                   "flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-all",
                   "bg-red-500/10 text-red-400 border border-red-500/20",
                   "hover:bg-red-500/20 hover:border-red-500/30",
-                  "disabled:opacity-50 disabled:cursor-not-allowed"
+                  "disabled:opacity-50 disabled:cursor-not-allowed",
                 )}
               >
                 <Trash2 className="w-4 h-4" />
-                {clearing ? 'Clearing...' : 'Clear History'}
+                {clearing ? "Clearing..." : "Clear History"}
               </button>
             </div>
 
@@ -658,8 +647,8 @@ export default function SettingsPage() {
                 <Link
                   href="/remote"
                   className={cn(
-                    'rounded-lg border border-[var(--border-color)] px-3 py-1.5 text-sm text-[var(--text-dim)] transition-all',
-                    'hover:bg-[var(--surface-2)] hover:text-[var(--text)]',
+                    "rounded-lg border border-[var(--border-color)] px-3 py-1.5 text-sm text-[var(--text-dim)] transition-all",
+                    "hover:bg-[var(--surface-2)] hover:text-[var(--text)]",
                   )}
                 >
                   Open page
@@ -670,12 +659,12 @@ export default function SettingsPage() {
                   }}
                   disabled={!connected || remoteRefreshing}
                   className={cn(
-                    'flex items-center gap-2 px-3 py-1.5 rounded-lg text-sm transition-all',
-                    'text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-2)]',
-                    'disabled:opacity-50 disabled:cursor-not-allowed',
+                    "flex items-center gap-2 px-3 py-1.5 rounded-lg text-sm transition-all",
+                    "text-[var(--text-dim)] hover:text-[var(--text)] hover:bg-[var(--surface-2)]",
+                    "disabled:opacity-50 disabled:cursor-not-allowed",
                   )}
                 >
-                  <RefreshCw className={cn('w-4 h-4', remoteRefreshing && 'animate-spin')} />
+                  <RefreshCw className={cn("w-4 h-4", remoteRefreshing && "animate-spin")} />
                   Refresh
                 </button>
               </div>
@@ -685,15 +674,21 @@ export default function SettingsPage() {
               <div className="flex flex-wrap items-center gap-3 rounded-lg border border-[var(--border-color)] bg-[var(--surface-2)]/60 p-3">
                 <span
                   className={cn(
-                    'h-2.5 w-2.5 rounded-full',
-                    remoteStatus?.enabled ? 'bg-[var(--accent-hover)]' : 'bg-red-400',
+                    "h-2.5 w-2.5 rounded-full",
+                    remoteStatus?.enabled ? "bg-[var(--accent-hover)]" : "bg-red-400",
                   )}
                 />
                 <span className="text-sm text-[var(--text-dim)]">
-                  Remote control: <span className="font-medium text-[var(--text)]">{remoteStatus?.enabled ? 'ON' : 'OFF'}</span>
+                  Remote control:{" "}
+                  <span className="font-medium text-[var(--text)]">
+                    {remoteStatus?.enabled ? "ON" : "OFF"}
+                  </span>
                 </span>
                 <span className="text-sm text-[var(--text-dim)]">
-                  Files: <span className="font-medium text-[var(--text)]">{remoteStatus?.downloads_enabled ? 'ON' : 'OFF'}</span>
+                  Files:{" "}
+                  <span className="font-medium text-[var(--text)]">
+                    {remoteStatus?.downloads_enabled ? "ON" : "OFF"}
+                  </span>
                 </span>
                 <span className="text-xs text-[var(--text-faint)]">
                   Max download: {remoteStatus?.max_download_mb ?? 0} MB
@@ -701,7 +696,9 @@ export default function SettingsPage() {
               </div>
 
               <div>
-                <div className="mb-2 text-sm font-medium text-[var(--text)]">Run Remote Command</div>
+                <div className="mb-2 text-sm font-medium text-[var(--text)]">
+                  Run Remote Command
+                </div>
                 <div className="flex gap-2">
                   <input
                     value={remoteCommand}
@@ -716,12 +713,12 @@ export default function SettingsPage() {
                     }}
                     disabled={!remoteStatus?.enabled || remoteRunning || !remoteCommand.trim()}
                     className={cn(
-                      'rounded-lg px-4 py-2 text-sm font-medium text-white transition-all',
-                      'bg-[linear-gradient(145deg,var(--accent),var(--accent-dark))] hover:brightness-105',
-                      'disabled:cursor-not-allowed disabled:opacity-60',
+                      "rounded-lg px-4 py-2 text-sm font-medium text-white transition-all",
+                      "bg-[linear-gradient(145deg,var(--accent),var(--accent-dark))] hover:brightness-105",
+                      "disabled:cursor-not-allowed disabled:opacity-60",
                     )}
                   >
-                    {remoteRunning ? 'Running...' : 'Run'}
+                    {remoteRunning ? "Running..." : "Run"}
                   </button>
                 </div>
                 <pre className="mt-2 max-h-40 overflow-auto rounded-lg border border-[var(--border-color)] bg-[var(--surface-2)]/55 p-3 text-xs text-[var(--text-dim)] whitespace-pre-wrap">
@@ -740,7 +737,9 @@ export default function SettingsPage() {
                       void loadRemoteFiles(nextPath);
                     }}
                     className="min-w-[220px] rounded-lg border border-[var(--border-color)] bg-[var(--surface-2)] px-3 py-2 text-sm text-[var(--text)]"
-                    disabled={!remoteStatus?.downloads_enabled || !(remoteStatus?.allowed_roots?.length)}
+                    disabled={
+                      !remoteStatus?.downloads_enabled || !remoteStatus?.allowed_roots?.length
+                    }
                   >
                     {(remoteStatus?.allowed_roots || []).map((root) => (
                       <option key={root} value={root}>
@@ -781,10 +780,10 @@ export default function SettingsPage() {
                           void loadRemoteFiles(crumb.path);
                         }}
                         className={cn(
-                          'rounded-full border px-2 py-0.5',
+                          "rounded-full border px-2 py-0.5",
                           crumb.is_root
-                            ? 'border-[var(--accent)] text-[var(--accent-hover)]'
-                            : 'border-[var(--border-color)] text-[var(--text-dim)] hover:text-[var(--text)]',
+                            ? "border-[var(--accent)] text-[var(--accent-hover)]"
+                            : "border-[var(--border-color)] text-[var(--text-dim)] hover:text-[var(--text)]",
                         )}
                       >
                         {crumb.name}
@@ -841,7 +840,11 @@ export default function SettingsPage() {
             <Shield className="w-5 h-5 text-[var(--accent-hover)] flex-shrink-0 mt-0.5" />
             <div>
               <p className="text-sm text-[var(--text-dim)]">
-                All API keys and credentials are stored locally in your <code className="text-xs bg-[var(--surface-2)] px-1.5 py-0.5 rounded border border-[var(--border-color)]">.env</code> file.
+                All API keys and credentials are stored locally in your{" "}
+                <code className="text-xs bg-[var(--surface-2)] px-1.5 py-0.5 rounded border border-[var(--border-color)]">
+                  .env
+                </code>{" "}
+                file.
               </p>
               <p className="text-xs text-[var(--text-faint)] mt-1">
                 LADA never sends your credentials to external servers.

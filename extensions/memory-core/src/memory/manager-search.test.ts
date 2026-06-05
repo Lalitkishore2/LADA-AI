@@ -86,4 +86,3 @@ describe("searchKeyword trigram fallback", () => {
     expect(results[0]?.textScore).toBeGreaterThan(0);
   });
 });
-

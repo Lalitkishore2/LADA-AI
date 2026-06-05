@@ -132,4 +132,3 @@ describe("createTelegramPluginBase config duplicate token guard", () => {
     expect(telegramPluginBase.config.unconfiguredReason?.(account, cfg)).toContain("unavailable");
   });
 });
-

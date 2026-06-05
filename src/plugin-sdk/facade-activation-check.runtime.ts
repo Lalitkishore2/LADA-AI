@@ -89,9 +89,7 @@ function readFacadeBoundaryConfigSafely(): {
     const raw = fs.readFileSync(configPath, "utf8");
     const parsed = JSON5.parse(raw);
     const rawConfig =
-      parsed && typeof parsed === "object"
-        ? (parsed as LADAConfig)
-        : EMPTY_FACADE_BOUNDARY_CONFIG;
+      parsed && typeof parsed === "object" ? (parsed as LADAConfig) : EMPTY_FACADE_BOUNDARY_CONFIG;
     cachedBoundaryConfigFileState = {
       configPath,
       mtimeMs: stat.mtimeMs,
@@ -190,11 +188,7 @@ function readBundledPluginManifestRecordFromDir(params: {
   pluginsRoot: string;
   resolvedDirName: string;
 }): FacadePluginManifestLike | null {
-  const manifestPath = path.join(
-    params.pluginsRoot,
-    params.resolvedDirName,
-    "lada.plugin.json",
-  );
+  const manifestPath = path.join(params.pluginsRoot, params.resolvedDirName, "lada.plugin.json");
   if (!fs.existsSync(manifestPath)) {
     return null;
   }
@@ -427,4 +421,3 @@ export function resetFacadeActivationCheckRuntimeStateForTest(): void {
   cachedFacadeManifestRecordsByKey.clear();
   cachedFacadePublicSurfaceAccessByKey.clear();
 }
-

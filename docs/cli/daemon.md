@@ -55,4 +55,3 @@ Notes:
 ## Prefer
 
 Use [`lada gateway`](/cli/gateway) for current docs and examples.
-

@@ -107,4 +107,3 @@ export function buildSlackInteractiveBlocks(interactive?: InteractiveReply): Sla
     return state;
   }).blocks;
 }
-

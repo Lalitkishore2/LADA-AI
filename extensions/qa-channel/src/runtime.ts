@@ -5,4 +5,3 @@ const { setRuntime: setQaChannelRuntime, getRuntime: getQaChannelRuntime } =
   createPluginRuntimeStore<PluginRuntime>("QA channel runtime not initialized");
 
 export { getQaChannelRuntime, setQaChannelRuntime };
-

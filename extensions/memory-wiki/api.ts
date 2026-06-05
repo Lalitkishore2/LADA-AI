@@ -7,4 +7,3 @@ export {
   type LADAPluginConfigSchema,
 } from "lada/plugin-sdk/core";
 export { z } from "lada/plugin-sdk/zod";
-

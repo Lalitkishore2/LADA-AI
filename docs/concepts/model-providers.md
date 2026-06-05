@@ -815,4 +815,3 @@ See also: [/gateway/configuration](/gateway/configuration) for full configuratio
 - [Model Failover](/concepts/model-failover) — fallback chains and retry behavior
 - [Configuration Reference](/gateway/configuration-reference#agent-defaults) — model config keys
 - [Providers](/providers) — per-provider setup guides
-

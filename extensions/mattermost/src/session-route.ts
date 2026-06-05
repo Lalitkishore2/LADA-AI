@@ -51,4 +51,3 @@ export function resolveMattermostOutboundSessionRoute(params: ChannelOutboundSes
     ...(threadId !== undefined ? { threadId } : {}),
   };
 }
-

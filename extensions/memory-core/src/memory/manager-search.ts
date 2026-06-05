@@ -1,9 +1,6 @@
 import type { DatabaseSync } from "node:sqlite";
 import { truncateUtf16Safe } from "lada/plugin-sdk/memory-core-host-engine-foundation";
-import {
-  cosineSimilarity,
-  parseEmbedding,
-} from "lada/plugin-sdk/memory-core-host-engine-storage";
+import { cosineSimilarity, parseEmbedding } from "lada/plugin-sdk/memory-core-host-engine-storage";
 
 const vectorToBlob = (embedding: number[]): Buffer =>
   Buffer.from(new Float32Array(embedding).buffer);
@@ -261,4 +258,3 @@ export async function searchKeyword(params: {
     };
   });
 }
-

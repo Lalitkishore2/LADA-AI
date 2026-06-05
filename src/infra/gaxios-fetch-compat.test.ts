@@ -113,4 +113,3 @@ describe("gaxios fetch compat", () => {
     expect((init as { dispatcher?: unknown })?.dispatcher).toBeInstanceOf(ProxyAgent);
   });
 });
-

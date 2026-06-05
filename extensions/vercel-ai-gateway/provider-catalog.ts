@@ -8,4 +8,3 @@ export async function buildVercelAiGatewayProvider(): Promise<ModelProviderConfi
     models: await discoverVercelAiGatewayModels(),
   };
 }
-

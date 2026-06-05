@@ -96,4 +96,3 @@ export function buildStatusScanResult(params: {
     pluginCompatibility: params.pluginCompatibility,
   };
 }
-

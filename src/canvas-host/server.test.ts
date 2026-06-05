@@ -446,4 +446,3 @@ describe("canvas host", () => {
     }
   });
 });
-

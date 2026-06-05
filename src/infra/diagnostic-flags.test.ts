@@ -63,4 +63,3 @@ describe("isDiagnosticFlagEnabled", () => {
     expect(isDiagnosticFlagEnabled("slack.http", cfg, env)).toBe(false);
   });
 });
-

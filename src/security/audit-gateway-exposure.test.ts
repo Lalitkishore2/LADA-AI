@@ -413,4 +413,3 @@ describe("security audit gateway exposure findings", () => {
     }
   });
 });
-

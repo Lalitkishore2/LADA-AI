@@ -24,4 +24,3 @@ export function applyTogetherProviderConfig(cfg: LADAConfig): LADAConfig {
 export function applyTogetherConfig(cfg: LADAConfig): LADAConfig {
   return togetherPresetAppliers.applyConfig(cfg);
 }
-

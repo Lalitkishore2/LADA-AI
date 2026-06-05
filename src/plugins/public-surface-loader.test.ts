@@ -64,4 +64,3 @@ describe("bundled plugin public surface loader", () => {
     }
   });
 });
-

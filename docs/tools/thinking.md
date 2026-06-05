@@ -100,4 +100,3 @@ title: "Thinking Levels"
   - most providers show `off | minimal | low | medium | high | adaptive`
   - Z.AI shows binary `off | on`
 - `/think:<level>` still works and updates the same stored session level, so chat directives and the picker stay in sync.
-

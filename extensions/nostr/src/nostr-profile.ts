@@ -5,8 +5,8 @@
  * This module handles profile event creation and publishing.
  */
 
-import { finalizeEvent, SimplePool, type Event } from "nostr-tools";
 import { formatErrorMessage } from "lada/plugin-sdk/error-runtime";
+import { finalizeEvent, SimplePool, type Event } from "nostr-tools";
 import { type NostrProfile, NostrProfileSchema } from "./config-schema.js";
 
 // ============================================================================
@@ -275,4 +275,3 @@ export function sanitizeProfileForDisplay(profile: NostrProfile): NostrProfile {
     lud16: escapeHtml(profile.lud16),
   };
 }
-

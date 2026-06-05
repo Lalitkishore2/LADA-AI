@@ -126,4 +126,3 @@ describe("vydra image-generation provider", () => {
     );
   });
 });
-

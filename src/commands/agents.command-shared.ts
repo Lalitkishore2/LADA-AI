@@ -16,4 +16,3 @@ export async function requireValidConfigFileSnapshot(runtime: RuntimeEnv) {
 export async function requireValidConfig(runtime: RuntimeEnv): Promise<LADAConfig | null> {
   return await requireValidConfigSnapshot(runtime);
 }
-

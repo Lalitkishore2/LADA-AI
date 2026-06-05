@@ -675,4 +675,3 @@ describe("pairing store", () => {
     });
   });
 });
-

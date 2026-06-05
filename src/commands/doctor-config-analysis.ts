@@ -154,4 +154,3 @@ export function noteIncludeConfinementWarning(snapshot: {
     "Doctor warnings",
   );
 }
-

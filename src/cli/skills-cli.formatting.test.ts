@@ -95,4 +95,3 @@ function createFixtureSkill(params: {
 }): SkillEntry["skill"] {
   return createCanonicalFixtureSkill(params);
 }
-

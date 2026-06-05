@@ -89,4 +89,3 @@ describe("resolveElevatedPermissions", () => {
     });
   });
 });
-

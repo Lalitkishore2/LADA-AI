@@ -228,4 +228,3 @@ export const matrixNativeApprovalAdapter = {
   render: matrixApprovalCapability.render,
   native: matrixExecOnlyNativeApprovalAdapter,
 };
-

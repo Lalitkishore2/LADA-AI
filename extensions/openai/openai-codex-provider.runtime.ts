@@ -17,4 +17,3 @@ export async function refreshOpenAICodexToken(
   ensureGlobalUndiciEnvProxyDispatcher();
   return await refreshOpenAICodexTokenFromPi(...args);
 }
-

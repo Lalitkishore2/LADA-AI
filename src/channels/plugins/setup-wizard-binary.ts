@@ -121,4 +121,3 @@ export function createDelegatedTextInputShouldPrompt(params: {
     return (await input?.shouldPrompt?.(inputParams)) ?? false;
   };
 }
-

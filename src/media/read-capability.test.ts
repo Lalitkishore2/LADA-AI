@@ -22,4 +22,3 @@ describe("resolveAgentScopedOutboundMediaAccess", () => {
     expect(result).toMatchObject({ workspaceDir: "/tmp/explicit-workspace" });
   });
 });
-

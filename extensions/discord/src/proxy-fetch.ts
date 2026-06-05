@@ -90,4 +90,3 @@ function isLoopbackProxyHostname(hostname: string): boolean {
   }
   return false;
 }
-

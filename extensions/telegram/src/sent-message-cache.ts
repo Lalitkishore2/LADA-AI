@@ -153,4 +153,3 @@ export function clearSentMessageCache(): void {
 export function resetSentMessageCacheForTest(): void {
   getSentMessageState().store = undefined;
 }
-

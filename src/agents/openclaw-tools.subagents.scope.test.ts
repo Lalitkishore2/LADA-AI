@@ -224,4 +224,3 @@ describe("lada-tools: subagents scope isolation", () => {
     });
   });
 });
-

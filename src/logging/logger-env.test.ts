@@ -89,4 +89,3 @@ describe("LADA_LOG_LEVEL", () => {
     expect(warnings[0]).toContain('Ignoring invalid LADA_LOG_LEVEL="nope"');
   });
 });
-

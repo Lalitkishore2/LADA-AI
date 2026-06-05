@@ -183,4 +183,3 @@ export function registerMemoryCli(program: Command) {
       await runMemoryRemHarness(opts);
     });
 }
-

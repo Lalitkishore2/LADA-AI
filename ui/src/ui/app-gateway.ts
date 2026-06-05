@@ -493,4 +493,3 @@ export function applySnapshot(host: GatewayHost, hello: GatewayHelloOk) {
   }
   host.updateAvailable = snapshot?.updateAvailable ?? null;
 }
-

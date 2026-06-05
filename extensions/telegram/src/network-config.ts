@@ -3,8 +3,7 @@ import type { TelegramNetworkConfig } from "lada/plugin-sdk/config-runtime";
 import { isTruthyEnvValue, isWSL2Sync } from "lada/plugin-sdk/runtime-env";
 import { normalizeOptionalLowercaseString } from "lada/plugin-sdk/text-runtime";
 
-export const TELEGRAM_DISABLE_AUTO_SELECT_FAMILY_ENV =
-  "LADA_TELEGRAM_DISABLE_AUTO_SELECT_FAMILY";
+export const TELEGRAM_DISABLE_AUTO_SELECT_FAMILY_ENV = "LADA_TELEGRAM_DISABLE_AUTO_SELECT_FAMILY";
 export const TELEGRAM_ENABLE_AUTO_SELECT_FAMILY_ENV = "LADA_TELEGRAM_ENABLE_AUTO_SELECT_FAMILY";
 export const TELEGRAM_DNS_RESULT_ORDER_ENV = "LADA_TELEGRAM_DNS_RESULT_ORDER";
 
@@ -104,4 +103,3 @@ export function resolveTelegramDnsResultOrderDecision(params?: {
 export function resetTelegramNetworkConfigStateForTests(): void {
   wsl2SyncCache = undefined;
 }
-

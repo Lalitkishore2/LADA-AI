@@ -318,4 +318,3 @@ surfaces, not as the default pattern for new third-party plugins.
 - [Manifest](/plugins/manifest) — plugin manifest format
 - [Channel Plugins](/plugins/sdk-channel-plugins) — building channel plugins
 - [Provider Plugins](/plugins/sdk-provider-plugins) — building provider plugins
-

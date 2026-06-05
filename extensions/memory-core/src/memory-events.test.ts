@@ -97,4 +97,3 @@ describe("memory host event journal integration", () => {
     });
   });
 });
-

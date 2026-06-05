@@ -434,4 +434,3 @@ describe("bedrock discovery", () => {
     expect(sendMock).toHaveBeenCalledTimes(4);
   });
 });
-

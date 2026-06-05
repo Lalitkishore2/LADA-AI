@@ -111,4 +111,3 @@ export function resolveMatrixOutboundSessionRoute(params: ChannelOutboundSession
     to,
   });
 }
-

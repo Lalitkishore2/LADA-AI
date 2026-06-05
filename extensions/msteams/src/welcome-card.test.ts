@@ -55,4 +55,3 @@ describe("buildGroupWelcomeText", () => {
     expect(text).toContain("LADA");
   });
 });
-

@@ -31,7 +31,7 @@ interface ClientMessageBase {
 }
 
 export interface ClientChatMessage extends ClientMessageBase {
-  type: 'chat';
+  type: "chat";
   id: MessageId;
   data: {
     message: string;
@@ -42,7 +42,7 @@ export interface ClientChatMessage extends ClientMessageBase {
 }
 
 export interface ClientAgentMessage extends ClientMessageBase {
-  type: 'agent';
+  type: "agent";
   id: MessageId;
   data: {
     agent: string;
@@ -52,15 +52,15 @@ export interface ClientAgentMessage extends ClientMessageBase {
 }
 
 export interface ClientSystemMessage extends ClientMessageBase {
-  type: 'system';
+  type: "system";
   id: MessageId;
   data: {
-    action: 'status' | 'models' | 'clear_history';
+    action: "status" | "models" | "clear_history";
   };
 }
 
 export interface ClientPingMessage extends ClientMessageBase {
-  type: 'ping';
+  type: "ping";
 }
 
 /** Discriminated union of every message the client can send. */
@@ -73,7 +73,7 @@ export type ClientMessage =
 // ---- Server -> Client Messages --------------------------------------------
 
 export interface ServerConnectedMessage {
-  type: 'system.connected';
+  type: "system.connected";
   data: {
     session_id: string;
     request_id?: string;
@@ -81,25 +81,25 @@ export interface ServerConnectedMessage {
 }
 
 export interface ServerModelsMessage {
-  type: 'system.models';
+  type: "system.models";
   data: {
     models: ModelInfo[];
   };
 }
 
 export interface ServerStatusMessage {
-  type: 'system.status';
+  type: "system.status";
   data: Record<string, unknown> & {
     request_id?: string;
   };
 }
 
 export interface ServerAckMessage {
-  type: 'system.ack';
+  type: "system.ack";
 }
 
 export interface ServerChatStartMessage {
-  type: 'chat.start';
+  type: "chat.start";
   id: MessageId;
   data?: {
     request_id?: string;
@@ -107,7 +107,7 @@ export interface ServerChatStartMessage {
 }
 
 export interface ServerChatChunkMessage {
-  type: 'chat.chunk';
+  type: "chat.chunk";
   id: MessageId;
   data: {
     chunk: string;
@@ -116,7 +116,7 @@ export interface ServerChatChunkMessage {
 }
 
 export interface ServerChatSourcesMessage {
-  type: 'chat.sources';
+  type: "chat.sources";
   id: MessageId;
   data: {
     sources: Source[];
@@ -125,7 +125,7 @@ export interface ServerChatSourcesMessage {
 }
 
 export interface ServerChatDoneMessage {
-  type: 'chat.done';
+  type: "chat.done";
   id: MessageId;
   data: {
     model: string;
@@ -134,7 +134,7 @@ export interface ServerChatDoneMessage {
 }
 
 export interface ServerChatResponseMessage {
-  type: 'chat.response';
+  type: "chat.response";
   id: MessageId;
   data: {
     content: string;
@@ -144,7 +144,7 @@ export interface ServerChatResponseMessage {
 }
 
 export interface ServerErrorMessage {
-  type: 'error';
+  type: "error";
   id: MessageId;
   data: {
     message: string;
@@ -153,7 +153,7 @@ export interface ServerErrorMessage {
 }
 
 export interface ServerPongMessage {
-  type: 'pong';
+  type: "pong";
   data?: {
     request_id?: string;
   };
@@ -176,10 +176,7 @@ export type ServerMessage =
 // ---- Convenience helpers --------------------------------------------------
 
 /** Extract the literal `type` string from a ServerMessage variant */
-export type ServerMessageType = ServerMessage['type'];
+export type ServerMessageType = ServerMessage["type"];
 
 /** Look up the ServerMessage variant whose `type` equals T */
-export type ServerMessageByType<T extends ServerMessageType> = Extract<
-  ServerMessage,
-  { type: T }
->;
+export type ServerMessageByType<T extends ServerMessageType> = Extract<ServerMessage, { type: T }>;

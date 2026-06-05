@@ -120,4 +120,3 @@ context engines, OpenAI server-side compaction), see the
 - [Session Pruning](/concepts/session-pruning) — trimming tool results
 - [Context](/concepts/context) — how context is built for agent turns
 - [Hooks](/automation/hooks) — compaction lifecycle hooks (before_compaction, after_compaction)
-

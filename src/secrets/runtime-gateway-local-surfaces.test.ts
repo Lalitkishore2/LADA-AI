@@ -389,4 +389,3 @@ describe("secrets runtime gateway local surfaces", () => {
     );
   });
 });
-

@@ -41,4 +41,3 @@ export function resolveApprovalCommandAuthorization(params: {
     explicit: resolved.authorized ? availability?.kind !== "disabled" : true,
   };
 }
-

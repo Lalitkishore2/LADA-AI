@@ -65,4 +65,3 @@ export function buildArceeModelDefinition(
     ...(model.compat ? { compat: model.compat } : {}),
   };
 }
-

@@ -83,4 +83,3 @@ describe("resolveSlackEffectiveAllowFrom", () => {
     expect(readStoreAllowFromForDmPolicyMock).toHaveBeenCalledTimes(2);
   });
 });
-

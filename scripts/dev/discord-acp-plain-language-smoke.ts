@@ -202,8 +202,7 @@ function usage(): string {
 
 function parseArgs(): Args {
   const channelId = resolveArg("--channel") || process.env.LADA_DISCORD_SMOKE_CHANNEL_ID || "";
-  const driverModeRaw =
-    resolveArg("--driver") || process.env.LADA_DISCORD_SMOKE_DRIVER || "token";
+  const driverModeRaw = resolveArg("--driver") || process.env.LADA_DISCORD_SMOKE_DRIVER || "token";
   const normalizedDriverMode = driverModeRaw.trim().toLowerCase();
   const driverMode: DriverMode =
     normalizedDriverMode === "webhook"
@@ -213,8 +212,7 @@ function parseArgs(): Args {
         : normalizedDriverMode === "token"
           ? "token"
           : "token";
-  const driverToken =
-    resolveArg("--token") || process.env.LADA_DISCORD_SMOKE_DRIVER_TOKEN || "";
+  const driverToken = resolveArg("--token") || process.env.LADA_DISCORD_SMOKE_DRIVER_TOKEN || "";
   const driverTokenPrefix =
     resolveArg("--token-prefix") || process.env.LADA_DISCORD_SMOKE_DRIVER_TOKEN_PREFIX || "Bot";
   const botToken =
@@ -223,9 +221,7 @@ function parseArgs(): Args {
     process.env.DISCORD_BOT_TOKEN ||
     "";
   const botTokenPrefix =
-    resolveArg("--bot-token-prefix") ||
-    process.env.LADA_DISCORD_SMOKE_BOT_TOKEN_PREFIX ||
-    "Bot";
+    resolveArg("--bot-token-prefix") || process.env.LADA_DISCORD_SMOKE_BOT_TOKEN_PREFIX || "Bot";
   const targetAgent = resolveArg("--agent") || process.env.LADA_DISCORD_SMOKE_AGENT || "codex";
   const mentionUserId =
     resolveArg("--mention") || process.env.LADA_DISCORD_SMOKE_MENTION_USER_ID || undefined;
@@ -244,8 +240,7 @@ function parseArgs(): Args {
     resolveArg("--thread-bindings-path") ||
     process.env.LADA_DISCORD_SMOKE_THREAD_BINDINGS_PATH ||
     defaultBindingsPath;
-  const ladaBin =
-    resolveArg("--lada-bin") || process.env.LADA_DISCORD_SMOKE_LADA_BIN || "lada";
+  const ladaBin = resolveArg("--lada-bin") || process.env.LADA_DISCORD_SMOKE_LADA_BIN || "lada";
   const json = hasFlag("--json");
 
   if (!channelId) {
@@ -841,4 +836,3 @@ printOutput({
 });
 
 process.exit(result.ok ? 0 : 1);
-

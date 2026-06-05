@@ -93,4 +93,3 @@ describe("memory-wiki manifest config schema", () => {
     expect(validate(config)).toBe(true);
   });
 });
-

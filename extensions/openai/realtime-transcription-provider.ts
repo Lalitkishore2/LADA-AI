@@ -245,4 +245,3 @@ export function buildOpenAIRealtimeTranscriptionProvider(): RealtimeTranscriptio
     },
   };
 }
-

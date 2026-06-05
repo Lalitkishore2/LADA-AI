@@ -219,4 +219,3 @@ export function stripSessionsYieldArtifacts(activeSession: {
     sessionManager._rewriteFile?.();
   }
 }
-

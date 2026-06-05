@@ -11,10 +11,7 @@
  */
 
 import { normalizeOptionalLowercaseString } from "lada/plugin-sdk/text-runtime";
-import {
-  dispatchReplyFromConfigWithSettledDispatcher,
-  type LADAConfig,
-} from "../runtime-api.js";
+import { dispatchReplyFromConfigWithSettledDispatcher, type LADAConfig } from "../runtime-api.js";
 import type { StoredConversationReference } from "./conversation-store.js";
 import { formatUnknownError } from "./errors.js";
 import { buildReflectionPrompt, parseReflectionResponse } from "./feedback-reflection-prompt.js";
@@ -281,4 +278,3 @@ export {
   parseReflectionResponse,
   recordReflectionTime,
 };
-

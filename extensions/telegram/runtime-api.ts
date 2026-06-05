@@ -93,4 +93,3 @@ export type TelegramActionConfig = NonNullable<TelegramAccountConfig["actions"]>
 export type TelegramNetworkConfig = NonNullable<TelegramAccountConfig["network"]>;
 export { parseTelegramTopicConversation } from "./src/topic-conversation.js";
 export { resolveTelegramPollVisibility } from "./src/poll-visibility.js";
-

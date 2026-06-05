@@ -149,4 +149,3 @@ describe("subagents info", () => {
     expect(text).not.toContain("Internal task completion event");
   });
 });
-

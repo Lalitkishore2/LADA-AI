@@ -323,4 +323,3 @@ export const __testing = {
     getState().bindingsByAccountConversation.clear();
   },
 };
-

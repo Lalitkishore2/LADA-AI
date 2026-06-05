@@ -370,4 +370,3 @@ export async function configureOpenAICompatibleSelfHostedProviderNonInteractive(
   params.ctx.runtime.log(`Default ${params.providerLabel} model: ${modelId}`);
   return applyProviderDefaultModel(withProfile, configured.modelRef);
 }
-

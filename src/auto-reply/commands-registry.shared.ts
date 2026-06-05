@@ -836,4 +836,3 @@ export function buildBuiltinChatCommands(): ChatCommandDefinition[] {
   assertCommandRegistry(commands);
   return commands;
 }
-

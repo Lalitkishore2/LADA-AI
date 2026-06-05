@@ -53,4 +53,3 @@ describe("media store outside-workspace mapping", () => {
     await expectOutsideWorkspaceStoreFailure(sourcePath);
   });
 });
-

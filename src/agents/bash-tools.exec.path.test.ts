@@ -303,4 +303,3 @@ describe("exec host env validation", () => {
     ).rejects.toThrow(/exec cannot run \/approve commands/);
   });
 });
-

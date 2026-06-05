@@ -355,10 +355,10 @@ similarity automatically.
 
 ## Index storage
 
-| Key                   | Type     | Default                               | Description                                 |
-| --------------------- | -------- | ------------------------------------- | ------------------------------------------- |
+| Key                   | Type     | Default                           | Description                                 |
+| --------------------- | -------- | --------------------------------- | ------------------------------------------- |
 | `store.path`          | `string` | `~/.lada/memory/{agentId}.sqlite` | Index location (supports `{agentId}` token) |
-| `store.fts.tokenizer` | `string` | `unicode61`                           | FTS5 tokenizer (`unicode61` or `trigram`)   |
+| `store.fts.tokenizer` | `string` | `unicode61`                       | FTS5 tokenizer (`unicode61` or `trigram`)   |
 
 ---
 
@@ -503,4 +503,3 @@ Notes:
 - Dreaming writes machine state to `memory/.dreams/`.
 - Dreaming writes human-readable narrative output to `DREAMS.md` (or existing `dreams.md`).
 - The light/deep/REM phase policy and thresholds are internal behavior, not user-facing config.
-

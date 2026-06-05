@@ -85,4 +85,3 @@ describe("startLazyPluginServiceModule", () => {
     expect(start).toHaveBeenCalledTimes(1);
   });
 });
-

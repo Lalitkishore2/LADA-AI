@@ -31,4 +31,3 @@ export function collectConfigAssignments(params: {
     loadablePluginOrigins: params.loadablePluginOrigins,
   });
 }
-

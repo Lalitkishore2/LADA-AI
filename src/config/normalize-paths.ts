@@ -67,4 +67,3 @@ export function normalizeConfigPaths(cfg: LADAConfig): LADAConfig {
   normalizeAny(undefined, cfg);
   return cfg;
 }
-

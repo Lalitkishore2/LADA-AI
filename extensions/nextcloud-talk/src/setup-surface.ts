@@ -191,4 +191,3 @@ export const nextcloudTalkSetupWizard: ChannelSetupWizard = {
 };
 
 export { nextcloudTalkSetupAdapter };
-

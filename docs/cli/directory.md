@@ -61,4 +61,3 @@ lada directory groups list --channel zalouser
 lada directory groups list --channel zalouser --query "work"
 lada directory groups members --channel zalouser --group-id <id>
 ```
-

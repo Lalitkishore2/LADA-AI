@@ -672,4 +672,3 @@ describe("BlueBubbles webhook monitor", () => {
     });
   });
 });
-

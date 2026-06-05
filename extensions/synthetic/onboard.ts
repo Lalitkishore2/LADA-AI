@@ -29,4 +29,3 @@ export function applySyntheticProviderConfig(cfg: LADAConfig): LADAConfig {
 export function applySyntheticConfig(cfg: LADAConfig): LADAConfig {
   return syntheticPresetAppliers.applyConfig(cfg);
 }
-

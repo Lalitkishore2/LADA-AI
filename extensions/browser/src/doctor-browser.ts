@@ -144,4 +144,3 @@ export async function noteChromeMcpBrowserReadiness(
 
   noteFn(lines.join("\n"), "Browser");
 }
-

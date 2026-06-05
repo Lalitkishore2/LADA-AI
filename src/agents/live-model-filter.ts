@@ -174,4 +174,3 @@ export function getHighSignalLiveModelPriorityIndex(ref: ModelRef): number | nul
   }
   return HIGH_SIGNAL_LIVE_MODEL_PRIORITY_INDEX.get(key) ?? null;
 }
-

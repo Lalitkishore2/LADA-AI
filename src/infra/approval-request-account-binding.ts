@@ -118,4 +118,3 @@ export function doesApprovalRequestMatchChannelAccount(params: {
   const boundAccountId = sessionBinding?.accountId;
   return !expectedAccountId || !boundAccountId || expectedAccountId === boundAccountId;
 }
-

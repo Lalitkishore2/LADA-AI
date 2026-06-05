@@ -115,4 +115,3 @@ export function parseReflectionResponse(text: string): ParsedReflectionResponse 
     followUp: false,
   };
 }
-

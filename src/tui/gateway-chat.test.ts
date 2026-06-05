@@ -105,11 +105,7 @@ describe("resolveGatewayConnection", () => {
   let envSnapshot: ReturnType<typeof captureEnv>;
 
   beforeEach(() => {
-    envSnapshot = captureEnv([
-      "LADA_GATEWAY_URL",
-      "LADA_GATEWAY_TOKEN",
-      "LADA_GATEWAY_PASSWORD",
-    ]);
+    envSnapshot = captureEnv(["LADA_GATEWAY_URL", "LADA_GATEWAY_TOKEN", "LADA_GATEWAY_PASSWORD"]);
     loadConfig.mockReset();
     resolveGatewayPort.mockReset();
     resolveStateDir.mockReset();
@@ -119,8 +115,7 @@ describe("resolveGatewayConnection", () => {
       (env: NodeJS.ProcessEnv) => env.LADA_STATE_DIR ?? "/tmp/lada",
     );
     resolveConfigPath.mockImplementation(
-      (env: NodeJS.ProcessEnv, stateDir: string) =>
-        env.LADA_CONFIG_PATH ?? `${stateDir}/lada.json`,
+      (env: NodeJS.ProcessEnv, stateDir: string) => env.LADA_CONFIG_PATH ?? `${stateDir}/lada.json`,
     );
     delete process.env.LADA_GATEWAY_URL;
     delete process.env.LADA_GATEWAY_TOKEN;
@@ -444,4 +439,3 @@ describe("GatewayChatClient", () => {
     ).toBeUndefined();
   });
 });
-

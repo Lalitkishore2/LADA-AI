@@ -150,4 +150,3 @@ describe("legacy x_search config migration", () => {
     ).toEqual(["tools.web.x_search.apiKey"]);
   });
 });
-

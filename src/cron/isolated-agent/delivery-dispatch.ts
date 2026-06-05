@@ -246,10 +246,7 @@ function shouldQueueCronAwareness(job: CronJob, deliveryBestEffort: boolean): bo
   return job.sessionTarget === "isolated" && !deliveryBestEffort;
 }
 
-function resolveCronAwarenessMainSessionKey(params: {
-  cfg: LADAConfig;
-  agentId: string;
-}): string {
+function resolveCronAwarenessMainSessionKey(params: { cfg: LADAConfig; agentId: string }): string {
   return params.cfg.session?.scope === "global"
     ? resolveMainSessionKey(params.cfg)
     : resolveAgentMainSessionKey({ cfg: params.cfg, agentId: params.agentId });
@@ -743,4 +740,3 @@ export async function dispatchCronDelivery(
     deliveryPayloads,
   };
 }
-

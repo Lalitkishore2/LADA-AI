@@ -160,4 +160,3 @@ describe("searxng web search provider", () => {
     ).toBe("http://search.local:9000");
   });
 });
-

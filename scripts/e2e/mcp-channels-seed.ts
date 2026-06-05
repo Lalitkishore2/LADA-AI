@@ -26,8 +26,7 @@ const DOCKER_OPENAI_MODEL: ModelDefinitionConfig = {
 
 async function main() {
   const stateDir = process.env.LADA_STATE_DIR?.trim() || path.join(os.homedir(), ".lada");
-  const configPath =
-    process.env.LADA_CONFIG_PATH?.trim() || path.join(stateDir, "lada.json");
+  const configPath = process.env.LADA_CONFIG_PATH?.trim() || path.join(stateDir, "lada.json");
   const sessionsDir = path.join(stateDir, "agents", "main", "sessions");
   const sessionFile = path.join(sessionsDir, "sess-main.jsonl");
   const storePath = path.join(sessionsDir, "sessions.json");
@@ -132,4 +131,3 @@ async function main() {
 }
 
 await main();
-

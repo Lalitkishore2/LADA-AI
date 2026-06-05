@@ -35,4 +35,3 @@ export function resolveBlueBubblesOutboundSessionRoute(params: ChannelOutboundSe
     to: `bluebubbles:${stripped}`,
   });
 }
-

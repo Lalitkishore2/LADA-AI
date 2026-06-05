@@ -216,4 +216,3 @@ describe("createAnthropicServiceTierWrapper", () => {
     expect(payload?.service_tier).toBeUndefined();
   });
 });
-

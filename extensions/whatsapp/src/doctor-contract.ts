@@ -9,4 +9,3 @@ export function normalizeCompatibilityConfig({
 }): ChannelDoctorConfigMutation {
   return normalizeCompatibilityConfigImpl({ cfg });
 }
-

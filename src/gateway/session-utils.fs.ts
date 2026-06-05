@@ -69,10 +69,7 @@ function setCachedSessionTitleFields(cacheKey: string, stat: fs.Stats, value: Se
   }
 }
 
-export function attachLADATranscriptMeta(
-  message: unknown,
-  meta: Record<string, unknown>,
-): unknown {
+export function attachLADATranscriptMeta(message: unknown, meta: Record<string, unknown>): unknown {
   if (!message || typeof message !== "object" || Array.isArray(message)) {
     return message;
   }
@@ -803,4 +800,3 @@ export function readSessionPreviewItemsFromTranscript(
 
   return [];
 }
-

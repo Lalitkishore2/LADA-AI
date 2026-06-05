@@ -531,4 +531,3 @@ export async function ensureOllamaModelPulled(params: {
     throw new WizardCancelledError("Failed to download selected Ollama model");
   }
 }
-

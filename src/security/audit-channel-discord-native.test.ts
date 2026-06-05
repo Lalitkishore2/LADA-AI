@@ -95,4 +95,3 @@ describe("security audit discord native command findings", () => {
     }
   });
 });
-

@@ -152,4 +152,3 @@ export const slackApprovalCapability = createApproverRestrictedNativeApprovalCap
 });
 
 export const slackNativeApprovalAdapter = splitChannelApprovalCapability(slackApprovalCapability);
-

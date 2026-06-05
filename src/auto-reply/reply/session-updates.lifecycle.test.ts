@@ -108,4 +108,3 @@ describe("session-updates lifecycle hooks", () => {
     });
   });
 });
-

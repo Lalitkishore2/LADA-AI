@@ -295,4 +295,3 @@ export async function installFromClawHub(state: SkillsState, slug: string) {
     state.clawhubInstallSlug = null;
   }
 }
-

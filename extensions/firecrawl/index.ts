@@ -15,4 +15,3 @@ export default definePluginEntry({
     api.registerTool(createFirecrawlScrapeTool(api) as AnyAgentTool);
   },
 });
-

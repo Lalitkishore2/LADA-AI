@@ -80,4 +80,3 @@ describe("createMatrixRoomMessageHandler thread root media", () => {
     );
   });
 });
-

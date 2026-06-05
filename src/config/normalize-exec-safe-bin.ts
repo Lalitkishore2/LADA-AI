@@ -35,4 +35,3 @@ export function normalizeExecSafeBinProfilesInConfig(cfg: LADAConfig): void {
     normalizeExec(agent?.tools?.exec);
   }
 }
-

@@ -636,10 +636,7 @@ describe("security: path traversal protection (CWE-22)", () => {
         }
 
         expect(() =>
-          resolveConfigIncludes(
-            { $include: "./extra.json5" },
-            path.join(configDir, "lada.json"),
-          ),
+          resolveConfigIncludes({ $include: "./extra.json5" }, path.join(configDir, "lada.json")),
         ).toThrow(/security checks|hardlink/i);
       });
     });
@@ -659,4 +656,3 @@ describe("security: path traversal protection (CWE-22)", () => {
     });
   });
 });
-

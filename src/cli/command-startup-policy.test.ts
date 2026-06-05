@@ -112,4 +112,3 @@ describe("command-startup-policy", () => {
     });
   });
 });
-

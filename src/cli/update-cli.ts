@@ -155,4 +155,3 @@ ${theme.muted("Docs:")} ${formatDocsLink("/cli/update", "docs.lada.ai/cli/update
       }
     });
 }
-

@@ -33,4 +33,3 @@ export function createFirecrawlWebSearchProvider(): WebSearchProviderPlugin {
     createTool: () => null,
   };
 }
-

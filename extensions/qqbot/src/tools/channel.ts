@@ -248,4 +248,3 @@ export function registerChannelTool(api: LADAPluginApi): void {
     { name: "qqbot_channel_api" },
   );
 }
-

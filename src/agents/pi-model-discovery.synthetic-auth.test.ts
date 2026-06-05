@@ -77,4 +77,3 @@ describe("pi model discovery synthetic auth", () => {
     });
   });
 });
-

@@ -36,4 +36,3 @@ export async function readBestEffortRuntimeConfigSchema(): Promise<ConfigSchemaR
     channels: collectChannelSchemaMetadata(registry),
   });
 }
-

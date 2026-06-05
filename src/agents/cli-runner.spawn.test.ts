@@ -533,9 +533,7 @@ describe("runCliAgent spawn path", () => {
   });
 
   it("loads workspace bootstrap files into the LADA CLI system prompt", async () => {
-    const workspaceDir = await fs.mkdtemp(
-      path.join(os.tmpdir(), "lada-cli-bootstrap-context-"),
-    );
+    const workspaceDir = await fs.mkdtemp(path.join(os.tmpdir(), "lada-cli-bootstrap-context-"));
 
     await fs.writeFile(
       path.join(workspaceDir, "AGENTS.md"),
@@ -588,4 +586,3 @@ describe("runCliAgent spawn path", () => {
     }
   });
 });
-

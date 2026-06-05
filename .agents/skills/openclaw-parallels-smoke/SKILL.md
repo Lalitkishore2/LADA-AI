@@ -119,4 +119,3 @@ Use this skill for Parallels guest workflows and smoke interpretation. Do not lo
 - Set `channels.discord.guilds` as one JSON object, not dotted config paths with snowflakes.
 - Avoid long `prlctl enter` or expect-driven Discord config scripts; prefer `prlctl exec --current-user /bin/sh -lc ...` with short commands.
 - For a narrower macOS-only Discord proof run, the existing `parallels-discord-roundtrip` skill is the deep-dive companion.
-

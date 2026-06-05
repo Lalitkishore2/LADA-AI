@@ -1538,4 +1538,3 @@ describe("registerMatrixMonitorEvents verification routing", () => {
     );
   });
 });
-

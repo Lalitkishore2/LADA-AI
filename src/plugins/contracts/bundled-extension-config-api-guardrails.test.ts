@@ -52,4 +52,3 @@ describe("bundled extension config api guardrails", () => {
     });
   }
 });
-

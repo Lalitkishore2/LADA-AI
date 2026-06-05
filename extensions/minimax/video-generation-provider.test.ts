@@ -161,4 +161,3 @@ describe("minimax video generation provider", () => {
     );
   });
 });
-

@@ -191,9 +191,7 @@ export function resolveOpenAiCompatibleHttpSenderIsOwner(
 
 export function resolveAgentIdFromHeader(req: IncomingMessage): string | undefined {
   const raw =
-    getHeader(req, "x-lada-agent-id")?.trim() ||
-    getHeader(req, "x-lada-agent")?.trim() ||
-    "";
+    getHeader(req, "x-lada-agent-id")?.trim() || getHeader(req, "x-lada-agent")?.trim() || "";
   if (!raw) {
     return undefined;
   }
@@ -318,4 +316,3 @@ export function resolveGatewayRequestContext(params: {
 
   return { agentId, sessionKey, messageChannel };
 }
-

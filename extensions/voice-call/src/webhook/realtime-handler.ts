@@ -412,4 +412,3 @@ export class RealtimeCallHandler {
     bridge.submitToolResult(bridgeCallId, result);
   }
 }
-

@@ -1,8 +1,8 @@
+import React from "react";
 import { c as _c } from "react/compiler-runtime";
-import React from 'react';
-import type { KeyboardEvent } from '../../ink/events/keyboard-event.js';
-import { Box } from '../../ink.js';
-import { type OptionWithDescription, Select } from '../CustomSelect/select.js';
+import { Box } from "../../ink.js";
+import type { KeyboardEvent } from "../../ink/events/keyboard-event.js";
+import { type OptionWithDescription, Select } from "../CustomSelect/select.js";
 export type TreeNode<T> = {
   id: string | number;
   value: T;
@@ -53,7 +53,7 @@ export type TreeSelectProps<T> = {
   /**
    * Layout of the options.
    */
-  readonly layout?: 'compact' | 'expanded' | 'compact-vertical';
+  readonly layout?: "compact" | "expanded" | "compact-vertical";
 
   /**
    * When disabled, user input is ignored.
@@ -124,7 +124,7 @@ export function TreeSelect(t0) {
     onCollapse,
     getParentPrefix,
     getChildPrefix,
-    onUpFromFirstItem
+    onUpFromFirstItem,
   } = t0;
   const layout = t1 === undefined ? "expanded" : t1;
   const isDisabled = t2 === undefined ? false : t2;
@@ -141,7 +141,7 @@ export function TreeSelect(t0) {
   const lastFocusedIdRef = React.useRef(null);
   let t5;
   if ($[1] !== internalExpandedIds || $[2] !== isNodeExpanded) {
-    t5 = nodeId => {
+    t5 = (nodeId) => {
       if (isNodeExpanded) {
         return isNodeExpanded(nodeId);
       }
@@ -165,7 +165,7 @@ export function TreeSelect(t0) {
         depth,
         isExpanded: nodeIsExpanded,
         hasChildren,
-        parentId
+        parentId,
       });
       if (hasChildren && nodeIsExpanded && node.children) {
         for (const child of node.children) {
@@ -189,7 +189,7 @@ export function TreeSelect(t0) {
   const childPrefixFn = getChildPrefix ?? defaultGetChildPrefix;
   let t6;
   if ($[7] !== childPrefixFn || $[8] !== parentPrefixFn) {
-    t6 = flatNode => {
+    t6 = (flatNode) => {
       let prefix = "";
       if (flatNode.hasChildren) {
         prefix = parentPrefixFn(flatNode.isExpanded);
@@ -209,11 +209,11 @@ export function TreeSelect(t0) {
   const buildLabel = t6;
   let t7;
   if ($[10] !== buildLabel || $[11] !== flattenedNodes) {
-    t7 = flattenedNodes.map(flatNode_0 => ({
+    t7 = flattenedNodes.map((flatNode_0) => ({
       label: buildLabel(flatNode_0),
       description: flatNode_0.node.description,
       dimDescription: flatNode_0.node.dimDescription ?? true,
-      value: flatNode_0.node.id
+      value: flatNode_0.node.id,
     }));
     $[10] = buildLabel;
     $[11] = flattenedNodes;
@@ -225,7 +225,7 @@ export function TreeSelect(t0) {
   let map;
   if ($[13] !== flattenedNodes) {
     map = new Map();
-    flattenedNodes.forEach(fn => map.set(fn.node.id, fn.node));
+    flattenedNodes.forEach((fn) => map.set(fn.node.id, fn.node));
     $[13] = flattenedNodes;
     $[14] = map;
   } else {
@@ -234,7 +234,7 @@ export function TreeSelect(t0) {
   const nodeMap = map;
   let t8;
   if ($[15] !== flattenedNodes) {
-    t8 = nodeId_0 => flattenedNodes.find(fn_0 => fn_0.node.id === nodeId_0);
+    t8 = (nodeId_0) => flattenedNodes.find((fn_0) => fn_0.node.id === nodeId_0);
     $[15] = flattenedNodes;
     $[16] = t8;
   } else {
@@ -252,13 +252,13 @@ export function TreeSelect(t0) {
         if (onExpand) {
           onExpand(nodeId_1);
         } else {
-          setInternalExpandedIds(prev => new Set(prev).add(nodeId_1));
+          setInternalExpandedIds((prev) => new Set(prev).add(nodeId_1));
         }
       } else {
         if (onCollapse) {
           onCollapse(nodeId_1);
         } else {
-          setInternalExpandedIds(prev_0 => {
+          setInternalExpandedIds((prev_0) => {
             const newSet = new Set(prev_0);
             newSet.delete(nodeId_1);
             return newSet;
@@ -275,8 +275,15 @@ export function TreeSelect(t0) {
   }
   const toggleExpand = t9;
   let t10;
-  if ($[21] !== findFlattenedNode || $[22] !== focusNodeId || $[23] !== isDisabled || $[24] !== nodeMap || $[25] !== onFocus || $[26] !== toggleExpand) {
-    t10 = e => {
+  if (
+    $[21] !== findFlattenedNode ||
+    $[22] !== focusNodeId ||
+    $[23] !== isDisabled ||
+    $[24] !== nodeMap ||
+    $[25] !== onFocus ||
+    $[26] !== toggleExpand
+  ) {
+    t10 = (e) => {
       if (!focusNodeId || isDisabled) {
         return;
       }
@@ -321,7 +328,7 @@ export function TreeSelect(t0) {
   const handleKeyDown = t10;
   let t11;
   if ($[28] !== nodeMap || $[29] !== onSelect) {
-    t11 = nodeId_2 => {
+    t11 = (nodeId_2) => {
       const node_1 = nodeMap.get(nodeId_2);
       if (!node_1) {
         return;
@@ -337,7 +344,7 @@ export function TreeSelect(t0) {
   const handleChange = t11;
   let t12;
   if ($[31] !== nodeMap || $[32] !== onFocus) {
-    t12 = nodeId_3 => {
+    t12 = (nodeId_3) => {
       if (isProgrammaticFocusRef.current) {
         isProgrammaticFocusRef.current = false;
         return;
@@ -361,8 +368,32 @@ export function TreeSelect(t0) {
   }
   const handleFocus = t12;
   let t13;
-  if ($[34] !== focusNodeId || $[35] !== handleChange || $[36] !== handleFocus || $[37] !== hideIndexes || $[38] !== isDisabled || $[39] !== layout || $[40] !== onCancel || $[41] !== onUpFromFirstItem || $[42] !== options || $[43] !== visibleOptionCount) {
-    t13 = <Select options={options} onChange={handleChange} onFocus={handleFocus} onCancel={onCancel} defaultFocusValue={focusNodeId} visibleOptionCount={visibleOptionCount} layout={layout} isDisabled={isDisabled} hideIndexes={hideIndexes} onUpFromFirstItem={onUpFromFirstItem} />;
+  if (
+    $[34] !== focusNodeId ||
+    $[35] !== handleChange ||
+    $[36] !== handleFocus ||
+    $[37] !== hideIndexes ||
+    $[38] !== isDisabled ||
+    $[39] !== layout ||
+    $[40] !== onCancel ||
+    $[41] !== onUpFromFirstItem ||
+    $[42] !== options ||
+    $[43] !== visibleOptionCount
+  ) {
+    t13 = (
+      <Select
+        options={options}
+        onChange={handleChange}
+        onFocus={handleFocus}
+        onCancel={onCancel}
+        defaultFocusValue={focusNodeId}
+        visibleOptionCount={visibleOptionCount}
+        layout={layout}
+        isDisabled={isDisabled}
+        hideIndexes={hideIndexes}
+        onUpFromFirstItem={onUpFromFirstItem}
+      />
+    );
     $[34] = focusNodeId;
     $[35] = handleChange;
     $[36] = handleFocus;
@@ -379,7 +410,11 @@ export function TreeSelect(t0) {
   }
   let t14;
   if ($[45] !== handleKeyDown || $[46] !== t13) {
-    t14 = <Box tabIndex={0} autoFocus={true} onKeyDown={handleKeyDown}>{t13}</Box>;
+    t14 = (
+      <Box tabIndex={0} autoFocus={true} onKeyDown={handleKeyDown}>
+        {t13}
+      </Box>
+    );
     $[45] = handleKeyDown;
     $[46] = t13;
     $[47] = t14;

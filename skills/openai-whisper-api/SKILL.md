@@ -60,4 +60,3 @@ Set `OPENAI_API_KEY`, or configure it in the active LADA config file (`$LADA_CON
   },
 }
 ```
-

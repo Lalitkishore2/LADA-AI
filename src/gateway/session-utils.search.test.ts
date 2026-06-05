@@ -24,9 +24,7 @@ function createModelDefaultsConfig(params: {
   } as LADAConfig;
 }
 
-function createLegacyRuntimeListConfig(
-  models?: Record<string, Record<string, never>>,
-): LADAConfig {
+function createLegacyRuntimeListConfig(models?: Record<string, Record<string, never>>): LADAConfig {
   return createModelDefaultsConfig({
     primary: "google-gemini-cli/gemini-3-pro-preview",
     ...(models ? { models } : {}),
@@ -753,4 +751,3 @@ describe("listSessionsFromStore search", () => {
     }
   });
 });
-

@@ -105,4 +105,3 @@ export function looksLikeWhatsAppTargetId(raw: string): boolean {
     normalizeWhatsAppTarget(trimmed) !== null
   );
 }
-

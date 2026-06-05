@@ -48,10 +48,7 @@ export function resolveDefaultMattermostAccountId(cfg: LADAConfig): string {
   return mattermostAccountHelpers.resolveDefaultAccountId(cfg);
 }
 
-function mergeMattermostAccountConfig(
-  cfg: LADAConfig,
-  accountId: string,
-): MattermostAccountConfig {
+function mergeMattermostAccountConfig(cfg: LADAConfig, accountId: string): MattermostAccountConfig {
   return resolveMergedAccountConfig<MattermostAccountConfig>({
     channelConfig: cfg.channels?.mattermost as MattermostAccountConfig | undefined,
     accounts: cfg.channels?.mattermost?.accounts as
@@ -145,4 +142,3 @@ export function listEnabledMattermostAccounts(cfg: LADAConfig): ResolvedMattermo
     .map((accountId) => resolveMattermostAccount({ cfg, accountId }))
     .filter((account) => account.enabled);
 }
-

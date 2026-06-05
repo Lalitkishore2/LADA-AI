@@ -159,4 +159,3 @@ Details: [Configuration](/gateway/configuration-reference#messages) and channel 
 - [Retry](/concepts/retry) — message delivery retry behavior
 - [Queue](/concepts/queue) — message processing queue
 - [Channels](/channels) — messaging platform integrations
-

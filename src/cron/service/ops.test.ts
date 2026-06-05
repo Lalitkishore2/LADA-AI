@@ -289,4 +289,3 @@ describe("cron service ops seam coverage", () => {
     stop(state);
   });
 });
-

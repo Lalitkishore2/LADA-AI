@@ -87,4 +87,3 @@ kilocode/google/gemini-3-pro-preview
   and other proxy-reasoning-unsupported hints skip that reasoning injection.
 - For more model/provider options, see [/concepts/model-providers](/concepts/model-providers).
 - Kilo Gateway uses a Bearer token with your API key under the hood.
-

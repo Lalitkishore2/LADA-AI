@@ -16,4 +16,3 @@ if (result.regressions.length > 0) {
 } else {
   process.stderr.write("\n[live-cache] all regression floors satisfied\n");
 }
-

@@ -210,9 +210,7 @@ describe("security audit discord allowlists", () => {
     await withChannelSecurityStateDir(async (tmp) => {
       await testCase.setup?.(tmp);
       readChannelAllowFromStoreMock.mockResolvedValue(
-        testCase.detailIncludes?.includes(
-          "~/.lada/credentials/discord-allowFrom.json:team.owner",
-        )
+        testCase.detailIncludes?.includes("~/.lada/credentials/discord-allowFrom.json:team.owner")
           ? ["team.owner"]
           : [],
       );
@@ -295,4 +293,3 @@ describe("security audit discord allowlists", () => {
     });
   });
 });
-

@@ -83,4 +83,3 @@ export function resolveSearxngCategories(config?: LADAConfig): string | undefine
 export function resolveSearxngLanguage(config?: LADAConfig): string | undefined {
   return normalizeTrimmedString(resolveSearxngWebSearchConfig(config)?.language);
 }
-

@@ -113,4 +113,3 @@ describe("config io paths", () => {
     expect(cfg.agents?.list?.[0]?.tools?.exec?.safeBinTrustedDirs).toEqual(["/ops/bin"]);
   });
 });
-

@@ -159,4 +159,3 @@ Slack:
 - [Messages](/concepts/messages) — message lifecycle and delivery
 - [Retry](/concepts/retry) — retry behavior on delivery failure
 - [Channels](/channels) — per-channel streaming support
-

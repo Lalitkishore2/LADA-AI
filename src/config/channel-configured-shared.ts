@@ -42,4 +42,3 @@ export function isStaticallyChannelConfigured(
   }
   return hasMeaningfulChannelConfigShallow(resolveChannelConfigRecord(cfg, channelId));
 }
-

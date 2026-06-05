@@ -27,4 +27,3 @@ export const resetMatrixThreadBindingsForTests: FacadeModule["resetMatrixThreadB
     loadFacadeModule()["resetMatrixThreadBindingsForTests"](
       ...args,
     )) as FacadeModule["resetMatrixThreadBindingsForTests"];
-

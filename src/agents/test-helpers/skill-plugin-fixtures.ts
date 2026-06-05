@@ -28,4 +28,3 @@ export async function writePluginWithSkill(params: {
     "utf-8",
   );
 }
-

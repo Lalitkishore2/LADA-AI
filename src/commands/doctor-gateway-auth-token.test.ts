@@ -269,4 +269,3 @@ describe("shouldRequireGatewayTokenForInstall", () => {
     expect(required).toBe(true);
   });
 });
-

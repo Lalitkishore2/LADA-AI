@@ -499,4 +499,3 @@ describe("matrix credentials storage", () => {
     ).toBe(true);
   });
 });
-

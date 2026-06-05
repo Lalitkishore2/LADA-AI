@@ -13,4 +13,3 @@ export function isDefaultBrowserPluginEnabled(cfg: LADAConfig): boolean {
     enabledByDefault: true,
   }).enabled;
 }
-

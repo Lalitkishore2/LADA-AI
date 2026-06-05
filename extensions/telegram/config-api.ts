@@ -7,4 +7,3 @@ export {
   normalizeTelegramCommandName,
   resolveTelegramCustomCommands,
 } from "./src/command-config.js";
-

@@ -1,12 +1,12 @@
+import React, { useEffect, useMemo, useState } from "react";
 import { c as _c } from "react/compiler-runtime";
-import React, { useEffect, useMemo, useState } from 'react';
-import { extraUsage } from 'src/commands/extra-usage/index.js';
-import { Box, Text } from 'src/ink.js';
-import { useLADAAiLimits } from 'src/services/ladaAiLimitsHook.js';
-import { shouldProcessMockLimits } from 'src/services/rateLimitMocking.js'; // Used for /mock-limits command
-import { getRateLimitTier, getSubscriptionType, isLADAAISubscriber } from 'src/utils/auth.js';
-import { hasLADAAiBillingAccess } from 'src/utils/billing.js';
-import { MessageResponse } from '../MessageResponse.js';
+import { extraUsage } from "src/commands/extra-usage/index.js";
+import { Box, Text } from "src/ink.js";
+import { useLADAAiLimits } from "src/services/ladaAiLimitsHook.js";
+import { shouldProcessMockLimits } from "src/services/rateLimitMocking.js"; // Used for /mock-limits command
+import { getRateLimitTier, getSubscriptionType, isLADAAISubscriber } from "src/utils/auth.js";
+import { hasLADAAiBillingAccess } from "src/utils/billing.js";
+import { MessageResponse } from "../MessageResponse.js";
 type UpsellParams = {
   shouldShowUpsell: boolean;
   isMax20x: boolean;
@@ -21,29 +21,29 @@ export function getUpsellMessage({
   isExtraUsageCommandEnabled,
   shouldAutoOpenRateLimitOptionsMenu,
   isTeamOrEnterprise,
-  hasBillingAccess
+  hasBillingAccess,
 }: UpsellParams): string | null {
   if (!shouldShowUpsell) return null;
   if (isMax20x) {
     if (isExtraUsageCommandEnabled) {
-      return '/extra-usage to finish what you\u2019re working on.';
+      return "/extra-usage to finish what you\u2019re working on.";
     }
-    return '/login to switch to an API usage-billed account.';
+    return "/login to switch to an API usage-billed account.";
   }
   if (shouldAutoOpenRateLimitOptionsMenu) {
-    return 'Opening your options\u2026';
+    return "Opening your options\u2026";
   }
   if (!isTeamOrEnterprise && !isExtraUsageCommandEnabled) {
-    return '/upgrade to increase your usage limit.';
+    return "/upgrade to increase your usage limit.";
   }
   if (isTeamOrEnterprise) {
     if (!isExtraUsageCommandEnabled) return null;
     if (hasBillingAccess) {
-      return '/extra-usage to finish what you\u2019re working on.';
+      return "/extra-usage to finish what you\u2019re working on.";
     }
-    return '/extra-usage to request more usage from your admin.';
+    return "/extra-usage to request more usage from your admin.";
   }
-  return '/upgrade or /extra-usage to finish what you\u2019re working on.';
+  return "/upgrade or /extra-usage to finish what you\u2019re working on.";
 }
 type RateLimitMessageProps = {
   text: string;
@@ -51,10 +51,7 @@ type RateLimitMessageProps = {
 };
 export function RateLimitMessage(t0) {
   const $ = _c(16);
-  const {
-    text,
-    onOpenRateLimitOptions
-  } = t0;
+  const { text, onOpenRateLimitOptions } = t0;
   let t1;
   if ($[0] === Symbol.for("react.memo_cache_sentinel")) {
     t1 = getSubscriptionType();
@@ -84,8 +81,15 @@ export function RateLimitMessage(t0) {
   const canSeeRateLimitOptionsUpsell = shouldShowUpsell && !isMax20x;
   const [hasOpenedInteractiveMenu, setHasOpenedInteractiveMenu] = useState(false);
   const ladaAiLimits = useLADAAiLimits();
-  const isCurrentlyRateLimited = ladaAiLimits.status === "rejected" && ladaAiLimits.resetsAt !== undefined && !ladaAiLimits.isUsingOverage;
-  const shouldAutoOpenRateLimitOptionsMenu = canSeeRateLimitOptionsUpsell && !hasOpenedInteractiveMenu && isCurrentlyRateLimited && onOpenRateLimitOptions;
+  const isCurrentlyRateLimited =
+    ladaAiLimits.status === "rejected" &&
+    ladaAiLimits.resetsAt !== undefined &&
+    !ladaAiLimits.isUsingOverage;
+  const shouldAutoOpenRateLimitOptionsMenu =
+    canSeeRateLimitOptionsUpsell &&
+    !hasOpenedInteractiveMenu &&
+    isCurrentlyRateLimited &&
+    onOpenRateLimitOptions;
   let t4;
   let t5;
   if ($[3] !== onOpenRateLimitOptions || $[4] !== shouldAutoOpenRateLimitOptionsMenu) {
@@ -115,7 +119,7 @@ export function RateLimitMessage(t0) {
         isExtraUsageCommandEnabled: extraUsage.isEnabled(),
         shouldAutoOpenRateLimitOptionsMenu: !!shouldAutoOpenRateLimitOptionsMenu,
         isTeamOrEnterprise,
-        hasBillingAccess: hasLADAAiBillingAccess()
+        hasBillingAccess: hasLADAAiBillingAccess(),
       });
       $[7] = shouldAutoOpenRateLimitOptionsMenu;
       $[8] = t7;
@@ -149,7 +153,14 @@ export function RateLimitMessage(t0) {
   const t8 = hasOpenedInteractiveMenu ? null : upsell;
   let t9;
   if ($[13] !== t7 || $[14] !== t8) {
-    t9 = <MessageResponse><Box flexDirection="column">{t7}{t8}</Box></MessageResponse>;
+    t9 = (
+      <MessageResponse>
+        <Box flexDirection="column">
+          {t7}
+          {t8}
+        </Box>
+      </MessageResponse>
+    );
     $[13] = t7;
     $[14] = t8;
     $[15] = t9;

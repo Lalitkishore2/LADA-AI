@@ -4,10 +4,7 @@ import path from "node:path";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { CLAUDE_CLI_PROFILE_ID } from "../agents/auth-profiles/constants.js";
 import type { AuthProfileStore } from "../agents/auth-profiles/types.js";
-import {
-  noteLADACliHealth,
-  resolveLADACliProjectDirForWorkspace,
-} from "./doctor-lada-cli.js";
+import { noteLADACliHealth, resolveLADACliProjectDirForWorkspace } from "./doctor-lada-cli.js";
 
 function createStore(profiles: AuthProfileStore["profiles"] = {}): AuthProfileStore {
   return {
@@ -38,9 +35,7 @@ describe("resolveLADACliProjectDirForWorkspace", () => {
         workspaceDir: "/Users/vincentkoc/GIT/_Perso/lada/.lada/workspace",
         homeDir: "/Users/vincentkoc",
       }),
-    ).toBe(
-      "/Users/vincentkoc/.lada/projects/-Users-vincentkoc-GIT--Perso-lada--lada-workspace",
-    );
+    ).toBe("/Users/vincentkoc/.lada/projects/-Users-vincentkoc-GIT--Perso-lada--lada-workspace");
   });
 });
 
@@ -102,9 +97,7 @@ describe("noteLADACliHealth", () => {
       const body = String(noteFn.mock.calls[0]?.[0]);
       expect(body).toContain("Binary: /opt/homebrew/bin/lada.");
       expect(body).toContain("Headless LADA auth: OK (oauth).");
-      expect(body).toContain(
-        `LADA auth profile: ${CLAUDE_CLI_PROFILE_ID} (provider lada-cli).`,
-      );
+      expect(body).toContain(`LADA auth profile: ${CLAUDE_CLI_PROFILE_ID} (provider lada-cli).`);
       expect(body).toContain("Workspace:");
       expect(body).toContain("(writable).");
       expect(body).toContain("LADA project dir:");
@@ -176,4 +169,3 @@ describe("noteLADACliHealth", () => {
     });
   });
 });
-

@@ -294,4 +294,3 @@ export async function appendStatusAllDiagnosis(params: {
   lines.push("Troubleshooting: https://docs.lada.ai/troubleshooting");
   lines.push("");
 }
-

@@ -115,10 +115,7 @@ vi.mock("lada/plugin-sdk/models-provider-runtime", () => ({
   buildModelsProviderData: buildModelsProviderDataMock,
 }));
 
-const STORE_PATH = path.join(
-  os.tmpdir(),
-  `lada-discord-think-autocomplete-${process.pid}.json`,
-);
+const STORE_PATH = path.join(os.tmpdir(), `lada-discord-think-autocomplete-${process.pid}.json`);
 const SESSION_KEY = "agent:main:main";
 let findCommandByNativeName: typeof import("lada/plugin-sdk/command-auth").findCommandByNativeName;
 let resolveCommandArgChoices: typeof import("lada/plugin-sdk/command-auth").resolveCommandArgChoices;
@@ -307,4 +304,3 @@ describe("discord native /think autocomplete", () => {
     expect(values).not.toContain("xhigh");
   });
 });
-

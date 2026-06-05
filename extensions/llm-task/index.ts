@@ -9,4 +9,3 @@ export default definePluginEntry({
     api.registerTool(createLlmTaskTool(api) as unknown as AnyAgentTool, { optional: true });
   },
 });
-

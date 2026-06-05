@@ -237,13 +237,7 @@ function setMinimalOnboardingRegistryForTests(): void {
             capabilities: { chatTypes: ["direct", "group"] },
           }),
           setup: {
-            applyAccountConfig: ({
-              cfg,
-              input,
-            }: {
-              cfg: LADAConfig;
-              input: { token?: string };
-            }) =>
+            applyAccountConfig: ({ cfg, input }: { cfg: LADAConfig; input: { token?: string } }) =>
               ({
                 ...cfg,
                 channels: {
@@ -907,15 +901,7 @@ describe("setupChannels", () => {
   it("uses scoped plugin accounts when disabling a configured external channel", async () => {
     setActivePluginRegistry(createEmptyPluginRegistry());
     const setAccountEnabled = vi.fn(
-      ({
-        cfg,
-        accountId,
-        enabled,
-      }: {
-        cfg: LADAConfig;
-        accountId: string;
-        enabled: boolean;
-      }) => ({
+      ({ cfg, accountId, enabled }: { cfg: LADAConfig; accountId: string; enabled: boolean }) => ({
         ...cfg,
         channels: {
           ...cfg.channels,
@@ -1229,4 +1215,3 @@ describe("setupChannels", () => {
     }
   });
 });
-

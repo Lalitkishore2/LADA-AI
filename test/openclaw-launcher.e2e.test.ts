@@ -6,10 +6,7 @@ import { cleanupTempDirs, makeTempDir } from "./helpers/temp-dir.js";
 
 async function makeLauncherFixture(fixtureRoots: string[]): Promise<string> {
   const fixtureRoot = makeTempDir(fixtureRoots, "lada-launcher-");
-  await fs.copyFile(
-    path.resolve(process.cwd(), "lada.mjs"),
-    path.join(fixtureRoot, "lada.mjs"),
-  );
+  await fs.copyFile(path.resolve(process.cwd(), "lada.mjs"), path.join(fixtureRoot, "lada.mjs"));
   await fs.mkdir(path.join(fixtureRoot, "dist"), { recursive: true });
   return fixtureRoot;
 }
@@ -72,4 +69,3 @@ describe("lada launcher", () => {
     expect(result.stderr).toContain("github:lada/lada#<ref>");
   });
 });
-

@@ -358,4 +358,3 @@ export async function resolveGatewayConnection(
     allowInsecureLocalOperatorUi,
   };
 }
-

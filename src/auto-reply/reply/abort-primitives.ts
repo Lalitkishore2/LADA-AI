@@ -128,4 +128,3 @@ export function getAbortMemorySizeForTest(): number {
 export function resetAbortMemoryForTest(): void {
   ABORT_MEMORY.clear();
 }
-

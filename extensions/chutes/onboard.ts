@@ -61,4 +61,3 @@ export function applyChutesConfig(cfg: LADAConfig): LADAConfig {
 export function applyChutesApiKeyConfig(cfg: LADAConfig): LADAConfig {
   return applyAgentDefaultModelPrimary(applyChutesProviderConfig(cfg), CHUTES_DEFAULT_MODEL_REF);
 }
-

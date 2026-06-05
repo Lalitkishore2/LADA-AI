@@ -122,4 +122,3 @@ describe("matrix account selection", () => {
     expect(resolveMatrixDefaultOrOnlyAccountId(cfg, env)).toBe("default");
   });
 });
-

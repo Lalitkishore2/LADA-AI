@@ -655,4 +655,3 @@ export async function runSetupWizard(
     return;
   }
 }
-

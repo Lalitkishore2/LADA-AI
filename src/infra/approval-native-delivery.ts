@@ -132,4 +132,3 @@ export async function resolveChannelNativeApprovalDeliveryPlan(params: {
       originTarget !== null,
   };
 }
-

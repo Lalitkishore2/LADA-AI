@@ -1,28 +1,25 @@
-import memoize from 'lodash-es/memoize.js'
-import { join } from 'path'
-import { getPlatform } from '../platform.js'
+import { join } from "path";
+import memoize from "lodash-es/memoize.js";
+import { getPlatform } from "../platform.js";
 
 /**
  * Get the path to the managed settings directory based on the current platform.
  */
 export const getManagedFilePath = memoize(function (): string {
   // Allow override for testing/demos (Ant-only, eliminated from external builds)
-  if (
-    process.env.USER_TYPE === 'ant' &&
-    process.env.CLAUDE_CODE_MANAGED_SETTINGS_PATH
-  ) {
-    return process.env.CLAUDE_CODE_MANAGED_SETTINGS_PATH
+  if (process.env.USER_TYPE === "ant" && process.env.CLAUDE_CODE_MANAGED_SETTINGS_PATH) {
+    return process.env.CLAUDE_CODE_MANAGED_SETTINGS_PATH;
   }
 
   switch (getPlatform()) {
-    case 'macos':
-      return '/Library/Application Support/LADACode'
-    case 'windows':
-      return 'C:\\Program Files\\LADACode'
+    case "macos":
+      return "/Library/Application Support/LADACode";
+    case "windows":
+      return "C:\\Program Files\\LADACode";
     default:
-      return '/etc/lada-code'
+      return "/etc/lada-code";
   }
-})
+});
 
 /**
  * Get the path to the managed-settings.d/ drop-in directory.
@@ -30,6 +27,5 @@ export const getManagedFilePath = memoize(function (): string {
  * are merged alphabetically on top (drop-ins override base, later files win).
  */
 export const getManagedSettingsDropInDir = memoize(function (): string {
-  return join(getManagedFilePath(), 'managed-settings.d')
-})
-
+  return join(getManagedFilePath(), "managed-settings.d");
+});

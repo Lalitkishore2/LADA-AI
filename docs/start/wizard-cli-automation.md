@@ -226,4 +226,3 @@ Notes:
 - Onboarding hub: [Onboarding (CLI)](/start/wizard)
 - Full reference: [CLI Setup Reference](/start/wizard-cli-reference)
 - Command reference: [`lada onboard`](/cli/onboard)
-

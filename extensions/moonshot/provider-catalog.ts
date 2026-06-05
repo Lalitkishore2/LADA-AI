@@ -78,4 +78,3 @@ export function buildMoonshotProvider(): ModelProviderConfig {
     models: MOONSHOT_MODEL_CATALOG.map((model) => ({ ...model, input: [...model.input] })),
   };
 }
-

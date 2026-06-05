@@ -308,4 +308,3 @@ describe("chrome MCP page parsing", () => {
     expect(tabs).toHaveLength(2);
   });
 });
-

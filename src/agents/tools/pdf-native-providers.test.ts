@@ -248,4 +248,3 @@ describe("native PDF provider API calls", () => {
     expect(url).not.toContain("/v1beta/v1beta");
   });
 });
-

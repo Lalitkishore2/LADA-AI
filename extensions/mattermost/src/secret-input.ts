@@ -5,4 +5,3 @@ export {
   normalizeResolvedSecretInputString,
   normalizeSecretInputString,
 } from "lada/plugin-sdk/secret-input";
-

@@ -45,4 +45,3 @@ export function collectUnsupportedSecretRefConfigCandidates(
   }
   return candidates;
 }
-

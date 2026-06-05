@@ -124,4 +124,3 @@ describe("getReplyFromConfig configOverride", () => {
     );
   });
 });
-

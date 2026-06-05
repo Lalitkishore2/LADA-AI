@@ -14,4 +14,3 @@ export {
 } from "lada/plugin-sdk/status-helpers";
 export { PAIRING_APPROVED_MESSAGE } from "lada/plugin-sdk/channel-status";
 export { chunkTextForOutbound } from "lada/plugin-sdk/text-chunking";
-

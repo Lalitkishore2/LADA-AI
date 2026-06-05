@@ -33,4 +33,3 @@ export function unwrapRemoteConfigSnapshot(raw: unknown): LADAConfig {
 
   throw new Error("remote gateway config.get returned empty config payload");
 }
-

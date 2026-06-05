@@ -258,4 +258,3 @@ describe("node pairing tokens", () => {
     });
   });
 });
-

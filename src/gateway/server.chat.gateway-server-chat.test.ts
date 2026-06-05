@@ -1137,4 +1137,3 @@ describe("gateway server chat", () => {
     }
   });
 });
-

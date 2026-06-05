@@ -218,4 +218,3 @@ export function requiresExplicitMatrixDefaultAccount(
   );
   return !(configuredDefault && configuredAccountIds.includes(configuredDefault));
 }
-

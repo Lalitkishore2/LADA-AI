@@ -191,4 +191,3 @@ export function registerFeishuChatTools(api: LADAPluginApi) {
 
   api.logger.info?.("feishu_chat: Registered feishu_chat tool");
 }
-

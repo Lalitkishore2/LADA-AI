@@ -204,4 +204,3 @@ describe("maybeRestoreLegacyMatrixBackup", () => {
     expect(newRootStateExists).toBe(false);
   });
 });
-

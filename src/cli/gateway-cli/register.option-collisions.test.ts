@@ -171,4 +171,3 @@ describe("gateway register option collisions", () => {
     assert();
   });
 });
-

@@ -34,4 +34,3 @@ describe("whatsapp group policy", () => {
     });
   });
 });
-

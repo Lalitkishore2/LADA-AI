@@ -167,4 +167,3 @@ export function resolvePreferredLADATmpDir(
     return ensureTrustedFallbackDir();
   }
 }
-

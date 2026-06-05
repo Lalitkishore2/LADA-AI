@@ -79,4 +79,3 @@ describe("media-understanding provider registry allowlist fallback", () => {
     });
   });
 });
-

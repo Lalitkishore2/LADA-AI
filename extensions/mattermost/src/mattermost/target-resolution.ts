@@ -100,4 +100,3 @@ export async function resolveMattermostOpaqueTarget(params: {
 export function resetMattermostOpaqueTargetCacheForTests(): void {
   mattermostOpaqueTargetCache.clear();
 }
-

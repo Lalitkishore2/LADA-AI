@@ -210,4 +210,3 @@ export const __testing = {
   isBotChallenge,
   parseDuckDuckGoHtml,
 };
-

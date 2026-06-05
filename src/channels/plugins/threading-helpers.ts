@@ -30,4 +30,3 @@ export function createScopedAccountReplyToModeResolver<TAccount>(params: {
     params.fallback ??
     "off";
 }
-

@@ -144,4 +144,3 @@ describe("Matrix inbound event dedupe", () => {
     await expect(deduper.stop()).resolves.toBeUndefined();
   });
 });
-

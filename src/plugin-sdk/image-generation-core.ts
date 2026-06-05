@@ -53,4 +53,3 @@ export async function resolveApiKeyForProvider(
   const runtime = await loadImageGenerationCoreAuthRuntime();
   return runtime.resolveApiKeyForProvider(...args);
 }
-

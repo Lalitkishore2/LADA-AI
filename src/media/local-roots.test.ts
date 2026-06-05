@@ -195,4 +195,3 @@ describe("local media roots", () => {
     ]);
   });
 });
-

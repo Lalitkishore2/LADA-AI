@@ -638,4 +638,3 @@ export const slackPlugin: ChannelPlugin<ResolvedSlackAccount, SlackProbe> = crea
     },
   },
 });
-

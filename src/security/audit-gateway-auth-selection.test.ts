@@ -145,4 +145,3 @@ describe("security audit gateway auth selection", () => {
     expect(warning?.detail).toContain("gateway.auth.token");
   });
 });
-

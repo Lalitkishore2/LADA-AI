@@ -186,4 +186,3 @@ export async function handleInboundMatrixReaction(params: {
     `matrix: reaction event enqueued room=${params.roomId} target=${reaction.eventId} sender=${params.senderId} emoji=${reaction.key}`,
   );
 }
-

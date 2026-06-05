@@ -134,4 +134,3 @@ describe("secrets runtime snapshot nextcloud talk file precedence", () => {
     );
   });
 });
-

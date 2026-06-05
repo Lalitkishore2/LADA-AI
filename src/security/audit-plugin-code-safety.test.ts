@@ -12,4 +12,3 @@ describe("security audit plugin code safety gating", () => {
     expect(findings).toEqual([]);
   });
 });
-

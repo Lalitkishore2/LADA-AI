@@ -68,4 +68,3 @@ export function buildDoubaoModelDefinition(
 ): ModelDefinitionConfig {
   return buildVolcModelDefinition(entry, DOUBAO_DEFAULT_COST);
 }
-

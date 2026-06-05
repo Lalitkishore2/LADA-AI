@@ -148,4 +148,3 @@ line_length:
   ignores_urls: true
 
 reporter: "xcode"
-

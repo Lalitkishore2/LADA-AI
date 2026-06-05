@@ -382,4 +382,3 @@ export async function runBtwSideQuestion(
 
   return { text: answer };
 }
-

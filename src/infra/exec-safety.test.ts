@@ -19,4 +19,3 @@ describe("isSafeExecutableValue", () => {
     expect(isSafeExecutableValue(value)).toBe(expected);
   });
 });
-

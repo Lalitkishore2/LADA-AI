@@ -74,10 +74,7 @@ export function createHookPackInstallLogger(): {
   };
 }
 
-export function enableInternalHookEntries(
-  config: LADAConfig,
-  hookNames: string[],
-): LADAConfig {
+export function enableInternalHookEntries(config: LADAConfig, hookNames: string[]): LADAConfig {
   const entries = { ...config.hooks?.internal?.entries } as Record<string, HookInternalEntryLike>;
 
   for (const hookName of hookNames) {
@@ -172,4 +169,3 @@ export function decidePreferredClawHubFallback(params: {
   }
   return PREFERRED_CLAWHUB_FALLBACK_DECISION.STOP;
 }
-

@@ -30,4 +30,3 @@ export function normalizeZaloReactionIcon(raw: string): string {
     trimmed
   );
 }
-

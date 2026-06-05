@@ -267,4 +267,3 @@ export async function cleanupArchivedSessionTranscripts(opts: {
 
   return { removed, scanned };
 }
-

@@ -105,4 +105,3 @@ export function isSilentErrorPolicy(policy: TelegramErrorPolicy): boolean {
 export function resetTelegramErrorPolicyStoreForTest() {
   errorCooldownStore.clear();
 }
-

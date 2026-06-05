@@ -150,4 +150,3 @@ describe("tryRouteCli", () => {
     expect(emitCliBannerMock).not.toHaveBeenCalled();
   });
 });
-

@@ -228,4 +228,3 @@ afterAll(() => {
   vi.doUnmock("./app-settings.ts");
   vi.resetModules();
 });
-

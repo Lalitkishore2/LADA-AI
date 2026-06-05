@@ -35,4 +35,3 @@ describe("resolveMediaToolLocalRoots", () => {
     expect(normalizedRoots).not.toContain(normalizeHostPath("/"));
   });
 });
-

@@ -7,4 +7,3 @@ export { getIrcRuntime, setIrcRuntime };
 export function clearIrcRuntime() {
   setIrcRuntime(undefined as unknown as PluginRuntime);
 }
-

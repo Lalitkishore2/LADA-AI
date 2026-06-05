@@ -271,4 +271,3 @@ describe("createCacheTrace", () => {
     expect(event.messageFingerprints).toHaveLength(1);
   });
 });
-

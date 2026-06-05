@@ -27,15 +27,7 @@ services:
     init: true
     restart: unless-stopped
     command:
-      [
-        "node",
-        "dist/index.js",
-        "gateway",
-        "--bind",
-        "${LADA_GATEWAY_BIND:-lan}",
-        "--port",
-        "18789",
-      ]
+      ["node", "dist/index.js", "gateway", "--bind", "${LADA_GATEWAY_BIND:-lan}", "--port", "18789"]
     healthcheck:
       test:
         [
@@ -76,4 +68,3 @@ services:
     entrypoint: ["node", "dist/index.js"]
     depends_on:
       - lada-gateway
-

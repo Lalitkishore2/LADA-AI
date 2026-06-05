@@ -4,4 +4,3 @@ export {
   getImageMetadata,
   resizeToJpeg,
 } from "lada/plugin-sdk/browser-setup-tools";
-

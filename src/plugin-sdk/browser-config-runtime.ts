@@ -16,4 +16,3 @@ export {
 export { normalizePluginsConfig, resolveEffectiveEnableState } from "../plugins/config-state.js";
 export { parseBooleanValue } from "../utils/boolean.js";
 export { CONFIG_DIR, escapeRegExp, resolveUserPath, shortenHomePath } from "../utils.js";
-

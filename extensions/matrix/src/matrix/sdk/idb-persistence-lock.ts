@@ -49,4 +49,3 @@ export const MATRIX_IDB_SNAPSHOT_LOCK_OPTIONS: FileLockOptions = {
   ),
   stale: IDB_SNAPSHOT_LOCK_STALE_MS,
 };
-

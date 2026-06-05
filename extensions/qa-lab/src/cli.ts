@@ -222,4 +222,3 @@ export function registerQaLabCli(program: Command) {
       await runQaMockOpenAi(opts);
     });
 }
-

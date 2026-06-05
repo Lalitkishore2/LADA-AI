@@ -19,4 +19,3 @@ export function buildSynologyChatInboundSessionKey(params: {
     identityLinks: params.identityLinks,
   });
 }
-

@@ -877,4 +877,3 @@ describe("getApiKeyForModel", () => {
     expect(resolved?.source).toBe("gcloud adc");
   });
 });
-

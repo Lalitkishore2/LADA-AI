@@ -22,4 +22,3 @@ export {
   wrapCopilotAnthropicStream,
   wrapCopilotProviderStream,
 };
-

@@ -47,4 +47,3 @@ export default definePluginEntry({
     api.registerVideoGenerationProvider(buildVydraVideoGenerationProvider());
   },
 });
-

@@ -170,10 +170,7 @@ export function resolveFirecrawlMaxAgeMs(cfg?: LADAConfig, override?: number): n
   return DEFAULT_FIRECRAWL_MAX_AGE_MS;
 }
 
-export function resolveFirecrawlScrapeTimeoutSeconds(
-  cfg?: LADAConfig,
-  override?: number,
-): number {
+export function resolveFirecrawlScrapeTimeoutSeconds(cfg?: LADAConfig, override?: number): number {
   if (typeof override === "number" && Number.isFinite(override) && override > 0) {
     return Math.floor(override);
   }
@@ -194,4 +191,3 @@ export function resolveFirecrawlSearchTimeoutSeconds(override?: number): number 
   }
   return DEFAULT_FIRECRAWL_SEARCH_TIMEOUT_SECONDS;
 }
-

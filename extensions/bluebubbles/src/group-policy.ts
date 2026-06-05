@@ -38,4 +38,3 @@ export function resolveBlueBubblesGroupToolPolicy(
     senderE164: params.senderE164,
   });
 }
-

@@ -100,19 +100,13 @@ export function acquireLocalHeavyCheckLockSync(params) {
   const locksDir = path.join(commonDir, "lada-local-checks");
   const lockDir = path.join(locksDir, `${params.lockName ?? "heavy-check"}.lock`);
   const ownerPath = path.join(lockDir, "owner.json");
-  const timeoutMs = readPositiveInt(
-    env.LADA_HEAVY_CHECK_LOCK_TIMEOUT_MS,
-    DEFAULT_LOCK_TIMEOUT_MS,
-  );
+  const timeoutMs = readPositiveInt(env.LADA_HEAVY_CHECK_LOCK_TIMEOUT_MS, DEFAULT_LOCK_TIMEOUT_MS);
   const pollMs = readPositiveInt(env.LADA_HEAVY_CHECK_LOCK_POLL_MS, DEFAULT_LOCK_POLL_MS);
   const progressMs = readPositiveInt(
     env.LADA_HEAVY_CHECK_LOCK_PROGRESS_MS,
     DEFAULT_LOCK_PROGRESS_MS,
   );
-  const staleLockMs = readPositiveInt(
-    env.LADA_HEAVY_CHECK_STALE_LOCK_MS,
-    DEFAULT_STALE_LOCK_MS,
-  );
+  const staleLockMs = readPositiveInt(env.LADA_HEAVY_CHECK_STALE_LOCK_MS, DEFAULT_STALE_LOCK_MS);
   const startedAt = Date.now();
   let waitingLogged = false;
   let lastProgressAt = 0;
@@ -298,4 +292,3 @@ function formatElapsedMs(elapsedMs) {
 function sleepSync(ms) {
   Atomics.wait(SLEEP_BUFFER, 0, 0, ms);
 }
-

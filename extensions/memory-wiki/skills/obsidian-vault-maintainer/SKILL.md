@@ -11,4 +11,3 @@ Use this skill when the memory-wiki vault render mode is `obsidian` or the user 
 - Keep generated sections deterministic so Obsidian users can safely add handwritten notes around them.
 - If the official Obsidian CLI is enabled, probe it before depending on it. Do not assume the app is installed, running, or configured.
 - Avoid destructive renames unless you also have a link-repair plan.
-

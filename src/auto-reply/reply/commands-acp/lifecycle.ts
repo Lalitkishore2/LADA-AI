@@ -871,4 +871,3 @@ export async function handleAcpCloseAction(
     },
   });
 }
-

@@ -55,4 +55,3 @@ sudo install -m 644 -o root -g wheel /tmp/ai.lada.plist /Library/Preferences/Log
 - Remove the override: `sudo rm /Library/Preferences/Logging/Subsystems/ai.lada.plist`.
 - Optionally run `sudo log config --reload` to force logd to drop the override immediately.
 - Remember this surface can include phone numbers and message bodies; keep the plist in place only while you actively need the extra detail.
-

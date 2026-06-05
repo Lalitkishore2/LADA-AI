@@ -196,4 +196,3 @@ export function installWebFetchProviderContractSuite(params: {
     expect(typeof tool?.execute).toBe("function");
   });
 }
-

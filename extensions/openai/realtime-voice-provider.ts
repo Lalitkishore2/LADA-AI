@@ -512,4 +512,3 @@ export function buildOpenAIRealtimeVoiceProvider(): RealtimeVoiceProviderPlugin 
 }
 
 export type { OpenAIRealtimeVoiceProviderConfig };
-

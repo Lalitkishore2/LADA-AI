@@ -447,4 +447,3 @@ jobs:
             exit 1
           fi
           echo "Promoted lada@${RELEASE_VERSION} from beta to latest."
-

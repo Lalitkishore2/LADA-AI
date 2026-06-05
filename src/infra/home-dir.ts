@@ -142,4 +142,3 @@ export function resolveOsHomeRelativePath(
   }
   return path.resolve(trimmed);
 }
-

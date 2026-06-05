@@ -109,13 +109,11 @@ describe("resolvePluginWebFetchProviders", () => {
         ? R
         : never,
     );
-    loadLADAPluginsMock = vi
-      .spyOn(loaderModule, "loadLADAPlugins")
-      .mockImplementation(() => {
-        const registry = createEmptyPluginRegistry();
-        registry.webFetchProviders = [createRuntimeWebFetchProvider()];
-        return registry;
-      });
+    loadLADAPluginsMock = vi.spyOn(loaderModule, "loadLADAPlugins").mockImplementation(() => {
+      const registry = createEmptyPluginRegistry();
+      registry.webFetchProviders = [createRuntimeWebFetchProvider()];
+      return registry;
+    });
     setActivePluginRegistry(createEmptyPluginRegistry());
   });
 
@@ -283,4 +281,3 @@ describe("resolvePluginWebFetchProviders", () => {
     expect(loadLADAPluginsMock).toHaveBeenCalledTimes(2);
   });
 });
-

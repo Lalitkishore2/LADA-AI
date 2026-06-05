@@ -20,4 +20,3 @@ export {
   stripTargetKindPrefix,
   tryReadSecretFileSync,
 } from "./core.js";
-

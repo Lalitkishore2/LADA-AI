@@ -497,4 +497,3 @@ export async function createBotFrameworkJwtValidator(creds: MSTeamsCredentials):
     },
   };
 }
-

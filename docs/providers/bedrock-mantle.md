@@ -102,4 +102,3 @@ If you prefer explicit config instead of auto-discovery:
   `thinking`, `reasoner`, or `gpt-oss-120b`.
 - If the Mantle endpoint is unavailable or returns no models, the provider is
   silently skipped.
-

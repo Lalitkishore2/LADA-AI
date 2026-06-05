@@ -45,4 +45,3 @@ export default definePluginEntry({
     api.registerConfigMigration((config) => migrateVoiceCallPluginConfig(config));
   },
 });
-

@@ -128,4 +128,3 @@ describe("msteamsOutbound cfg threading", () => {
     expect(chunker("alpha beta", 5)).toEqual(["alpha", "beta"]);
   });
 });
-

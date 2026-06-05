@@ -101,4 +101,3 @@ describe("channel plugin module loader helpers", () => {
     }
   });
 });
-

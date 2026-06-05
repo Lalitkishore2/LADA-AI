@@ -723,4 +723,3 @@ describe("resolveProviderAuths key normalization", () => {
     expect(auths).toEqual([{ provider: "minimax", token: "ALLCAPS_SAMPLE" }]);
   });
 });
-

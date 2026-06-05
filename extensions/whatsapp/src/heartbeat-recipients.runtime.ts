@@ -7,4 +7,3 @@ export {
   resolveStorePath,
   type LADAConfig,
 } from "lada/plugin-sdk/config-runtime";
-

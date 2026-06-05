@@ -7,4 +7,3 @@ export async function transcribeFirstAudio(
 ): ReturnType<TranscribeFirstAudio> {
   return await transcribeFirstAudioImpl(...args);
 }
-

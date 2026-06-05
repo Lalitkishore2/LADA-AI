@@ -6,11 +6,7 @@ import {
 } from "lada/plugin-sdk/channel-config-helpers";
 import type { LADAConfig } from "lada/plugin-sdk/config-runtime";
 import { createChannelPluginBase } from "lada/plugin-sdk/core";
-import {
-  getChatChannelMeta,
-  normalizeAccountId,
-  type ChannelPlugin,
-} from "lada/plugin-sdk/core";
+import { getChatChannelMeta, normalizeAccountId, type ChannelPlugin } from "lada/plugin-sdk/core";
 import { DEFAULT_ACCOUNT_ID } from "lada/plugin-sdk/routing";
 import { inspectTelegramAccount } from "./account-inspect.js";
 import {
@@ -250,4 +246,3 @@ export function createTelegramPluginBase(params: {
     | "secrets"
   >;
 }
-

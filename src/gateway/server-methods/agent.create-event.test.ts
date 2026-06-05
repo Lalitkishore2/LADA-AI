@@ -67,4 +67,3 @@ describe("agent handler session create events", () => {
     );
   });
 });
-

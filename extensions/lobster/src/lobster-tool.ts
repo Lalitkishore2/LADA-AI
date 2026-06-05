@@ -12,9 +12,7 @@ import {
   runManagedLobsterFlow,
 } from "./lobster-taskflow.js";
 
-type BoundTaskFlow = ReturnType<
-  NonNullable<LADAPluginApi["runtime"]>["taskFlow"]["bindSession"]
->;
+type BoundTaskFlow = ReturnType<NonNullable<LADAPluginApi["runtime"]>["taskFlow"]["bindSession"]>;
 
 type JsonLike =
   | null
@@ -316,4 +314,3 @@ export function createLobsterTool(api: LADAPluginApi, options?: LobsterToolOptio
     },
   };
 }
-

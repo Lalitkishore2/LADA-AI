@@ -769,4 +769,3 @@ describeLive("gateway live (ACP bind)", () => {
     LIVE_TIMEOUT_MS + 180_000,
   );
 });
-

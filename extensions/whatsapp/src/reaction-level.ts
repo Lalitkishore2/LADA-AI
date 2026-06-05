@@ -24,4 +24,3 @@ export function resolveWhatsAppReactionLevel(params: {
     invalidFallback: "minimal",
   });
 }
-

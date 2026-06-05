@@ -50,4 +50,3 @@ describe("write-cli-startup-metadata", () => {
     expect(written.rootHelpText).toContain("lada");
   });
 });
-

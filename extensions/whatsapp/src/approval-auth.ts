@@ -25,4 +25,3 @@ export const whatsappApprovalAuth = createResolvedApproverActionAuthAdapter({
   },
   normalizeSenderId: (value) => normalizeWhatsAppApproverId(value),
 });
-

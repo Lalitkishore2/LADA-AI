@@ -298,4 +298,3 @@ describe("amazon-bedrock provider plugin", () => {
     });
   });
 });
-

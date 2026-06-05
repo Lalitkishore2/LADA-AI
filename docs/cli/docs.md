@@ -26,4 +26,3 @@ Notes:
 
 - With no query, `lada docs` opens the live docs search entrypoint.
 - Multi-word queries are passed through as one search request.
-

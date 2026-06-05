@@ -7,4 +7,3 @@ export const zalouserSetupAdapter = createPatchedAccountSetupAdapter({
   validateInput: () => null,
   buildPatch: () => ({}),
 });
-

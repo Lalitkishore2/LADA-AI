@@ -185,4 +185,3 @@ export function resolveTelegramConversationBaseSessionKey(params: {
     identityLinks: params.cfg.session?.identityLinks,
   }).toLowerCase();
 }
-

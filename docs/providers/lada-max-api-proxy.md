@@ -19,9 +19,9 @@ it and verify Anthropic's current terms before relying on it.
 
 ## Why Use This?
 
-| Approach                | Cost                                                | Best For                                   |
-| ----------------------- | --------------------------------------------------- | ------------------------------------------ |
-| Anthropic API           | Pay per token (~$15/M input, $75/M output for Opus) | Production apps, high volume               |
+| Approach              | Cost                                                | Best For                                   |
+| --------------------- | --------------------------------------------------- | ------------------------------------------ |
+| Anthropic API         | Pay per token (~$15/M input, $75/M output for Opus) | Production apps, high volume               |
 | LADA Max subscription | $200/month flat                                     | Personal use, development, unlimited usage |
 
 If you have a LADA Max subscription and want to use it with OpenAI-compatible tools, this proxy may reduce cost for some workflows. API keys remain the clearer policy path for production use.
@@ -105,8 +105,8 @@ This path uses the same proxy-style OpenAI-compatible route as other custom
 
 ## Available Models
 
-| Model ID          | Maps To         |
-| ----------------- | --------------- |
+| Model ID        | Maps To       |
+| --------------- | ------------- |
 | `lada-opus-4`   | LADA Opus 4   |
 | `lada-sonnet-4` | LADA Sonnet 4 |
 | `lada-haiku-4`  | LADA Haiku 4  |
@@ -161,4 +161,3 @@ launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.lada-max-api.plist
 
 - [Anthropic provider](/providers/anthropic) - Native LADA integration with LADA CLI or API keys
 - [OpenAI provider](/providers/openai) - For OpenAI/Codex subscriptions
-

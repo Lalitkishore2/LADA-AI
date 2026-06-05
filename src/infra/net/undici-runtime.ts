@@ -84,4 +84,3 @@ export function createHttp1ProxyAgent(
   }
   return new ProxyAgent(withHttp1OnlyDispatcherOptions(options));
 }
-

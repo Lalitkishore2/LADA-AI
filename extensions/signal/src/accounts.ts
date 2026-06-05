@@ -67,4 +67,3 @@ export function listEnabledSignalAccounts(cfg: LADAConfig): ResolvedSignalAccoun
     .map((accountId) => resolveSignalAccount({ cfg, accountId }))
     .filter((account) => account.enabled);
 }
-

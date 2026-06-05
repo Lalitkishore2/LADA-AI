@@ -93,4 +93,3 @@ describe("prepare-extension-package-boundary-artifacts", () => {
     expect(() => parseMode(["--mode=nope"])).toThrow("Unknown mode: nope");
   });
 });
-

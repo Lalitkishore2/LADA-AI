@@ -190,4 +190,3 @@ export function collectBundledChannelConfigs(params: {
 
   return Object.keys(existingChannelConfigs).length > 0 ? existingChannelConfigs : undefined;
 }
-

@@ -31,4 +31,3 @@ export default defineBundledChannelEntry({
   },
   registerFull: registerSlackPluginHttpRoutes,
 });
-

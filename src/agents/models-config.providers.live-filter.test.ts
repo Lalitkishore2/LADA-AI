@@ -38,4 +38,3 @@ describe("resolveProviderDiscoveryFilterForTest", () => {
     ).toEqual(["openrouter"]);
   });
 });
-

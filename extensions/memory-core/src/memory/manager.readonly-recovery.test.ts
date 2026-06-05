@@ -255,4 +255,3 @@ describe("memory manager readonly recovery", () => {
     expect(harness.sync).not.toHaveBeenCalled();
   });
 });
-

@@ -504,4 +504,3 @@ describe("memorySearch.extraPaths integration", () => {
     expect(docsCollections).toHaveLength(1);
   });
 });
-

@@ -105,4 +105,3 @@ describe("config set input parsing", () => {
     });
   });
 });
-

@@ -75,4 +75,3 @@ describe("reparseProgramFromActionArgs", () => {
     expect(parseAsync).toHaveBeenCalledWith(["node", "lada", "status"]);
   });
 });
-

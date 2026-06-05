@@ -173,4 +173,3 @@ export function resolveApprovalRequestOriginTarget<TTarget>(
     turnSourceTarget ?? sessionTarget ?? params.resolveFallbackTarget?.(params.request) ?? null
   );
 }
-

@@ -3,10 +3,7 @@ import { resolveAgentConfig } from "./agent-scope.js";
 
 const DEFAULT_ACK_REACTION = "👀";
 
-export function resolveAgentIdentity(
-  cfg: LADAConfig,
-  agentId: string,
-): IdentityConfig | undefined {
+export function resolveAgentIdentity(cfg: LADAConfig, agentId: string): IdentityConfig | undefined {
   return resolveAgentConfig(cfg, agentId)?.identity;
 }
 
@@ -45,10 +42,7 @@ export function resolveAckReaction(
   return emoji || DEFAULT_ACK_REACTION;
 }
 
-export function resolveIdentityNamePrefix(
-  cfg: LADAConfig,
-  agentId: string,
-): string | undefined {
+export function resolveIdentityNamePrefix(cfg: LADAConfig, agentId: string): string | undefined {
   const name = resolveAgentIdentity(cfg, agentId)?.name?.trim();
   if (!name) {
     return undefined;
@@ -75,10 +69,7 @@ export function resolveMessagePrefix(
 }
 
 /** Helper to extract a channel config value by dynamic key. */
-function getChannelConfig(
-  cfg: LADAConfig,
-  channel: string,
-): Record<string, unknown> | undefined {
+function getChannelConfig(cfg: LADAConfig, channel: string): Record<string, unknown> | undefined {
   const channels = cfg.channels as Record<string, unknown> | undefined;
   const value = channels?.[channel];
   return typeof value === "object" && value !== null
@@ -164,4 +155,3 @@ export function resolveHumanDelayConfig(
     maxMs: overrides?.maxMs ?? defaults?.maxMs,
   };
 }
-

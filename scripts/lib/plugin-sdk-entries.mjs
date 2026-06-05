@@ -34,4 +34,3 @@ export function listPluginSdkDistArtifacts() {
     `dist/plugin-sdk/${entry}.d.ts`,
   ]);
 }
-

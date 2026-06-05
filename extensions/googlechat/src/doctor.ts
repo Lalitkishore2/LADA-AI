@@ -55,4 +55,3 @@ export const collectGoogleChatMutableAllowlistWarnings =
       return lists;
     },
   });
-

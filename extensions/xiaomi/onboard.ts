@@ -28,4 +28,3 @@ export function applyXiaomiProviderConfig(cfg: LADAConfig): LADAConfig {
 export function applyXiaomiConfig(cfg: LADAConfig): LADAConfig {
   return xiaomiPresetAppliers.applyConfig(cfg);
 }
-

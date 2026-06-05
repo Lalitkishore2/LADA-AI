@@ -94,4 +94,3 @@ describe("doctor command update-mode repairs", () => {
     expect(confirm).not.toHaveBeenCalled();
   });
 });
-

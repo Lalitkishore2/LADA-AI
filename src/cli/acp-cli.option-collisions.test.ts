@@ -150,4 +150,3 @@ describe("acp cli option collisions", () => {
     expectCliError(/Failed to (inspect|read) Gateway token file/);
   });
 });
-

@@ -149,9 +149,7 @@ export function extractHookToken(req: IncomingMessage): string | undefined {
     }
   }
   const headerToken =
-    typeof req.headers["x-lada-token"] === "string"
-      ? req.headers["x-lada-token"].trim()
-      : "";
+    typeof req.headers["x-lada-token"] === "string" ? req.headers["x-lada-token"].trim() : "";
   if (headerToken) {
     return headerToken;
   }
@@ -412,4 +410,3 @@ export function normalizeAgentPayload(payload: Record<string, unknown>):
     },
   };
 }
-

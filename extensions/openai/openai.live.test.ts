@@ -3,11 +3,11 @@ import os from "node:os";
 import path from "node:path";
 import { getModel } from "@mariozechner/pi-ai";
 import { AuthStorage, ModelRegistry } from "@mariozechner/pi-coding-agent";
-import OpenAI from "openai";
 import type { ResolvedTtsConfig } from "lada/plugin-sdk/agent-runtime";
 import type { LADAConfig } from "lada/plugin-sdk/config-runtime";
 import { loadConfig } from "lada/plugin-sdk/config-runtime";
 import { encodePngRgba, fillPixel } from "lada/plugin-sdk/media-runtime";
+import OpenAI from "openai";
 import { describe, expect, it } from "vitest";
 import {
   registerProviderPlugin,
@@ -336,4 +336,3 @@ describeLive("openai plugin live", () => {
     }
   }, 60_000);
 });
-

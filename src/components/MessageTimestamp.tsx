@@ -1,19 +1,20 @@
+import React from "react";
 import { c as _c } from "react/compiler-runtime";
-import React from 'react';
-import { stringWidth } from '../ink/stringWidth.js';
-import { Box, Text } from '../ink.js';
-import type { NormalizedMessage } from '../types/message.js';
+import { Box, Text } from "../ink.js";
+import { stringWidth } from "../ink/stringWidth.js";
+import type { NormalizedMessage } from "../types/message.js";
 type Props = {
   message: NormalizedMessage;
   isTranscriptMode: boolean;
 };
 export function MessageTimestamp(t0) {
   const $ = _c(10);
-  const {
-    message,
-    isTranscriptMode
-  } = t0;
-  const shouldShowTimestamp = isTranscriptMode && message.timestamp && message.type === "assistant" && message.message.content.some(_temp);
+  const { message, isTranscriptMode } = t0;
+  const shouldShowTimestamp =
+    isTranscriptMode &&
+    message.timestamp &&
+    message.type === "assistant" &&
+    message.message.content.some(_temp);
   if (!shouldShowTimestamp) {
     return null;
   }
@@ -24,7 +25,7 @@ export function MessageTimestamp(t0) {
     formattedTimestamp = new Date(message.timestamp).toLocaleTimeString("en-US", {
       hour: "2-digit",
       minute: "2-digit",
-      hour12: true
+      hour12: true,
     });
     T0 = Box;
     t1 = stringWidth(formattedTimestamp);

@@ -128,4 +128,3 @@ describe("json file helpers", () => {
     expect(events).toEqual(expectedEvents);
   });
 });
-

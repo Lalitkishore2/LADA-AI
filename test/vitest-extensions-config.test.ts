@@ -44,4 +44,3 @@ describe("extensions vitest include patterns", () => {
     ).toThrow(/JSON array/u);
   });
 });
-

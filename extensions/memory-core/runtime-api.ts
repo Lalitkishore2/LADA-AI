@@ -24,4 +24,3 @@ export type {
   RepairShortTermPromotionArtifactsResult,
   ShortTermAuditSummary,
 } from "./src/short-term-promotion.js";
-

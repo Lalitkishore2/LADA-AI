@@ -74,4 +74,3 @@ describe("syncPluginVersions", () => {
     expect(updatedPackage.lada?.build?.ladaVersion).toBe("2026.4.1");
   });
 });
-

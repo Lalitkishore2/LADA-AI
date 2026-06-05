@@ -19,4 +19,3 @@ export const groqMediaUnderstandingProvider: MediaUnderstandingProvider = {
       defaultModel: DEFAULT_GROQ_AUDIO_MODEL,
     }),
 };
-

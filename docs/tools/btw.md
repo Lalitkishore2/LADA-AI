@@ -140,4 +140,3 @@ In that case, ask normally in the main session instead of using BTW.
 - [Slash commands](/tools/slash-commands)
 - [Thinking Levels](/tools/thinking)
 - [Session](/concepts/session)
-

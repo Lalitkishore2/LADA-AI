@@ -85,4 +85,3 @@ export async function installGatewayDaemonNonInteractive(params: {
   await ensureSystemdUserLingerNonInteractive({ runtime });
   return { installed: true };
 }
-

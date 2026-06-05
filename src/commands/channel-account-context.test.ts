@@ -112,4 +112,3 @@ describe("resolveDefaultChannelAccountContext", () => {
     expect(result.degraded).toBe(true);
   });
 });
-

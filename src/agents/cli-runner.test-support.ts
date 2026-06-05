@@ -450,4 +450,3 @@ export async function withTempImageFile(
 beforeEach(() => {
   vi.unstubAllEnvs();
 });
-

@@ -297,4 +297,3 @@ describe("cli session history", () => {
     });
   });
 });
-

@@ -108,9 +108,7 @@ export function renderLoginGate(state: AppViewState) {
         <div class="login-gate__help">
           <div class="login-gate__help-title">${t("overview.connection.title")}</div>
           <ol class="login-gate__steps">
-            <li>
-              ${t("overview.connection.step1")}${renderConnectCommand("lada gateway run")}
-            </li>
+            <li>${t("overview.connection.step1")}${renderConnectCommand("lada gateway run")}</li>
             <li>${t("overview.connection.step2")} ${renderConnectCommand("lada dashboard")}</li>
             <li>${t("overview.connection.step3")}</li>
           </ol>
@@ -128,4 +126,3 @@ export function renderLoginGate(state: AppViewState) {
     </div>
   `;
 }
-

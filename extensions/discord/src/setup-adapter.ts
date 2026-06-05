@@ -10,4 +10,3 @@ export const discordSetupAdapter: ChannelSetupAdapter = createEnvPatchedAccountS
   hasCredentials: (input) => Boolean(input.token),
   buildPatch: (input) => (input.token ? { token: input.token } : {}),
 });
-

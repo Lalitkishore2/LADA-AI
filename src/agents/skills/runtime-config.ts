@@ -3,4 +3,3 @@ import { getRuntimeConfigSnapshot, type LADAConfig } from "../../config/config.j
 export function resolveSkillRuntimeConfig(config?: LADAConfig): LADAConfig | undefined {
   return getRuntimeConfigSnapshot() ?? config;
 }
-

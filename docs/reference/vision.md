@@ -1,4 +1,12 @@
-## LADA Vision
+---
+summary: "Project vision, current focus, prioritization roadmap, and architecture decisions"
+read_when:
+  - You want to understand the project roadmap and philosophy
+  - You want to contribute to LADA and review the contribution guidelines
+title: "Project Vision"
+---
+
+# Project Vision
 
 LADA is the AI that actually does things.
 It runs on your devices, in your channels, with your rules.
@@ -57,7 +65,7 @@ Core stays lean; optional capability should usually ship as plugins.
 Preferred plugin path is npm package distribution plus local extension loading for development.
 If you build a plugin, host and maintain it in your own repository.
 The bar for adding optional plugins to core is intentionally high.
-Plugin docs: [`docs/tools/plugin.md`](docs/tools/plugin.md)
+Plugin docs: [Plugin docs](/tools/plugin)
 Community plugin listing + PR bar: https://docs.lada.ai/plugins/community
 
 Memory is a special plugin slot where only one memory plugin can be active at a time.
@@ -108,4 +116,3 @@ It is widely known, fast to iterate in, and easy to read, modify, and extend.
 
 This list is a roadmap guardrail, not a law of physics.
 Strong user demand and strong technical rationale can change it.
-

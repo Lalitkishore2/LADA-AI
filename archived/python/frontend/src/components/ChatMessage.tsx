@@ -1,10 +1,10 @@
-'use client';
+"use client";
 
-import React from 'react';
-import ReactMarkdown from 'react-markdown';
-import remarkGfm from 'remark-gfm';
-import { User, Sparkles, ExternalLink, Copy, Check } from 'lucide-react';
-import { cn } from '@/lib/utils';
+import { User, Sparkles, ExternalLink, Copy, Check } from "lucide-react";
+import React from "react";
+import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
+import { cn } from "@/lib/utils";
 
 interface Source {
   url: string;
@@ -13,12 +13,12 @@ interface Source {
 }
 
 interface ChatMessageProps {
-  role: 'user' | 'assistant';
+  role: "user" | "assistant";
   content: string;
   model?: string;
   sources?: Source[];
   streaming?: boolean;
-  onUseAsPrompt?: (content: string, role: 'user' | 'assistant') => void;
+  onUseAsPrompt?: (content: string, role: "user" | "assistant") => void;
   onResend?: (content: string) => void;
   onRegenerate?: () => void;
 }
@@ -33,7 +33,7 @@ export default function ChatMessage({
   onResend,
   onRegenerate,
 }: ChatMessageProps) {
-  const isUser = role === 'user';
+  const isUser = role === "user";
   const [copied, setCopied] = React.useState(false);
 
   const handleCopy = async () => {
@@ -47,17 +47,16 @@ export default function ChatMessage({
   };
 
   return (
-    <div className={cn(
-      "group flex gap-3 py-2 animate-slide-up",
-      isUser ? "flex-row-reverse" : ""
-    )}>
+    <div className={cn("group flex gap-3 py-2 animate-slide-up", isUser ? "flex-row-reverse" : "")}>
       {/* Avatar */}
-      <div className={cn(
-        "flex-shrink-0 w-[26px] h-[26px] rounded-md flex items-center justify-center",
-        isUser 
-          ? "bg-[#233447] border border-white/10" 
-          : "bg-[linear-gradient(145deg,var(--accent),var(--accent-dark))] shadow-[0_6px_16px_rgba(16,163,127,.25)]"
-      )}>
+      <div
+        className={cn(
+          "flex-shrink-0 w-[26px] h-[26px] rounded-md flex items-center justify-center",
+          isUser
+            ? "bg-[#233447] border border-white/10"
+            : "bg-[linear-gradient(145deg,var(--accent),var(--accent-dark))] shadow-[0_6px_16px_rgba(16,163,127,.25)]",
+        )}
+      >
         {isUser ? (
           <User className="w-4 h-4 text-white" />
         ) : (
@@ -68,36 +67,36 @@ export default function ChatMessage({
       {/* Content */}
       <div className={cn("flex-1 min-w-0", isUser ? "text-right" : "")}>
         {/* Role label */}
-        <div className={cn(
-          "text-xs font-medium mb-1",
-          isUser ? "text-[#b8d6ff]" : "text-[var(--text-dim)]"
-        )}>
-          {isUser ? 'You' : 'LADA'}
+        <div
+          className={cn(
+            "text-xs font-medium mb-1",
+            isUser ? "text-[#b8d6ff]" : "text-[var(--text-dim)]",
+          )}
+        >
+          {isUser ? "You" : "LADA"}
           {!isUser && model && (
-            <span className="text-[var(--text-faint)] font-normal ml-2">
-              via {model}
-            </span>
+            <span className="text-[var(--text-faint)] font-normal ml-2">via {model}</span>
           )}
         </div>
 
         {/* Message content */}
-        <div className={cn(
-          "rounded-2xl px-4 py-3 inline-block text-left leading-relaxed",
-          isUser 
-            ? "bg-[#233447] border border-white/10 text-[#dce9ff] max-w-[78%] rounded-br-md" 
-            : "bg-[rgba(17,25,35,.66)] border border-white/10 text-[var(--text)] w-full backdrop-blur rounded-bl-md"
-        )}>
+        <div
+          className={cn(
+            "rounded-2xl px-4 py-3 inline-block text-left leading-relaxed",
+            isUser
+              ? "bg-[#233447] border border-white/10 text-[#dce9ff] max-w-[78%] rounded-br-md"
+              : "bg-[rgba(17,25,35,.66)] border border-white/10 text-[var(--text)] w-full backdrop-blur rounded-bl-md",
+          )}
+        >
           {isUser ? (
-            <p className="whitespace-pre-wrap text-sm leading-relaxed">
-              {content}
-            </p>
+            <p className="whitespace-pre-wrap text-sm leading-relaxed">{content}</p>
           ) : (
             <div className="prose prose-invert prose-sm max-w-none">
               <ReactMarkdown
                 remarkPlugins={[remarkGfm]}
                 components={{
                   code({ node, className, children, ...props }) {
-                    const match = /language-(\w+)/.exec(className || '');
+                    const match = /language-(\w+)/.exec(className || "");
                     const isInline = !match && !className;
 
                     if (isInline) {
@@ -120,7 +119,7 @@ export default function ChatMessage({
                         )}
                         <pre className="bg-[#0f1722] border border-[var(--border-color)] rounded-lg p-4 pt-8 overflow-x-auto">
                           <code
-                            className={`text-xs font-mono leading-relaxed text-[var(--text)] ${className || ''}`}
+                            className={`text-xs font-mono leading-relaxed text-[var(--text)] ${className || ""}`}
                             {...props}
                           >
                             {children}
@@ -173,9 +172,7 @@ export default function ChatMessage({
                   table({ children }) {
                     return (
                       <div className="overflow-x-auto my-3 rounded-lg border border-[var(--border-color)]">
-                        <table className="min-w-full text-sm">
-                          {children}
-                        </table>
+                        <table className="min-w-full text-sm">{children}</table>
                       </div>
                     );
                   },
@@ -194,13 +191,23 @@ export default function ChatMessage({
                     );
                   },
                   h1({ children }) {
-                    return <h1 className="text-xl font-bold text-[var(--text)] mb-3 mt-4">{children}</h1>;
+                    return (
+                      <h1 className="text-xl font-bold text-[var(--text)] mb-3 mt-4">{children}</h1>
+                    );
                   },
                   h2({ children }) {
-                    return <h2 className="text-lg font-semibold text-[var(--text)] mb-2 mt-3">{children}</h2>;
+                    return (
+                      <h2 className="text-lg font-semibold text-[var(--text)] mb-2 mt-3">
+                        {children}
+                      </h2>
+                    );
                   },
                   h3({ children }) {
-                    return <h3 className="text-base font-semibold text-[var(--text)] mb-2 mt-3">{children}</h3>;
+                    return (
+                      <h3 className="text-base font-semibold text-[var(--text)] mb-2 mt-3">
+                        {children}
+                      </h3>
+                    );
                   },
                 }}
               />
@@ -213,10 +220,12 @@ export default function ChatMessage({
 
         {/* Message actions */}
         {!streaming && !!content && (
-          <div className={cn(
-            "flex items-center gap-2 mt-2 opacity-0 group-hover:opacity-100 transition-opacity",
-            isUser ? "justify-end" : ""
-          )}>
+          <div
+            className={cn(
+              "flex items-center gap-2 mt-2 opacity-0 group-hover:opacity-100 transition-opacity",
+              isUser ? "justify-end" : "",
+            )}
+          >
             <button
               onClick={handleCopy}
               className="flex items-center gap-1 text-xs text-[var(--text-faint)] hover:text-[var(--text-dim)] transition-colors"
@@ -279,7 +288,7 @@ export default function ChatMessage({
                 className={cn(
                   "inline-flex items-center gap-1.5 px-3 py-1.5",
                   "bg-[var(--surface-2)] hover:bg-[var(--surface-3)] border border-[var(--border-color)] hover:border-[var(--accent)]/60",
-                  "rounded-full text-xs text-[var(--text-dim)] hover:text-[#c8f9eb] transition-all"
+                  "rounded-full text-xs text-[var(--text-dim)] hover:text-[#c8f9eb] transition-all",
                 )}
                 title={source.title}
               >

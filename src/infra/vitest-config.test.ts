@@ -240,4 +240,3 @@ describe("test scripts", () => {
     expect(pkg.scripts?.["test:single"]).toBeUndefined();
   });
 });
-

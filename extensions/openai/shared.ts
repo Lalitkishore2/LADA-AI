@@ -66,4 +66,3 @@ export function buildOpenAISyntheticCatalogEntry(
 }
 
 export { cloneFirstTemplateModel, findCatalogTemplate, matchesExactOrPrefix };
-

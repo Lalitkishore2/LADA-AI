@@ -309,4 +309,3 @@ This removes the resource group and everything inside it (VM, VNet, NSG, Bastion
 - Pair local devices as nodes: [Nodes](/nodes)
 - Configure the Gateway: [Gateway configuration](/gateway/configuration)
 - For more details on LADA Azure deployment with the GitHub Copilot model provider: [LADA on Azure with GitHub Copilot](https://github.com/johnsonshi/lada-azure-github-copilot)
-

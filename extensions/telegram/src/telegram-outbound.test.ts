@@ -12,4 +12,3 @@ describe("telegramPlugin outbound", () => {
     expect(telegramPlugin.outbound?.chunker?.(text, 4000)).toEqual(expected);
   });
 });
-

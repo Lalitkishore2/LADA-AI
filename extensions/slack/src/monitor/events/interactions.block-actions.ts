@@ -794,4 +794,3 @@ export function registerSlackBlockActionHandler(params: {
     });
   });
 }
-

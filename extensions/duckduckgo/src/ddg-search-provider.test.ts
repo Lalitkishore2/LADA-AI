@@ -205,4 +205,3 @@ describe("duckduckgo web search provider", () => {
     ]);
   });
 });
-

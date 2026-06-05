@@ -396,4 +396,3 @@ export async function createBundleLspToolRuntime(params: {
     throw error;
   }
 }
-

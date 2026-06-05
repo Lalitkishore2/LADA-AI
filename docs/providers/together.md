@@ -94,4 +94,3 @@ To use Together as the default video provider:
 
 See [Video Generation](/tools/video-generation) for the shared tool
 parameters, provider selection, and failover behavior.
-

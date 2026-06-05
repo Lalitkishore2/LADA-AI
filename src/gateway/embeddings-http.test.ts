@@ -271,4 +271,3 @@ describe("OpenAI-compatible embeddings HTTP API (e2e)", () => {
     });
   });
 });
-

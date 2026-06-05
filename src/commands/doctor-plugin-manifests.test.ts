@@ -165,4 +165,3 @@ describe("doctor plugin manifest legacy contract repair", () => {
     });
   });
 });
-

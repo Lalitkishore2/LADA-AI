@@ -174,4 +174,3 @@ Page-filtered fallback model:
 
 - [Tools Overview](/tools) — all available agent tools
 - [Configuration Reference](/gateway/configuration-reference#agent-defaults) — pdfMaxBytesMb and pdfMaxPages config
-

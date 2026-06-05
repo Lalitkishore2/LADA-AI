@@ -181,4 +181,3 @@ describe("mattermost monitor slash", () => {
     );
   });
 });
-

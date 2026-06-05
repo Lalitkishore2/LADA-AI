@@ -162,4 +162,3 @@ export const googleMediaUnderstandingProvider: MediaUnderstandingProvider = {
   transcribeAudio: transcribeGeminiAudio,
   describeVideo: describeGeminiVideo,
 };
-

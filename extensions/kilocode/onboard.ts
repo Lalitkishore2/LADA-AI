@@ -25,4 +25,3 @@ export function applyKilocodeProviderConfig(cfg: LADAConfig): LADAConfig {
 export function applyKilocodeConfig(cfg: LADAConfig): LADAConfig {
   return kilocodePresetAppliers.applyConfig(cfg);
 }
-

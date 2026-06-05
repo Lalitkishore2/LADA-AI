@@ -540,4 +540,3 @@ export async function sendMessageBlueBubbles(
   }
   return parseBlueBubblesMessageResponse(res);
 }
-

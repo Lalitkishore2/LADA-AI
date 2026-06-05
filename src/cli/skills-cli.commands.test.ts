@@ -292,4 +292,3 @@ describe("skills cli commands", () => {
     expect(runtimeStdout.at(-1)).toContain("lada skills search");
   });
 });
-

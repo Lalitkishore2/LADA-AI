@@ -3,11 +3,7 @@ import type { NextFunction, Request, Response } from "express";
 import type { LADAConfig } from "lada/plugin-sdk/config-runtime";
 import { loadConfig } from "lada/plugin-sdk/config-runtime";
 import { DEFAULT_GROUP_HISTORY_LIMIT, type HistoryEntry } from "lada/plugin-sdk/reply-history";
-import {
-  createNonExitingRuntime,
-  logVerbose,
-  type RuntimeEnv,
-} from "lada/plugin-sdk/runtime-env";
+import { createNonExitingRuntime, logVerbose, type RuntimeEnv } from "lada/plugin-sdk/runtime-env";
 import { resolveLineAccount } from "./accounts.js";
 import { createLineWebhookReplayCache, handleLineWebhookEvents } from "./bot-handlers.js";
 import type { LineInboundContext } from "./bot-message-context.js";
@@ -84,4 +80,3 @@ export function createLineWebhookCallback(
 
   return { path, handler };
 }
-

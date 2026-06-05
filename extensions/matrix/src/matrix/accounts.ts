@@ -192,4 +192,3 @@ export function resolveMatrixAccount(params: {
 }
 
 export { resolveMatrixAccountConfig } from "./account-config.js";
-

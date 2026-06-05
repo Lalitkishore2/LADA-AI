@@ -44,4 +44,3 @@ export function createPluginSdkTestHarness(options?: { cleanup?: RmOptions }) {
     createTempDirSync,
   };
 }
-

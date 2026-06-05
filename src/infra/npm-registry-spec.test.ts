@@ -166,4 +166,3 @@ describe("npm prerelease resolution policy", () => {
     ).toContain(expected);
   });
 });
-

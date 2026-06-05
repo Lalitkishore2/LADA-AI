@@ -11,4 +11,3 @@ export const openrouterMediaUnderstandingProvider: MediaUnderstandingProvider = 
   describeImage: describeImageWithModel,
   describeImages: describeImagesWithModel,
 };
-

@@ -1,7 +1,7 @@
+import React from "react";
 import { c as _c } from "react/compiler-runtime";
-import React from 'react';
-import { Box, Text } from '../../ink.js';
-import { Byline } from '../design-system/Byline.js';
+import { Box, Text } from "../../ink.js";
+import { Byline } from "../design-system/Byline.js";
 type Props = {
   serverToolsCount: number;
   serverPromptsCount: number;
@@ -9,11 +9,7 @@ type Props = {
 };
 export function CapabilitiesSection(t0) {
   const $ = _c(9);
-  const {
-    serverToolsCount,
-    serverPromptsCount,
-    serverResourcesCount
-  } = t0;
+  const { serverToolsCount, serverPromptsCount, serverResourcesCount } = t0;
   let capabilities;
   if ($[0] !== serverPromptsCount || $[1] !== serverResourcesCount || $[2] !== serverToolsCount) {
     capabilities = [];
@@ -50,7 +46,12 @@ export function CapabilitiesSection(t0) {
   }
   let t3;
   if ($[7] !== t2) {
-    t3 = <Box>{t1}<Text color="text">{t2}</Text></Box>;
+    t3 = (
+      <Box>
+        {t1}
+        <Text color="text">{t2}</Text>
+      </Box>
+    );
     $[7] = t2;
     $[8] = t3;
   } else {

@@ -63,4 +63,3 @@ export function resolveAgentScopedOutboundMediaAccess(params: {
     ...(resolvedWorkspaceDir ? { workspaceDir: resolvedWorkspaceDir } : {}),
   };
 }
-

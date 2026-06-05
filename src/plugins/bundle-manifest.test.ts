@@ -446,4 +446,3 @@ describe("bundle manifest parsing", () => {
     expect(detectBundleManifestFormat(rootDir)).toBeNull();
   });
 });
-

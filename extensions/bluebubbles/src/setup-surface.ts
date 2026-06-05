@@ -295,4 +295,3 @@ export const blueBubblesSetupWizard: ChannelSetupWizard = {
 };
 
 export { blueBubblesSetupAdapter };
-

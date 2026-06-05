@@ -269,4 +269,3 @@ export function resolveBundledPluginRepoEntryPath(params: {
 
   return null;
 }
-

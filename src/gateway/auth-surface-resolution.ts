@@ -282,4 +282,3 @@ export async function resolveGatewayInteractiveSurfaceAuth(params: {
     failureReason: token.failureReason,
   };
 }
-

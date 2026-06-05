@@ -78,9 +78,7 @@ export function applyProviderAuthConfigPatch(cfg: LADAConfig, patch: unknown): L
       defaults: {
         ...merged.agents?.defaults,
         // Provider auth migrations can intentionally replace the exact allowlist.
-        models: patchModels as NonNullable<
-          NonNullable<LADAConfig["agents"]>["defaults"]
-        >["models"],
+        models: patchModels as NonNullable<NonNullable<LADAConfig["agents"]>["defaults"]>["models"],
       },
     },
   };
@@ -108,4 +106,3 @@ export function applyDefaultModel(cfg: LADAConfig, model: string): LADAConfig {
     },
   };
 }
-

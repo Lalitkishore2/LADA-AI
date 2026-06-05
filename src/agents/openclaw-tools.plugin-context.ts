@@ -67,4 +67,3 @@ export function resolveLADAPluginToolInputs(params: {
     allowGatewaySubagentBinding: options?.allowGatewaySubagentBinding,
   };
 }
-

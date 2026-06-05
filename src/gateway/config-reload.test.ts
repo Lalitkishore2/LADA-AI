@@ -616,4 +616,3 @@ describe("startGatewayConfigReloader", () => {
     await harness.reloader.stop();
   });
 });
-

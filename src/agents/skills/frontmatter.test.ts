@@ -65,4 +65,3 @@ describe("resolveLADAMetadata install validation", () => {
     expect(install).toBeUndefined();
   });
 });
-

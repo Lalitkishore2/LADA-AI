@@ -17,4 +17,3 @@ export function applyImplicitReplyBatchGate<T extends object>(
   }
   (ctx as T & ReplyThreadingContext).ReplyThreading = replyThreading;
 }
-

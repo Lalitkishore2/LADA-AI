@@ -168,4 +168,3 @@ tmux send-keys -t worker-4 "Fix the bug in auth.js" Enter
 - `-S -` captures entire scrollback history
 - Target format: `session:window.pane` (e.g., `shared:0.0`)
 - Sessions persist across SSH disconnects
-

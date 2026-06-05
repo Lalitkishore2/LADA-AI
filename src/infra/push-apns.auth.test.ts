@@ -173,4 +173,3 @@ describe("push APNs auth and helper coverage", () => {
     ).toBe(false);
   });
 });
-

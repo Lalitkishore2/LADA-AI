@@ -125,4 +125,3 @@ describe("renderDiffDocument render targets", () => {
     expect(payloads[0]?.fileDiff?.lang).toBe("text");
   });
 });
-

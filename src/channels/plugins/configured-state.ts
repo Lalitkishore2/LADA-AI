@@ -20,4 +20,3 @@ export function hasBundledChannelConfiguredState(params: {
     env: params.env,
   });
 }
-

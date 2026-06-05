@@ -438,4 +438,3 @@ describe("loadSettings default gateway URL derivation", () => {
     });
   });
 });
-

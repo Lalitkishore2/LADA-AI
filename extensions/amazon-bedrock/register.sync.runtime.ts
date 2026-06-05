@@ -194,4 +194,3 @@ export function registerAmazonBedrockPlugin(api: LADAPluginApi): void {
       lada46ModelRe.test(modelId.trim()) ? "adaptive" : undefined,
   });
 }
-

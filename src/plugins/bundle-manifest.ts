@@ -443,4 +443,3 @@ export function detectBundleManifestFormat(rootDir: string): PluginBundleFormat 
   }
   return null;
 }
-

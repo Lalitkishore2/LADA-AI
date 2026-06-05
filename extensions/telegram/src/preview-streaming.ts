@@ -10,4 +10,3 @@ export function resolveTelegramPreviewStreamMode(
 ): TelegramPreviewStreamMode {
   return resolveChannelPreviewStreamMode(params, "partial");
 }
-

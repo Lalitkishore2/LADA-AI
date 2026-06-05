@@ -90,4 +90,3 @@ export function registerBackupCommand(program: Command) {
       });
     });
 }
-

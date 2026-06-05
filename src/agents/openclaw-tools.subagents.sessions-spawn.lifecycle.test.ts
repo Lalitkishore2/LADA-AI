@@ -474,4 +474,3 @@ describe("lada-tools: subagents (sessions_spawn lifecycle)", () => {
     expect(announceParams?.accountId).toBeUndefined();
   });
 });
-

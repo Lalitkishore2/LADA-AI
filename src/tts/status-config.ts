@@ -103,4 +103,3 @@ export function resolveStatusTtsSnapshot(params: {
     summarize: prefs.tts?.summarize ?? DEFAULT_TTS_SUMMARIZE,
   };
 }
-

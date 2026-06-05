@@ -16,10 +16,7 @@ import type {
   ProviderWrapStreamFnContext,
 } from "lada/plugin-sdk/plugin-entry";
 import { isNonSecretApiKeyMarker } from "lada/plugin-sdk/provider-auth";
-import {
-  DEFAULT_CONTEXT_TOKENS,
-  normalizeProviderId,
-} from "lada/plugin-sdk/provider-model-shared";
+import { DEFAULT_CONTEXT_TOKENS, normalizeProviderId } from "lada/plugin-sdk/provider-model-shared";
 import {
   createMoonshotThinkingWrapper,
   resolveMoonshotThinkingType,
@@ -766,4 +763,3 @@ export function createConfiguredOllamaStreamFn(params: {
     resolveOllamaModelHeaders(params.model),
   );
 }
-

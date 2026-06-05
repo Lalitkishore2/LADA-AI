@@ -343,4 +343,3 @@ describe("google prompt cache", () => {
     expect(fetchMock).not.toHaveBeenCalled();
   });
 });
-

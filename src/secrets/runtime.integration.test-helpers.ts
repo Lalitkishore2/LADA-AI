@@ -140,4 +140,3 @@ export function endSecretsRuntimeIsolationForTest(envSnapshot: SecretsRuntimeEnv
   webSearchProvidersTesting.resetWebSearchProviderSnapshotCacheForTests();
   webFetchProvidersTesting.resetWebFetchProviderSnapshotCacheForTests();
 }
-

@@ -63,4 +63,3 @@ describe("security audit exec sandbox host findings", () => {
     expect(hasFinding(checkId, collectExecRuntimeFindings(cfg))).toBe(true);
   });
 });
-

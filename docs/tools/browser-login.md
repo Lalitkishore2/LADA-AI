@@ -71,4 +71,3 @@ lada browser open https://x.com --browser-profile lada --target host
 ```
 
 Or disable sandboxing for the agent that posts updates.
-

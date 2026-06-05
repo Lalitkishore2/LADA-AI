@@ -86,11 +86,7 @@ export function registerMcpCli(program: Command) {
         const ladaChannelMode = String(opts.ladaChannelMode ?? "auto")
           .trim()
           .toLowerCase();
-        if (
-          ladaChannelMode !== "auto" &&
-          ladaChannelMode !== "on" &&
-          ladaChannelMode !== "off"
-        ) {
+        if (ladaChannelMode !== "auto" && ladaChannelMode !== "on" && ladaChannelMode !== "off") {
           throw new Error("Invalid --lada-channel-mode value. Use auto, on, or off.");
         }
         await serveLADAChannelMcp({
@@ -188,4 +184,3 @@ export function registerMcpCli(program: Command) {
       defaultRuntime.log(`Removed MCP server "${name}" from ${result.path}.`);
     });
 }
-

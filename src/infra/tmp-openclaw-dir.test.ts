@@ -415,4 +415,3 @@ describe("resolvePreferredLADATmpDir", () => {
     ).toThrow(/Unable to create fallback LADA temp dir/);
   });
 });
-

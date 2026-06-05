@@ -384,4 +384,3 @@ describe("secrets CLI", () => {
     );
   });
 });
-

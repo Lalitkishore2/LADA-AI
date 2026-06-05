@@ -19,4 +19,3 @@ describe("vercel ai gateway provider catalog", () => {
     );
   });
 });
-

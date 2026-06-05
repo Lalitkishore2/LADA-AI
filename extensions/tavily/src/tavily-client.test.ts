@@ -57,4 +57,3 @@ describe("tavily client X-Client-Source header", () => {
     expect(params.extraHeaders).toEqual({ "X-Client-Source": "lada" });
   });
 });
-

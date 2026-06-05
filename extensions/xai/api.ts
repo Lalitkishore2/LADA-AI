@@ -4,10 +4,7 @@ import {
   normalizeProviderId,
   resolveProviderEndpoint,
 } from "@lada/plugin-sdk/provider-model-shared";
-import {
-  applyXaiModelCompat,
-  resolveXaiModelCompatPatch,
-} from "@lada/plugin-sdk/provider-tools";
+import { applyXaiModelCompat, resolveXaiModelCompatPatch } from "@lada/plugin-sdk/provider-tools";
 import { readStringValue } from "lada/plugin-sdk/text-runtime";
 
 export { buildXaiProvider } from "./provider-catalog.js";
@@ -79,4 +76,3 @@ export function resolveXaiTransport(params: {
     baseUrl: readStringValue(params.baseUrl),
   };
 }
-

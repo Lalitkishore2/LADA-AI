@@ -362,4 +362,3 @@ describe("session MCP runtime", () => {
     expect(await fs.readFile(startupCounterPath, "utf8")).toBe("2");
   });
 });
-

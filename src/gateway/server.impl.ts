@@ -1599,4 +1599,3 @@ export async function startGatewayServer(
     },
   };
 }
-

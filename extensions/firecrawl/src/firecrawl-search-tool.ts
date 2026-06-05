@@ -74,4 +74,3 @@ export function createFirecrawlSearchTool(api: LADAPluginApi) {
     },
   };
 }
-

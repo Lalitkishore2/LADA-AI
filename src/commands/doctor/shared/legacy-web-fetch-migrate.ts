@@ -156,4 +156,3 @@ export function resolvePluginWebFetchConfig(
   }
   return isRecord(pluginConfig.webFetch) ? pluginConfig.webFetch : undefined;
 }
-

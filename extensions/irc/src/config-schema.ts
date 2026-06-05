@@ -94,4 +94,3 @@ export const IrcConfigSchema = IrcAccountSchemaBase.extend({
 export const IrcChannelConfigSchema = buildChannelConfigSchema(IrcConfigSchema, {
   uiHints: ircChannelConfigUiHints,
 });
-

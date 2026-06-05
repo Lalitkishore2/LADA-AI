@@ -176,4 +176,3 @@ const result = await match.command.handler({ args: match.args });
 assert.deepEqual(result, { text: "paired:now" });
 
 process.stdout.write("[build-smoke] built plugin singleton smoke passed\n");
-

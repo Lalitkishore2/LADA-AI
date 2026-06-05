@@ -82,9 +82,7 @@ describe("workspace path resolution", () => {
             path: editFile,
             edits: [{ oldText: "world", newText: "lada" }],
           });
-          expect(await fs.readFile(path.join(workspaceDir, editFile), "utf8")).toBe(
-            "hello lada",
-          );
+          expect(await fs.readFile(path.join(workspaceDir, editFile), "utf8")).toBe("hello lada");
         } finally {
           cwdSpy.mockRestore();
         }
@@ -259,4 +257,3 @@ describe("sandboxed workspace paths", () => {
     });
   });
 });
-

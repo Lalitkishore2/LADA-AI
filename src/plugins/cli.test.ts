@@ -14,8 +14,7 @@ const mocks = vi.hoisted(() => ({
 }));
 
 vi.mock("./loader.js", () => ({
-  loadLADAPluginCliRegistry: (...args: unknown[]) =>
-    mocks.loadLADAPluginCliRegistry(...args),
+  loadLADAPluginCliRegistry: (...args: unknown[]) => mocks.loadLADAPluginCliRegistry(...args),
   loadLADAPlugins: (...args: unknown[]) => mocks.loadLADAPlugins(...args),
 }));
 
@@ -437,4 +436,3 @@ describe("registerPluginCliCommands", () => {
     expect(mocks.loadLADAPlugins).not.toHaveBeenCalled();
   });
 });
-

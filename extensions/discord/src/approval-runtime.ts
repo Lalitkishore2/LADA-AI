@@ -13,4 +13,3 @@ export {
   createChannelNativeOriginTargetResolver,
   doesApprovalRequestMatchChannelAccount,
 } from "lada/plugin-sdk/approval-native-runtime";
-

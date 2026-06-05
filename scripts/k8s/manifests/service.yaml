@@ -13,4 +13,3 @@ spec:
       port: 18789
       targetPort: 18789
       protocol: TCP
-

@@ -267,4 +267,3 @@ describe("matrix native approval adapter", () => {
     });
   });
 });
-

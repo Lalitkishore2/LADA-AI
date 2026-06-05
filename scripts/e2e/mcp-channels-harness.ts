@@ -396,4 +396,3 @@ export async function maybeApprovePendingBridgePairing(
   await gateway.request("device.pair.approve", { requestId: pendingRequest.requestId });
   return true;
 }
-

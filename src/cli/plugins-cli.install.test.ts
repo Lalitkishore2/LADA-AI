@@ -804,4 +804,3 @@ describe("plugins cli install", () => {
     );
   });
 });
-

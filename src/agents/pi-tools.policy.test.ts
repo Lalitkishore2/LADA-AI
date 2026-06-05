@@ -294,4 +294,3 @@ describe("resolveEffectiveToolPolicy", () => {
     expect(result.profileAlsoAllow).toEqual(["read", "write", "edit"]);
   });
 });
-

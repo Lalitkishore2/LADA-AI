@@ -59,4 +59,3 @@ describe("startBrowserControlServiceFromConfig", () => {
     expect(mocks.createBrowserRuntimeState).not.toHaveBeenCalled();
   });
 });
-

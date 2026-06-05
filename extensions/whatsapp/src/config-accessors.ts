@@ -20,4 +20,3 @@ export function resolveWhatsAppConfigDefaultTo(params: {
   const defaultTo = resolveWhatsAppAccount(params).defaultTo?.trim();
   return defaultTo || undefined;
 }
-

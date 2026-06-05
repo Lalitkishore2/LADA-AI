@@ -115,4 +115,3 @@ describe("security audit hooks ingress findings", () => {
     }
   });
 });
-

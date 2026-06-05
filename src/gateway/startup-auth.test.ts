@@ -468,4 +468,3 @@ describe("assertHooksTokenSeparateFromGatewayAuth", () => {
     ).not.toThrow();
   });
 });
-

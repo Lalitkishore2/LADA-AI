@@ -223,4 +223,3 @@ describe("matrixMessageActions", () => {
     expect(opsActions).toContain("reactions");
   });
 });
-

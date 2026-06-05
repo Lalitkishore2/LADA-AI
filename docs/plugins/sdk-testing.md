@@ -261,4 +261,3 @@ LADA_VITEST_MAX_WORKERS=1 pnpm test
 - [SDK Channel Plugins](/plugins/sdk-channel-plugins) -- channel plugin interface
 - [SDK Provider Plugins](/plugins/sdk-provider-plugins) -- provider plugin hooks
 - [Building Plugins](/plugins/building-plugins) -- getting started guide
-

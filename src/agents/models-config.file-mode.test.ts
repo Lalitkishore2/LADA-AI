@@ -45,4 +45,3 @@ describe("models-config file mode", () => {
     });
   });
 });
-

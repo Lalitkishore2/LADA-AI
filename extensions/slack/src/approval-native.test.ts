@@ -410,4 +410,3 @@ describe("slack native approval adapter", () => {
     ).toEqual({ authorized: true });
   });
 });
-

@@ -96,4 +96,3 @@ be enabled via `plugins.entries` + tool allowlists.
 
 It is **not** currently designed to be copied into
 `~/.lada/extensions` as a standalone plugin directory.
-

@@ -234,4 +234,3 @@ printf 'BBBBB22222\\t0\\tBeta Team\\r\\n'`,
     ).toBe(true);
   });
 });
-

@@ -177,4 +177,3 @@ describe("anthropic-vertex implicit provider", () => {
     expect(providers?.["anthropic-vertex"]).toBeUndefined();
   });
 });
-

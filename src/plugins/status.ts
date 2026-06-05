@@ -475,4 +475,3 @@ export function summarizePluginCompatibility(
     pluginCount: new Set(notices.map((notice) => notice.pluginId)).size,
   };
 }
-

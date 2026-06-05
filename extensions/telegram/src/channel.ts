@@ -17,10 +17,7 @@ import {
 import type { LADAConfig } from "lada/plugin-sdk/config-runtime";
 import { createChannelDirectoryAdapter } from "lada/plugin-sdk/directory-runtime";
 import { formatErrorMessage } from "lada/plugin-sdk/error-runtime";
-import {
-  resolveOutboundSendDep,
-  type OutboundSendDeps,
-} from "lada/plugin-sdk/outbound-runtime";
+import { resolveOutboundSendDep, type OutboundSendDeps } from "lada/plugin-sdk/outbound-runtime";
 import { chunkMarkdownText } from "lada/plugin-sdk/reply-runtime";
 import {
   buildOutboundBaseSessionKey,
@@ -1136,4 +1133,3 @@ export const telegramPlugin = createChatChannelPlugin({
     },
   },
 });
-

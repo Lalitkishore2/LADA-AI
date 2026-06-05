@@ -204,4 +204,3 @@ export function filterContainerGenericHints(
       !hint.includes("systemd user services are unavailable; install/enable systemd"),
   );
 }
-

@@ -31,4 +31,3 @@ export function resolveOpenAIProviderConfigRecord(
     asObjectRecord(providers?.openai) ?? asObjectRecord(config.openai) ?? asObjectRecord(config)
   );
 }
-

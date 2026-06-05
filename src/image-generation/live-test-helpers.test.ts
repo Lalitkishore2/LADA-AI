@@ -88,4 +88,3 @@ describe("image-generation live-test helpers", () => {
     expect(redactLiveApiKey("sk-proj-1234567890")).toBe("sk-proj-...7890");
   });
 });
-

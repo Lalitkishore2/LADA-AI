@@ -145,4 +145,3 @@ describe("minimax image-generation provider", () => {
     expect(fetchMock).not.toHaveBeenCalled();
   });
 });
-

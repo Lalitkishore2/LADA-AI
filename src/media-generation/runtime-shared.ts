@@ -452,4 +452,3 @@ export function buildNoCapabilityModelConfiguredMessage(params: {
       : "If you want a specific provider, also configure that provider's auth/API key first.",
   ].join(" ");
 }
-

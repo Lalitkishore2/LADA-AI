@@ -59,4 +59,3 @@ describe("qqbot file-utils downloadFile", () => {
     expect(mediaRuntimeMocks.fetchRemoteMedia).not.toHaveBeenCalled();
   });
 });
-

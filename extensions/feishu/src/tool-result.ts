@@ -14,4 +14,3 @@ export function unknownToolActionResult(action: unknown) {
 export function toolExecutionErrorResult(error: unknown) {
   return jsonToolResult({ error: formatErrorMessage(error) });
 }
-

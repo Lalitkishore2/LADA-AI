@@ -24,11 +24,7 @@ export type {
   ChannelMessageActionAdapter,
   ChannelMessageActionName,
 } from "lada/plugin-sdk/channel-contract";
-export type {
-  ChannelPlugin,
-  LADAConfig,
-  PluginRuntime,
-} from "lada/plugin-sdk/channel-core";
+export type { ChannelPlugin, LADAConfig, PluginRuntime } from "lada/plugin-sdk/channel-core";
 export { parseFiniteNumber } from "lada/plugin-sdk/infra-runtime";
 export { DEFAULT_ACCOUNT_ID } from "lada/plugin-sdk/account-id";
 export {
@@ -59,4 +55,3 @@ export {
   evaluateSupplementalContextVisibility,
   shouldIncludeSupplementalContext,
 } from "lada/plugin-sdk/security-runtime";
-

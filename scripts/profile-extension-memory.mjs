@@ -358,4 +358,3 @@ try {
   console.error(`[extension-memory] ${formatErrorMessage(error)}`);
   process.exit(1);
 }
-

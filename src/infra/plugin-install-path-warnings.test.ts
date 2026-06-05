@@ -137,4 +137,3 @@ describe("plugin install path warnings", () => {
     ]);
   });
 });
-

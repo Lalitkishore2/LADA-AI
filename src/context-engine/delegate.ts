@@ -85,4 +85,3 @@ export function buildMemorySystemPromptAddition(params: {
   const normalized = normalizeStructuredPromptSection(lines.join("\n"));
   return normalized || undefined;
 }
-

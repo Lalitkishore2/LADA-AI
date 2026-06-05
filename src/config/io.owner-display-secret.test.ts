@@ -130,4 +130,3 @@ describe("persistGeneratedOwnerDisplaySecret", () => {
     expect(state.persistWarned.has(configPath)).toBe(false);
   });
 });
-

@@ -3,4 +3,3 @@
 
 export * from "lada/plugin-sdk/nextcloud-talk";
 export { setNextcloudTalkRuntime } from "./src/runtime.js";
-

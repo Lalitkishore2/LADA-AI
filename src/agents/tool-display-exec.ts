@@ -420,4 +420,3 @@ export function resolveExecDetail(args: unknown): string | undefined {
 
   return displaySummary;
 }
-

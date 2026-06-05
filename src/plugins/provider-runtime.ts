@@ -78,10 +78,7 @@ let cachedHookProvidersByConfig = new WeakMap<
   WeakMap<NodeJS.ProcessEnv, Map<string, ProviderPlugin[]>>
 >();
 
-function resolveHookProviderCacheBucket(params: {
-  config?: LADAConfig;
-  env: NodeJS.ProcessEnv;
-}) {
+function resolveHookProviderCacheBucket(params: { config?: LADAConfig; env: NodeJS.ProcessEnv }) {
   if (!params.config) {
     let bucket = cachedHookProvidersWithoutConfig.get(params.env);
     if (!bucket) {
@@ -890,4 +887,3 @@ export async function augmentModelCatalogWithProviderPlugins(params: {
   }
   return supplemental;
 }
-

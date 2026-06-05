@@ -256,4 +256,3 @@ describe("sendDiscordComponentMessage classic message downgrade", () => {
     expect(postMock).toHaveBeenCalledTimes(1);
   });
 });
-

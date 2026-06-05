@@ -67,4 +67,3 @@ export function consumeCompactionSafeguardCancelReason(sessionManager: unknown):
   setCompactionSafeguardRuntime(sessionManager, Object.keys(next).length > 0 ? next : null);
   return reason;
 }
-

@@ -285,9 +285,7 @@ describe("model-selection", () => {
     it("round-trips normalized refs through modelKey", () => {
       const parsed = parseModelRef(" opus-4.6 ", "anthropic");
       expect(parsed).toEqual({ provider: "anthropic", model: "lada-opus-4-6" });
-      expect(modelKey(parsed?.provider ?? "", parsed?.model ?? "")).toBe(
-        "anthropic/lada-opus-4-6",
-      );
+      expect(modelKey(parsed?.provider ?? "", parsed?.model ?? "")).toBe("anthropic/lada-opus-4-6");
     });
     it.each(["", "  ", "/", "anthropic/", "/model"])("returns null for invalid ref %j", (raw) => {
       expect(parseModelRef(raw, "anthropic")).toBeNull();
@@ -1146,4 +1144,3 @@ describe("resolveSubagentConfiguredModelSelection", () => {
     );
   });
 });
-

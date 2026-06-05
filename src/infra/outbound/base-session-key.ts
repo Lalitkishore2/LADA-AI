@@ -17,4 +17,3 @@ export function buildOutboundBaseSessionKey(params: {
     identityLinks: params.cfg.session?.identityLinks,
   });
 }
-

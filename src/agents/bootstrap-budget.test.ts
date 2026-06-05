@@ -458,4 +458,3 @@ describe("bootstrap prompt warnings", () => {
     expect(optimizedTurns[0]).not.toContain("⚠ Bootstrap truncation warning:");
   });
 });
-

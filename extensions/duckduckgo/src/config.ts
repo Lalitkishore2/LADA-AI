@@ -40,4 +40,3 @@ export function resolveDdgSafeSearch(config?: LADAConfig): DdgSafeSearch {
   }
   return DEFAULT_DDG_SAFE_SEARCH;
 }
-

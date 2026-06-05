@@ -241,4 +241,3 @@ describe("buildTelegramMessageContext ACP configured bindings", () => {
     expect(ensureConfiguredBindingRouteReadyMock).toHaveBeenCalledTimes(1);
   });
 });
-

@@ -703,4 +703,3 @@ export async function sendMarkdownCardFeishu(params: {
   const card = buildMarkdownCard(cardText);
   return sendCardFeishu({ cfg, to, card, replyToMessageId, replyInThread, accountId });
 }
-

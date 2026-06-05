@@ -85,4 +85,3 @@ The onboarding preset sets `arcee/trinity-large-thinking` as the default model.
 - Tool use / function calling
 - Structured output (JSON mode and JSON schema)
 - Extended thinking (Trinity Large Thinking)
-

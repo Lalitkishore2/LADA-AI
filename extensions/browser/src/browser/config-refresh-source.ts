@@ -3,4 +3,3 @@ import { createConfigIO, getRuntimeConfigSnapshot, type LADAConfig } from "../co
 export function loadBrowserConfigForRuntimeRefresh(): LADAConfig {
   return getRuntimeConfigSnapshot() ?? createConfigIO().loadConfig();
 }
-

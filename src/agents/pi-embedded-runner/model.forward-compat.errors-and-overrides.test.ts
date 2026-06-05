@@ -381,4 +381,3 @@ describe("resolveModel forward-compat errors and overrides", () => {
     expect(result.model?.baseUrl).toBe("https://api.anthropic.com");
   });
 });
-

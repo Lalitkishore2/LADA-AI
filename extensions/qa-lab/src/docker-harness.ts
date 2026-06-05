@@ -373,4 +373,3 @@ export async function buildQaDockerHarnessImage(
 
   return { imageName };
 }
-

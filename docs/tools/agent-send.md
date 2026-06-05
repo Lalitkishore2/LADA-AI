@@ -98,4 +98,3 @@ lada agent --agent ops --message "Alert" --deliver --reply-channel telegram --re
 - [Agent CLI reference](/cli/agent)
 - [Sub-agents](/tools/subagents) — background sub-agent spawning
 - [Sessions](/concepts/session) — how session keys work
-

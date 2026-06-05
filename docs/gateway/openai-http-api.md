@@ -278,4 +278,3 @@ Notes:
 - `lada/default` is always present so one stable id works across environments.
 - Backend provider/model overrides belong in `x-lada-model`, not the OpenAI `model` field.
 - `/v1/embeddings` supports `input` as a string or array of strings.
-

@@ -157,4 +157,3 @@ If you use tool profiles or allowlists, add `web_fetch` or `group:web`:
 - [Web Search](/tools/web) -- search the web with multiple providers
 - [Web Browser](/tools/browser) -- full browser automation for JS-heavy sites
 - [Firecrawl](/tools/firecrawl) -- Firecrawl search and scrape tools
-

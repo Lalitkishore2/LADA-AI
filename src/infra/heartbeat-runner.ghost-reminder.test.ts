@@ -359,4 +359,3 @@ describe("Ghost reminder bug (issue #13317)", () => {
     });
   });
 });
-

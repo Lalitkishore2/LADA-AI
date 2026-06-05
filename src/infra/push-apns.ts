@@ -624,8 +624,7 @@ export async function resolveApnsAuthConfigFromEnv(
   if (!keyPath) {
     return {
       ok: false,
-      error:
-        "APNs private key missing: set LADA_APNS_PRIVATE_KEY_P8 or LADA_APNS_PRIVATE_KEY_PATH",
+      error: "APNs private key missing: set LADA_APNS_PRIVATE_KEY_P8 or LADA_APNS_PRIVATE_KEY_PATH",
     };
   }
   try {
@@ -1160,4 +1159,3 @@ export async function sendApnsExecApprovalResolvedWake(
 }
 
 export { type ApnsRelayConfig, type ApnsRelayConfigResolution, resolveApnsRelayConfigFromEnv };
-

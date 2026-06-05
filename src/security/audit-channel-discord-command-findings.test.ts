@@ -70,4 +70,3 @@ describe("security audit discord command findings", () => {
     });
   });
 });
-

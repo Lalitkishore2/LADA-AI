@@ -73,4 +73,3 @@ export function applyOpencodeGoModelDefault(cfg: LADAConfig): {
 } {
   return applyAgentDefaultPrimaryModel({ cfg, model: OPENCODE_GO_DEFAULT_MODEL_REF });
 }
-

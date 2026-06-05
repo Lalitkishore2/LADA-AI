@@ -529,4 +529,3 @@ export function isBundledPluginExtensionPath(params: {
       normalizedModulePath === root || normalizedModulePath.startsWith(`${root}${path.sep}`),
   );
 }
-

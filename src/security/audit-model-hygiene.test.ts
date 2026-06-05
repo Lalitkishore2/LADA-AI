@@ -53,4 +53,3 @@ describe("security audit model hygiene findings", () => {
     }
   });
 });
-

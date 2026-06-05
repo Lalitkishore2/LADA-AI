@@ -54,4 +54,3 @@ export async function invokeRegisteredNodeHostCommand(
   }
   return await match.command.handle(paramsJSON);
 }
-

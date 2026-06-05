@@ -172,4 +172,3 @@ describe("ACP binding cutover schema", () => {
     expect(parsed.success).toBe(true);
   });
 });
-

@@ -110,4 +110,3 @@ openhue set room "Living Room" --on --brightness 10
 - Bridge must be on local network
 - First run requires button press on Hue bridge to pair
 - Colors only work on color-capable bulbs (not white-only)
-

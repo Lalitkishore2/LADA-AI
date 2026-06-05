@@ -22,4 +22,3 @@ describe("auth choice legacy aliases", () => {
     expect(resolveLegacyAuthChoiceAliasesForCli()).toEqual(["lada-cli", "codex-cli"]);
   });
 });
-

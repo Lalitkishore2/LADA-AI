@@ -122,4 +122,3 @@ Ensures `qrcode-terminal` loads under the supported Docker Node runtimes (Node 2
 ```bash
 pnpm test:docker:qr
 ```
-

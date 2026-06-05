@@ -420,4 +420,3 @@ describe("resolveNextcloudTalkAccount", () => {
     expect(configured).toBe(false);
   });
 });
-

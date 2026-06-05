@@ -25,4 +25,3 @@ export const nextcloudTalkApprovalAuth = createResolvedApproverActionAuthAdapter
   },
   normalizeSenderId: (value) => normalizeNextcloudTalkApproverId(value),
 });
-

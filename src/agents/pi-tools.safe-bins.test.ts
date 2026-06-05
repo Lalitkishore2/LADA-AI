@@ -10,10 +10,7 @@ import { captureEnv } from "../test-utils/env.js";
 const bundledPluginsDirSnapshot = captureEnv(["LADA_BUNDLED_PLUGINS_DIR"]);
 
 beforeAll(() => {
-  process.env.LADA_BUNDLED_PLUGINS_DIR = path.join(
-    os.tmpdir(),
-    "lada-test-no-bundled-extensions",
-  );
+  process.env.LADA_BUNDLED_PLUGINS_DIR = path.join(os.tmpdir(), "lada-test-no-bundled-extensions");
 });
 
 afterAll(() => {
@@ -291,4 +288,3 @@ describe("createLADACodingTools safeBins", () => {
     );
   });
 });
-

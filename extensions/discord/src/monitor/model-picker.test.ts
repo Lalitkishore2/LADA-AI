@@ -725,4 +725,3 @@ describe("Discord model picker recents view", () => {
     expect(recentBtn.label).toContain("anthropic/lada-sonnet-4-5");
   });
 });
-

@@ -1,19 +1,24 @@
+import { useEffect } from "react";
 import { c as _c } from "react/compiler-runtime";
-import { useEffect } from 'react';
-import { useNotifications } from 'src/context/notifications.js';
-import { useAppState, useSetAppState } from 'src/state/AppState.js';
-import { type CooldownReason, isFastModeEnabled, onCooldownExpired, onCooldownTriggered, onFastModeOverageRejection, onOrgFastModeChanged } from 'src/utils/fastMode.js';
-import { formatDuration } from 'src/utils/format.js';
-import { getIsRemoteMode } from '../../bootstrap/state.js';
-const COOLDOWN_STARTED_KEY = 'fast-mode-cooldown-started';
-const COOLDOWN_EXPIRED_KEY = 'fast-mode-cooldown-expired';
-const ORG_CHANGED_KEY = 'fast-mode-org-changed';
-const OVERAGE_REJECTED_KEY = 'fast-mode-overage-rejected';
+import { useNotifications } from "src/context/notifications.js";
+import { useAppState, useSetAppState } from "src/state/AppState.js";
+import {
+  type CooldownReason,
+  isFastModeEnabled,
+  onCooldownExpired,
+  onCooldownTriggered,
+  onFastModeOverageRejection,
+  onOrgFastModeChanged,
+} from "src/utils/fastMode.js";
+import { formatDuration } from "src/utils/format.js";
+import { getIsRemoteMode } from "../../bootstrap/state.js";
+const COOLDOWN_STARTED_KEY = "fast-mode-cooldown-started";
+const COOLDOWN_EXPIRED_KEY = "fast-mode-cooldown-expired";
+const ORG_CHANGED_KEY = "fast-mode-org-changed";
+const OVERAGE_REJECTED_KEY = "fast-mode-overage-rejected";
 export function useFastModeNotification() {
   const $ = _c(13);
-  const {
-    addNotification
-  } = useNotifications();
+  const { addNotification } = useNotifications();
   const isFastMode = useAppState(_temp);
   const setAppState = useSetAppState();
   let t0;
@@ -26,13 +31,13 @@ export function useFastModeNotification() {
       if (!isFastModeEnabled()) {
         return;
       }
-      return onOrgFastModeChanged(orgEnabled => {
+      return onOrgFastModeChanged((orgEnabled) => {
         if (orgEnabled) {
           addNotification({
             key: ORG_CHANGED_KEY,
             color: "fastMode",
             priority: "immediate",
-            text: "Fast mode is now available \xB7 /fast to turn on"
+            text: "Fast mode is now available \xB7 /fast to turn on",
           });
         } else {
           if (isFastMode) {
@@ -41,7 +46,7 @@ export function useFastModeNotification() {
               key: ORG_CHANGED_KEY,
               color: "warning",
               priority: "immediate",
-              text: "Fast mode has been disabled by your organization"
+              text: "Fast mode has been disabled by your organization",
             });
           }
         }
@@ -68,13 +73,13 @@ export function useFastModeNotification() {
       if (!isFastModeEnabled()) {
         return;
       }
-      return onFastModeOverageRejection(message => {
+      return onFastModeOverageRejection((message) => {
         setAppState(_temp3);
         addNotification({
           key: OVERAGE_REJECTED_KEY,
           color: "warning",
           priority: "immediate",
-          text: message
+          text: message,
         });
       });
     };
@@ -100,7 +105,7 @@ export function useFastModeNotification() {
       }
       const unsubTriggered = onCooldownTriggered((resetAt, reason) => {
         const resetIn = formatDuration(resetAt - Date.now(), {
-          hideTrailingZeros: true
+          hideTrailingZeros: true,
         });
         const message_0 = getCooldownMessage(reason, resetIn);
         addNotification({
@@ -108,7 +113,7 @@ export function useFastModeNotification() {
           invalidates: [COOLDOWN_EXPIRED_KEY],
           text: message_0,
           color: "warning",
-          priority: "immediate"
+          priority: "immediate",
         });
       });
       const unsubExpired = onCooldownExpired(() => {
@@ -117,7 +122,7 @@ export function useFastModeNotification() {
           invalidates: [COOLDOWN_STARTED_KEY],
           color: "fastMode",
           text: "Fast limit reset \xB7 now using fast mode",
-          priority: "immediate"
+          priority: "immediate",
         });
       });
       return () => {
@@ -139,13 +144,13 @@ export function useFastModeNotification() {
 function _temp3(prev_0) {
   return {
     ...prev_0,
-    fastMode: false
+    fastMode: false,
   };
 }
 function _temp2(prev) {
   return {
     ...prev,
-    fastMode: false
+    fastMode: false,
   };
 }
 function _temp(s) {
@@ -153,9 +158,9 @@ function _temp(s) {
 }
 function getCooldownMessage(reason: CooldownReason, resetIn: string): string {
   switch (reason) {
-    case 'overloaded':
+    case "overloaded":
       return `Fast mode overloaded and is temporarily unavailable · resets in ${resetIn}`;
-    case 'rate_limit':
+    case "rate_limit":
       return `Fast limit reached and temporarily disabled · resets in ${resetIn}`;
   }
 }

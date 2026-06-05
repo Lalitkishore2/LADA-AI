@@ -223,4 +223,3 @@ describe("handleModelsCommand", () => {
     expect(result?.reply?.text).toContain("localai");
   });
 });
-

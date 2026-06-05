@@ -166,4 +166,3 @@ describe("bundled plugin naming guardrails", () => {
     });
   });
 });
-

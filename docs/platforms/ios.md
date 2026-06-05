@@ -237,4 +237,3 @@ lada nodes invoke --node "iOS Node" --command canvas.snapshot --params '{"maxWid
 - [Pairing](/channels/pairing)
 - [Discovery](/gateway/discovery)
 - [Bonjour](/gateway/bonjour)
-

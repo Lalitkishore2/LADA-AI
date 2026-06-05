@@ -276,4 +276,3 @@ describe("monitorMSTeamsProvider lifecycle", () => {
     await task;
   });
 });
-

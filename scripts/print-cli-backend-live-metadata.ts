@@ -65,4 +65,3 @@ process.stdout.write(
     2,
   ),
 );
-

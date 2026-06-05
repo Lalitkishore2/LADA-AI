@@ -160,4 +160,3 @@ export function resolveTwitchSnapshotAccountId(
     Object.entries(accountMap).find(([, value]) => value === account)?.[0] ?? DEFAULT_ACCOUNT_ID
   );
 }
-

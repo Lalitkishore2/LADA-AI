@@ -40,4 +40,3 @@ describe("runEmbeddedAttempt bootstrap warning prompt assembly", () => {
     expect(systemPrompt).toContain("hello");
   });
 });
-

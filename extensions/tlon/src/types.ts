@@ -158,4 +158,3 @@ export function listTlonAccountIds(cfg: LADAConfig): string[] {
     implicitAccountId: base.ship ? DEFAULT_ACCOUNT_ID : undefined,
   });
 }
-

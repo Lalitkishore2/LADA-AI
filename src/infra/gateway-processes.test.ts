@@ -194,4 +194,3 @@ describe("gateway-processes", () => {
     expect(formatGatewayPidList([1, 2, 3])).toBe("1, 2, 3");
   });
 });
-

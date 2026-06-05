@@ -143,4 +143,3 @@ describe("telegram mention-skip silent ingest", () => {
     expect(internalHookMocks.triggerInternalHook).toHaveBeenCalledTimes(1);
   });
 });
-

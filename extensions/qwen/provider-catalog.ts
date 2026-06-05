@@ -10,4 +10,3 @@ export function buildQwenProvider(): ModelProviderConfig {
 }
 
 export const buildModelStudioProvider = buildQwenProvider;
-

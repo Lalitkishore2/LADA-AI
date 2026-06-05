@@ -57,11 +57,7 @@ function setZalouserAccountScopedConfig(
   });
 }
 
-function setZalouserDmPolicy(
-  cfg: LADAConfig,
-  accountId: string,
-  policy: DmPolicy,
-): LADAConfig {
+function setZalouserDmPolicy(cfg: LADAConfig, accountId: string, policy: DmPolicy): LADAConfig {
   const resolvedAccountId = normalizeAccountId(accountId) ?? DEFAULT_ACCOUNT_ID;
   const resolved = resolveZalouserAccountSync({ cfg, accountId: resolvedAccountId });
   return setZalouserAccountScopedConfig(
@@ -468,4 +464,3 @@ export const zalouserSetupWizard: ChannelSetupWizard = {
   },
   dmPolicy: zalouserDmPolicy,
 };
-

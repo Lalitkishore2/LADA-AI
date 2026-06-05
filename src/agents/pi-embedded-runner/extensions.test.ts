@@ -91,4 +91,3 @@ describe("buildEmbeddedExtensionFactories", () => {
     expect(factories).toContain(contextPruningExtension);
   });
 });
-

@@ -135,4 +135,3 @@ export function maybeRepairLegacyToolsBySenderKeys(cfg: LADAConfig): {
 
   return { config: next, changes };
 }
-

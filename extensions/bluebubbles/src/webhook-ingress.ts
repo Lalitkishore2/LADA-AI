@@ -8,4 +8,3 @@ export {
   resolveWebhookTargetWithAuthOrRejectSync,
   withResolvedWebhookRequestPipeline,
 } from "lada/plugin-sdk/webhook-ingress";
-

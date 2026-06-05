@@ -21,4 +21,3 @@ export {
 } from "lada/plugin-sdk/status-helpers";
 export { createPluginRuntimeStore } from "lada/plugin-sdk/runtime-store";
 export { dispatchInboundReplyWithBase } from "lada/plugin-sdk/inbound-reply-dispatch";
-

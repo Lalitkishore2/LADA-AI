@@ -96,4 +96,3 @@ export function listEnabledDiscordAccounts(cfg: LADAConfig): ResolvedDiscordAcco
     .map((accountId) => resolveDiscordAccount({ cfg, accountId }))
     .filter((account) => account.enabled);
 }
-

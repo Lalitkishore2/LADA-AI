@@ -66,4 +66,3 @@ lada onboard --opencode-go-api-key "$OPENCODE_API_KEY"
   Gemini thought-signature sanitation there without enabling native Gemini
   replay validation or bootstrap rewrites.
 - Non-Gemini OpenCode refs keep the minimal OpenAI-compatible replay policy.
-

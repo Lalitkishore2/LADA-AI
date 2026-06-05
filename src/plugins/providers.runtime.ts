@@ -216,4 +216,3 @@ export function resolvePluginProviders(params: {
     pluginId: entry.pluginId,
   }));
 }
-

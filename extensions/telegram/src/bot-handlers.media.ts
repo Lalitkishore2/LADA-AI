@@ -38,4 +38,3 @@ export function resolveInboundMediaFileId(msg: Message): string | undefined {
     msg.voice?.file_id
   );
 }
-

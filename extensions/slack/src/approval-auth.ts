@@ -37,4 +37,3 @@ export const slackApprovalAuth = createResolvedApproverActionAuthAdapter({
   resolveApprovers: ({ cfg, accountId }) => getSlackApprovalApprovers({ cfg, accountId }),
   normalizeSenderId: (value) => normalizeSlackApproverId(value),
 });
-

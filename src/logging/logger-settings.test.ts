@@ -79,4 +79,3 @@ describe("getResolvedLoggerSettings", () => {
     expect(fallbackRequireMock).not.toHaveBeenCalled();
   });
 });
-

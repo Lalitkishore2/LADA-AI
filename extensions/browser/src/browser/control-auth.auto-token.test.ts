@@ -205,4 +205,3 @@ describe("ensureBrowserControlAuth", () => {
     expect(mocks.ensureGatewayStartupAuth).toHaveBeenCalledTimes(1);
   });
 });
-

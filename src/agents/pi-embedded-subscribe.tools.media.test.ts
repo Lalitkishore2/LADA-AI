@@ -299,4 +299,3 @@ describe("extractToolResultMediaPaths", () => {
     ).toEqual(["https://example.com/screenshot.png"]);
   });
 });
-

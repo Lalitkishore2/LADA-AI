@@ -53,4 +53,3 @@ export function applyLitellmProviderConfig(cfg: LADAConfig): LADAConfig {
 export function applyLitellmConfig(cfg: LADAConfig): LADAConfig {
   return litellmPresetAppliers.applyConfig(cfg);
 }
-

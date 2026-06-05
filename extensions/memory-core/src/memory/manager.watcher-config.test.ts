@@ -178,4 +178,3 @@ describe("memory watcher config", () => {
     );
   });
 });
-

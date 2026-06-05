@@ -45,11 +45,7 @@ async function writePluginFixture(params: {
   );
 }
 
-async function writeBundleFixture(params: {
-  dir: string;
-  format: "codex" | "lada";
-  name: string;
-}) {
+async function writeBundleFixture(params: { dir: string; format: "codex" | "lada"; name: string }) {
   await mkdirSafe(params.dir);
   const manifestDir = path.join(
     params.dir,
@@ -587,4 +583,3 @@ describe("config plugin validation", () => {
     }
   });
 });
-

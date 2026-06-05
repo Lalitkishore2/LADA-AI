@@ -137,4 +137,3 @@ describe("runDaemonInstall integration", () => {
     expect(installEnv?.LADA_GATEWAY_TOKEN).toBeUndefined();
   });
 });
-

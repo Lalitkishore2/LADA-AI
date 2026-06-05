@@ -1,0 +1,159 @@
+{
+  "id": "b6d1b65e",
+  "timestamp": "2026-06-02T23:46:28.919913",
+  "duration_ms": 6052.034139633179,
+  "summary": {
+    "total_checks": 5,
+    "passed": 5,
+    "failed": 0,
+    "warnings": 0
+  },
+  "results": [
+    {
+      "id": "env-config",
+      "name": "Environment Configuration",
+      "category": "config",
+      "severity": "info",
+      "passed": true,
+      "message": "2 AI provider key(s) configured",
+      "details": {
+        "configured_providers": ["GEMINI_API_KEY", "GROQ_API_KEY"],
+        "warnings": []
+      },
+      "duration_ms": 0.018835067749023438,
+      "timestamp": "2026-06-02T23:46:22.868710",
+      "fixable": false,
+      "fix_id": null,
+      "fix_description": ""
+    },
+    {
+      "id": "python-version",
+      "name": "Python Version",
+      "category": "dependency",
+      "severity": "info",
+      "passed": true,
+      "message": "Python 3.14.5",
+      "details": {},
+      "duration_ms": 0.0069141387939453125,
+      "timestamp": "2026-06-02T23:46:22.868373",
+      "fixable": false,
+      "fix_id": null,
+      "fix_description": ""
+    },
+    {
+      "id": "storage-access",
+      "name": "Storage Access",
+      "category": "storage",
+      "severity": "info",
+      "passed": true,
+      "message": "Data directory accessible: data",
+      "details": {
+        "path": "data"
+      },
+      "duration_ms": 1.9791126251220703,
+      "timestamp": "2026-06-02T23:46:22.871294",
+      "fixable": false,
+      "fix_id": null,
+      "fix_description": ""
+    },
+    {
+      "id": "core-modules",
+      "name": "Core Modules",
+      "category": "module",
+      "severity": "info",
+      "passed": true,
+      "message": "All 6 core modules available",
+      "details": {
+        "modules": {
+          "lada_ai_router": "ok",
+          "lada_jarvis_core": "ok",
+          "lada_memory": "ok",
+          "modules.providers.provider_manager": "ok",
+          "modules.tool_registry": "ok",
+          "modules.session_manager": "ok"
+        }
+      },
+      "duration_ms": 4269.988298416138,
+      "timestamp": "2026-06-02T23:46:27.138507",
+      "fixable": false,
+      "fix_id": null,
+      "fix_description": ""
+    },
+    {
+      "id": "provider-connectivity",
+      "name": "AI Provider Connectivity",
+      "category": "provider",
+      "severity": "info",
+      "passed": true,
+      "message": "4/4 providers healthy",
+      "details": {
+        "providers": {
+          "ollama-local": {
+            "provider_id": "ollama-local",
+            "name": "Local Ollama",
+            "status": "available",
+            "available": true,
+            "local": true,
+            "priority": 1,
+            "avg_latency_ms": 0,
+            "total_requests": 0,
+            "total_errors": 0,
+            "last_error": ""
+          },
+          "google": {
+            "provider_id": "google",
+            "name": "Google Gemini",
+            "status": "available",
+            "available": true,
+            "local": false,
+            "priority": 2,
+            "avg_latency_ms": 0,
+            "total_requests": 0,
+            "total_errors": 0,
+            "last_error": ""
+          },
+          "groq": {
+            "provider_id": "groq",
+            "name": "Groq Cloud",
+            "status": "available",
+            "available": true,
+            "local": false,
+            "priority": 3,
+            "avg_latency_ms": 0,
+            "total_requests": 0,
+            "total_errors": 0,
+            "last_error": ""
+          },
+          "nvidia": {
+            "provider_id": "nvidia",
+            "name": "Nvidia NIM",
+            "status": "available",
+            "available": true,
+            "local": false,
+            "priority": 12,
+            "avg_latency_ms": 0,
+            "total_requests": 0,
+            "total_errors": 0,
+            "last_error": ""
+          }
+        }
+      },
+      "duration_ms": 6050.096750259399,
+      "timestamp": "2026-06-02T23:46:28.918971",
+      "fixable": false,
+      "fix_id": null,
+      "fix_description": ""
+    }
+  ],
+  "system_info": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python_version": "3.14.5",
+    "hostname": "LALIT",
+    "timestamp": "2026-06-02T23:46:28.951538",
+    "memory": {
+      "total_gb": 15.31,
+      "available_gb": 4.38,
+      "percent_used": 71.4
+    }
+  }
+}

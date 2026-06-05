@@ -230,4 +230,3 @@ export function registerFeishuWikiTools(api: LADAPluginApi) {
 
   api.logger.info?.(`feishu_wiki: Registered feishu_wiki tool`);
 }
-

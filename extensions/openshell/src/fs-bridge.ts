@@ -356,4 +356,3 @@ async function resolveCanonicalCandidate(targetPath: string): Promise<string> {
     cursor = parent;
   }
 }
-

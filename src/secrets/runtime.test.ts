@@ -125,4 +125,3 @@ describe("secrets runtime snapshot", () => {
     ).rejects.toThrow(/must not include "\." or "\.\." path segments/i);
   });
 });
-

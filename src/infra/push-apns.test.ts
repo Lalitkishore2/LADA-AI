@@ -479,4 +479,3 @@ describe("push APNs send semantics", () => {
     });
   });
 });
-

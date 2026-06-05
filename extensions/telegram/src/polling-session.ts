@@ -1,9 +1,5 @@
 import { type RunOptions, run } from "@grammyjs/runner";
-import {
-  computeBackoff,
-  formatDurationPrecise,
-  sleepWithAbort,
-} from "lada/plugin-sdk/runtime-env";
+import { computeBackoff, formatDurationPrecise, sleepWithAbort } from "lada/plugin-sdk/runtime-env";
 import { formatErrorMessage } from "lada/plugin-sdk/ssrf-runtime";
 import { withTelegramApiErrorLogging } from "./api-logging.js";
 import { createTelegramBot } from "./bot.js";
@@ -454,4 +450,3 @@ const isGetUpdatesConflict = (err: unknown) => {
     .toLowerCase();
   return haystack.includes("getupdates");
 };
-

@@ -274,4 +274,3 @@ describe("raw API error payload helpers", () => {
     expect(getApiErrorPayloadFingerprint(raw)).toContain("req_123");
   });
 });
-

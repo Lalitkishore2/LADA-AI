@@ -265,4 +265,3 @@ node --import tsx scripts/lada-npm-postpublish-verify.ts <published-version>
 ## GHSA advisory work
 
 - Use `lada-ghsa-maintainer` for GHSA advisory inspection, patch/publish flow, private-fork validation, and GHSA API-specific publish checks.
-

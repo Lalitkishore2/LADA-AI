@@ -554,4 +554,3 @@ describe("resolveGatewayCredentialsFromValues", () => {
     expect(resolved).toEqual({ token: "real-token-value", password: "real-password" }); // pragma: allowlist secret
   });
 });
-

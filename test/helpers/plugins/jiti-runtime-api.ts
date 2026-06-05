@@ -236,4 +236,3 @@ console.log(
 
   return JSON.parse(raw) as Record<string, string>;
 }
-

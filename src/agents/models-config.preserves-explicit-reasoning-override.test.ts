@@ -22,8 +22,7 @@ beforeEach(async () => {
   vi.resetModules();
   ({ clearConfigCache, clearRuntimeConfigSnapshot } = await import("../config/config.js"));
   ({ clearRuntimeAuthProfileStoreSnapshots } = await import("./auth-profiles/store.js"));
-  ({ ensureLADAModelsJson, resetModelsJsonReadyCacheForTest } =
-    await import("./models-config.js"));
+  ({ ensureLADAModelsJson, resetModelsJsonReadyCacheForTest } = await import("./models-config.js"));
   ({ readGeneratedModelsJson } = await import("./models-config.test-utils.js"));
   clearRuntimeAuthProfileStoreSnapshots();
   clearRuntimeConfigSnapshot();
@@ -145,4 +144,3 @@ describe("models-config: explicit reasoning override", () => {
     });
   });
 });
-

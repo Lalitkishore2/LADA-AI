@@ -156,4 +156,3 @@ describe("vydra video-generation provider", () => {
     });
   });
 });
-

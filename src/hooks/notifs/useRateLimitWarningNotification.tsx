@@ -1,18 +1,16 @@
+import * as React from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { c as _c } from "react/compiler-runtime";
-import * as React from 'react';
-import { useEffect, useMemo, useRef, useState } from 'react';
-import { useNotifications } from 'src/context/notifications.js';
-import { Text } from 'src/ink.js';
-import { getRateLimitWarning, getUsingOverageText } from 'src/services/ladaAiLimits.js';
-import { useLADAAiLimits } from 'src/services/ladaAiLimitsHook.js';
-import { getSubscriptionType } from 'src/utils/auth.js';
-import { hasLADAAiBillingAccess } from 'src/utils/billing.js';
-import { getIsRemoteMode } from '../../bootstrap/state.js';
+import { useNotifications } from "src/context/notifications.js";
+import { Text } from "src/ink.js";
+import { getRateLimitWarning, getUsingOverageText } from "src/services/ladaAiLimits.js";
+import { useLADAAiLimits } from "src/services/ladaAiLimitsHook.js";
+import { getSubscriptionType } from "src/utils/auth.js";
+import { hasLADAAiBillingAccess } from "src/utils/billing.js";
+import { getIsRemoteMode } from "../../bootstrap/state.js";
 export function useRateLimitWarningNotification(model) {
   const $ = _c(17);
-  const {
-    addNotification
-  } = useNotifications();
+  const { addNotification } = useNotifications();
   const ladaAiLimits = useLADAAiLimits();
   let t0;
   if ($[0] !== ladaAiLimits || $[1] !== model) {
@@ -54,16 +52,25 @@ export function useRateLimitWarningNotification(model) {
   const [hasShownOverageNotification, setHasShownOverageNotification] = useState(false);
   let t4;
   let t5;
-  if ($[7] !== addNotification || $[8] !== ladaAiLimits.isUsingOverage || $[9] !== hasShownOverageNotification || $[10] !== usingOverageText) {
+  if (
+    $[7] !== addNotification ||
+    $[8] !== ladaAiLimits.isUsingOverage ||
+    $[9] !== hasShownOverageNotification ||
+    $[10] !== usingOverageText
+  ) {
     t4 = () => {
       if (getIsRemoteMode()) {
         return;
       }
-      if (ladaAiLimits.isUsingOverage && !hasShownOverageNotification && (!isTeamOrEnterprise || hasBillingAccess)) {
+      if (
+        ladaAiLimits.isUsingOverage &&
+        !hasShownOverageNotification &&
+        (!isTeamOrEnterprise || hasBillingAccess)
+      ) {
         addNotification({
           key: "limit-reached",
           text: usingOverageText,
-          priority: "immediate"
+          priority: "immediate",
         });
         setHasShownOverageNotification(true);
       } else {
@@ -72,7 +79,14 @@ export function useRateLimitWarningNotification(model) {
         }
       }
     };
-    t5 = [ladaAiLimits.isUsingOverage, usingOverageText, hasShownOverageNotification, addNotification, hasBillingAccess, isTeamOrEnterprise];
+    t5 = [
+      ladaAiLimits.isUsingOverage,
+      usingOverageText,
+      hasShownOverageNotification,
+      addNotification,
+      hasBillingAccess,
+      isTeamOrEnterprise,
+    ];
     $[7] = addNotification;
     $[8] = ladaAiLimits.isUsingOverage;
     $[9] = hasShownOverageNotification;
@@ -95,8 +109,12 @@ export function useRateLimitWarningNotification(model) {
         shownWarningRef.current = rateLimitWarning;
         addNotification({
           key: "rate-limit-warning",
-          jsx: <Text><Text color="warning">{rateLimitWarning}</Text></Text>,
-          priority: "high"
+          jsx: (
+            <Text>
+              <Text color="warning">{rateLimitWarning}</Text>
+            </Text>
+          ),
+          priority: "high",
         });
       }
     };

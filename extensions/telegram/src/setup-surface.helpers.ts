@@ -105,4 +105,3 @@ export const telegramSetupDmPolicy: ChannelSetupDmPolicy = {
   },
   promptAllowFrom: promptTelegramAllowFromForAccount,
 };
-

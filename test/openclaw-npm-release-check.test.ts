@@ -390,4 +390,3 @@ describe("collectReleasePackageMetadataErrors", () => {
     ).toContain('package.json peerDependenciesMeta["node-llama-cpp"].optional must be true.');
   });
 });
-

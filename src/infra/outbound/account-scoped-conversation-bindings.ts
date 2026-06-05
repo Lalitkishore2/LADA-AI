@@ -345,4 +345,3 @@ export function resetAccountScopedConversationBindingsForTests(params: { stateKe
   state.managersByAccountId.clear();
   state.bindingsByAccountConversation.clear();
 }
-

@@ -956,4 +956,3 @@ describe("sendTypingMatrix", () => {
     expect(setTyping).toHaveBeenCalledWith("!room:example", true, 30_000);
   });
 });
-

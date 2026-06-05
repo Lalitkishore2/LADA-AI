@@ -804,4 +804,3 @@ export const tr: TranslationMap = {
     },
   },
 };
-

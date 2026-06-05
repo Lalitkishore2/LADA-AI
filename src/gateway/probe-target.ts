@@ -17,4 +17,3 @@ export function resolveGatewayProbeTarget(cfg: LADAConfig): GatewayProbeTargetRe
     remoteUrlMissing,
   };
 }
-

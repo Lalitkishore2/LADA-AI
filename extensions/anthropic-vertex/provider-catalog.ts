@@ -63,4 +63,3 @@ export function buildAnthropicVertexProvider(params?: {
     models: buildAnthropicVertexCatalog(),
   };
 }
-

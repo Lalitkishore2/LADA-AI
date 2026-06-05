@@ -72,10 +72,7 @@ export {
 export { normalizeAccountId, resolveThreadSessionKeys } from "lada/plugin-sdk/routing";
 export { resolveAllowlistMatchSimple } from "lada/plugin-sdk/allow-from";
 export { registerPluginHttpRoute } from "lada/plugin-sdk/webhook-targets";
-export {
-  isRequestBodyLimitError,
-  readRequestBodyWithLimit,
-} from "lada/plugin-sdk/webhook-ingress";
+export { isRequestBodyLimitError, readRequestBodyWithLimit } from "lada/plugin-sdk/webhook-ingress";
 export {
   applyAccountNameToChannelSection,
   applySetupAccountConfigPatch,
@@ -88,4 +85,3 @@ export {
 export { normalizeProviderId } from "lada/plugin-sdk/provider-model-shared";
 export { registerSlashCommandRoute } from "./src/mattermost/slash-state.js";
 export { setMattermostRuntime } from "./src/runtime.js";
-

@@ -723,9 +723,7 @@ export function registerControlUiAndPairingSuite(): void {
     const { server, ws, port, prevToken } = await startControlUiServerWithClient("secret");
     ws.close();
 
-    const { identityPath, identity } = await createOperatorIdentityFixture(
-      "lada-bootstrap-node-",
-    );
+    const { identityPath, identity } = await createOperatorIdentityFixture("lada-bootstrap-node-");
     const client = {
       id: "lada-ios",
       version: "2026.3.30",
@@ -1331,8 +1329,7 @@ export function registerControlUiAndPairingSuite(): void {
     ws.close();
     const wsDockerCli = await openWs(port, { host: "172.17.0.2:18789" });
     try {
-      const { identity, identityPath } =
-        await createOperatorIdentityFixture("lada-cli-docker-");
+      const { identity, identityPath } = await createOperatorIdentityFixture("lada-cli-docker-");
       const nonce = await readConnectChallengeNonce(wsDockerCli);
       const dockerCli = await connectReq(wsDockerCli, {
         token: "secret",
@@ -1419,4 +1416,3 @@ export function registerControlUiAndPairingSuite(): void {
     }
   });
 }
-

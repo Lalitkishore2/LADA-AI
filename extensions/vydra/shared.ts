@@ -295,4 +295,3 @@ export async function resolveCompletedVydraPayload(params: {
     kind: params.kind,
   });
 }
-

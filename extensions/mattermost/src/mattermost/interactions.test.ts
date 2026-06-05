@@ -878,4 +878,3 @@ describe("createMattermostInteractionHandler", () => {
     expect(dispatchButtonClick).not.toHaveBeenCalled();
   });
 });
-

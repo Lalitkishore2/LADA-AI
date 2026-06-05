@@ -100,4 +100,3 @@ if (typeof result.status === "number") {
 }
 
 process.exit(1);
-

@@ -171,4 +171,3 @@ describe("matrixOutbound cfg threading", () => {
     );
   });
 });
-

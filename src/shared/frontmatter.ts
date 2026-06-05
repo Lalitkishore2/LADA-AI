@@ -141,4 +141,3 @@ export function applyLADAManifestInstallCommonFields<
   }
   return spec;
 }
-

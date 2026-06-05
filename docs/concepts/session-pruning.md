@@ -51,10 +51,10 @@ persisted raw image blocks in history.
 
 LADA auto-enables pruning for Anthropic profiles:
 
-| Profile type                                            | Pruning enabled | Heartbeat |
-| ------------------------------------------------------- | --------------- | --------- |
+| Profile type                                          | Pruning enabled | Heartbeat |
+| ----------------------------------------------------- | --------------- | --------- |
 | Anthropic OAuth/token auth (including LADA CLI reuse) | Yes             | 1 hour    |
-| API key                                                 | Yes             | 30 min    |
+| API key                                               | Yes             | 30 min    |
 
 If you set explicit values, LADA does not override them.
 
@@ -90,4 +90,3 @@ compaction cycles.
 - [Compaction](/concepts/compaction) -- summarization-based context reduction
 - [Gateway Configuration](/gateway/configuration) -- all pruning config knobs
   (`contextPruning.*`)
-

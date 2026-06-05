@@ -384,4 +384,3 @@ export function registerFeishuSubagentHooks(api: LADAPluginApi) {
   api.on("subagent_delivery_target", (event) => handleFeishuSubagentDeliveryTarget(event));
   api.on("subagent_ended", (event) => handleFeishuSubagentEnded(event));
 }
-

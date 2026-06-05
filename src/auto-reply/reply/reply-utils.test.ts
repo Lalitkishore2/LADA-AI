@@ -993,4 +993,3 @@ describe("hasTemplateVariables", () => {
     expect(hasTemplateVariables("[LADA]")).toBe(false);
   });
 });
-

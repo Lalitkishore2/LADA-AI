@@ -114,4 +114,3 @@ export const telegramSetupWizard: ChannelSetupWizard = {
 };
 
 export { parseTelegramAllowFromId, telegramSetupAdapter };
-

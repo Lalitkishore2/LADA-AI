@@ -182,4 +182,3 @@ export async function createEmbeddingProvider(
     throw wrapped;
   }
 }
-

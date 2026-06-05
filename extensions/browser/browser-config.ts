@@ -15,4 +15,3 @@ export {
   type ResolvedBrowserProfile,
 } from "./src/browser/config.js";
 export { DEFAULT_UPLOAD_DIR } from "./src/browser/paths.js";
-

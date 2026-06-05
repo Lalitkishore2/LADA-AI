@@ -57,4 +57,3 @@ describeLive("openrouter plugin live", () => {
     expect(response.choices[0]?.message?.content?.trim()).toMatch(/^OK[.!]?$/);
   }, 30_000);
 });
-

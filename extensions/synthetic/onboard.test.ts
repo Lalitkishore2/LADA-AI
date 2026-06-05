@@ -35,4 +35,3 @@ describe("synthetic onboard", () => {
     expect(ids).toContain(SYNTHETIC_DEFAULT_MODEL_REF.replace(/^synthetic\//, ""));
   });
 });
-

@@ -55,4 +55,3 @@ export function stubEmptyGatewayEnv() {
   vi.stubEnv("LADA_GATEWAY_TOKEN", "");
   vi.stubEnv("LADA_GATEWAY_URL", "");
 }
-

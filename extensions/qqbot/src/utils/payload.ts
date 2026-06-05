@@ -159,4 +159,3 @@ export function isCronReminderPayload(payload: QQBotPayload): payload is CronRem
 export function isMediaPayload(payload: QQBotPayload): payload is MediaPayload {
   return payload.type === "media";
 }
-

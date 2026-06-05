@@ -32,4 +32,3 @@ export function createXaiWebSearchProvider(): WebSearchProviderPlugin {
     createTool: () => null,
   };
 }
-

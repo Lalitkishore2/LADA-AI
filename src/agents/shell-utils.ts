@@ -165,4 +165,3 @@ export function sanitizeBinaryOutput(text: string): string {
   }
   return chunks.join("");
 }
-

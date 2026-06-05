@@ -19,10 +19,7 @@ vi.mock("./commands-compact.runtime.js", () => ({
 
 const { compactEmbeddedPiSession } = await import("./commands-compact.runtime.js");
 
-function buildCompactParams(
-  commandBodyNormalized: string,
-  cfg: LADAConfig,
-): HandleCommandsParams {
+function buildCompactParams(commandBodyNormalized: string, cfg: LADAConfig): HandleCommandsParams {
   return {
     cfg,
     ctx: {
@@ -139,4 +136,3 @@ describe("handleCompactCommand", () => {
     );
   });
 });
-

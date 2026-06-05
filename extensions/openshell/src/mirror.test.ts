@@ -180,4 +180,3 @@ describe("stageDirectoryContents", () => {
     await expect(fs.lstat(path.join(staged, "nested", "escaped-dir"))).rejects.toThrow();
   });
 });
-

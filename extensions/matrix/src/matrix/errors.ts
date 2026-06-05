@@ -18,4 +18,3 @@ export function isMatrixNotFoundError(err: unknown): boolean {
     message.includes("m_not_found") || message.includes("[404]") || message.includes("not found")
   );
 }
-

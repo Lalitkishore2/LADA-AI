@@ -30,4 +30,3 @@ export function sanitizeVoiceReplyTextForSpeech(text: string, speakerLabel?: str
 
   return stripEmojiForSpeech(cleaned);
 }
-

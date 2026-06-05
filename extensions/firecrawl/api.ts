@@ -65,4 +65,3 @@ export async function fetchFirecrawlContent(
     warning: readStringValue(result.warning),
   };
 }
-

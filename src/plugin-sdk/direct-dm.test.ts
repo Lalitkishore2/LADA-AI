@@ -177,4 +177,3 @@ describe("plugin-sdk/direct-dm", () => {
     expect(deliver).toHaveBeenCalledWith({ text: "reply text" });
   });
 });
-

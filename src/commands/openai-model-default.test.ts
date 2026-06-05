@@ -28,10 +28,7 @@ function expectPrimaryModelChanged(
   expect(applied.next.agents?.defaults?.model).toEqual({ primary });
 }
 
-function expectConfigUnchanged(
-  applied: { changed: boolean; next: LADAConfig },
-  cfg: LADAConfig,
-) {
+function expectConfigUnchanged(applied: { changed: boolean; next: LADAConfig }, cfg: LADAConfig) {
   expect(applied.changed).toBe(false);
   expect(applied.next).toEqual(cfg);
 }
@@ -146,4 +143,3 @@ describe("applyOpencodeZenModelDefault", () => {
     expectConfigUnchanged(applied, cfg);
   });
 });
-

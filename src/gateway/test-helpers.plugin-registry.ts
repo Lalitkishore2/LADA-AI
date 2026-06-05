@@ -56,4 +56,3 @@ export function resetTestPluginRegistry(): void {
 export function getTestPluginRegistry(): PluginRegistry {
   return pluginRegistryState.registry;
 }
-

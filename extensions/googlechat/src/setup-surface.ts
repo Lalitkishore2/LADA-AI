@@ -221,4 +221,3 @@ export const googlechatSetupWizard: ChannelSetupWizard = {
   },
   dmPolicy: googlechatDmPolicy,
 };
-

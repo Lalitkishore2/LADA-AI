@@ -26,7 +26,7 @@ Venice offers two privacy levels — understanding this is key to choosing your 
 | Mode           | Description                                                                                                                       | Models                                                        |
 | -------------- | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
 | **Private**    | Fully private. Prompts/responses are **never stored or logged**. Ephemeral.                                                       | Llama, Qwen, DeepSeek, Kimi, MiniMax, Venice Uncensored, etc. |
-| **Anonymized** | Proxied through Venice with metadata stripped. The underlying provider (OpenAI, Anthropic, Google, xAI) sees anonymized requests. | LADA, GPT, Gemini, Grok                                     |
+| **Anonymized** | Proxied through Venice with metadata stripped. The underlying provider (OpenAI, Anthropic, Google, xAI) sees anonymized requests. | LADA, GPT, Gemini, Grok                                       |
 
 ## Features
 
@@ -115,7 +115,7 @@ lada models list | grep venice
 | Use Case                   | Recommended Model                | Why                                          |
 | -------------------------- | -------------------------------- | -------------------------------------------- |
 | **General chat (default)** | `kimi-k2-5`                      | Strong private reasoning plus vision         |
-| **Best overall quality**   | `lada-opus-4-6`                | Strongest anonymized Venice option           |
+| **Best overall quality**   | `lada-opus-4-6`                  | Strongest anonymized Venice option           |
 | **Privacy + coding**       | `qwen3-coder-480b-a35b-instruct` | Private coding model with large context      |
 | **Private vision**         | `kimi-k2-5`                      | Vision support without leaving private mode  |
 | **Fast + cheap**           | `qwen3-4b`                       | Lightweight reasoning model                  |
@@ -157,23 +157,23 @@ lada models list | grep venice
 
 ### Anonymized Models (15) - Via Venice Proxy
 
-| Model ID                        | Name                           | Context | Features                  |
-| ------------------------------- | ------------------------------ | ------- | ------------------------- |
-| `lada-opus-4-6`               | LADA Opus 4.6 (via Venice)   | 1M      | Reasoning, vision         |
-| `lada-opus-4-5`               | LADA Opus 4.5 (via Venice)   | 198k    | Reasoning, vision         |
-| `lada-sonnet-4-6`             | LADA Sonnet 4.6 (via Venice) | 1M      | Reasoning, vision         |
-| `lada-sonnet-4-5`             | LADA Sonnet 4.5 (via Venice) | 198k    | Reasoning, vision         |
-| `openai-gpt-54`                 | GPT-5.4 (via Venice)           | 1M      | Reasoning, vision         |
-| `openai-gpt-53-codex`           | GPT-5.3 Codex (via Venice)     | 400k    | Reasoning, vision, coding |
-| `openai-gpt-52`                 | GPT-5.2 (via Venice)           | 256k    | Reasoning                 |
-| `openai-gpt-52-codex`           | GPT-5.2 Codex (via Venice)     | 256k    | Reasoning, vision, coding |
-| `openai-gpt-4o-2024-11-20`      | GPT-4o (via Venice)            | 128k    | Vision                    |
-| `openai-gpt-4o-mini-2024-07-18` | GPT-4o Mini (via Venice)       | 128k    | Vision                    |
-| `gemini-3-1-pro-preview`        | Gemini 3.1 Pro (via Venice)    | 1M      | Reasoning, vision         |
-| `gemini-3-pro-preview`          | Gemini 3 Pro (via Venice)      | 198k    | Reasoning, vision         |
-| `gemini-3-flash-preview`        | Gemini 3 Flash (via Venice)    | 256k    | Reasoning, vision         |
-| `grok-41-fast`                  | Grok 4.1 Fast (via Venice)     | 1M      | Reasoning, vision         |
-| `grok-code-fast-1`              | Grok Code Fast 1 (via Venice)  | 256k    | Reasoning, coding         |
+| Model ID                        | Name                          | Context | Features                  |
+| ------------------------------- | ----------------------------- | ------- | ------------------------- |
+| `lada-opus-4-6`                 | LADA Opus 4.6 (via Venice)    | 1M      | Reasoning, vision         |
+| `lada-opus-4-5`                 | LADA Opus 4.5 (via Venice)    | 198k    | Reasoning, vision         |
+| `lada-sonnet-4-6`               | LADA Sonnet 4.6 (via Venice)  | 1M      | Reasoning, vision         |
+| `lada-sonnet-4-5`               | LADA Sonnet 4.5 (via Venice)  | 198k    | Reasoning, vision         |
+| `openai-gpt-54`                 | GPT-5.4 (via Venice)          | 1M      | Reasoning, vision         |
+| `openai-gpt-53-codex`           | GPT-5.3 Codex (via Venice)    | 400k    | Reasoning, vision, coding |
+| `openai-gpt-52`                 | GPT-5.2 (via Venice)          | 256k    | Reasoning                 |
+| `openai-gpt-52-codex`           | GPT-5.2 Codex (via Venice)    | 256k    | Reasoning, vision, coding |
+| `openai-gpt-4o-2024-11-20`      | GPT-4o (via Venice)           | 128k    | Vision                    |
+| `openai-gpt-4o-mini-2024-07-18` | GPT-4o Mini (via Venice)      | 128k    | Vision                    |
+| `gemini-3-1-pro-preview`        | Gemini 3.1 Pro (via Venice)   | 1M      | Reasoning, vision         |
+| `gemini-3-pro-preview`          | Gemini 3 Pro (via Venice)     | 198k    | Reasoning, vision         |
+| `gemini-3-flash-preview`        | Gemini 3 Flash (via Venice)   | 256k    | Reasoning, vision         |
+| `grok-41-fast`                  | Grok 4.1 Fast (via Venice)    | 1M      | Reasoning, vision         |
+| `grok-code-fast-1`              | Grok Code Fast 1 (via Venice) | 256k    | Reasoning, coding         |
 
 ## Model Discovery
 
@@ -280,4 +280,3 @@ Venice API is at `https://api.venice.ai/api/v1`. Ensure your network allows HTTP
 - [API Documentation](https://docs.venice.ai)
 - [Pricing](https://venice.ai/pricing)
 - [Status](https://status.venice.ai)
-

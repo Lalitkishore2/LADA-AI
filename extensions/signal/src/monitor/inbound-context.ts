@@ -56,4 +56,3 @@ export function resolveSignalQuoteContext(params: {
       decision.include && quoteSender ? formatSignalSenderDisplay(quoteSender) : undefined,
   };
 }
-

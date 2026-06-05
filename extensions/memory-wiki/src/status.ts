@@ -337,4 +337,3 @@ export function renderMemoryWikiDoctor(report: MemoryWikiDoctorReport): string {
 
   return lines.join("\n");
 }
-

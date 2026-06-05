@@ -302,4 +302,3 @@ describe("legacy config detection", () => {
     });
   });
 });
-

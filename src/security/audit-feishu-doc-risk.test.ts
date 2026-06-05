@@ -59,4 +59,3 @@ describe("security audit Feishu doc risk findings", () => {
     }
   });
 });
-

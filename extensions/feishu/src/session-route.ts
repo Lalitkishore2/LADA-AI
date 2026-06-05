@@ -46,4 +46,3 @@ export function resolveFeishuOutboundSessionRoute(params: ChannelOutboundSession
     to: trimmed,
   });
 }
-

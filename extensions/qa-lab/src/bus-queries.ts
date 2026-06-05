@@ -136,4 +136,3 @@ export function pollQaBusEvents(params: {
     events: matches,
   };
 }
-

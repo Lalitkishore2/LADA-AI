@@ -145,4 +145,3 @@ Today the bundled provider is Firecrawl.
 - [Web Search overview](/tools/web) -- all providers and auto-detection
 - [Web Fetch](/tools/web-fetch) -- web_fetch tool with Firecrawl fallback
 - [Tavily](/tools/tavily) -- search + extract tools
-

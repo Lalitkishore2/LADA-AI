@@ -191,4 +191,3 @@ describe("handleCommands /plugins toggle", () => {
     expect(buildPluginSnapshotReportMock).not.toHaveBeenCalled();
   });
 });
-

@@ -7,4 +7,3 @@ export {
   requestBodyErrorToText,
 } from "lada/plugin-sdk/webhook-ingress";
 export { installRequestBodyLimitGuard } from "lada/plugin-sdk/webhook-request-guards";
-

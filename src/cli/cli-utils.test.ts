@@ -18,12 +18,12 @@ describe("waitForever", () => {
 });
 
 describe("shouldSkipRespawnForArgv", () => {
-  it.each([
-    { argv: ["node", "lada", "--help"] },
-    { argv: ["node", "lada", "-V"] },
-  ] as const)("skips respawn for argv %j", ({ argv }) => {
-    expect(shouldSkipRespawnForArgv([...argv]), argv.join(" ")).toBe(true);
-  });
+  it.each([{ argv: ["node", "lada", "--help"] }, { argv: ["node", "lada", "-V"] }] as const)(
+    "skips respawn for argv %j",
+    ({ argv }) => {
+      expect(shouldSkipRespawnForArgv([...argv]), argv.join(" ")).toBe(true);
+    },
+  );
 
   it("keeps respawn path for normal commands", () => {
     expect(shouldSkipRespawnForArgv(["node", "lada", "status"])).toBe(false);
@@ -100,4 +100,3 @@ describe("parseDurationMs", () => {
     expect(() => parseDurationMs("1h-30m")).toThrow();
   });
 });
-

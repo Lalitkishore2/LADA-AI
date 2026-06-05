@@ -253,4 +253,3 @@ describeGeminiLive("pi embedded extra params (gemini live)", () => {
     // check stays focused on the request payload we generate for those suites.
   }, 60_000);
 });
-

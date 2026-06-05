@@ -10,4 +10,3 @@ export {
   materializeWindowsSpawnProgram,
   resolveWindowsSpawnProgramCandidate,
 } from "lada/plugin-sdk/windows-spawn";
-

@@ -83,4 +83,3 @@ describe("package-json helpers", () => {
     },
   );
 });
-

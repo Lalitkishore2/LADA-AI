@@ -25,4 +25,3 @@ Auth monitoring is covered in [Authentication](/gateway/authentication). The scr
 
 - Keep scripts focused and documented.
 - Add a short entry in the relevant doc (or create one if missing).
-

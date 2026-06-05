@@ -154,4 +154,3 @@ describe("talk normalization", () => {
     );
   });
 });
-

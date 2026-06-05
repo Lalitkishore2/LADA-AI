@@ -65,4 +65,3 @@ if (result.text) {
 }
 
 writeStdoutLine("Sent split /pair messages to", chatId, accountId ? `(${accountId})` : "");
-

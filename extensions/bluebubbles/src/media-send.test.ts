@@ -81,11 +81,7 @@ async function makeTempFile(
   return { dir: resolvedDir, filePath };
 }
 
-async function sendLocalMedia(params: {
-  cfg: LADAConfig;
-  mediaPath: string;
-  accountId?: string;
-}) {
+async function sendLocalMedia(params: { cfg: LADAConfig; mediaPath: string; accountId?: string }) {
   return sendBlueBubblesMedia({
     cfg: params.cfg,
     to: "chat:123",
@@ -324,4 +320,3 @@ describe("sendBlueBubblesMedia local-path hardening", () => {
     expect(sendBlueBubblesAttachmentMock).toHaveBeenCalledTimes(1);
   });
 });
-

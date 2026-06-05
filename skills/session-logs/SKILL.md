@@ -149,4 +149,3 @@ AGENT_ID="<agentId>"
 SESSION_DIR="${LADA_STATE_DIR:-$HOME/.lada}/agents/$AGENT_ID/sessions"
 jq -r 'select(.type=="message") | .message.content[]? | select(.type=="text") | .text' "$SESSION_DIR"/<id>.jsonl | rg 'keyword'
 ```
-

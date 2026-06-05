@@ -78,4 +78,3 @@ export function timestampOptsFromConfig(cfg: LADAConfig): TimestampInjectionOpti
     timezone: resolveUserTimezone(cfg.agents?.defaults?.userTimezone),
   };
 }
-

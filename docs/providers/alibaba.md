@@ -70,4 +70,3 @@ Wan video generation. Use:
 - [Video Generation](/tools/video-generation)
 - [Qwen](/providers/qwen)
 - [Configuration Reference](/gateway/configuration-reference#agent-defaults)
-

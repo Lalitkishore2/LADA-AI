@@ -21,4 +21,3 @@ export const minimaxPortalMediaUnderstandingProvider: MediaUnderstandingProvider
   describeImage: describeImageWithModel,
   describeImages: describeImagesWithModel,
 };
-

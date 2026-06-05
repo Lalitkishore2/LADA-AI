@@ -218,4 +218,3 @@ export const formatAuthLabel = (auth: { label: string; source: string }) => {
 };
 
 export { resolveProfileOverride } from "./directive-handling.auth-profile.js";
-

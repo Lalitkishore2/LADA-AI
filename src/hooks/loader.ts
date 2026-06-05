@@ -246,4 +246,3 @@ function resolveExistingRealpath(value: string): string | null {
     return null;
   }
 }
-

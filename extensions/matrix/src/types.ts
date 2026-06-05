@@ -228,4 +228,3 @@ export type CoreConfig = {
   secrets?: LADAConfig["secrets"];
   [key: string]: unknown;
 };
-

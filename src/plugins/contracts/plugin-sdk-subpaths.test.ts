@@ -951,4 +951,3 @@ describe("plugin-sdk subpath exports", () => {
     expect(typeof providerEntrySdk.defineSingleProviderPluginEntry).toBe("function");
   });
 });
-

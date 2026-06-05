@@ -58,4 +58,3 @@ export function normalizeCompatibilityConfigValues(cfg: LADAConfig): {
 
   return { config: next, changes };
 }
-

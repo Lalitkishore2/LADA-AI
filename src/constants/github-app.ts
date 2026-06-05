@@ -1,7 +1,7 @@
-export const PR_TITLE = 'Add LADA GitHub Workflow'
+export const PR_TITLE = "Add LADA GitHub Workflow";
 
 export const GITHUB_ACTION_SETUP_DOCS_URL =
-  'https://github.com/anthropics/lada-code-action/blob/main/docs/setup.md'
+  "https://github.com/anthropics/lada-code-action/blob/main/docs/setup.md";
 
 export const WORKFLOW_CONTENT = `name: LADA
 
@@ -53,7 +53,7 @@ jobs:
           # or https://code.lada.com/docs/en/cli-reference for available options
           # lada_args: '--allowed-tools Bash(gh pr:*)'
 
-`
+`;
 
 export const PR_BODY = `## 🤖 Installing LADA GitHub App
 
@@ -95,7 +95,7 @@ allowed_tools: Bash(npm install),Bash(npm run build),Bash(npm run lint),Bash(npm
 
 There's more information in the [LADA action repo](https://github.com/anthropics/lada-code-action).
 
-After merging this PR, let's try mentioning @lada in a comment on any PR to get started!`
+After merging this PR, let's try mentioning @lada in a comment on any PR to get started!`;
 
 export const CODE_REVIEW_PLUGIN_WORKFLOW_CONTENT = `name: LADA Review
 
@@ -141,5 +141,4 @@ jobs:
           # See https://github.com/anthropics/lada-code-action/blob/main/docs/usage.md
           # or https://code.lada.com/docs/en/cli-reference for available options
 
-`
-
+`;

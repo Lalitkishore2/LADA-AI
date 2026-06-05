@@ -15,4 +15,3 @@ export function readEmbeddedGatewayTokenForTest(
     ? undefined
     : normalizeOptionalString(command?.environment?.LADA_GATEWAY_TOKEN);
 }
-

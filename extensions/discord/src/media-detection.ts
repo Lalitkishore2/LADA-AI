@@ -26,4 +26,3 @@ export function isLikelyDiscordVideoMedia(mediaUrl: string): boolean {
   }
   return false;
 }
-

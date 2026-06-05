@@ -79,4 +79,3 @@ export function collectEnabledInsecureOrDangerousFlags(cfg: LADAConfig): string[
 
   return enabledFlags;
 }
-

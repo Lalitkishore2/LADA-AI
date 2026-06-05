@@ -89,4 +89,3 @@ export function applyCloudflareAiGatewayConfig(
     CLOUDFLARE_AI_GATEWAY_DEFAULT_MODEL_REF,
   );
 }
-

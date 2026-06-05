@@ -68,4 +68,3 @@ lada configure --section web
 lada configure --section model --section channels
 lada configure --section gateway --section daemon
 ```
-

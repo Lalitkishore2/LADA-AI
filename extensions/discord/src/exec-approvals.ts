@@ -93,4 +93,3 @@ export function shouldSuppressLocalDiscordExecApprovalPrompt(params: {
     getExecApprovalReplyMetadata(params.payload) !== null
   );
 }
-

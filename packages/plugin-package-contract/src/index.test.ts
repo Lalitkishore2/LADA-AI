@@ -83,4 +83,3 @@ describe("@lada/plugin-package-contract", () => {
     ]);
   });
 });
-

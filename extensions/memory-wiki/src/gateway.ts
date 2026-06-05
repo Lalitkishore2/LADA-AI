@@ -23,9 +23,7 @@ import { initializeMemoryWikiVault } from "./vault.js";
 
 const READ_SCOPE = "operator.read" as const;
 const WRITE_SCOPE = "operator.write" as const;
-type GatewayMethodContext = Parameters<
-  Parameters<LADAPluginApi["registerGatewayMethod"]>[1]
->[0];
+type GatewayMethodContext = Parameters<Parameters<LADAPluginApi["registerGatewayMethod"]>[1]>[0];
 type GatewayRespond = GatewayMethodContext["respond"];
 
 function readStringParam(params: Record<string, unknown>, key: string): string | undefined;
@@ -364,4 +362,3 @@ export function registerMemoryWikiGatewayMethods(params: {
     { scope: WRITE_SCOPE },
   );
 }
-

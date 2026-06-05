@@ -48,4 +48,3 @@ export {
   type PluginCommandRunResult,
 } from "./run-command.js";
 export { resolvePreferredLADATmpDir } from "../infra/tmp-lada-dir.js";
-

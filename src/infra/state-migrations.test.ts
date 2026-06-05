@@ -191,4 +191,3 @@ describe("state migrations", () => {
     ).rejects.toMatchObject({ code: "ENOENT" });
   });
 });
-

@@ -1647,4 +1647,3 @@ export const __testing = {
   calculateConsolidationComponent,
   calculatePhaseSignalBoost,
 };
-

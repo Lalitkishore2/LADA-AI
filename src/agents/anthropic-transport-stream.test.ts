@@ -265,4 +265,3 @@ describe("anthropic transport stream", () => {
     );
   });
 });
-

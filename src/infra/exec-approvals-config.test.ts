@@ -458,4 +458,3 @@ describe("normalizeExecApprovals strips invalid security/ask enum values (#59006
     expect(normalized.agents?.main?.ask).toBeUndefined();
   });
 });
-

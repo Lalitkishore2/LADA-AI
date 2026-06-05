@@ -147,4 +147,3 @@ describe("tools product copy", () => {
     ).toBe("No tools are available for this agent right now.\n\nProfile: full");
   });
 });
-

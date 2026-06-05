@@ -1,14 +1,17 @@
-import * as React from 'react';
-import { Text } from '../ink.js';
-import { isLADAAISubscriber } from '../utils/auth.js';
-import { isChromeExtensionInstalled, shouldEnableLADAInChrome } from '../utils/ladaInChrome/setup.js';
-import { isRunningOnHomespace } from '../utils/envUtils.js';
-import { useStartupNotification } from './notifs/useStartupNotification.js';
+import * as React from "react";
+import { Text } from "../ink.js";
+import { isLADAAISubscriber } from "../utils/auth.js";
+import { isRunningOnHomespace } from "../utils/envUtils.js";
+import {
+  isChromeExtensionInstalled,
+  shouldEnableLADAInChrome,
+} from "../utils/ladaInChrome/setup.js";
+import { useStartupNotification } from "./notifs/useStartupNotification.js";
 function getChromeFlag(): boolean | undefined {
-  if (process.argv.includes('--chrome')) {
+  if (process.argv.includes("--chrome")) {
     return true;
   }
-  if (process.argv.includes('--no-chrome')) {
+  if (process.argv.includes("--no-chrome")) {
     return false;
   }
   return undefined;
@@ -26,23 +29,27 @@ async function _temp() {
       key: "chrome-requires-subscription",
       jsx: <Text color="error">LADA in Chrome requires a lada.ai subscription</Text>,
       priority: "immediate",
-      timeoutMs: 5000
+      timeoutMs: 5000,
     };
   }
   const installed = await isChromeExtensionInstalled();
   if (!installed && !isRunningOnHomespace()) {
     return {
       key: "chrome-extension-not-detected",
-      jsx: <Text color="warning">Chrome extension not detected · https://lada.ai/chrome to install</Text>,
+      jsx: (
+        <Text color="warning">
+          Chrome extension not detected · https://lada.ai/chrome to install
+        </Text>
+      ),
       priority: "immediate",
-      timeoutMs: 3000
+      timeoutMs: 3000,
     };
   }
   if (chromeFlag === undefined) {
     return {
       key: "lada-in-chrome-default-enabled",
       text: "LADA in Chrome enabled \xB7 /chrome",
-      priority: "low"
+      priority: "low",
     };
   }
   return null;

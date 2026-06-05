@@ -76,4 +76,3 @@ describe("CronService store load", () => {
     cron.stop();
   });
 });
-

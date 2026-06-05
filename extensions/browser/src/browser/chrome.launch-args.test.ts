@@ -44,4 +44,3 @@ describe("browser chrome launch args", () => {
     expect(args).toContain("--user-data-dir=/tmp/lada-test-user-data");
   });
 });
-

@@ -42,4 +42,3 @@ export function applyPluginAutoEnable(params: {
     manifestRegistry: params.manifestRegistry,
   });
 }
-

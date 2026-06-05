@@ -1,4 +1,3 @@
-import { c as _c } from "react/compiler-runtime";
 /**
  * Overlay tracking for Escape key coordination.
  *
@@ -13,12 +12,13 @@ import { c as _c } from "react/compiler-runtime";
  * The hook automatically registers on mount and unregisters on unmount,
  * so no manual cleanup or state management is needed.
  */
-import { useContext, useEffect, useLayoutEffect } from 'react';
-import instances from '../ink/instances.js';
-import { AppStoreContext, useAppState } from '../state/AppState.js';
+import { useContext, useEffect, useLayoutEffect } from "react";
+import { c as _c } from "react/compiler-runtime";
+import instances from "../ink/instances.js";
+import { AppStoreContext, useAppState } from "../state/AppState.js";
 
 // Non-modal overlays that shouldn't disable TextInput focus
-const NON_MODAL_OVERLAYS = new Set(['autocomplete']);
+const NON_MODAL_OVERLAYS = new Set(["autocomplete"]);
 
 /**
  * Hook to register a component as an active overlay.
@@ -47,7 +47,7 @@ export function useRegisterOverlay(id, t0) {
       if (!enabled || !setAppState) {
         return;
       }
-      setAppState(prev => {
+      setAppState((prev) => {
         if (prev.activeOverlays.has(id)) {
           return prev;
         }
@@ -55,11 +55,11 @@ export function useRegisterOverlay(id, t0) {
         next.add(id);
         return {
           ...prev,
-          activeOverlays: next
+          activeOverlays: next,
         };
       });
       return () => {
-        setAppState(prev_0 => {
+        setAppState((prev_0) => {
           if (!prev_0.activeOverlays.has(id)) {
             return prev_0;
           }
@@ -67,7 +67,7 @@ export function useRegisterOverlay(id, t0) {
           next_0.delete(id);
           return {
             ...prev_0,
-            activeOverlays: next_0
+            activeOverlays: next_0,
           };
         });
       };

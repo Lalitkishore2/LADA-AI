@@ -185,4 +185,3 @@ export function resolveDefaultLineAccountId(cfg: LADAConfig): string {
 export function normalizeAccountId(accountId: string | undefined): string {
   return normalizeSharedAccountId(accountId);
 }
-

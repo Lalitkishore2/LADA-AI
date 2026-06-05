@@ -977,4 +977,3 @@ describe("applyAuthHeaderOverride", () => {
     });
   });
 });
-

@@ -127,4 +127,3 @@ describe("config validation SecretRef policy guards", () => {
     }
   });
 });
-

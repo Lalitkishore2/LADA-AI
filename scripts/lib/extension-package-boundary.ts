@@ -46,9 +46,7 @@ export const EXTENSION_PACKAGE_BOUNDARY_BASE_PATHS = {
   "lada/plugin-sdk/channel-secret-tts-runtime": [
     "../packages/plugin-sdk/dist/src/plugin-sdk/channel-secret-tts-runtime.d.ts",
   ],
-  "lada/plugin-sdk/channel-streaming": [
-    "../dist/plugin-sdk/src/plugin-sdk/channel-streaming.d.ts",
-  ],
+  "lada/plugin-sdk/channel-streaming": ["../dist/plugin-sdk/src/plugin-sdk/channel-streaming.d.ts"],
   "lada/plugin-sdk/error-runtime": ["../dist/plugin-sdk/src/plugin-sdk/error-runtime.d.ts"],
   "lada/plugin-sdk/provider-catalog-shared": [
     "../packages/plugin-sdk/dist/src/plugin-sdk/provider-catalog-shared.d.ts",
@@ -99,9 +97,7 @@ export const EXTENSION_PACKAGE_BOUNDARY_XAI_PATHS = {
   "lada/plugin-sdk/provider-env-vars": [
     "../../dist/plugin-sdk/src/plugin-sdk/provider-env-vars.d.ts",
   ],
-  "lada/plugin-sdk/provider-entry": [
-    "../../dist/plugin-sdk/src/plugin-sdk/provider-entry.d.ts",
-  ],
+  "lada/plugin-sdk/provider-entry": ["../../dist/plugin-sdk/src/plugin-sdk/provider-entry.d.ts"],
   "lada/plugin-sdk/provider-web-search-contract": [
     "../../dist/plugin-sdk/src/plugin-sdk/provider-web-search-contract.d.ts",
   ],
@@ -213,4 +209,3 @@ export function renderExtensionPackageBoundaryTsconfig(params?: {
     exclude: EXTENSION_PACKAGE_BOUNDARY_EXCLUDE,
   };
 }
-

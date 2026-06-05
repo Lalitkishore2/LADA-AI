@@ -28,4 +28,3 @@ export function logVerboseCopy(context: BuildCopyContext, message: string): void
     console.log(`${context.prefix} ${message}`);
   }
 }
-

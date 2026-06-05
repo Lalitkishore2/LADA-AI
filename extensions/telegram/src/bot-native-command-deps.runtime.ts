@@ -49,4 +49,3 @@ export const defaultTelegramNativeCommandDeps: TelegramNativeCommandDeps = {
     return await editMessageTelegram(...args);
   },
 };
-

@@ -908,4 +908,3 @@ describe("agent request events", () => {
     );
   });
 });
-

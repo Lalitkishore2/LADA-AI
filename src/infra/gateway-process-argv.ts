@@ -60,4 +60,3 @@ export function isGatewayArgv(args: string[], opts?: { allowGatewayBinary?: bool
     (opts?.allowGatewayBinary === true && exe.endsWith("/lada-gateway"))
   );
 }
-

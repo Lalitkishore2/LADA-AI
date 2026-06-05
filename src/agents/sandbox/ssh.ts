@@ -397,4 +397,3 @@ async function writeSecretMaterial(
   await fs.chmod(pathname, 0o600);
   return pathname;
 }
-

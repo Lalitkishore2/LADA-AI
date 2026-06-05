@@ -23,11 +23,11 @@ instead of ACP.
 
 There are three nearby surfaces that are easy to confuse:
 
-| You want to...                                                                     | Use this                              | Notes                                                                                                       |
-| ---------------------------------------------------------------------------------- | ------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| Run Codex, LADA, Gemini CLI, or another external harness _through_ LADA | This page: ACP agents                 | Chat-bound sessions, `/acp spawn`, `sessions_spawn({ runtime: "acp" })`, background tasks, runtime controls |
-| Expose an LADA Gateway session _as_ an ACP server for an editor or client      | [`lada acp`](/cli/acp)            | Bridge mode. IDE/client talks ACP to LADA over stdio/WebSocket                                          |
-| Reuse a local AI CLI as a text-only fallback model                                 | [CLI Backends](/gateway/cli-backends) | Not ACP. No LADA tools, no ACP controls, no harness runtime                                             |
+| You want to...                                                            | Use this                              | Notes                                                                                                       |
+| ------------------------------------------------------------------------- | ------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| Run Codex, LADA, Gemini CLI, or another external harness _through_ LADA   | This page: ACP agents                 | Chat-bound sessions, `/acp spawn`, `sessions_spawn({ runtime: "acp" })`, background tasks, runtime controls |
+| Expose an LADA Gateway session _as_ an ACP server for an editor or client | [`lada acp`](/cli/acp)                | Bridge mode. IDE/client talks ACP to LADA over stdio/WebSocket                                              |
+| Reuse a local AI CLI as a text-only fallback model                        | [CLI Backends](/gateway/cli-backends) | Not ACP. No LADA tools, no ACP controls, no harness runtime                                                 |
 
 ## Does this work out of the box?
 
@@ -93,7 +93,7 @@ Use ACP when you want an external harness runtime. Use sub-agents when you want 
 
 | Area          | ACP session                           | Sub-agent run                      |
 | ------------- | ------------------------------------- | ---------------------------------- |
-| Runtime       | ACP backend plugin (for example acpx) | LADA native sub-agent runtime  |
+| Runtime       | ACP backend plugin (for example acpx) | LADA native sub-agent runtime      |
 | Session key   | `agent:<agentId>:acp:<uuid>`          | `agent:<agentId>:subagent:<uuid>`  |
 | Main commands | `/acp ...`                            | `/subagents ...`                   |
 | Spawn tool    | `sessions_spawn` with `runtime:"acp"` | `sessions_spawn` (default runtime) |
@@ -550,7 +550,7 @@ Some controls depend on backend capabilities. If a backend does not support a co
 | `/acp cwd`           | Set runtime working directory override.                   | `/acp cwd /Users/user/Projects/repo`                          |
 | `/acp permissions`   | Set approval policy profile.                              | `/acp permissions strict`                                     |
 | `/acp timeout`       | Set runtime timeout (seconds).                            | `/acp timeout 120`                                            |
-| `/acp model`         | Set runtime model override.                               | `/acp model anthropic/lada-opus-4-6`                        |
+| `/acp model`         | Set runtime model override.                               | `/acp model anthropic/lada-opus-4-6`                          |
 | `/acp reset-options` | Remove session runtime option overrides.                  | `/acp reset-options`                                          |
 | `/acp sessions`      | List recent ACP sessions from store.                      | `/acp sessions`                                               |
 | `/acp doctor`        | Backend health, capabilities, actionable fixes.           | `/acp doctor`                                                 |
@@ -834,4 +834,3 @@ Restart the gateway after changing these values.
 | `AcpRuntimeError: Permission prompt unavailable in non-interactive mode`    | `permissionMode` blocks writes/exec in non-interactive ACP session.             | Set `plugins.entries.acpx.config.permissionMode` to `approve-all` and restart gateway. See [Permission configuration](#permission-configuration).                 |
 | ACP session fails early with little output                                  | Permission prompts are blocked by `permissionMode`/`nonInteractivePermissions`. | Check gateway logs for `AcpRuntimeError`. For full permissions, set `permissionMode=approve-all`; for graceful degradation, set `nonInteractivePermissions=deny`. |
 | ACP session stalls indefinitely after completing work                       | Harness process finished but ACP session did not report completion.             | Monitor with `ps aux \| grep acpx`; kill stale processes manually.                                                                                                |
-

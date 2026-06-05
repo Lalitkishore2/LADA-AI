@@ -34,4 +34,3 @@ metadata: { "lada": { "emoji": "📸", "requires": { "config": ["channels.qqbot"
 5. 发送语音时不要重复语音中已朗读的文字
 6. 多个媒体用多个标签
 7. 以会话上下文中的能力说明为准（如未启用语音则不要发语音）
-

@@ -89,4 +89,3 @@ export async function resolveDiscordNativeInteractionRouteState(params: {
     bindingReadiness,
   };
 }
-

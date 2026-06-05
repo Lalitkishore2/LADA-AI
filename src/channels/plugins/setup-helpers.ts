@@ -609,4 +609,3 @@ export function moveSingleAccountChannelSectionToDefaultAccount(params: {
     targetAccountId: DEFAULT_ACCOUNT_ID,
   });
 }
-

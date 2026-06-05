@@ -120,4 +120,3 @@ describe("signal mention-skip silent ingest", () => {
     expect(internalHookMocks.triggerInternalHook).not.toHaveBeenCalled();
   });
 });
-

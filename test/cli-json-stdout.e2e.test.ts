@@ -42,4 +42,3 @@ describe("cli json stdout contract", () => {
     );
   });
 });
-

@@ -32,9 +32,7 @@
         "../../dist/plugin-sdk/src/plugin-sdk/channel-streaming.d.ts"
       ],
       "lada/plugin-sdk/cli-runtime": ["../../dist/plugin-sdk/src/plugin-sdk/cli-runtime.d.ts"],
-      "lada/plugin-sdk/error-runtime": [
-        "../../dist/plugin-sdk/src/plugin-sdk/error-runtime.d.ts"
-      ],
+      "lada/plugin-sdk/error-runtime": ["../../dist/plugin-sdk/src/plugin-sdk/error-runtime.d.ts"],
       "lada/plugin-sdk/provider-catalog-shared": [
         "../../dist/plugin-sdk/src/plugin-sdk/provider-catalog-shared.d.ts"
       ],
@@ -50,9 +48,7 @@
       "lada/plugin-sdk/secret-ref-runtime": [
         "../../dist/plugin-sdk/src/plugin-sdk/secret-ref-runtime.d.ts"
       ],
-      "lada/plugin-sdk/ssrf-runtime": [
-        "../../dist/plugin-sdk/src/plugin-sdk/ssrf-runtime.d.ts"
-      ],
+      "lada/plugin-sdk/ssrf-runtime": ["../../dist/plugin-sdk/src/plugin-sdk/ssrf-runtime.d.ts"],
       "@lada/*.js": ["../../packages/plugin-sdk/dist/extensions/*.d.ts", "../*"],
       "@lada/*": ["../*"],
       "@lada/plugin-sdk/*": ["../../dist/plugin-sdk/src/plugin-sdk/*.d.ts"],
@@ -73,4 +69,3 @@
     "./src/**/*test-support.ts"
   ]
 }
-

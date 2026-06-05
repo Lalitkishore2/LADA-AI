@@ -8,4 +8,3 @@ export default definePluginEntry({
     // OpenProse is delivered via plugin-shipped skills.
   },
 });
-

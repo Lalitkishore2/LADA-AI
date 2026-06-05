@@ -26896,4 +26896,3 @@ export const GENERATED_BASE_CONFIG_SCHEMA: BaseConfigSchemaResponse = {
   version: "2026.4.6",
   generatedAt: "2026-03-22T21:17:33.302Z",
 };
-

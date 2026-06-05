@@ -132,4 +132,3 @@ export function registerGoogleGeminiCliProvider(api: LADAPluginApi) {
     fetchUsageSnapshot: async (ctx) => await fetchGeminiCliUsage(ctx),
   });
 }
-

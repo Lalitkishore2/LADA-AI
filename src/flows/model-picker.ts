@@ -720,10 +720,7 @@ export function applyModelAllowlist(cfg: LADAConfig, models: string[]): LADAConf
   };
 }
 
-export function applyModelFallbacksFromSelection(
-  cfg: LADAConfig,
-  selection: string[],
-): LADAConfig {
+export function applyModelFallbacksFromSelection(cfg: LADAConfig, selection: string[]): LADAConfig {
   const normalized = normalizeModelKeys(selection);
   if (normalized.length <= 1) {
     return cfg;
@@ -764,4 +761,3 @@ export function applyModelFallbacksFromSelection(
     },
   };
 }
-

@@ -9,4 +9,3 @@ export default definePluginEntry({
   description: "Matrix channel plugin (matrix-js-sdk)",
   register: registerMatrixCliMetadata,
 });
-

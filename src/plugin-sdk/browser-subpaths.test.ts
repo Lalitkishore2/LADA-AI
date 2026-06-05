@@ -36,4 +36,3 @@ describe("plugin-sdk browser subpaths", () => {
     ).toEqual({ token: "token-1", password: undefined });
   });
 });
-

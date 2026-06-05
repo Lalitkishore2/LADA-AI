@@ -35,4 +35,3 @@ export function createBlueBubblesPairingText(sendMessageBlueBubbles: SendBlueBub
     },
   };
 }
-

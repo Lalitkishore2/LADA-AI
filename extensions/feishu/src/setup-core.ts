@@ -49,4 +49,3 @@ export const feishuSetupAdapter: ChannelSetupAdapter = {
     return setFeishuNamedAccountEnabled(cfg, accountId, true);
   },
 };
-

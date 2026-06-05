@@ -205,4 +205,3 @@ describe("bundled plugin load path repair", () => {
     expect(hits).toEqual([]);
   });
 });
-

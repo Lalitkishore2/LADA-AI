@@ -103,4 +103,3 @@ Popular choices include:
 - [API Documentation](https://console.groq.com/docs)
 - [Model List](https://console.groq.com/docs/models)
 - [Pricing](https://groq.com/pricing)
-

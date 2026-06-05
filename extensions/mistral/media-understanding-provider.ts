@@ -19,4 +19,3 @@ export const mistralMediaUnderstandingProvider: MediaUnderstandingProvider = {
       defaultModel: DEFAULT_MISTRAL_AUDIO_MODEL,
     }),
 };
-

@@ -41,4 +41,3 @@ export async function assertMultipartActionOk(response: Response, action: string
   const errorText = await response.text().catch(() => "");
   throw new Error(`BlueBubbles ${action} failed (${response.status}): ${errorText || "unknown"}`);
 }
-

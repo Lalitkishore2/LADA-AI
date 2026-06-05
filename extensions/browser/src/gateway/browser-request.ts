@@ -266,4 +266,3 @@ export async function handleBrowserGatewayRequest({
 export const browserHandlers: GatewayRequestHandlers = {
   "browser.request": handleBrowserGatewayRequest,
 };
-

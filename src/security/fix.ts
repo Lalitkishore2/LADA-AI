@@ -465,4 +465,3 @@ export async function fixSecurityFootguns(opts?: {
     errors,
   };
 }
-

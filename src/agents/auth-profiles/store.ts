@@ -405,4 +405,3 @@ export function saveAuthProfileStore(store: AuthProfileStore, agentDir?: string)
     runtimeAuthStoreSnapshots.set(runtimeKey, cloneAuthProfileStore(runtimeStore));
   }
 }
-

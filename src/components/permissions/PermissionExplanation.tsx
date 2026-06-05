@@ -1,19 +1,33 @@
+import React, { Suspense, use, useState } from "react";
 import { c as _c } from "react/compiler-runtime";
-import React, { Suspense, use, useState } from 'react';
-import { Box, Text } from '../../ink.js';
-import { useKeybinding } from '../../keybindings/useKeybinding.js';
-import { logEvent } from '../../services/analytics/index.js';
-import type { Message } from '../../types/message.js';
-import { generatePermissionExplanation, isPermissionExplainerEnabled, type PermissionExplanation as PermissionExplanationType, type RiskLevel } from '../../utils/permissions/permissionExplainer.js';
-import { ShimmerChar } from '../Spinner/ShimmerChar.js';
-import { useShimmerAnimation } from '../Spinner/useShimmerAnimation.js';
-const LOADING_MESSAGE = 'Loading explanation…';
+import { Box, Text } from "../../ink.js";
+import { useKeybinding } from "../../keybindings/useKeybinding.js";
+import { logEvent } from "../../services/analytics/index.js";
+import type { Message } from "../../types/message.js";
+import {
+  generatePermissionExplanation,
+  isPermissionExplainerEnabled,
+  type PermissionExplanation as PermissionExplanationType,
+  type RiskLevel,
+} from "../../utils/permissions/permissionExplainer.js";
+import { ShimmerChar } from "../Spinner/ShimmerChar.js";
+import { useShimmerAnimation } from "../Spinner/useShimmerAnimation.js";
+const LOADING_MESSAGE = "Loading explanation…";
 function ShimmerLoadingText() {
   const $ = _c(7);
   const [ref, glimmerIndex] = useShimmerAnimation("responding", LOADING_MESSAGE, false);
   let t0;
   if ($[0] !== glimmerIndex) {
-    t0 = LOADING_MESSAGE.split("").map((char, index) => <ShimmerChar key={index} char={char} index={index} glimmerIndex={glimmerIndex} messageColor="inactive" shimmerColor="text" />);
+    t0 = LOADING_MESSAGE.split("").map((char, index) => (
+      <ShimmerChar
+        key={index}
+        char={char}
+        index={index}
+        glimmerIndex={glimmerIndex}
+        messageColor="inactive"
+        shimmerColor="text"
+      />
+    ));
     $[0] = glimmerIndex;
     $[1] = t0;
   } else {
@@ -38,24 +52,24 @@ function ShimmerLoadingText() {
   }
   return t2;
 }
-function getRiskColor(riskLevel: RiskLevel): 'success' | 'warning' | 'error' {
+function getRiskColor(riskLevel: RiskLevel): "success" | "warning" | "error" {
   switch (riskLevel) {
-    case 'LOW':
-      return 'success';
-    case 'MEDIUM':
-      return 'warning';
-    case 'HIGH':
-      return 'error';
+    case "LOW":
+      return "success";
+    case "MEDIUM":
+      return "warning";
+    case "HIGH":
+      return "error";
   }
 }
 function getRiskLabel(riskLevel: RiskLevel): string {
   switch (riskLevel) {
-    case 'LOW':
-      return 'Low risk';
-    case 'MEDIUM':
-      return 'Med risk';
-    case 'HIGH':
-      return 'High risk';
+    case "LOW":
+      return "Low risk";
+    case "MEDIUM":
+      return "Med risk";
+    case "HIGH":
+      return "High risk";
   }
 }
 type PermissionExplanationProps = {
@@ -74,13 +88,15 @@ type ExplainerState = {
  * Creates an explanation promise that never rejects.
  * Errors are caught and returned as null.
  */
-function createExplanationPromise(props: PermissionExplanationProps): Promise<PermissionExplanationType | null> {
+function createExplanationPromise(
+  props: PermissionExplanationProps,
+): Promise<PermissionExplanationType | null> {
   return generatePermissionExplanation({
     toolName: props.toolName,
     toolInput: props.toolInput,
     toolDescription: props.toolDescription,
     messages: props.messages,
-    signal: new AbortController().signal // Won't abort - request is fast enough
+    signal: new AbortController().signal, // Won't abort - request is fast enough
   }).catch(() => null);
 }
 
@@ -123,7 +139,7 @@ export function usePermissionExplainerUI(props) {
   if ($[5] === Symbol.for("react.memo_cache_sentinel")) {
     t2 = {
       context: "Confirmation",
-      isActive: enabled
+      isActive: enabled,
     };
     $[5] = t2;
   } else {
@@ -135,7 +151,7 @@ export function usePermissionExplainerUI(props) {
     t3 = {
       visible,
       enabled,
-      promise
+      promise,
     };
     $[6] = promise;
     $[7] = visible;
@@ -155,14 +171,16 @@ function _temp(v) {
 }
 function ExplanationResult(t0) {
   const $ = _c(21);
-  const {
-    promise
-  } = t0;
+  const { promise } = t0;
   const explanation = use(promise);
   if (!explanation) {
     let t1;
     if ($[0] === Symbol.for("react.memo_cache_sentinel")) {
-      t1 = <Box marginTop={1}><Text dimColor={true}>Explanation unavailable</Text></Box>;
+      t1 = (
+        <Box marginTop={1}>
+          <Text dimColor={true}>Explanation unavailable</Text>
+        </Box>
+      );
       $[0] = t1;
     } else {
       t1 = $[0];
@@ -179,7 +197,11 @@ function ExplanationResult(t0) {
   }
   let t2;
   if ($[3] !== explanation.reasoning) {
-    t2 = <Box marginTop={1}><Text>{explanation.reasoning}</Text></Box>;
+    t2 = (
+      <Box marginTop={1}>
+        <Text>{explanation.reasoning}</Text>
+      </Box>
+    );
     $[3] = explanation.reasoning;
     $[4] = t2;
   } else {
@@ -220,7 +242,14 @@ function ExplanationResult(t0) {
   }
   let t7;
   if ($[14] !== t5 || $[15] !== t6) {
-    t7 = <Box marginTop={1}><Text>{t5}{t6}</Text></Box>;
+    t7 = (
+      <Box marginTop={1}>
+        <Text>
+          {t5}
+          {t6}
+        </Text>
+      </Box>
+    );
     $[14] = t5;
     $[15] = t6;
     $[16] = t7;
@@ -229,7 +258,13 @@ function ExplanationResult(t0) {
   }
   let t8;
   if ($[17] !== t1 || $[18] !== t2 || $[19] !== t7) {
-    t8 = <Box flexDirection="column" marginTop={1}>{t1}{t2}{t7}</Box>;
+    t8 = (
+      <Box flexDirection="column" marginTop={1}>
+        {t1}
+        {t2}
+        {t7}
+      </Box>
+    );
     $[17] = t1;
     $[18] = t2;
     $[19] = t7;
@@ -245,23 +280,28 @@ function ExplanationResult(t0) {
  */
 export function PermissionExplainerContent(t0) {
   const $ = _c(3);
-  const {
-    visible,
-    promise
-  } = t0;
+  const { visible, promise } = t0;
   if (!visible || !promise) {
     return null;
   }
   let t1;
   if ($[0] === Symbol.for("react.memo_cache_sentinel")) {
-    t1 = <Box marginTop={1}><ShimmerLoadingText /></Box>;
+    t1 = (
+      <Box marginTop={1}>
+        <ShimmerLoadingText />
+      </Box>
+    );
     $[0] = t1;
   } else {
     t1 = $[0];
   }
   let t2;
   if ($[1] !== promise) {
-    t2 = <Suspense fallback={t1}><ExplanationResult promise={promise} /></Suspense>;
+    t2 = (
+      <Suspense fallback={t1}>
+        <ExplanationResult promise={promise} />
+      </Suspense>
+    );
     $[1] = promise;
     $[2] = t2;
   } else {

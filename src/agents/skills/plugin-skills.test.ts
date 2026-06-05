@@ -262,4 +262,3 @@ describe("resolvePluginSkillDirs", () => {
     expect(dirs).toEqual([path.resolve(pluginRoot, "skills")]);
   });
 });
-

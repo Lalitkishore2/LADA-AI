@@ -33,4 +33,3 @@ describe("boundary vitest config", () => {
     expect(config.test?.passWithNoTests).toBe(true);
   });
 });
-

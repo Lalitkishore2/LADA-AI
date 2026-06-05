@@ -61,4 +61,3 @@ describe("readCommandSource", () => {
     expect(occurrences).toHaveLength(1);
   });
 });
-

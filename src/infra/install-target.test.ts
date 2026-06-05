@@ -127,4 +127,3 @@ describe("ensureInstallTargetAvailable", () => {
     ).resolves.toEqual({ ok: true });
   });
 });
-

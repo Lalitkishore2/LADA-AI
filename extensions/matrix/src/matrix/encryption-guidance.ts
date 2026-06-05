@@ -25,4 +25,3 @@ export function formatMatrixEncryptedEventDisabledWarning(
 ): string {
   return `matrix: encrypted event received without encryption enabled; set ${resolveMatrixEncryptionConfigPath(cfg, accountId)}=true and verify the device to decrypt`;
 }
-

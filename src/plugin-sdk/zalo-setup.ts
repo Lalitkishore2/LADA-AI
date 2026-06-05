@@ -27,4 +27,3 @@ export const zaloSetupAdapter: FacadeModule["zaloSetupAdapter"] = createLazyFaca
 export const zaloSetupWizard: FacadeModule["zaloSetupWizard"] = createLazyFacadeObjectValue(
   () => loadFacadeModule()["zaloSetupWizard"] as object,
 ) as FacadeModule["zaloSetupWizard"];
-

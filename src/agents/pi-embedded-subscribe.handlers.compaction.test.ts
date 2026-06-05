@@ -129,4 +129,3 @@ describe("handleAutoCompactionEnd", () => {
     expect(await readCompactionCount(storePath, sessionKey)).toBe(2);
   });
 });
-

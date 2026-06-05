@@ -1,9 +1,5 @@
 import crypto from "node:crypto";
-import type {
-  GatewayAuthConfig,
-  GatewayTailscaleConfig,
-  LADAConfig,
-} from "../config/config.js";
+import type { GatewayAuthConfig, GatewayTailscaleConfig, LADAConfig } from "../config/config.js";
 import { replaceConfigFile } from "../config/config.js";
 import {
   hasConfiguredGatewayAuthSecretInput,
@@ -263,4 +259,3 @@ export function assertHooksTokenSeparateFromGatewayAuth(params: {
     "Invalid config: hooks.token must not match gateway auth token. Set a distinct hooks.token for hook ingress.",
   );
 }
-

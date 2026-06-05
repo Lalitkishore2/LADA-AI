@@ -54,4 +54,3 @@ describe("collectInstalledPackageErrors", () => {
     expect(errors.length).toBeGreaterThanOrEqual(1 + BUNDLED_RUNTIME_SIDECAR_PATHS.length);
   });
 });
-

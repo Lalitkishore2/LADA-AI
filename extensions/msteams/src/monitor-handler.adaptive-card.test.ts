@@ -192,4 +192,3 @@ describe("msteams adaptive card action invoke", () => {
     });
   });
 });
-

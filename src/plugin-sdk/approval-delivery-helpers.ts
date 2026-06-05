@@ -215,4 +215,3 @@ export function createApproverRestrictedNativeApprovalCapability(
 ): ChannelApprovalCapability {
   return buildApproverRestrictedNativeApprovalCapability(params);
 }
-

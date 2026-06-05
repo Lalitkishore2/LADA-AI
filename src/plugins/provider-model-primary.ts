@@ -70,4 +70,3 @@ export function applyPrimaryModel(cfg: LADAConfig, model: string): LADAConfig {
     },
   };
 }
-

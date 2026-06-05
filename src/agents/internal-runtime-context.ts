@@ -175,4 +175,3 @@ export function hasInternalRuntimeContext(text: string): boolean {
     text.includes(LEGACY_INTERNAL_CONTEXT_HEADER)
   );
 }
-

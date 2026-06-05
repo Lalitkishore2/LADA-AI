@@ -25,4 +25,3 @@ export function getChatChannelMeta(id: string) {
   }
   return SLACK_CHANNEL_META;
 }
-

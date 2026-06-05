@@ -437,4 +437,3 @@ export async function setupFeishuLifecycleHandler<T extends RuntimeEnv>(params: 
   }
   return handler;
 }
-

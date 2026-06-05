@@ -12,4 +12,3 @@ export {
   type ParsedChatTarget,
   type ServicePrefix,
 } from "lada/plugin-sdk/channel-targets";
-

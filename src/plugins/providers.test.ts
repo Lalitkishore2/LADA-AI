@@ -264,8 +264,7 @@ describe("resolvePluginProviders", () => {
       diagnostics: [],
     });
     vi.doMock("./loader.js", () => ({
-      loadLADAPlugins: (...args: Parameters<LoadLADAPlugins>) =>
-        loadLADAPluginsMock(...args),
+      loadLADAPlugins: (...args: Parameters<LoadLADAPlugins>) => loadLADAPluginsMock(...args),
       isPluginRegistryLoadInFlight: (...args: Parameters<IsPluginRegistryLoadInFlight>) =>
         isPluginRegistryLoadInFlightMock(...args),
       resolveRuntimePluginRegistry: (...args: Parameters<ResolveRuntimePluginRegistry>) =>
@@ -765,4 +764,3 @@ describe("resolvePluginProviders", () => {
     );
   });
 });
-

@@ -182,4 +182,3 @@ describe("chutes implicit provider auth mode", () => {
     expectChutesOAuthMarkerProvider(providers);
   });
 });
-

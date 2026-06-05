@@ -57,4 +57,3 @@ lada logs --url ws://127.0.0.1:18789 --token "$LADA_GATEWAY_TOKEN"
 
 - Use `--local-time` to render timestamps in your local timezone.
 - If the local loopback Gateway asks for pairing, `lada logs` falls back to the configured local log file automatically. Explicit `--url` targets do not use this fallback.
-

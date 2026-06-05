@@ -321,4 +321,3 @@ describe("Google image-generation provider", () => {
     );
   });
 });
-

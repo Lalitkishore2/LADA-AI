@@ -201,4 +201,3 @@ export function formatConfigWriteDeniedMessageShared<TChannelId extends string>(
       : "channels.<channel>.configWrites=true";
   return `⚠️ Config writes are disabled for ${channelLabel}. Set ${hint} to enable.`;
 }
-

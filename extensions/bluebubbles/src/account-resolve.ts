@@ -1,7 +1,4 @@
-import {
-  isBlockedHostnameOrIp,
-  isPrivateNetworkOptInEnabled,
-} from "lada/plugin-sdk/ssrf-runtime";
+import { isBlockedHostnameOrIp, isPrivateNetworkOptInEnabled } from "lada/plugin-sdk/ssrf-runtime";
 import { resolveBlueBubblesAccount } from "./accounts.js";
 import type { LADAConfig } from "./runtime-api.js";
 import { normalizeResolvedSecretInputString } from "./secret-input.js";
@@ -64,4 +61,3 @@ export function resolveBlueBubblesServerAccount(params: BlueBubblesAccountResolv
     allowPrivateNetwork: isPrivateNetworkOptInEnabled(account.config) || autoAllowPrivateNetwork,
   };
 }
-

@@ -40,4 +40,3 @@ export async function resolveSecretInputModeForEnvSelection(params: {
   });
   return selected === "ref" ? "ref" : "plaintext";
 }
-

@@ -258,4 +258,3 @@ export function registerRemindTool(api: LADAPluginApi): void {
     { name: "qqbot_remind" },
   );
 }
-

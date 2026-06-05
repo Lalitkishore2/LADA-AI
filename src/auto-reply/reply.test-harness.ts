@@ -244,4 +244,3 @@ export function makeEmbeddedTextResult(text: string) {
     },
   };
 }
-

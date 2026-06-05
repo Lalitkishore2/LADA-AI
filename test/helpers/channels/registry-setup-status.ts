@@ -225,4 +225,3 @@ export function getStatusContractRegistry(): StatusContractEntry[] {
   ];
   return statusContractRegistryCache;
 }
-

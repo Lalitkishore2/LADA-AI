@@ -19,4 +19,3 @@ export function deleteMemoryFtsRows(params: {
     .prepare(`DELETE FROM ${tableName} WHERE path = ? AND source = ?`)
     .run(params.path, params.source);
 }
-

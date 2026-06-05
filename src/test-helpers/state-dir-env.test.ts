@@ -79,4 +79,3 @@ describe("state-dir-env helpers", () => {
     await expectStateDirEnvRestored({ prev, capturedStateDir, capturedTempRoot });
   });
 });
-

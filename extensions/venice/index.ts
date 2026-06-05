@@ -46,4 +46,3 @@ export default defineSingleProviderPluginEntry({
       isXaiBackedVeniceModel(modelId) ? applyXaiModelCompat(model) : undefined,
   },
 });
-

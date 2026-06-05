@@ -304,4 +304,3 @@ describe("resolveSessionReference", () => {
     expect(callGatewayMock).toHaveBeenCalledTimes(1);
   });
 });
-

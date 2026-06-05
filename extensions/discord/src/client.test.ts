@@ -89,4 +89,3 @@ describe("createDiscordRestClient", () => {
     ).toThrow(/unresolved SecretRef/i);
   });
 });
-

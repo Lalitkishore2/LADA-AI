@@ -118,9 +118,7 @@ describe("buildStatusCommandReportData", () => {
       Item: "OS",
       Value: "macOS · node " + process.versions.node,
     });
-    expect(result.taskMaintenanceHint).toBe(
-      "Task maintenance: cmd:lada tasks maintenance --apply",
-    );
+    expect(result.taskMaintenanceHint).toBe("Task maintenance: cmd:lada tasks maintenance --apply");
     expect(result.pluginCompatibilityLines).toEqual(["  warn(WARN) legacy"]);
     expect(result.pairingRecoveryLines[0]).toBe("warn(Gateway pairing approval required.)");
     expect(result.channelsRows[0]?.Channel).toBe("Discord");
@@ -133,4 +131,3 @@ describe("buildStatusCommandReportData", () => {
     expect(result.footerLines.at(-1)).toBe("  Need to test channels? cmd:lada status --deep");
   });
 });
-

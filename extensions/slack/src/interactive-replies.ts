@@ -282,4 +282,3 @@ export function parseSlackOptionsLine(payload: ReplyPayload): ReplyPayload {
     },
   };
 }
-

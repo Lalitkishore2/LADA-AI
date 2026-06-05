@@ -51,9 +51,7 @@ describe("shared/frontmatter", () => {
 
   test("resolveLADAManifestBlock returns undefined for invalid input", () => {
     expect(resolveLADAManifestBlock({ frontmatter: {} })).toBeUndefined();
-    expect(
-      resolveLADAManifestBlock({ frontmatter: { metadata: "not-json5" } }),
-    ).toBeUndefined();
+    expect(resolveLADAManifestBlock({ frontmatter: { metadata: "not-json5" } })).toBeUndefined();
     expect(resolveLADAManifestBlock({ frontmatter: { metadata: "123" } })).toBeUndefined();
     expect(resolveLADAManifestBlock({ frontmatter: { metadata: "[]" } })).toBeUndefined();
     expect(
@@ -78,10 +76,7 @@ describe("shared/frontmatter", () => {
       config: [],
     });
     expect(resolveLADAManifestRequires({})).toBeUndefined();
-    expect(resolveLADAManifestOs({ os: [" darwin ", "linux", ""] })).toEqual([
-      "darwin",
-      "linux",
-    ]);
+    expect(resolveLADAManifestOs({ os: [" darwin ", "linux", ""] })).toEqual(["darwin", "linux"]);
   });
 
   it("parses and applies install common fields", () => {
@@ -146,10 +141,7 @@ describe("shared/frontmatter", () => {
       kind: "npm",
     });
     expect(
-      applyLADAManifestInstallCommonFields(
-        { id: "keep", label: "Keep", bins: ["bun"] },
-        parsed!,
-      ),
+      applyLADAManifestInstallCommonFields({ id: "keep", label: "Keep", bins: ["bun"] }, parsed!),
     ).toEqual({
       id: "keep",
       label: "Keep",
@@ -177,4 +169,3 @@ describe("shared/frontmatter", () => {
     ).toEqual([{ id: "keep" }]);
   });
 });
-

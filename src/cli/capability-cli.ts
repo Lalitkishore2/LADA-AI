@@ -1184,8 +1184,7 @@ export function registerCapabilityCli(program: Command) {
     .description("Run provider-backed inference commands through a stable CLI surface")
     .addHelpText(
       "after",
-      () =>
-        `\n${theme.muted("Docs:")} ${formatDocsLink("/cli/infer", "docs.lada.ai/cli/infer")}\n`,
+      () => `\n${theme.muted("Docs:")} ${formatDocsLink("/cli/infer", "docs.lada.ai/cli/infer")}\n`,
     );
 
   registerCapabilityListAndInspect(capability);
@@ -1822,4 +1821,3 @@ export function registerCapabilityCli(program: Command) {
       });
     });
 }
-

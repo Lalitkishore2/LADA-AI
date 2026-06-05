@@ -441,4 +441,3 @@ Heartbeats run full agent turns. Shorter intervals burn more tokens. To reduce c
 - [Background Tasks](/automation/tasks) — how detached work is tracked
 - [Timezone](/concepts/timezone) — how timezone affects heartbeat scheduling
 - [Troubleshooting](/automation/cron-jobs#troubleshooting) — debugging automation issues
-

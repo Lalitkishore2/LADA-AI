@@ -348,4 +348,3 @@ describe("plugins cli update", () => {
     ).toBe(true);
   });
 });
-

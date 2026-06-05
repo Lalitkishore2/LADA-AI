@@ -63,4 +63,3 @@ export function resolveExactLineGroupConfigKey(params: {
     Object.hasOwn(groups, candidate),
   );
 }
-

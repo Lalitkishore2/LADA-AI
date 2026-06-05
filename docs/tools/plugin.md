@@ -67,9 +67,9 @@ reinstall path for plugins that opt into
 
 LADA recognizes two plugin formats:
 
-| Format     | How it works                                                       | Examples                                               |
-| ---------- | ------------------------------------------------------------------ | ------------------------------------------------------ |
-| **Native** | `lada.plugin.json` + runtime module; executes in-process       | Official plugins, community npm packages               |
+| Format     | How it works                                                 | Examples                                             |
+| ---------- | ------------------------------------------------------------ | ---------------------------------------------------- |
+| **Native** | `lada.plugin.json` + runtime module; executes in-process     | Official plugins, community npm packages             |
 | **Bundle** | Codex/LADA/Cursor-compatible layout; mapped to LADA features | `.codex-plugin/`, `.lada-plugin/`, `.cursor-plugin/` |
 
 Both show up under `lada plugins list`. See [Plugin Bundles](/plugins/bundles) for bundle details.
@@ -81,8 +81,8 @@ and the [Plugin SDK Overview](/plugins/sdk-overview).
 
 ### Installable (npm)
 
-| Plugin          | Package                | Docs                                 |
-| --------------- | ---------------------- | ------------------------------------ |
+| Plugin          | Package            | Docs                                 |
+| --------------- | ------------------ | ------------------------------------ |
 | Matrix          | `@lada/matrix`     | [Matrix](/channels/matrix)           |
 | Microsoft Teams | `@lada/msteams`    | [Microsoft Teams](/channels/msteams) |
 | Nostr           | `@lada/nostr`      | [Nostr](/channels/nostr)             |
@@ -347,4 +347,3 @@ For full typed hook behavior, see [SDK Overview](/plugins/sdk-overview#hook-deci
 - [Registering Tools](/plugins/building-plugins#registering-agent-tools) — add agent tools in a plugin
 - [Plugin Internals](/plugins/architecture) — capability model and load pipeline
 - [Community Plugins](/plugins/community) — third-party listings
-

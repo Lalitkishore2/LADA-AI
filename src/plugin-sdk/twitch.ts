@@ -44,4 +44,3 @@ const twitchSetup = createOptionalChannelSetupSurface({
 
 export const twitchSetupAdapter = twitchSetup.setupAdapter;
 export const twitchSetupWizard = twitchSetup.setupWizard;
-

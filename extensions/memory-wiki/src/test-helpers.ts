@@ -103,4 +103,3 @@ export function createMemoryWikiTestHarness() {
     createVault,
   };
 }
-

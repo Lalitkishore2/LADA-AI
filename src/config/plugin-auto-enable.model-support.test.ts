@@ -83,4 +83,3 @@ describe("applyPluginAutoEnable modelSupport", () => {
     expect(result.changes).toEqual([]);
   });
 });
-

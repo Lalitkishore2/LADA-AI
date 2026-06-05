@@ -194,4 +194,3 @@ Accounts map to `zalouser` profiles in LADA state. Example:
 - [Groups](/channels/groups) — group chat behavior and mention gating
 - [Channel Routing](/channels/channel-routing) — session routing for messages
 - [Security](/gateway/security) — access model and hardening
-

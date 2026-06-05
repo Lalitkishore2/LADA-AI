@@ -501,4 +501,3 @@ export const __testing = {
   resolveEndpoint,
   resolveSearchItems,
 };
-

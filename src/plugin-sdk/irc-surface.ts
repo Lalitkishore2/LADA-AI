@@ -25,4 +25,3 @@ export const resolveDefaultIrcAccountId: FacadeModule["resolveDefaultIrcAccountI
   )) as FacadeModule["resolveDefaultIrcAccountId"];
 export const resolveIrcAccount: FacadeModule["resolveIrcAccount"] = ((...args) =>
   loadFacadeModule()["resolveIrcAccount"](...args)) as FacadeModule["resolveIrcAccount"];
-

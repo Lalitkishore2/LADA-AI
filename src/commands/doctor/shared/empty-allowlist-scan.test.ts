@@ -44,4 +44,3 @@ describe("doctor empty allowlist policy scan", () => {
     expect(warnings).toContain("extra:channels.telegram");
   });
 });
-

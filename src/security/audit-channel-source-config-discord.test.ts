@@ -147,4 +147,3 @@ describe("security audit channel source-config fallback discord", () => {
     );
   });
 });
-

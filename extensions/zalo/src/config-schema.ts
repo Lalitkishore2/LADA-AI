@@ -27,4 +27,3 @@ const zaloAccountSchema = z.object({
 });
 
 export const ZaloConfigSchema = buildCatchallMultiAccountChannelSchema(zaloAccountSchema);
-

@@ -52,4 +52,3 @@ export async function loadModelsConfig(params: {
 }): Promise<LADAConfig> {
   return (await loadModelsConfigWithSource(params)).resolvedConfig;
 }
-

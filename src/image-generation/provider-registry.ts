@@ -19,9 +19,7 @@ function isSafeImageGenerationProviderId(id: string | undefined): id is string {
   return Boolean(id && !UNSAFE_PROVIDER_IDS.has(id));
 }
 
-function resolvePluginImageGenerationProviders(
-  cfg?: LADAConfig,
-): ImageGenerationProviderPlugin[] {
+function resolvePluginImageGenerationProviders(cfg?: LADAConfig): ImageGenerationProviderPlugin[] {
   return resolvePluginCapabilityProviders({
     key: "imageGenerationProviders",
     cfg,
@@ -59,9 +57,7 @@ function buildProviderMaps(cfg?: LADAConfig): {
   return { canonical, aliases };
 }
 
-export function listImageGenerationProviders(
-  cfg?: LADAConfig,
-): ImageGenerationProviderPlugin[] {
+export function listImageGenerationProviders(cfg?: LADAConfig): ImageGenerationProviderPlugin[] {
   return [...buildProviderMaps(cfg).canonical.values()];
 }
 
@@ -75,4 +71,3 @@ export function getImageGenerationProvider(
   }
   return buildProviderMaps(cfg).aliases.get(normalized);
 }
-

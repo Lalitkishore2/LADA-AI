@@ -5,4 +5,3 @@ export const whatsappCommandPolicy: NonNullable<ChannelPlugin["commands"]> = {
   preferSenderE164ForCommands: true,
   skipWhenConfigEmpty: true,
 };
-

@@ -8,4 +8,3 @@ export function buildLitellmProvider(): ModelProviderConfig {
     models: [buildLitellmModelDefinition()],
   };
 }
-

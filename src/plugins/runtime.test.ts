@@ -299,4 +299,3 @@ describe("setActivePluginRegistry", () => {
     expect(getActivePluginRegistry()?.httpRoutes).toHaveLength(1);
   });
 });
-

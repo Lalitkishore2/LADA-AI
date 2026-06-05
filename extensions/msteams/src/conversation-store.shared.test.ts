@@ -199,4 +199,3 @@ describe.each(storeFactories)("msteams conversation store ($name)", ({ createSto
     }
   });
 });
-

@@ -200,4 +200,3 @@ export function registerOnboardCommand(program: Command) {
     });
   });
 }
-

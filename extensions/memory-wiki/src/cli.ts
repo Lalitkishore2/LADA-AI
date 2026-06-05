@@ -804,4 +804,3 @@ export function registerWikiCli(
       await runWikiObsidianDailyCli({ config, json: opts.json });
     });
 }
-

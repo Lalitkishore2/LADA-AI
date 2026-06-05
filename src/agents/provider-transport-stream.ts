@@ -92,4 +92,3 @@ export function prepareTransportAwareSimpleModel<TApi extends Api>(model: Model<
 export function buildTransportAwareSimpleStreamFn(model: Model<Api>): StreamFn | undefined {
   return createTransportAwareStreamFnForModel(model);
 }
-

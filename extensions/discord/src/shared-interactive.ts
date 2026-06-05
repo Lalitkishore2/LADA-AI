@@ -1,8 +1,5 @@
 import { reduceInteractiveReply } from "lada/plugin-sdk/interactive-runtime";
-import type {
-  InteractiveButtonStyle,
-  InteractiveReply,
-} from "lada/plugin-sdk/interactive-runtime";
+import type { InteractiveButtonStyle, InteractiveReply } from "lada/plugin-sdk/interactive-runtime";
 import type { DiscordComponentButtonStyle, DiscordComponentMessageSpec } from "./components.js";
 
 function resolveDiscordInteractiveButtonStyle(
@@ -67,4 +64,3 @@ export function buildDiscordInteractiveComponents(
   );
   return blocks.length > 0 ? { blocks } : undefined;
 }
-

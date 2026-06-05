@@ -768,4 +768,3 @@ describe("GatewayClient connect auth payload", () => {
     });
   });
 });
-

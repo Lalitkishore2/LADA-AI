@@ -42,4 +42,3 @@ export type GeminiCliOAuthContext = {
   prompt: (message: string) => Promise<string>;
   progress: { update: (msg: string) => void; stop: (msg?: string) => void };
 };
-

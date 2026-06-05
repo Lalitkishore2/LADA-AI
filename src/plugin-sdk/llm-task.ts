@@ -10,4 +10,3 @@ export {
   supportsXHighThinking,
 } from "../auto-reply/thinking.js";
 export type { AnyAgentTool, LADAPluginApi } from "../plugins/types.js";
-

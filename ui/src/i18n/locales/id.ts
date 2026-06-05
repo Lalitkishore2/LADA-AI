@@ -796,4 +796,3 @@ export const id: TranslationMap = {
     },
   },
 };
-

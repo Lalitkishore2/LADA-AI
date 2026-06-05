@@ -60,4 +60,3 @@ describe("plugin entry guardrails", () => {
     expect(failures).toEqual([]);
   });
 });
-

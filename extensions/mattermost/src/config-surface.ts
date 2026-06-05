@@ -2,4 +2,3 @@ import { buildChannelConfigSchema } from "lada/plugin-sdk/channel-config-primiti
 import { MattermostConfigSchema } from "./config-schema-core.js";
 
 export const MattermostChannelConfigSchema = buildChannelConfigSchema(MattermostConfigSchema);
-

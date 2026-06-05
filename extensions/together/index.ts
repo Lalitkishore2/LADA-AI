@@ -40,4 +40,3 @@ export default defineSingleProviderPluginEntry({
     api.registerVideoGenerationProvider(buildTogetherVideoGenerationProvider());
   },
 });
-

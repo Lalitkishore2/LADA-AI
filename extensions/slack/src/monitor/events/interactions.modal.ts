@@ -260,4 +260,3 @@ export function registerModalLifecycleHandler(params: {
     });
   });
 }
-

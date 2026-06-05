@@ -64,4 +64,3 @@ export type LineConfig = import("@lada/line/runtime-api.js").LineConfig;
 export type LineProbeResult = import("@lada/line/runtime-api.js").LineProbeResult;
 export type ListItem = import("@lada/line/runtime-api.js").ListItem;
 export type ResolvedLineAccount = import("@lada/line/runtime-api.js").ResolvedLineAccount;
-

@@ -260,4 +260,3 @@ export function buildQaGatewayConfig(params: {
     },
   } satisfies LADAConfig;
 }
-

@@ -69,8 +69,7 @@ my-hook/
 ---
 name: my-hook
 description: "Short description of what this hook does"
-metadata:
-  { "lada": { "emoji": "🔗", "events": ["command:new"], "requires": { "bins": ["node"] } } }
+metadata: { "lada": { "emoji": "🔗", "events": ["command:new"], "requires": { "bins": ["node"] } } }
 ---
 
 # My Hook
@@ -155,7 +154,7 @@ Npm specs are registry-only (package name + optional exact version or dist-tag).
 | --------------------- | ------------------------------ | ----------------------------------------------------- |
 | session-memory        | `command:new`, `command:reset` | Saves session context to `<workspace>/memory/`        |
 | bootstrap-extra-files | `agent:bootstrap`              | Injects additional bootstrap files from glob patterns |
-| command-logger        | `command`                      | Logs all commands to `~/.lada/logs/commands.log`  |
+| command-logger        | `command`                      | Logs all commands to `~/.lada/logs/commands.log`      |
 | boot-md               | `gateway:startup`              | Runs `BOOT.md` when the gateway starts                |
 
 Enable any bundled hook:
@@ -301,4 +300,3 @@ Check for missing binaries (PATH), environment variables, config values, or OS c
 - [Webhooks](/automation/cron-jobs#webhooks)
 - [Plugin Architecture](/plugins/architecture#provider-runtime-hooks) — full plugin hook reference
 - [Configuration](/gateway/configuration-reference#hooks)
-

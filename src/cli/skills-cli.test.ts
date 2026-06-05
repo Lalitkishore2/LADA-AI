@@ -316,4 +316,3 @@ describe("skills-cli", () => {
     });
   });
 });
-

@@ -39,4 +39,3 @@ export function resolveAgentOutboundIdentity(
     theme: agentIdentity?.theme,
   });
 }
-

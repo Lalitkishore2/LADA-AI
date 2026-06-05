@@ -31,4 +31,3 @@ const zalouserAccountSchema = z.object({
 });
 
 export const ZalouserConfigSchema = buildCatchallMultiAccountChannelSchema(zalouserAccountSchema);
-

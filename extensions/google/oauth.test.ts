@@ -836,4 +836,3 @@ describe("loginGeminiCliOAuth", () => {
     expect(requests).toEqual([TOKEN_URL, USERINFO_URL]);
   });
 });
-

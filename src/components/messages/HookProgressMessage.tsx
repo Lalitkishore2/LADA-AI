@@ -1,9 +1,9 @@
+import * as React from "react";
 import { c as _c } from "react/compiler-runtime";
-import * as React from 'react';
-import type { HookEvent } from 'src/entrypoints/agentSdkTypes.js';
-import type { buildMessageLookups } from 'src/utils/messages.js';
-import { Box, Text } from '../../ink.js';
-import { MessageResponse } from '../MessageResponse.js';
+import type { HookEvent } from "src/entrypoints/agentSdkTypes.js";
+import type { buildMessageLookups } from "src/utils/messages.js";
+import { Box, Text } from "../../ink.js";
+import { MessageResponse } from "../MessageResponse.js";
 type Props = {
   hookEvent: HookEvent;
   lookups: ReturnType<typeof buildMessageLookups>;
@@ -13,12 +13,7 @@ type Props = {
 };
 export function HookProgressMessage(t0) {
   const $ = _c(22);
-  const {
-    hookEvent,
-    lookups,
-    toolUseID,
-    isTranscriptMode
-  } = t0;
+  const { hookEvent, lookups, toolUseID, isTranscriptMode } = t0;
   let t1;
   if ($[0] !== hookEvent || $[1] !== lookups.inProgressHookCounts || $[2] !== toolUseID) {
     t1 = lookups.inProgressHookCounts.get(toolUseID)?.get(hookEvent) ?? 0;
@@ -46,7 +41,11 @@ export function HookProgressMessage(t0) {
       }
       let t3;
       if ($[6] !== hookEvent) {
-        t3 = <Text dimColor={true} bold={true}>{hookEvent}</Text>;
+        t3 = (
+          <Text dimColor={true} bold={true}>
+            {hookEvent}
+          </Text>
+        );
         $[6] = hookEvent;
         $[7] = t3;
       } else {
@@ -63,7 +62,15 @@ export function HookProgressMessage(t0) {
       }
       let t6;
       if ($[10] !== t2 || $[11] !== t3 || $[12] !== t5) {
-        t6 = <MessageResponse><Box flexDirection="row">{t2}{t3}{t5}</Box></MessageResponse>;
+        t6 = (
+          <MessageResponse>
+            <Box flexDirection="row">
+              {t2}
+              {t3}
+              {t5}
+            </Box>
+          </MessageResponse>
+        );
         $[10] = t2;
         $[11] = t3;
         $[12] = t5;
@@ -87,7 +94,11 @@ export function HookProgressMessage(t0) {
   }
   let t3;
   if ($[15] !== hookEvent) {
-    t3 = <Text dimColor={true} bold={true}>{hookEvent}</Text>;
+    t3 = (
+      <Text dimColor={true} bold={true}>
+        {hookEvent}
+      </Text>
+    );
     $[15] = hookEvent;
     $[16] = t3;
   } else {
@@ -104,7 +115,15 @@ export function HookProgressMessage(t0) {
   }
   let t6;
   if ($[19] !== t3 || $[20] !== t5) {
-    t6 = <MessageResponse><Box flexDirection="row">{t2}{t3}{t5}</Box></MessageResponse>;
+    t6 = (
+      <MessageResponse>
+        <Box flexDirection="row">
+          {t2}
+          {t3}
+          {t5}
+        </Box>
+      </MessageResponse>
+    );
     $[19] = t3;
     $[20] = t5;
     $[21] = t6;

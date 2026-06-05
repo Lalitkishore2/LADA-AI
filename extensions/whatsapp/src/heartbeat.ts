@@ -28,4 +28,3 @@ export async function checkWhatsAppHeartbeatReady(params: {
   }
   return { ok: true as const, reason: "ok" as const };
 }
-

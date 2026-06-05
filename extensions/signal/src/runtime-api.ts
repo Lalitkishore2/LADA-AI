@@ -53,4 +53,3 @@ export type SignalAccountConfig = Omit<
   Exclude<NonNullable<RuntimeLADAConfig["channels"]>["signal"], undefined>,
   "accounts"
 >;
-

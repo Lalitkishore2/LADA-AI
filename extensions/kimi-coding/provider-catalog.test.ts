@@ -11,4 +11,3 @@ describe("kimi provider catalog", () => {
     expect(provider.models.map((model) => model.id)).toEqual(["kimi-code", "k2p5"]);
   });
 });
-

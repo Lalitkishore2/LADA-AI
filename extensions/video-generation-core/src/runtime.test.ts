@@ -45,4 +45,3 @@ describe("video-generation runtime wrapper", () => {
     });
   });
 });
-

@@ -131,4 +131,3 @@ lada health
 ```
 
 Guide: [Updating](/install/updating)
-

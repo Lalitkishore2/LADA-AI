@@ -41,4 +41,3 @@ import from this tree directly.
 - If you touch hot channel entrypoints or lazy-loading seams, run `pnpm build`.
 - For bundled plugin channel changes that can affect startup/import cost, run:
   `LADA_LOCAL_CHECK=0 node scripts/profile-extension-memory.mjs --extension <id> --skip-combined --concurrency 1`
-

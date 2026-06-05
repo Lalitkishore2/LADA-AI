@@ -1,15 +1,13 @@
+import React, { createContext, useContext, useMemo } from "react";
 import { c as _c } from "react/compiler-runtime";
-import React, { createContext, useContext, useMemo } from 'react';
-import { Mailbox } from '../utils/mailbox.js';
+import { Mailbox } from "../utils/mailbox.js";
 const MailboxContext = createContext<Mailbox | undefined>(undefined);
 type Props = {
   children: React.ReactNode;
 };
 export function MailboxProvider(t0) {
   const $ = _c(3);
-  const {
-    children
-  } = t0;
+  const { children } = t0;
   let t1;
   if ($[0] === Symbol.for("react.memo_cache_sentinel")) {
     t1 = new Mailbox();

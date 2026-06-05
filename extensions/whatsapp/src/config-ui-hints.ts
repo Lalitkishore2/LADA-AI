@@ -22,4 +22,3 @@ export const whatsAppChannelConfigUiHints = {
     help: "Allow WhatsApp to write config in response to channel events/commands (default: true).",
   },
 } satisfies Record<string, ChannelConfigUiHint>;
-

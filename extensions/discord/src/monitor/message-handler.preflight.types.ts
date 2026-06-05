@@ -11,9 +11,7 @@ import type { DiscordSenderIdentity } from "./sender-identity.js";
 export type { DiscordSenderIdentity } from "./sender-identity.js";
 import type { DiscordThreadChannel } from "./threading.js";
 
-export type LoadedConfig = ReturnType<
-  typeof import("lada/plugin-sdk/config-runtime").loadConfig
->;
+export type LoadedConfig = ReturnType<typeof import("lada/plugin-sdk/config-runtime").loadConfig>;
 export type RuntimeEnv = import("lada/plugin-sdk/runtime-env").RuntimeEnv;
 
 export type DiscordMessageEvent = import("./listeners.js").DiscordMessageEvent;
@@ -106,4 +104,3 @@ export type DiscordMessagePreflightParams = DiscordMessagePreflightSharedFields 
   data: DiscordMessageEvent;
   client: Client;
 };
-

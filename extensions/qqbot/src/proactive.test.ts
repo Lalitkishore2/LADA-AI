@@ -62,4 +62,3 @@ describe("qqbot proactive sends", () => {
     expect(result.messageId).toBe("msg-1");
   });
 });
-

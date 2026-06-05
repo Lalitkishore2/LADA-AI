@@ -95,4 +95,3 @@ See [Date & Time](/date-time) for the full behavior and examples.
 - [Heartbeat](/gateway/heartbeat) — active hours use timezone for scheduling
 - [Cron Jobs](/automation/cron-jobs) — cron expressions use timezone for scheduling
 - [Date & Time](/date-time) — full date/time behavior and examples
-
